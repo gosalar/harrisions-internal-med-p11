@@ -1,0 +1,999 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 372 · Systemic Sclerosis (Scleroderma) and Related Disorders — Part 11</title>
+<meta name="description" content="Systemic sclerosis (SSc) classification, epidemiology, genetics, environmental triggers, vasculopathy-autoimmunity-fibrosis pathogenesis, autoantibodies, and multiorgan pathology.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch372-s1.js"></script>
+<style>
+  #w-acr-eular .ae-group { margin: 0 0 12px; padding: 10px 12px; border: 1px solid var(--line); background: var(--surface); }
+  #w-acr-eular .ae-label { display: block; font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 6px; }
+  #w-acr-eular .ae-presets { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+  #w-acr-eular .ae-breakdown { margin: 10px 0 0; padding-left: 18px; font-size: 0.9rem; color: var(--ink-soft); }
+  #w-subset-sorter .ss-card { padding: 14px; border: 1px solid var(--line-strong); background: var(--surface); margin-bottom: 12px; }
+  #w-subset-sorter .ss-domain { font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin: 0 0 4px; }
+  #w-subset-sorter .ss-clue { font-family: var(--font-display); font-size: 1.05rem; margin: 0; color: var(--ink); line-height: 1.4; }
+  #w-subset-sorter .ss-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+  #w-subset-sorter .ss-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+  #w-pathogenesis-map .pm-phase { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; align-items: center; }
+  #w-pathogenesis-map .pm-svg-wrap { border: 1px solid var(--line); background: var(--bg); padding: 6px; }
+  #w-pathogenesis-map .pm-node { cursor: pointer; }
+  #w-pathogenesis-map .pm-detail { border: 1px solid var(--line-strong); background: var(--surface); padding: 14px; }
+  #w-pathogenesis-map .pm-detail h5 { font-family: var(--font-display); font-size: 1.05rem; margin: 4px 0 8px; color: var(--ink); }
+  #w-pathogenesis-map .pm-tag { font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); }
+  #w-pathogenesis-map .pm-detail ul { margin: 8px 0 0; padding-left: 18px; }
+  #w-pathogenesis-map .pm-detail li { margin-bottom: 4px; }
+  #w-autoantibody-explorer .ab-filters { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px; margin-bottom: 12px; }
+  #w-autoantibody-explorer .ab-filters label { display: grid; gap: 4px; font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+  #w-autoantibody-explorer .ab-filters select { width: 100%; font-size: 16px; min-height: 44px; padding: 6px 10px; }
+  #w-autoantibody-explorer .ab-status { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 10px; font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+  #w-autoantibody-explorer .ab-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); gap: 10px; }
+  #w-autoantibody-explorer .ab-item { border: 1px solid var(--line-strong); background: var(--surface); padding: 12px; min-width: 0; }
+  #w-autoantibody-explorer .ab-item-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 6px; margin-bottom: 6px; }
+  #w-autoantibody-explorer .ab-name { font-weight: 700; color: var(--ink); font-size: 0.98rem; }
+  #w-autoantibody-explorer .ab-subset { font-family: var(--font-mono); font-size: 11px; padding: 2px 6px; border: 1px solid var(--accent); background: var(--accent-soft); color: var(--accent); }
+  #w-autoantibody-explorer .ab-pattern { font-family: var(--font-mono); font-size: 11.5px; color: var(--muted); margin: 0 0 6px; }
+  #w-autoantibody-explorer .ab-assoc { margin: 0; font-size: 0.92rem; color: var(--ink-soft); }
+  #w-organ-freq .of-legend { display: flex; flex-wrap: wrap; gap: 14px; margin: 10px 0 8px; font-family: var(--font-mono); font-size: 11.5px; color: var(--ink-soft); }
+  #w-organ-freq .of-swatch { display: inline-block; width: 14px; height: 10px; vertical-align: middle; margin-right: 6px; }
+  #w-organ-freq .of-swatch.lc { background: var(--info); border: 1px solid var(--info); }
+  #w-organ-freq .of-swatch.dc { background: var(--bad); border: 1px dashed var(--ink); }
+  #w-organ-freq .of-rows { display: grid; gap: 6px; }
+  #w-organ-freq .of-row { display: block; width: 100%; text-align: left; padding: 10px 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer; min-height: 44px; }
+  #w-organ-freq .of-row:hover { background: var(--surface-2); }
+  #w-organ-freq .of-row[aria-pressed="true"] { border-color: var(--accent); background: var(--accent-soft); }
+  #w-organ-freq .of-row-title { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; font-weight: 600; font-size: 0.95rem; margin-bottom: 6px; }
+  #w-organ-freq .of-gap { font-family: var(--font-mono); font-size: 11px; color: var(--muted); font-weight: 400; }
+  #w-organ-freq .of-bars { display: grid; gap: 4px; }
+  #w-organ-freq .of-track-line { display: grid; grid-template-columns: 44px minmax(0, 1fr) 52px; align-items: center; gap: 8px; font-family: var(--font-mono); font-size: 11px; }
+  #w-organ-freq .of-track { position: relative; height: 10px; background: var(--surface-2); border: 1px solid var(--line); overflow: hidden; }
+  #w-organ-freq .of-fill { display: block; height: 100%; }
+  #w-organ-freq .of-fill.lc { background: var(--info); }
+  #w-organ-freq .of-fill.dc { background: var(--bad); border-right: 2px dashed var(--surface); }
+  #w-organ-freq .of-val { text-align: right; color: var(--ink-soft); }
+  #w-organ-freq .of-detail { margin-top: 12px; }
+</style>
+</head>
+<body data-root=".." data-ch="372" data-section="ch372-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 372</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 3</span>
+    </p>
+    <h1>Systemic Sclerosis (Scleroderma) and Related Disorders</h1>
+    <div class="folio-meta">
+      <span>Systemic Sclerosis Scleroderma and Related Disorders</span>
+      <span>John Varga</span>
+      <span>40 min read</span>
+      <span>5 figures</span>
+      <span>5 tables</span>
+    </div>
+    <p class="folio-lede">Systemic sclerosis (SSc) unites diffuse microangiopathy, autoimmunity, and progressive multiorgan fibrosis—making early pattern recognition across skin extent, Raynaud’s phenomenon, and specific autoantibodies essential for anticipating life-threatening pulmonary, renal, and cardiac complications. Mastering how these three pathways interact equips the internist to separate true SSc from scleroderma-like mimics and to interpret the clinical, serologic, and pathologic hallmarks of limited versus diffuse cutaneous disease.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Distinguish diffuse cutaneous SSc, limited cutaneous SSc (including CREST syndrome), SSc sine scleroderma, and scleroderma-like mimics using clinical extent and disease tempo.</li>
+        <li>Apply the ACR/EULAR classification criteria items and weights while recognizing their research role and high sensitivity and specificity (&gt;90%).</li>
+        <li>Explain how modest genetic susceptibility, environmental triggers, and epigenetic dysregulation converge on the SSc triad of microangiopathy, immune activation, and fibrosis.</li>
+        <li>Stratify organ-system risk using SSc-specific autoantibodies, immunofluorescence patterns, and mutual exclusivity (Table 372-4).</li>
+        <li>Recognize hallmark pathologic lesions across skin, lungs (NSIP vs UIP and obliterative arteriopathy), GI tract, kidneys (scleroderma renal crisis), heart, and musculoskeletal structures.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li><strong>Three synchronous processes define SSc:</strong> diffuse microangiopathy, inflammation and autoimmunity, and progressive visceral and vascular fibrosis—with vascular reactivity and inflammation predominating early and fibrosis and atrophy later.</li>
+        <li><strong>Skin distribution guides subsetting:</strong> dcSSc involves proximal limbs and trunk with early ILD and renal crisis risk, whereas lcSSc spares the trunk and more often presents with long-standing Raynaud’s phenomenon and late isolated PAH.</li>
+        <li><strong>Genetics are modest; epigenetics bridge exposure:</strong> monozygotic twin concordance is only 4.7%, yet first-degree relatives carry a 13-fold risk, pointing to HLA/immune susceptibility amplified by environmental epigenetic changes.</li>
+        <li><strong>Autoantibodies predict phenotype:</strong> near-universal ANAs and mutually exclusive SSc-specific antibodies (Scl-70, anticentromere, RNA polymerase III, and nucleolar specificities) anchor diagnosis and complication screening.</li>
+        <li><strong>Noninflammatory obliterative vasculopathy drives organ failure:</strong> late SSc pathology pairs capillary rarefaction and concentric arteriolar thickening with hyalinized collagen replacement across skin, lungs, gut, kidneys, and heart.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="definition-and-classification" data-toc="Definition &amp; Subsets">
+    <h2>Definition and Classification</h2>
+    <aside class="callout key">
+      <p class="callout-title">Key Point · A Heterogeneous Multisystem Disorder</p>
+      <p>Systemic sclerosis (SSc) is an orphan disease of unknown etiology, complex pathogenesis, and variable clinical presentations. SSc follows a chronic and often progressive course and is associated with significant disability and mortality. Virtually every organ can be affected (Fig. 372-1).</p>
+    </aside>
+    <p>There is marked variability among SSc patients in patterns of skin involvement and organ complications, rates of disease progression, response to treatment, disease severity, and survival. The early stages of SSc may be associated with prominent inflammatory features such as edema, but over time, structural alterations in multiple vascular beds and visceral organ dysfunction due to fibrosis and atrophy progressively dominate the clinical picture. Classification criteria for the diagnosis of SSc (shown in Table 372-1) are &gt;90% specific and sensitive, although they are intended to be used in clinical research rather than clinical practice.</p>
+    <p>Although thickened and indurated skin (scleroderma) is the distinguishing hallmark of SSc, similar skin changes can also be seen in localized forms of scleroderma, along with a variety of metabolic, inherited, autoimmune, and iatrogenic conditions (Table 372-2). Patients with SSc can be broadly segregated into two major subsets defined by the pattern of skin involvement and associated with characteristic clinical and serologic features and natural history (Table 372-3).</p>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Diffuse Cutaneous SSc (dcSSc)</span>
+        <h4>Extensive, Rapidly Evolving Skin &amp; Early Organ Risk</h4>
+        <p>Patients with diffuse cutaneous SSc (dcSSc) have extensive skin induration, starting in the fingers (sclerodactyly) and ascending from distal to proximal limbs and the trunk. In these patients, progressive skin disease, interstitial lung disease (ILD), and less commonly acute renal involvement may develop relatively early.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Limited Cutaneous SSc (lcSSc)</span>
+        <h4>Trunk-Sparing Skin &amp; Insidious Late Complications</h4>
+        <p>In contrast, in patients with limited cutaneous SSc (lcSSc), Raynaud’s phenomenon generally precedes sclerodactyly and other disease manifestations, sometimes by years. In these patients, skin involvement remains confined to the fingers, distal limbs, and face, while the trunk is spared. In lcSSc, visceral organ involvement tends to follow a more insidious and occasionally benign course, while digital ischemic ulcers, pulmonary arterial hypertension (PAH), hypothyroidism, Sjogren’s symptoms, and primary biliary cirrhosis may occur as late complications.</p>
+      </div>
+      <div class="card">
+        <span class="tag">SSc Sine Scleroderma</span>
+        <h4>Internal &amp; Vascular Features Without Skin Thickening</h4>
+        <p>In some patients, Raynaud’s phenomenon and characteristic clinical and laboratory features of SSc occur in the absence of detectable skin thickening. This relatively benign disease subset has been termed SSc sine scleroderma.</p>
+      </div>
+    </div>
+    <p>A subset of patients with lcSSc display a distinct constellation of findings, historically termed the <strong>CREST syndrome</strong>:</p>
+    <div class="acronym" aria-label="CREST syndrome components">
+      <div><span class="letter">C</span><div class="body"><b>Calcinosis cutis</b>Subcutaneous calcium deposition (often prominent in lcSSc).</div></div>
+      <div><span class="letter">R</span><div class="body"><b>Raynaud’s phenomenon</b>Cold-induced digital vasospasm that may precede skin changes by years.</div></div>
+      <div><span class="letter">E</span><div class="body"><b>Esophageal dysmotility</b>Impaired smooth-muscle motility of the lower esophagus.</div></div>
+      <div><span class="letter">S</span><div class="body"><b>Sclerodactyly</b>Thickened, indurated skin of the fingers distal to the MCP joints.</div></div>
+      <div><span class="letter">T</span><div class="body"><b>Telangiectasia</b>Dilated mucocutaneous small blood vessels.</div></div>
+    </div>
+    <figure class="fig" id="fig-372-1">
+      <img src="../assets/img/ch372/fig372-1.png" alt="Front-view anatomical illustration of a woman showing internal organs (lungs, heart, esophagus, stomach, intestines, kidneys, and right knee joint) with leader lines to color-coded lists in black, blue, and red under nine organ-system headings: Oral, Upper GI, Lower GI, Musculoskeletal, Pulmonary, Cardiac, Renal, Skin, and Vascular (note: the artwork prints &quot;Muscloskeletal&quot; and &quot;Vasular&quot;). Each heading lists clinical complications corresponding to the subset color coding explained in the caption." width="926" height="1118">
+      <figcaption><b>Figure 372-1</b> Multiorgan involvement in systemic sclerosis (SSc). Complications of SSc; Red, complications more prominent in patients with diffuse cutaneous SSc; Blue, those more prominent in limited cutaneous SSc; Black, complications common in both limited and diffuse cutaneous SSc subsets. GAVE, gastric antral vascular ectasia; GERD, gastroesophageal reflux disease; GI, gastrointestinal.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Scan clockwise around the nine organ-system labels and pair each complication with its subset ink: <strong>red</strong> highlights manifestations more prominent in dcSSc, <strong>blue</strong> flags those more prominent in lcSSc, and <strong>black</strong> indicates features shared across both subsets. Color here marks prominence, not exclusivity.</p>
+      </aside>
+    </figure>
+    <div class="table-block" id="table-372-1">
+      <p class="table-cap"><span class="t-label">Table 372-1</span><span class="t-title">ACR/EULAR Classification Criteria for Diagnosis of Systemic Sclerosis (SSc)</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th scope="col">ITEM</th>
+      <th scope="col">SUBITEM</th>
+      <th scope="col">WEIGHT/SCORE</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Skin thickening (bilateral)—fingers extending proximal to MCP joints</td>
+      <td></td>
+      <td>9</td>
+      </tr>
+      <tr>
+      <td rowspan="2">Skin thickening of fingers only</td>
+      <td>Puffy fingers</td>
+      <td>2</td>
+      </tr>
+      <tr>
+      <td>Sclerodactyly (skin thickened distal to MCP joints)</td>
+      <td>4</td>
+      </tr>
+      <tr>
+      <td>Fingertip lesions</td>
+      <td>Digital tip ulcer or pitting scar</td>
+      <td>2<br>3</td>
+      </tr>
+      <tr>
+      <td>Mucocutaneous telangiectasia</td>
+      <td></td>
+      <td>2</td>
+      </tr>
+      <tr>
+      <td>Abnormal nailfold capillary pattern</td>
+      <td></td>
+      <td>2</td>
+      </tr>
+      <tr>
+      <td rowspan="2">Lung involvement</td>
+      <td>PAH</td>
+      <td>2</td>
+      </tr>
+      <tr>
+      <td>Interstitial lung disease</td>
+      <td>2</td>
+      </tr>
+      <tr>
+      <td>Raynaud’s phenomenon</td>
+      <td></td>
+      <td>3</td>
+      </tr>
+      <tr>
+      <td>SSc-specific autoantibodies</td>
+      <td>ACA<br>Scl-70<br>RNA polymerase III</td>
+      <td>3</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: ACA, anticentromere antibodies; ACR, American College of Rheumatology; EULAR, European Alliance of Associations for Rheumatology; MCP, metacarpophalangeal joint; PAH, pulmonary arterial hypertension.</p>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints the Table 372-1 item weights without the scoring rules from the original 2013 ACR/EULAR criteria. In the source criteria, bilateral skin thickening of the fingers extending proximal to the MCP joints is sufficient on its own for classification, only the highest weight within each category is counted (do not add puffy fingers to sclerodactyly, digital tip ulcer to pitting scar, or PAH to ILD), and a total score of <strong>≥9</strong> classifies a patient as having definite SSc.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/24122180/">van den Hoogen et al., Arthritis Rheum 2013 (PMID 24122180)</a>
+    </aside>
+    <div class="widget" id="w-acr-eular">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Criteria</span>
+        <h4>ACR/EULAR Classification Weight Explorer (Table 372-1)</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Toggle clinical findings to sum the exact weights printed in Table 372-1, applying the highest-in-category rule and ≥9 threshold from the 2013 ACR/EULAR source criteria.</p>
+      </div>
+    </div>
+    <div class="table-block" id="table-372-2" data-filter>
+      <p class="table-cap"><span class="t-label">Table 372-2</span><span class="t-title">Conditions Associated with Scleroderma-Like Skin Induration</span></p>
+      <table class="data">
+      <tbody>
+      <tr><td>Systemic sclerosis (SSc)</td></tr>
+      <tr><td style="padding-left:1.5em">Limited cutaneous SSc</td></tr>
+      <tr><td style="padding-left:1.5em">Diffuse cutaneous SSc</td></tr>
+      <tr><td>Localized scleroderma</td></tr>
+      <tr><td style="padding-left:1.5em">Guttate (plaque) morphea, diffuse (pansclerotic) morphea, bullous morphea</td></tr>
+      <tr><td style="padding-left:1.5em">Linear scleroderma, coup de sabre, hemifacial atrophy</td></tr>
+      <tr><td>Pansclerotic morphea</td></tr>
+      <tr><td>Overlap syndromes</td></tr>
+      <tr><td style="padding-left:1.5em">Mixed connective tissue disease</td></tr>
+      <tr><td style="padding-left:1.5em">SSc/polymyositis</td></tr>
+      <tr><td>Diabetic scleredema and scleredema of Buschke</td></tr>
+      <tr><td>Scleromyxedema (papular mucinosis)</td></tr>
+      <tr><td>Chronic graft-versus-host disease</td></tr>
+      <tr><td>Diffuse fasciitis with eosinophilia (Shulman’s disease, eosinophilic fasciitis)</td></tr>
+      <tr><td>Stiff skin syndrome</td></tr>
+      <tr><td>Pachydermatoperiostosis (primary hypertrophic osteoarthropathy)</td></tr>
+      <tr><td>Chemically induced and drug-associated scleroderma-like conditions</td></tr>
+      <tr><td style="padding-left:1.5em">Vinyl chloride–induced disease</td></tr>
+      <tr><td style="padding-left:1.5em">Eosinophilia-myalgia syndrome (associated with L-tryptophan contaminant exposure)</td></tr>
+      <tr><td style="padding-left:1.5em">Nephrogenic systemic fibrosis (associated with gadolinium exposure)</td></tr>
+      <tr><td>Paraneoplastic syndrome</td></tr>
+      </tbody>
+      </table>
+    </div>
+    <div class="reveal" data-q="A patient has long-standing Raynaud’s phenomenon, esophageal dysmotility, PAH, and anticentromere antibodies—yet physical exam shows no detectable skin thickening. Does this rule out SSc, and how is it classified?">
+      <p>No. A subset of patients presents with Raynaud’s phenomenon and characteristic clinical and laboratory features of SSc without detectable skin thickening—classified as <strong>SSc sine scleroderma</strong>, a relatively benign disease subset.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="incidence-and-prevalence" data-toc="Epidemiology">
+    <h2>Incidence and Prevalence</h2>
+    <p>SSc is an acquired sporadic disease with a worldwide distribution affecting all races and has a rising incidence rate. Large regional variations in incidence rates of SSc potentially reflect differences in case definition, environmental exposures, or genetic susceptibility genes in populations with different ancestries. Prevalence rates in England, northern Europe, and Japan appear to be lower than in North America and Australia.</p>
+    <div class="stats" aria-label="Key epidemiologic figures in systemic sclerosis">
+      <div class="stat"><span class="n">9–46</span><span class="l">U.S. cases per million per year</span></div>
+      <div class="stat"><span class="n">100,000</span><span class="l">Estimated U.S. cases<sup>*</sup></span></div>
+      <div class="stat"><span class="n">4.6:1</span><span class="l">Female-to-male sex bias</span></div>
+      <div class="stat"><span class="n">13-fold</span><span class="l">Risk with first-degree relative</span></div>
+      <div class="stat"><span class="n">65–74 yr</span><span class="l">Peak onset age in women</span></div>
+    </div>
+    <p class="w-note"><sup>*</sup>In the United States, the incidence is 9–46 cases per million per year. There are an estimated 100,000 U.S. cases, although this number may be significantly higher if patients who do not fulfill formal SSc classification criteria are also included.</p>
+    <p>Age, sex, and ancestry influence disease susceptibility, and black people have higher age-specific incidence rates and mortality. In common with most autoimmune diseases, SSc shows a strong female sex bias (4.6:1), which is most pronounced in the childbearing years and declines after menopause. Having an affected first-degree family member with SSc increases disease risk 13-fold. Explore the mechanisms driving sexual dimorphism and ancestry differences:</p>
+    <div class="tabs">
+      <div class="tab" data-label="Sex Hormones">
+        <p>Males and females show numerous differences in immune cell composition and function, with females exhibiting greater innate, humoral, and cellular immune responses. The female bias in SSc may be in part due to sex hormones, as estrogens have immunostimulatory effects, including stimulation of interleukin (IL)-6, RF5, and TLR7 expression.</p>
+      </div>
+      <div class="tab" data-label="X-Chromosome &amp; Autosomes">
+        <p>An alternate, but not mutually exclusive, hypothesis for sex-biased disease susceptibility implicated skewed inactivation of the X chromosome in females, resulting in aberrant expression of immune-related genes residing on the X chromosome, including TLR7 and TLR8 and CD40L. Moreover, while autosomal genes are the same in males and females, their cell type–specific expression can vary between the sexes.</p>
+      </div>
+      <div class="tab" data-label="Exposures">
+        <p>Finally, differing environmental exposures between males and females might also contribute to sexual dimorphism in SSc susceptibility, disease course, and response to therapy.</p>
+      </div>
+      <div class="tab" data-label="Age &amp; Ancestry">
+        <p>Although SSc can present at any age, the peak age of onset in women with both limited and diffuse cutaneous forms is 65–74 years, although in black patients, disease onset occurs at an earlier age. Furthermore, black patients with SSc are more likely to have diffuse cutaneous disease, ILD, a worse prognosis, and greater premature death.</p>
+      </div>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">stimulation of interleukin (IL)-6, RF5, and TLR7 expression</span>; it should read <strong>IRF5</strong> (interferon regulatory factor 5), an estrogen-regulated autoimmune susceptibility factor spelled correctly as <em>IRF5</em> in the genetics section below.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/20802013/">Shen et al., J Mol Cell Biol 2010 (PMID 20802013)</a>
+    </aside>
+    <div class="table-block" id="table-372-3">
+      <p class="table-cap"><span class="t-label">Table 372-3</span><span class="t-title">Subsets of Systemic Sclerosis (SSc): Features of Limited Cutaneous Versus Diffuse Cutaneous Disease</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th scope="col">CHARACTERISTIC FEATURE</th>
+      <th scope="col">LIMITED CUTANEOUS SSc</th>
+      <th scope="col">DIFFUSE CUTANEOUS SSc</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <th scope="row">Skin involvement</th>
+      <td>Indolent onset. Limited to fingers, distal to elbows, face; slow progression</td>
+      <td>Rapid onset. Diffuse: fingers, extremities, face, trunk; rapid progression</td>
+      </tr>
+      <tr>
+      <th scope="row">Raynaud phenomenon</th>
+      <td>Antedates skin involvement, sometimes by years; may be associated with critical ischemia in the digits</td>
+      <td>Onset coincident with skin involvement; critical ischemia less common</td>
+      </tr>
+      <tr>
+      <th scope="row">Musculoskeletal</th>
+      <td>Mild arthralgia</td>
+      <td>Severe arthralgia, carpal tunnel syndrome, tendon friction rubs</td>
+      </tr>
+      <tr>
+      <th scope="row">Interstitial lung disease</th>
+      <td>Slowly progressive, generally mild</td>
+      <td>Frequent, early onset and progression, can be severe</td>
+      </tr>
+      <tr>
+      <th scope="row">Pulmonary arterial hypertension</th>
+      <td>Frequent, late, may occur as an isolated complication</td>
+      <td>Often occurs in association with interstitial lung disease</td>
+      </tr>
+      <tr>
+      <th scope="row">Scleroderma renal crisis</th>
+      <td>Very rare</td>
+      <td>Occurs in 15%; generally early (&lt;4 years from disease onset)</td>
+      </tr>
+      <tr>
+      <th scope="row">Calcinosis cutis</th>
+      <td>Frequent, prominent</td>
+      <td>Less common, mild</td>
+      </tr>
+      <tr>
+      <th scope="row">Characteristic autoantibodies</th>
+      <td>Anti-centromere</td>
+      <td>Anti–topoisomerase I (Scl-70), anti-RNA polymerase III</td>
+      </tr>
+      </tbody>
+      </table>
+    </div>
+    <div class="widget" id="w-subset-sorter">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Classifier</span>
+        <h4>Limited vs Diffuse Cutaneous SSc Feature Sorter (Table 372-3)</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Assign each clinical or serologic clue from Table 372-3 to Limited Cutaneous SSc (lcSSc) or Diffuse Cutaneous SSc (dcSSc).</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="Which two key observations about sex and ancestry help frame risk stratification in a patient presenting with new-onset SSc?">
+      <p>Female bias (4.6:1) peaks during childbearing years and declines after menopause, implicating estrogen-driven immune stimulation (IL-6, IRF5 [printed “RF5”], TLR7) alongside skewed X-chromosome inactivation (TLR7, TLR8, CD40L) and differing exposures. In contrast, <strong>black patients</strong> develop SSc at an earlier age, have higher age-specific incidence and mortality, and are more likely to exhibit diffuse cutaneous disease, ILD, a worse prognosis, and greater premature death.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="genetic-contribution-to-disease" data-toc="Genetics">
+    <h2>Genetic Contribution to Disease Susceptibility</h2>
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Modest Overall Genetic Weight</p>
+      <p>In general, the genetic associations of SSc identified to date make only a relatively modest contribution to disease susceptibility.</p>
+    </aside>
+    <div class="compare">
+      <div>
+        <h4>Twin Concordance (Against Strong Heritability)</h4>
+        <ul>
+          <li>Studies of SSc showed low rates of disease concordance (<strong>4.7%</strong>) in monozygotic twins</li>
+          <li>A rate much lower than in other autoimmune diseases such as rheumatoid arthritis (<strong>12.3%</strong>)</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Familial Clustering (Supporting Genetic Risk)</h4>
+        <ul>
+          <li><strong>1.6%</strong> of SSc patients have a first-degree relative with SSc, a prevalence rate markedly increased compared to the general population (<strong>0.026</strong>)</li>
+          <li>Risk of Raynaud’s phenomenon, ILD, and other autoimmune diseases—including systemic lupus erythematosus (SLE) (<a href="ch368-s1.html">Chap. 368</a>), rheumatoid arthritis (<a href="ch370-s1.html">Chap. 370</a>), and autoimmune thyroiditis (Chap. 395)—is also increased in first-degree relatives</li>
+        </ul>
+      </div>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints general population prevalence as <span class="book-as-printed">(0.026)</span>, omitting the percent sign; it should read <strong>0.026%</strong> (approximately 2.6 per 10,000 population), which is markedly lower than the 1.6% familial occurrence in first-degree relatives.</p>
+      <a class="source" href="https://doi.org/10.1002/1529-0131(200106)44:6%3C1359::AID-ART228%3E3.0.CO;2-S">Arnett et al., Arthritis Rheum 2001</a>
+    </aside>
+    <p>Current approaches to uncover the genetic factor contribution to SSc include DNA sequencing and single nucleotide polymorphism (SNP) analysis of candidate genes and SNP analysis of the entire genome in a hypothesis-free manner. Genomewide association studies (GWAS) involve large multicenter, multinational, and multiethnic cohorts. A majority of the robustly validated genetic susceptibility loci for SSc are genes at the highly polymorphic human leukocyte antigen (HLA) region and other genes involved in innate and adaptive immunity and interferon responses, highlighting the importance of autoimmunity as the initial trigger for the disease.</p>
+    <div class="tabs">
+      <div class="tab" data-label="HLA &amp; MHC">
+        <p>Candidate gene studies and GWAS identified a strong and consistent association with HLA class II haplotypes on chromosome 6, including <strong>HLA-DRB1*11:04</strong>, <strong>DQA1*05:01</strong>, and <strong>DQB1*03:01</strong>, and the non-HLA major histocompatibility complex (MHC) genes <strong>NOTCH4</strong> and <strong>PSORSC1</strong>.</p>
+      </div>
+      <div class="tab" data-label="Immune &amp; Interferon">
+        <p>Genetic studies have shown associations with common (small effect size) variants related to B and T lymphocyte activation (<strong>BANK1</strong>, <strong>BLK</strong>, <strong>CD247</strong>, <strong>IL2RA</strong>, <strong>CCR6</strong>, <strong>IDO1</strong>, <strong>TNFSF4/OX40L</strong>, <strong>PTPN22</strong>, and <strong>TNIP1</strong>), as well as <strong>STAT4</strong> and <strong>IRF5</strong>, both implicated in the secretion of type I interferon from plasmacytoid dendritic cells. Other genetic variants associated with SSc are involved in innate immunity (<strong>IRF7</strong>, <strong>TNFAIP3</strong>, and <strong>TLR2</strong>) and secretion of type interferons, particularly from plasmacytoid dendritic cells (<strong>STAT4</strong>, <strong>IRF5</strong>). Additional associations with <strong>IL12RB2</strong> and <strong>IL-21</strong> have been reported.</p>
+      </div>
+      <div class="tab" data-label="Autophagy, ECM &amp; Raynaud’s">
+        <p>Additional associations with the autophagy and apoptosis-related genes <strong>DNASE1L3</strong> and <strong>SOX5</strong>, and the extracellular matrix–related genes <strong>CSK</strong>, <strong>CAV1</strong>, <strong>PPARG</strong>, and <strong>GRB10</strong> have been reported. A population electronic health record–based GWAS identified <strong>ADRA2A</strong>, implicated in α<sub>2a</sub>-adrenoreceptor signaling, as a candidate causal gene for Raynaud’s phenomenon.</p>
+      </div>
+      <div class="tab" data-label="Organ &amp; Serology Links">
+        <p>In addition to SSc susceptibility, some of these genetic loci are associated with particular disease manifestations or serologic subsets:</p>
+        <ul>
+          <li><strong>ILD:</strong> <em>CTGF</em>, <em>CD226</em></li>
+          <li><strong>PAH:</strong> <em>TNIP1</em></li>
+          <li><strong>Scleroderma renal crisis:</strong> <em>HLA-DRB1*</em></li>
+          <li><strong>Anticentromere antibodies:</strong> <em>HLA-DPB1*05:01</em></li>
+        </ul>
+      </div>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints the non-HLA MHC gene symbol as <span class="book-as-printed">PSORSC1</span>; the standard HGNC symbol identified in SSc GWAS is <strong><em>PSORS1C1</em></strong> (psoriasis susceptibility 1 candidate 1).</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3131285/">Allanore et al., PLoS Genet 2011 (PMC3131285)</a>
+    </aside>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">secretion of type interferons</span> (STAT4, IRF5), omitting the Roman numeral; it should read <strong>type I interferons</strong>, matching the immediately preceding sentence.</p>
+      <a class="source" href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3764426/">Wu &amp; Assassi, Front Immunol 2013 (PMC3764426)</a>
+    </aside>
+    <p>While the functional consequences of these gene variants and their potential roles in pathogenesis are not well understood, it seems likely that in combination they cause a state of altered immune regulation, leading to increased susceptibility to autoimmunity and persistent inflammation. Of note, several of the SSc genetic variants are also linked with other autoimmune disorders, including SLE, Sjögren’s syndrome, rheumatoid arthritis, multiple sclerosis, and psoriasis, suggesting common pathogenic pathways shared among these phenotypically dissimilar conditions.</p>
+    <p>Notably, the genetic associations identified to date only explain a fraction of the heritability of SSc and focus on common variants. By contrast, next-generation sequencing, such as whole exome sequencing, may help identify additional genetic susceptibility factors in SSc, particularly rare (and potentially causal) coding variants and their association with specific phenotypes.</p>
+    <div class="reveal" data-q="What do the HLA/GWAS loci tell us about the earliest pathogenic trigger in SSc, and which candidate gene links Raynaud’s phenomenon to vascular signaling?">
+      <p>The predominance of validated susceptibility loci in the <strong>HLA class II region</strong> and innate/adaptive immune and interferon pathways highlights <strong>autoimmunity as the initial trigger</strong> for SSc. Separately, an electronic health record–based GWAS identified <strong><em>ADRA2A</em></strong> (α<sub>2a</sub>-adrenoreceptor signaling) as a candidate causal gene for Raynaud’s phenomenon.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="environmental-factors-and-occupational" data-toc="Environment">
+    <h2>Environmental Factors and Occupational Exposures</h2>
+    <p>The etiology of SSc is unknown. Given the relatively modest genetic contribution to susceptibility in SSc, environmental exposures, such as infectious agents, microbiome, and occupational, dietary, lifestyle, and drug exposures, are likely to play a major role. These exposures might elicit cell type–specific stable and heritable epigenetic modifications such as DNA methylation and histone modifications to drive altered cellular gene expression (Fig. 372-2). Because epigenetic modifications are often reversible, they represent potential targets for therapy.</p>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Infectious Agents · Putative</span>
+        <h4>Viruses Under Investigation</h4>
+        <p>Studies suggest potential links with viruses including <strong>parvovirus B19</strong>, <strong>Epstein-Barr virus (EBV)</strong>, <strong>adeno-associated virus 5</strong>, and <strong>cytomegalovirus (CMV)</strong>. However, evidence to directly implicate these infectious agents in the pathogenesis of SSc is lacking.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Occupational &amp; Chemical</span>
+        <h4>Industrial &amp; Solvent Exposures</h4>
+        <p>Occupational exposures tentatively linked with SSc include <strong>particulate silica (quartz)</strong>, <strong>polyvinyl chloride</strong>, <strong>epoxy resins</strong>, <strong>welding fumes</strong> and <strong>organic solvents</strong>, and aromatic hydrocarbons including <strong>paint thinners</strong>, <strong>toluene</strong>, <strong>xylene</strong>, and <strong>trichloroethylene</strong>.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Drugs &amp; Cancer Therapy</span>
+        <h4>Medication &amp; Radiation Triggers</h4>
+        <p>Drugs implicated in SSc-like illnesses include <strong>bleomycin</strong>, <strong>pentazocine</strong>, <strong>cocaine</strong>, and <strong>appetite suppressants linked with PAH</strong>. Most recently, <strong>immune checkpoint inhibitors</strong>, such as PD-1 blockers used in cancer therapy, have been implicated as triggers for SSc-like illnesses. <strong>Radiation therapy</strong> for cancer has been linked with de novo onset of SSc as well as with exacerbation of preexisting SSc.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Not Associated · Epidemiologic Evidence</span>
+        <h4>Exposures Without Increased Risk</h4>
+        <p>In contrast to rheumatoid arthritis, <strong>cigarette smoking does not increase the risk of SSc</strong>. Although case reports and series describing the occurrence of SSc in women with <strong>silicone breast implants</strong> had raised concern regarding a putative pathogenic role of silicone, large-scale epidemiologic investigations did not find increased prevalence of SSc in such populations.</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="A patient asks whether her history of cigarette smoking or silicone breast implants caused her newly diagnosed SSc, and whether radiation therapy for breast cancer can affect preexisting SSc. How do you counsel her?">
+      <p>Unlike rheumatoid arthritis, <strong>cigarette smoking does not increase the risk of SSc</strong>, and large-scale epidemiologic studies found <strong>no increased prevalence of SSc in women with silicone breast implants</strong>. In contrast, <strong>radiation therapy for cancer</strong> has been linked with both de novo onset of SSc and exacerbation of preexisting SSc.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pathogenesis" data-toc="Pathogenesis">
+    <h2>Pathogenesis</h2>
+    <p>The pathogenesis of SSc involves putative environmental insults that trigger epigenetic modifications in a genetically predisposed host, causing alterations in gene expression underlying durable changes in the behavior of multiple cell types (Fig. 372-2). While each of these distinct processes may be synchronously active in a given SSc patient, their relative severity progression and contribution to the overall clinical picture varies among individual patients and over time. In general, autoimmunity and reversible vascular reactivity are early features of SSc, while fibrosis and atrophy occur later in the disease.</p>
+    <div class="cards" aria-label="Three cardinal pathomechanistic processes">
+      <div class="card">
+        <span class="tag">Process 1 · Vascular</span>
+        <h4>Diffuse Microangiopathy</h4>
+        <p>Early reversible functional vasoreactivity (Raynaud’s phenomenon) progressing to obliterative arteriolar remodeling and capillary rarefaction.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Process 2 · Immune</span>
+        <h4>Inflammation &amp; Autoimmunity</h4>
+        <p>Innate type I IFN signatures, dendritic cells, CXCL4, T<sub>H</sub>2-polarized T cells, B-cell hyperactivity, and mutually exclusive autoantibodies.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Process 3 · Matrix</span>
+        <h4>Visceral &amp; Vascular Fibrosis</h4>
+        <p>Sustained myofibroblast activation causing progressive extracellular matrix deposition, rigidity, and atrophy across multiple organs.</p>
+      </div>
+    </div>
+    <figure class="fig" id="fig-372-2">
+      <img src="../assets/img/ch372/fig372-2.png" alt="Diagram of three interlocking gears arranged in a triangle with curved directional arrows beside each gear: a blue gear (&quot;Environmental factors&quot;: Drugs, Silica, Solvents, Viral Agents), a green gear (&quot;Genetic susceptibility&quot;: HLA genes, Non-HLA genes), and a peach gear (&quot;Epigenetic dysregulation&quot;: DNA methylation, Histone modifications, Noncoding RNA). A downward black arrow below the gears points to the label &quot;Systemic sclerosis.&quot;" width="729" height="779">
+      <figcaption><b>Figure 372-2</b> The interplay of genetic risk factors and environmental exposure-induced epigenetic modifications underlying the complex pathogenesis of systemic sclerosis. HLA, human leukocyte antigen. (Reproduced with permission from Drs. Amr Sawalha and Pei-Suen Tsou, University of Michigan.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Read the three gears as a coupled mechanism rather than separate causes: environmental agents act on genetically susceptible hosts to engage epigenetic switches (DNA methylation, histone modifications, and noncoding RNAs), driving durable changes in cellular behavior that converge on systemic sclerosis.</p>
+      </aside>
+    </figure>
+    <figure class="fig" id="fig-372-3">
+      <img src="../assets/img/ch372/fig372-3.png" alt="Three-circle stippled Venn diagram with overlapping translucent circles labeled &quot;Microvasculopathy&quot; (purple/blue, upper left), &quot;Immune dysregulation&quot; (pink/orange, upper right), and &quot;Fibrosis&quot; (cyan/blue, bottom). The central intersection of all three circles is labeled &quot;Systemic sclerosis.&quot;" width="481" height="461">
+      <figcaption><b>Figure 372-3</b> The pathogenic systemic sclerosis (SSc) triad. The characteristic constellation of synchronously occurring vasculopathy, autoimmunity/inflammation, and fibrosis distinguishes SSc and underlies its protean clinical manifestations.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>No single circle defines SSc alone; the disease sits at the triple overlap where microvasculopathy, immune dysregulation, and fibrosis occur synchronously, even though their relative intensity shifts between patients and over time.</p>
+      </aside>
+    </figure>
+    <h3>MODELS OF DISEASE</h3>
+    <p>There is no single animal model of SSc that fully reproduces the three cardinal processes that underlie pathogenesis or phenocopies their temporal evolution. These experimental tools are used to discover and validate novel therapeutic targets, cell types, and biomarkers.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Inducible Mouse Models</span>
+        <h4>Chemical &amp; Transplant Systems</h4>
+        <p>In mice, skin and lung fibrosis accompanied by variable vasculopathy and autoimmunity can be elicited by repeated injection of <strong>bleomycin</strong> or <strong>angiotensin II</strong>, or by transplantation of <strong>HLA-mismatched bone marrow or spleen cells</strong>, which elicit a chronic graft-versus-host disease–like condition.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Targeted Genetics</span>
+        <h4>Mechanistic Mouse Lines</h4>
+        <p>Targeted genetic modifications in mice give rise to new disease models for investigating the pathogenetic roles of individual molecules, pathways, and cell types.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Humanized Ex Vivo</span>
+        <h4>3D Tissue Engineering</h4>
+        <p>Recent efforts focus on the development of three-dimensional ex vivo disease models, including <strong>skin equivalents</strong> and <strong>organoids</strong>.</p>
+      </div>
+    </div>
+    <h3>MICROANGIOPATHY</h3>
+    <p>In a progressive model of disease pathogenesis (Fig. 372-4), vascular injury is an early and possibly primary pathogenic event that underlies protean manifestations of small vessel vasculopathy, including mucocutaneous telangiectasia, Raynaud’s phenomenon, ischemic digital ulcers, acro-osteolysis, scleroderma renal crisis, myocardial involvement, and PAH.</p>
+    <p><strong>Raynaud’s phenomenon</strong> is characterized by an altered blood-flow response to cold challenge in small digital arteries. This reversible functional abnormality is associated with autonomic and peripheral nervous system alterations, including impaired production of the neuropeptide calcitonin gene-related peptide (CGRP) from sensory afferent nerves and heightened sensitivity of α<sub>2</sub>-adrenergic receptors on vascular smooth-muscle cells.</p>
+    <div class="compare">
+      <div>
+        <h4>Primary (Isolated) Raynaud’s Disease</h4>
+        <ul>
+          <li>Common, generally benign, and nonprogressive</li>
+          <li>Reversible cold-challenge digital artery vasospasm without progression to structural small-vessel obliteration</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Secondary (SSc-Associated) Raynaud’s Phenomenon</h4>
+        <ul>
+          <li>Commonly the earliest clinical manifestation of SSc</li>
+          <li>Often progresses to irreversible structural changes in small blood vessels</li>
+          <li>Culminates in ischemic digital tip ulcers, necrosis, and finger amputation</li>
+          <li>Genetic studies have identified <strong><em>ADRA2A</em></strong> as a candidate causative gene in Raynaud’s phenomenon</li>
+        </ul>
+      </div>
+    </div>
+    <ol class="steps">
+      <li><b>Endothelial Cell Injury Triggers</b>Viruses, cytotoxic factors, chemokines, thrombogenic circulating microvesicles, alternate complement pathway activation, neutrophil extracellular trap (NET) formation (NETosis), and autoantibodies targeting endothelial cells, phospholipids, and β<sub>2</sub>-glycoprotein I (β<sub>2</sub>GPI) have all been considered as possible triggers of endothelial cell injury in patients with SSc.</li>
+      <li><b>Vasomotor Imbalance &amp; Leukocyte Adhesion</b>Endothelial damage disrupts the production of vasodilatory (nitric oxide and prostacyclin) and vasoconstricting (endothelin-1) substances, while causing upregulation of intercellular adhesion molecule 1 (ICAM-1) and other surface adhesion molecules. Microvessels show enhanced permeability and transendothelial leukocyte diapedesis.</li>
+      <li><b>Hypercoagulability &amp; Platelet Activation</b>Activation of coagulation cascades, formation of NETs, elevated thrombin production, and impaired fibrinolysis accompany spontaneous platelet aggregation, causing release of serotonin, platelet-derived growth factor (PDGF), platelet factor 4 (PF4, also known as CXCL4), and platelet alpha granules including thromboxane, a potent vasoconstrictor.</li>
+      <li><b>EndoMT &amp; Structural Wall Remodeling</b>Smooth-muscle cell–like myointimal cells arising from endothelial cells through endothelial-mesenchymal transition (EndoMT) accumulate within the vascular media. The basement membrane is thickened and reduplicated, and perivascular adventitial fibrosis develops. The vasculopathic process primarily affects capillaries, arterioles, and, less commonly, even large vessels in many organs, resulting in impaired blood flow and tissue ischemia.</li>
+      <li><b>Rarefaction, ROS &amp; Defective Revascularization</b>Progressive luminal occlusion due to intimal and medial hypertrophy, combined with persistent endothelial cell damage and adventitial fibrosis, establishes a vicious cycle underlying fibroproliferative vasculopathy and culminating in the striking absence of small blood vessels (rarefaction) in late-stage disease. Recurrent ischemia-reperfusion generates reactive oxygen species (ROS) that further damage the endothelium through peroxidation of membrane lipids. Paradoxically, the process of revascularization that normally reestablishes blood flow to ischemic tissue is defective in SSc despite elevated levels of other angiogenic factors. Moreover, bone marrow–derived circulating endothelial progenitor cells are reduced in number and impaired in function.</li>
+    </ol>
+    <figure class="fig" id="fig-372-4">
+      <img src="../assets/img/ch372/fig372-4.png" alt="Vertical flowchart on a light blue background showing linked boxes connected by directional arrows: &quot;Vascular injury&quot; leads left (labeled &quot;Impaired vasculogenesis&quot;) to &quot;Microangiopathy,&quot; exchanges bidirectional arrows with &quot;Immune system responses,&quot; which points right to an oval labeled &quot;Autoantibodies,&quot; and exchanges bidirectional arrows down through &quot;Proinflammatory/fibrotic signals&quot; to &quot;Fibrotic cellular responses,&quot; which points downward through &quot;Tissue fibrosis&quot; to &quot;Architectural disruption.&quot; Feedback arrows route from &quot;Microangiopathy&quot; and &quot;Tissue fibrosis&quot; through &quot;Tissue hypoxia&quot; to &quot;Fibrotic cellular responses,&quot; from &quot;Fibrotic cellular responses&quot; back to &quot;Microangiopathy,&quot; from &quot;Tissue fibrosis&quot; back to &quot;Fibrotic cellular responses,&quot; bidirectionally between &quot;Fibrotic cellular responses&quot; and &quot;Autoantibodies,&quot; and from &quot;Autoantibodies&quot; back to &quot;Vascular injury.&quot;" width="1142" height="1205">
+      <figcaption><b>Figure 372-4</b> Integrated progressive model of systemic sclerosis (SSc) pathogenesis. Initial vascular insult in a genetically predisposed individual triggers a cascade of functional and structural vascular alterations associated with inflammation and autoimmunity. Early immune responses elicit fibroblast activation and differentiation, resulting in sustained and progressive fibrogenesis, irreversible tissue damage, and functional failure of affected organs. Vascular damage also leads to platelet activation, hypercoagulability, and tissue ischemia that further contributes to progressive fibrosis and atrophy. Ab, antibody; CTGF, connective tissue growth factor; ECM, extracellular matrix; EndoMT, endothelial-mesenchymal transition; GIT, gastrointestinal tract; IFN, interferon; IL, interleukin; PDGF, platelet-derived growth factor; TGF-β, transforming growth factor β; TLR, toll-like receptor.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Follow the chart from top to bottom for temporal progression (<em>Vascular injury → Immune responses → Fibrotic cellular responses → Tissue fibrosis → Architectural disruption</em>), then trace the <strong>outer feedback loops</strong>—especially <em>Tissue hypoxia</em> and <em>Autoantibodies → Vascular injury</em>—which lock the disease into a self-amplifying cycle.</p>
+      </aside>
+    </figure>
+    <p>There is increasing evidence implicating <strong>EndoMT</strong> in the pathogenesis of SSc vasculopathy. The process is characterized by transition of endothelial cells into myofibroblasts accompanied by loss of endothelial cell markers and nuclear localization of the transcription factor <strong>Snail1</strong>. Widespread capillary loss combined with fibroproliferative vasculopathy affecting arterioles and arteries and impaired ability to repair and replace damaged vessels are hallmarks of SSc.</p>
+    <div class="compare">
+      <div>
+        <h4>EndoMT in Arterioles &amp; Small Arteries</h4>
+        <ul>
+          <li><strong>Fibroproliferative vasculopathy</strong></li>
+          <li>Accumulation of endothelial cell–derived myofibroblasts in the intima and media</li>
+          <li>Result: vessel wall thickening and <strong>luminal occlusion</strong></li>
+        </ul>
+      </div>
+      <div>
+        <h4>EndoMT in Capillaries</h4>
+        <ul>
+          <li><strong>Destructive vasculopathy</strong></li>
+          <li>Loss of endothelial cells and accumulation of profibrotic interstitial myofibroblasts derived from endothelial cells</li>
+          <li>Result: interstitial fibrosis and <strong>microvessel rarefaction</strong>, visible by nailfold capillaroscopy</li>
+        </ul>
+      </div>
+    </div>
+    <div class="widget" id="w-pathogenesis-map">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Circuit</span>
+        <h4>Interactive SSc Pathogenesis &amp; EndoMT Circuit</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Select a disease phase or tap any node in the circuit to inspect its key cells, molecular mediators, and structural consequences.</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="What transcriptional shift defines EndoMT, and how does EndoMT produce two distinct vascular phenotypes in arterioles versus capillaries?">
+      <p>Endothelial cells lose endothelial markers, show nuclear localization of <strong>Snail1</strong>, and transition into myofibroblasts. In <strong>arterioles and small arteries</strong>, these cells accumulate in the intima and media, causing fibroproliferative <em>luminal occlusion</em>; in <strong>capillaries</strong>, endothelial loss and interstitial myofibroblast accumulation drive destructive <em>microvessel rarefaction</em> (visible on nailfold capillaroscopy).</p>
+    </div>
+    <h3>INFLAMMATION AND AUTOIMMUNITY</h3>
+    <h4>Cellular Immunity</h4>
+    <p>While the initial events triggering both innate and adaptive autoimmune responses in SSc are unknown, several observations support the inflammatory and autoimmune nature of SSc:</p>
+    <ul>
+      <li>Near-universal presence of circulating autoantibodies with defined specificities</li>
+      <li>Clustering of SSc with other autoimmune diseases</li>
+      <li>Activated immune cells, including autoreactive T cells with oligoclonal antigen receptors, within target organs</li>
+      <li>Prominent <strong>type I interferon (IFN) signatures</strong>, characterized by elevated expression of IFN-regulated genes, in a variety of immune cell types in circulation and in skin biopsies</li>
+      <li>Elevated circulating levels and spontaneous mononuclear cell secretion of cytokines (<strong>IL-6, tumor necrosis factor α, IL-4, IL-10, IL-17, IL-33</strong>) and chemokines (<strong>CCL2, CCL9, CXCL4</strong>)</li>
+      <li>Genetic association of SSc (shared with other autoimmune diseases) with variants of MHC and other immune response genes</li>
+      <li>Rapid clinical response, fibrosis resolution, and vascular regeneration observed in some SSc patients treated with immunomodulatory or immunoablative and chimeric antigen receptor (CAR) T-cell (CAR-T) therapies</li>
+    </ul>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">chemokines (CCL2, CCL9, and CXCL4)</span>; mouse <em>Ccl9</em> (MIP-1γ) has no direct one-to-one human ortholog (comparative genomic analyses map human <em>CCL15</em> and <em>CCL23</em> as its orthologs).</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/22633458/">Zlotnik &amp; Yoshie, Immunity 2012 (PMID 22633458)</a>
+    </aside>
+    <p>In early (edematous) stage SSc, mononuclear cell infiltrates composed of activated T cells, monocytes/macrophages, and dendritic cells can be detected in skin, lungs, and other affected organs even prior to fibrosis or vascular damage. Explore each cellular compartment below:</p>
+    <div class="tabs">
+      <div class="tab" data-label="Dendritic Cells &amp; CXCL4">
+        <p>Dendritic cells are professional antigen-presenting cells that bridge the adaptive and innate immune systems. They respond to injury by sensing tissue damage via pattern recognition receptors such as Toll-like receptors (TLRs), NOD-like receptors (NLRs), and RIG-I like receptors. In SSc skin biopsies, dendritic cells located in close proximity to activated myofibroblasts express <strong>TLR8</strong> and other endosomal TLRs activated by self-nucleic acids; TLR stimulation induces mediators including IFN, IL-10, and thymic stromal lymphopoietin (TSLP).</p>
+        <p>A principal product secreted from SSc plasmacytoid dendritic cells is the atypical pleiotropic chemokine <strong>CXCL4</strong>, also known as platelet factor 4 (PAF). Produced in platelets and other cell types, CXCL4 is a short cationic peptide implicated in multiple autoimmune, inflammatory, and fibrotic diseases. In contrast to other chemokines that signal through G protein–coupled receptors on leukocytes, endothelial cells, and other target cells, CXCL4 can, <strong>independent of its receptor CXCR3</strong>, bind to extracellular self-nucleic acids and act as a chaperone to facilitate their cellular uptake and activation of endosomal TLRs. By inducing potent proinflammatory and antiangiogenic activities mediated via type 2 cytokines and IL-6, CXCL4 elicits a profibrotic monocyte phenotype and directly promotes myofibroblast differentiation from stromal progenitor cells. Levels of CXCL4 are elevated in the serum of patients with SSc and can predict future disease progression—making plasmacytoid dendritic cells and CXCL4 potential therapeutic targets.</p>
+      </div>
+      <div class="tab" data-label="T Cells &amp; Tregs">
+        <p>Tissue-infiltrating T cells express <strong>CD45</strong> and <strong>HLA-DR</strong> activation markers and display restricted T-cell receptor signatures indicative of oligoclonal expansion in response to recognition of as-yet-unknown antigen. Circulating T cells in SSc express chemokine receptors and α<sub>1</sub> integrin, accounting for their enhanced binding to endothelium and to fibroblasts, while endothelial cells express ICAM-1 and other adhesion molecules that facilitate leukocyte diapedesis.</p>
+        <p>Activated T cells show a <strong>T<sub>H</sub>2-polarized</strong> immune response driven by dendritic cells: T<sub>H</sub>2 cytokines (<strong>IL-4, IL-13, IL-33, TSLP</strong>) induce fibroblast activation, whereas the T<sub>H</sub>1 cytokine <strong>IFN-γ</strong> blocks cytokine-mediated fibroblast activation and exhibits antifibrotic properties. Regulatory T cells (Tregs) enforce immune tolerance; although their frequency is elevated in the circulation and tissues in SSc patients, their immunosuppressive function appears to be defective. A recent report demonstrated that Tregs play a critical role in preventing spontaneous fibrosis in the skin and fascia, possibly by sequestering activated TGF-β.</p>
+      </div>
+      <div class="tab" data-label="Macrophages &amp; B Cells">
+        <p>Alternately activated macrophages expressing <strong>CD163</strong>, which produce transforming growth factor (TGF)-β and promote angiogenesis and tissue remodeling, are increased in the skin and lung in SSc.</p>
+        <p>Studies implicate altered B-cell homeostasis and function in SSc. Circulating B cells show elevated <strong>CD19</strong> and co-stimulatory molecules <strong>CD80</strong> and <strong>CD86</strong>, suggesting B-cell chronic activation. Serum levels of proliferation-inducing ligand (<strong>APRIL</strong>) and B-cell activating factor (<strong>BAFF</strong>) are elevated in SSc and associated with extent of skin and lung involvement. In addition to autoantibodies, B cells also secrete IL-6, TGF-β, and other profibrotic cytokines implicated in pathogenesis. Thus, B-cell hyperactivity might directly contribute to the inflammatory and fibrotic processes in SSc, as well as generation of autoantibodies.</p>
+      </div>
+      <div class="tab" data-label="Neutrophils &amp; Mast Cells">
+        <p>While polymorphonuclear leukocytes have not been extensively investigated in SSc, neutrophils can secrete fibrogenic <strong>TGF-β</strong> and <strong>IL-6</strong>, and release ROS; moreover, SSc neutrophils are prone to release extracellular traps that can trigger thrombotic and immune responses.</p>
+        <p>Mast cells attracted into the fibrotic skin via <strong>plasminogen activator inhibitor (PAI-1)</strong> signaling from keratinocytes can release fibrogenic mediators including TGF-β. Moreover, mast cells can directly activate fibroblasts via serpine 1.</p>
+      </div>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>In the Dendritic Cells &amp; CXCL4 section, the book prints <span class="book-as-printed">CXCL4, also known as platelet factor 4 (PAF)</span>; the acronym should read <strong>PF4</strong> (as printed correctly earlier under Microangiopathy). <em>PAF</em> stands for platelet-activating factor, a distinct lipid mediator.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/24350901/">van Bon et al., N Engl J Med 2014 (PMID 24350901)</a>
+    </aside>
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Cancer-Linked Autoimmunity in RNA Polymerase III–Positive SSc</p>
+      <p>In patients who are diagnosed with <strong>RNA polymerase III antibody–positive SSc</strong> in close temporal association with cancer, the tumor commonly harbors genomic alterations in <em>RNApol3</em>, which leads to the generation of autoantigen-specific T-cell immunity and cross-reactive antibodies.</p>
+    </aside>
+    <div class="reveal" data-q="How does CXCL4 link innate nucleic-acid sensing to progressive fibrosis, and why is it described as an atypical chemokine?">
+      <p>Unlike typical chemokines that signal through G protein–coupled receptors, <strong>CXCL4</strong> can act <em>independent of its receptor CXCR3</em>: it binds extracellular self-nucleic acids and chaperones them into cells to activate endosomal TLRs (such as TLR8). This drives type 2 cytokines and IL-6, elicits profibrotic monocytes, promotes myofibroblast differentiation, and exerts antiangiogenic effects; elevated serum CXCL4 predicts future disease progression.</p>
+    </div>
+    <div class="table-block" id="table-372-4" data-filter>
+      <p class="table-cap"><span class="t-label">Table 372-4</span><span class="t-title">Major Systemic Sclerosis (SSc)-Specific Autoantibodies and Principal Associated Features</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th scope="col">TARGET ANTIGEN; CHARACTERISTIC IMMUNOFLUORESCENCE PATTERN</th>
+      <th scope="col">—</th>
+      <th scope="col">SSc SUBSET</th>
+      <th scope="col">PROMINENT CHARACTERISTIC CLINICAL ASSOCIATION</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Topoisomerase I (Scl-70)<br>Speckled pattern</td>
+      <td>—</td>
+      <td>dcSSc</td>
+      <td>Tendon friction rubs, digital ischemic ulcers, extensive skin involvement, early-onset ILD, cardiac involvement, scleroderma renal crisis</td>
+      </tr>
+      <tr>
+      <td>Centromere proteins<br>Discreet speckled (centromere) pattern</td>
+      <td>—</td>
+      <td>lcSSc</td>
+      <td>Digital ischemic ulcers, calcinosis cutis, isolated PAH; renal crisis rare</td>
+      </tr>
+      <tr>
+      <td>RNA polymerase III<br>Speckled pattern</td>
+      <td>—</td>
+      <td>dcSSc</td>
+      <td>Rapidly progressive skin involvement, tendon friction rubs, joint contractures, GAVE, renal crisis, contemporaneous cancers; digital ulcers rare</td>
+      </tr>
+      <tr>
+      <td>U3-RNP (fibrillarin)<br>Nucleolar pattern</td>
+      <td>—</td>
+      <td>dc/lcSSc</td>
+      <td>PAH, ILD, scleroderma renal crisis, gastrointestinal tract involvement, myositis</td>
+      </tr>
+      <tr>
+      <td>Th/T<sub>0</sub><br>Nucleolar pattern</td>
+      <td>—</td>
+      <td>lcSSc</td>
+      <td>ILD, PAH</td>
+      </tr>
+      <tr>
+      <td>PM/Scl<br>Nucleolar pattern</td>
+      <td>—</td>
+      <td>lcSSc</td>
+      <td>Calcinosis cutis, ILD, myositis overlap</td>
+      </tr>
+      <tr>
+      <td>Ro52/TRIM21</td>
+      <td>—</td>
+      <td>Overlap</td>
+      <td>Older-age onset, ILD</td>
+      </tr>
+      <tr>
+      <td>Ku<br>Speckled pattern</td>
+      <td>—</td>
+      <td>Overlap</td>
+      <td>SLE, myositis overlap</td>
+      </tr>
+      <tr>
+      <td>U1-RNP<br>Speckled pattern</td>
+      <td>—</td>
+      <td>MCTD</td>
+      <td>PAH, inflammatory arthritis, myositis overlap</td>
+      </tr>
+      <tr>
+      <td>U11/U12 RNP<br>Speckled pattern</td>
+      <td>—</td>
+      <td>dc/lcSSc</td>
+      <td>ILD</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: dcSSc, diffuse cutaneous SSc; GAVE, gastric antral vascular ectasia; ILD, interstitial lung disease; lcSSc, limited cutaneous SSc; MCTD, mixed connective tissue disease; PAH, pulmonary arterial hypertension; SLE, systemic lupus erythematosus.</p>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>Table 372-4 prints <span class="book-as-printed">Discreet speckled (centromere) pattern</span>; the ICAP consensus terminology (pattern AC-3) is <strong>discrete</strong> speckled (centromere), meaning separate and distinct.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/30862649/">Damoiseaux et al., Ann Rheum Dis 2019 (PMID 30862649)</a>
+    </aside>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>Table 372-4 prints <span class="book-as-printed">Th/T<sub>0</sub></span> with a numeral zero; the established autoantibody designation is <strong>Th/To</strong> (targeting the RNase MRP/RNase P ribonucleoprotein complex).</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/38892733/">Możdżan et al., J Clin Med 2024 (PMID 38892733)</a>
+    </aside>
+    <div class="widget" id="w-autoantibody-explorer">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Serology</span>
+        <h4>SSc Autoantibody Risk-Stratification Explorer (Table 372-4)</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Filter the ten major SSc-associated autoantibodies by immunofluorescence pattern, clinical subset, or organ-complication tag.</p>
+      </div>
+    </div>
+    <h4>Humoral Autoimmunity</h4>
+    <p>Circulating antinuclear antibodies (ANAs) can be detected in virtually all patients with SSc, even in early and possibly preclinical stages of disease. In addition, several SSc-specific autoantibodies with distinct patterns of immunofluorescence show strong associations with unique disease phenotypes as well as HLA haplotype (Table 372-4). Owing to their exquisite specificity, mutual exclusivity, and association with distinct disease manifestations, SSc-associated autoantibodies have clinical utility for diagnosis and risk stratification.</p>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Functional Receptor Antibodies</span>
+        <h4>Agonist Activity (Relevance Pending)</h4>
+        <p>Recently, circulating antibodies directed against <strong>fibrillin-1</strong>, <strong>matrix metalloproteinases</strong>, cell surface markers, and stimulatory antibodies to <strong>angiotensin II receptor</strong>, <strong>endothelin-1 receptor</strong>, or the <strong>PDGF receptor</strong> have been identified in patients with SSc, although their clinical relevance is not yet established. These functional antibodies show receptor agonist activity in a variety of cell types and might have direct pathogenic roles.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Break of Tolerance</span>
+        <h4>Proposed Mechanisms Generating Neoepitopes</h4>
+        <p>A variety of mechanisms have been proposed to account for the generation of SSc-associated autoantibodies: <strong>proteolytic cleavage</strong>, <strong>increased expression or altered subcellular localization</strong> of normal proteins, or their alterations due to <strong>mutation in the case of certain tumors</strong> could lead to their immune recognition as neoepitopes, resulting in break of immune tolerance.</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="A patient with dcSSc develops rapidly progressive skin induration, tendon friction rubs, joint contractures, and gastric antral vascular ectasia (GAVE), with a speckled ANA pattern. Which SSc-specific antibody fits best, and what two major risks require vigilance?">
+      <p><strong>Anti–RNA polymerase III</strong> (speckled pattern, dcSSc). It strongly tracks with rapidly progressive skin thickening, tendon friction rubs, joint contractures, and GAVE—while digital ulcers are rare. Key associated risks requiring close vigilance are <strong>scleroderma renal crisis</strong> and <strong>contemporaneous cancers</strong>.</p>
+    </div>
+    <h3>FIBROSIS</h3>
+    <p>Fibrosis synchronously affecting multiple organs is a distinguishing feature of SSc. The process is characterized by replacement of normal tissue architecture with rigid, avascular, and relatively acellular connective tissue. Fibrosis in SSc follows, and is a consequence of, inflammation and microvascular damage (Fig. 372-4).</p>
+    <div class="compare">
+      <div>
+        <h4>Adaptive Tissue Repair (Normal)</h4>
+        <ul>
+          <li>Fibroblasts are mesenchymal cells responsible for the functional and structural integrity of connective tissue</li>
+          <li>Upon activation by extracellular or mechanical cues, they proliferate, migrate, secrete collagens and extracellular matrix molecules, growth factors, chemokines, and cytokines, and transdifferentiate into contractile myofibroblasts with prominent cytoskeletal stress fibers</li>
+          <li>Under normal conditions, responses are <strong>self-limited</strong> to accomplish proper tissue repair and regeneration; myofibroblasts appear transiently</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Maladaptive Repair (SSc Fibrosis)</h4>
+        <ul>
+          <li>Responses become <strong>sustained and amplified</strong>, resulting in pathologic fibrosis</li>
+          <li>Myofibroblasts persist in fibrotic tissue, possibly due to apoptosis evasion via upregulation of the antiapoptotic protein <strong>BCL-X<sub>L</sub></strong></li>
+          <li>Contributes to rigid scar formation and progressive loss of normal organ architecture</li>
+        </ul>
+      </div>
+    </div>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Soluble &amp; Physical Signals</span>
+        <h4>Cytokines, Growth Factors &amp; Microenvironment</h4>
+        <p>In addition to <strong>TGF-β</strong>, which plays a central role in fibrogenesis, mediating fibrosis in SSc are soluble mediators including <strong>IL-6, IL-11, IL-13, and IL-23</strong>; the chemokine <strong>CXCL4</strong>; morphogens and <strong>Wnt ligands</strong>; <strong>connective tissue growth factor (CTGF)</strong>; <strong>PDGF</strong>; <strong>lysophosphatidic acid</strong>; and <strong>endothelin</strong>. Moreover, <strong>hypoxia, ROS, thrombin, and mechanical forces</strong> might also contribute to sustained fibroblast activation underlying maladaptive repair in SSc.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Endogenous DAMPs</span>
+        <h4>Unchecked TLR-Mediated Fibroblast Activation</h4>
+        <p>Damage-associated endogenous ligands for the innate immune receptor <strong>TLR4</strong>—such as the extracellular matrix–associated macromolecules <strong>EDA-fibronectin</strong> and <strong>tenascin-C</strong>, and <strong>HMGB1</strong>—and endogenous ligands for <strong>TLR8 and TLR9</strong> (<strong>mitochondrial DNA</strong> and other self-nucleic acids) further contribute to nonresolving fibrosis via unchecked TLR-mediated fibroblast activation and innate immune signaling.</p>
+      </div>
+    </div>
+    <p>Multiple progenitor lineages can give rise to pathogenic myofibroblasts in SSc:</p>
+    <ul>
+      <li><strong>Tissue-resident fibroblasts</strong> and transformed myofibroblasts</li>
+      <li><strong>Bone marrow–derived circulating mesenchymal progenitor cells</strong> (factors regulating their differentiation and trafficking into lesional tissue are unknown)</li>
+      <li><strong>Endothelial cells</strong> in injured arterioles and small arteries undergoing EndoMT to drive perivascular fibrosis</li>
+      <li><strong>Intradermal and subcutaneous mesenchymal stem cells and mature adipocytes</strong> undergoing transdifferentiation into myofibroblasts—this <em>adipocyte-mesenchymal transition</em> could explain the attenuation of subcutaneous white adipose tissue characteristic of fibrotic skin in SSc patients and mouse models</li>
+      <li><strong>Epithelial cells</strong> as putative sources of pathogenic myofibroblasts</li>
+    </ul>
+    <aside class="callout evidence">
+      <p class="callout-title">Explanted SSc Fibroblasts &amp; Single-Cell Heterogeneity</p>
+      <p>Explanted SSc fibroblasts display an abnormally activated “scleroderma phenotype” ex vivo, characterized by <strong>increased collagen production</strong>, <strong>spontaneous ROS generation</strong>, <strong>shortening of primary (nonmotile) cilia</strong>, <strong>prominent stress fibers</strong>, and <strong>constitutive expression of alpha smooth-muscle actin</strong>. Persistence during serial ex vivo passage may reflect autocrine TGF-β stimulatory loops, deregulated microRNA expressions, cell-autonomous metabolic changes, or stable acquired epigenetic modifications. Single-cell RNA sequencing of SSc skin biopsies has revealed marked functional heterogeneity and diverse cell states across fibroblasts.</p>
+    </aside>
+    <div class="reveal" data-q="What cellular process links fibrotic dermal thickening to the loss of subcutaneous white adipose tissue in SSc, and which protein may help myofibroblasts resist normal apoptosis?">
+      <p><strong>Adipocyte-mesenchymal transition</strong>—transdifferentiation of intradermal/subcutaneous mesenchymal stem cells and mature adipocytes into myofibroblasts—could explain attenuation of subcutaneous white adipose tissue. Persistence of myofibroblasts may reflect apoptosis evasion via upregulation of the antiapoptotic protein <strong>BCL-X<sub>L</sub></strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pathology" data-toc="Pathology">
+    <h2>Pathology</h2>
+    <aside class="callout key">
+      <p class="callout-title">Key Point · The Unifying Tissue Signature</p>
+      <p>While pathologic findings vary across anatomic sites, the distinguishing hallmark of SSc irrespective of the organ system is <strong>widespread microangiopathy (fibroproliferative vasculopathy)</strong>, <strong>capillary loss and obliteration</strong>, combined with <strong>fibrosis</strong>.</p>
+    </aside>
+    <p>In early-stage disease, perivascular inflammatory cell infiltrates composed of T and B lymphocytes, activated monocytes and macrophages, and mast cells may be detected as distinct cellular niches in multiple organs. A <strong>noninflammatory obliterative microangiopathy</strong> in the heart, lungs, kidneys, and gastrointestinal tract is a prominent late finding. Fibrosis most prominently affects the <strong>skin, lungs, cardiovascular system, gastrointestinal tract, tendon sheaths, perifascicular tissue surrounding skeletal muscle</strong>, and some endocrine organs such as the <strong>thyroid gland</strong>.</p>
+    <h3>SKIN</h3>
+    <p>In the skin, the dermis is thickened due to accumulation of broad bundles of homogenized collagen oriented parallel to the epithelium (Fig. 372-5A). Adnexal glands are atrophic, and loss of periadnexal and intradermal white adipose tissue and its replacement with collagen can be striking. While perivascular mononuclear cell infiltrates may be seen early, established skin fibrosis shows absence of inflammation.</p>
+    <figure class="fig" id="fig-372-5">
+      <img src="../assets/img/ch372/fig372-5.png" alt="Three-panel vertical stack of histology micrographs labeled A, B, and C. Panel A shows H&amp;E-stained skin in two side-by-side panels: the left panel labels &quot;Epidermis,&quot; &quot;Papillary dermis,&quot; and &quot;Reticular dermis&quot; with a rectangular inset box over thickened dermal collagen, and the right panel shows higher-magnification &quot;Reticular dermis&quot; with a black arrow pointing to mononuclear inflammatory cells and a red arrow pointing to intradermal adipose tissue. Panel B shows a blue-stained (trichrome) lung section with thickened, cellular alveolar septa. Panel C shows an H&amp;E-stained small pulmonary artery in cross-section with markedly thickened concentric wall layers narrowing the central lumen." width="720" height="1484">
+      <figcaption><b>Figure 372-5</b> Pathologic findings in multiple organs in systemic sclerosis (SSc). A. Left panel: Skin is thickened due to fibrotic expansion of the dermis. Inset, higher magnification showing thick hyalinized collagen bundles replacing skin appendages. Right panel: Mononuclear inflammatory cells within the dermis and intradermal adipose tissue (indicated by arrow). B. Early SSc interstitial lung disease. Diffuse fibrosis of the alveolar septae and chronic inflammatory cell infiltrates. Trichrome stain. C. Pulmonary artery obliterative vasculopathy. Striking intimal and medial hyperplasia and luminal narrowing of small artery, with sparse inflammation and minimal interstitial lung fibrosis, in a patient with SSc pulmonary arterial hypertension.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Read from top to bottom across the three tissues: <strong>A</strong> contrasts dense, homogenized dermal collagen replacing appendages (left/inset) with early mononuclear infiltrates hugging intradermal fat (right); <strong>B</strong> uses trichrome stain (blue = collagen) to show diffuse alveolar septal fibrosis and inflammatory infiltrates in early ILD; <strong>C</strong> isolates concentric intimal and medial hyperplasia severely narrowing a small pulmonary artery with minimal surrounding interstitial fibrosis.</p>
+      </aside>
+    </figure>
+    <h3>LUNGS</h3>
+    <p>Autopsy studies universally show evidence of lung involvement in both limited and diffuse cutaneous subsets of SSc. With progression, interstitial fibrosis and vascular damage dominate, often coexisting within the same biopsy. Fibrosis of the alveolar septae results in obliteration of the airspaces and loss of pulmonary blood vessels, impairing gas exchange and contributing to pulmonary hypertension.</p>
+    <div class="compare">
+      <div>
+        <h4>NSIP Pattern (Most Common in SSc)</h4>
+        <ul>
+          <li><strong>Nonspecific interstitial pneumonia (NSIP)</strong></li>
+          <li>Variable interstitial fibrosis</li>
+          <li>Mild chronic inflammation with T lymphocytes, macrophages, and eosinophils</li>
+        </ul>
+      </div>
+      <div>
+        <h4>UIP Pattern (Less Common in SSc)</h4>
+        <ul>
+          <li><strong>Usual interstitial pneumonia (UIP)</strong></li>
+          <li>Spatial and temporal heterogeneity of inflammation and fibrosis with fibrotic foci (a hallmark of idiopathic pulmonary fibrosis)</li>
+          <li>Less common in SSc (Fig. 372-5B)</li>
+        </ul>
+      </div>
+    </div>
+    <aside class="callout note">
+      <p class="callout-title">Note on the Textbook’s Figure 372-5B Citation</p>
+      <p>The chapter places “(Fig. 372-5B)” at the end of the UIP sentence above, but Figure 372-5B’s own caption describes <em>“Early SSc interstitial lung disease. Diffuse fibrosis of the alveolar septae and chronic inflammatory cell infiltrates”</em>—matching the diffuse septal fibrosis and mild chronic inflammation of <strong>NSIP</strong> rather than UIP fibroblastic foci.</p>
+    </aside>
+    <p><strong>Pulmonary vascular and airway lesions:</strong> Intimal thickening of the pulmonary arteries, best seen with <strong>elastin stain</strong>, underlies SSc-associated PAH (Fig. 372-5C) and, at autopsy, is often associated with <strong>pulmonary emboli</strong> and <strong>myocardial fibrosis</strong>. Patients with SSc-associated PAH also show fibrosis and intimal proliferation in <strong>preseptal venules and veins</strong> in the lung, accounting for <strong>venoocclusive disease</strong>. <strong>Lymphocytic bronchiolitis</strong> involving the submucosa of the terminal bronchioles is occasionally seen.</p>
+    <h3>GASTROINTESTINAL TRACT</h3>
+    <p>Pathologic changes can be found at any level from the mouth to the rectum.</p>
+    <ol class="steps">
+      <li><b>Anatomic Selectivity in the Esophagus</b>Atrophy and fibrosis of the <strong>muscularis propria</strong> and characteristic vascular lesions are prominent in the <strong>lower esophagus</strong>, while striated muscle in the <strong>upper third of the esophagus is generally spared</strong>.</li>
+      <li><b>Loss of Smooth-Muscle Contractility</b>Collagenous replacement of the intestinal tract architecture results in impaired smooth-muscle contractility and diminished peristaltic activity.</li>
+      <li><b>Downstream Clinical Sequelae</b>Diminished peristalsis underlies <strong>gut dysmotility</strong>, <strong>bacterial overgrowth</strong>, <strong>small-bowel pseudo-obstruction</strong>, and <strong>perforation</strong>.</li>
+    </ol>
+    <h3>KIDNEYS</h3>
+    <p>In the kidneys, vascular lesions affecting the <strong>interlobular and arcuate arteries</strong> predominate, and chronic renal ischemia is associated with shrunken glomeruli.</p>
+    <aside class="callout pitfall">
+      <p class="callout-title">High-Acuity Pathology · Scleroderma Renal Crisis</p>
+      <p>Patients with scleroderma renal crisis, a life-threatening acute complication of SSc, show <strong>acute fibrinoid necrosis of afferent arterioles</strong>, followed by <strong>intimal proliferation (onion-skin pattern)</strong> and <strong>ischemic collapse of glomeruli</strong>. These changes are reminiscent of thrombotic microangiopathies such as atypical hemolytic-uremic syndrome (Chaps. 105 and 120) and are accompanied by thrombosis, thrombocytopenia due to platelet consumption, and intravascular hemolysis. Evidence of <strong>complement activation</strong> may be seen in kidney biopsies. <strong>Extensive vascular thrombosis, glomerular collapse, and peritubular capillary deposits</strong> predict irreversible renal failure.</p>
+    </aside>
+    <h3>HEART</h3>
+    <p>Subclinical cardiac pathology is common in SSc and may affect the myocardium and pericardium:</p>
+    <ul>
+      <li><strong>Myocardium &amp; arterioles:</strong> concentric intimal hypertrophy and luminal narrowing, patchy <strong>contraction band necrosis</strong>, loss of cardiac myocytes, and myocardial fibrosis due to microvascular involvement and ischemia-reperfusion injury</li>
+      <li><strong>Conduction system:</strong> fibrosis is also common, especially at the <strong>sinoatrial node</strong></li>
+      <li><strong>Coronary arteries:</strong> the frequency of epicardial atherosclerotic coronary artery disease may be increased in SSc compared to the general population, similar to other systemic inflammatory diseases</li>
+      <li><strong>Pericardium:</strong> chronic inflammatory infiltrates and fibrinous exudates are common and are sometimes associated with pericardial effusions</li>
+    </ul>
+    <h3>PATHOLOGY IN OTHER ORGANS</h3>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Joints &amp; Tendons</span>
+        <h4>Synovitis &amp; Tendon Friction Rubs</h4>
+        <p>Synovitis of the hands may occur in SSc; with disease progression, the synovium becomes fibrotic, and in contrast to rheumatoid disease, <strong>pannus formation or bone resorption (distinct from acro-osteolysis) is uncommon</strong>. Fibrosis of tendon sheaths and fascia, sometimes accompanied by calcifications, produces palpable and sometimes audible <strong>tendon friction rubs</strong>.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Muscle, Endocrine &amp; Placenta</span>
+        <h4>Myopathy, Sicca, Thyroid &amp; Pregnancy</h4>
+        <p>Inflammation and, in later stages, atrophy and fibrosis of skeletal muscles are common findings and are <strong>similar to those in polymyositis</strong>. Fibrosis of the <strong>thyroid</strong> and of the <strong>minor salivary glands</strong> may be seen and underlie hypothyroidism and the sicca syndrome. <strong>Placentas from SSc pregnancies</strong> show <strong>decidual vasculopathy</strong>, which is associated with poor perinatal outcomes and fetal death.</p>
+      </div>
+    </div>
+    <div class="table-block" id="table-372-5">
+      <p class="table-cap"><span class="t-label">Table 372-5</span><span class="t-title">Frequency of Clinical Organ Involvement in Limited Cutaneous and Diffuse Cutaneous Systemic Sclerosis (SSc)</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th scope="col">CLINICAL FEATURES</th>
+      <th scope="col">LIMITED CUTANEOUS SSc (%)</th>
+      <th scope="col">DIFFUSE CUTANEOUS SSc (%)</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <th scope="row">Skin involvement</th>
+      <td>90<sup>a</sup></td>
+      <td>100</td>
+      </tr>
+      <tr>
+      <th scope="row">Raynaud’s phenomenon</th>
+      <td>99</td>
+      <td>98</td>
+      </tr>
+      <tr>
+      <th scope="row">Ischemic digital ulcers</th>
+      <td>50</td>
+      <td>25</td>
+      </tr>
+      <tr>
+      <th scope="row">Esophageal involvement</th>
+      <td>90</td>
+      <td>80</td>
+      </tr>
+      <tr>
+      <th scope="row">Interstitial lung disease</th>
+      <td>35</td>
+      <td>65</td>
+      </tr>
+      <tr>
+      <th scope="row">Pulmonary arterial hypertension</th>
+      <td>15</td>
+      <td>15</td>
+      </tr>
+      <tr>
+      <th scope="row">Myopathy</th>
+      <td>11</td>
+      <td>23</td>
+      </tr>
+      <tr>
+      <th scope="row">Clinical cardiac involvement</th>
+      <td>9</td>
+      <td>12</td>
+      </tr>
+      <tr>
+      <th scope="row">Scleroderma renal crisis</th>
+      <td>2</td>
+      <td>10-15</td>
+      </tr>
+      <tr>
+      <th scope="row">Calcinosis cutis</th>
+      <td>30</td>
+      <td>50</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note"><sup>a</sup>Approximately 10% of SSc patients have SSc sine scleroderma.</p>
+    </div>
+    <aside class="callout note">
+      <p class="callout-title">Comparing Table 372-3 and Table 372-5 on Calcinosis Cutis</p>
+      <p>Both tables are reproduced verbatim as printed: <strong>Table 372-3</strong> describes calcinosis cutis as “Frequent, prominent” in lcSSc and “Less common, mild” in dcSSc, whereas <strong>Table 372-5</strong> prints 30% for lcSSc and 50% for dcSSc.</p>
+    </aside>
+    <div class="widget" id="w-organ-freq">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Organ Atlas</span>
+        <h4>Organ Involvement Frequency Comparator (Table 372-5)</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Sort and tap any organ manifestation to compare reported percentages in limited cutaneous SSc (lcSSc) versus diffuse cutaneous SSc (dcSSc).</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="Which histologic finding distinguishes SSc synovitis from rheumatoid arthritis, and which three kidney biopsy features predict irreversible renal failure in scleroderma renal crisis?">
+      <p>In SSc synovitis, the synovium becomes fibrotic and—unlike rheumatoid disease—<strong>pannus formation or bone resorption (distinct from acro-osteolysis) is uncommon</strong>. In scleroderma renal crisis, <strong>extensive vascular thrombosis, glomerular collapse, and peritubular capillary deposits</strong> predict irreversible renal failure.</p>
+    </div>
+    <h3>Quick Distinction Flip Cards</h3>
+    <div class="flip-grid">
+      <div class="flip"><div class="front">Lower vs Upper Esophagus</div><div class="back">Lower esophagus: muscularis propria atrophy and fibrosis. Upper third: striated muscle is generally spared.</div></div>
+      <div class="flip"><div class="front">Early vs Established Skin</div><div class="back">Early: perivascular mononuclear cell infiltrates. Established fibrosis: homogenized dermal collagen with absence of inflammation.</div></div>
+      <div class="flip"><div class="front">NSIP vs UIP in SSc</div><div class="back">NSIP (most common): variable fibrosis with mild chronic inflammation. UIP (less common): spatial/temporal heterogeneity and fibrotic foci.</div></div>
+      <div class="flip"><div class="front">SSc Cardiac Conduction</div><div class="back">Microvascular ischemia-reperfusion causes patchy contraction band necrosis and fibrosis, especially at the sinoatrial node.</div></div>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 372 · Systemic Sclerosis (Scleroderma) and Related Disorders">[
+        {"q": "How is skin involvement distributed in limited cutaneous SSc (lcSSc) versus diffuse cutaneous SSc (dcSSc)?", "a": "lcSSc stays confined to fingers, distal limbs (distal to elbows), and face, sparing the trunk; dcSSc ascends from fingers to proximal limbs, face, and trunk."},
+        {"q": "What defines SSc sine scleroderma?", "a": "Raynaud’s phenomenon and characteristic clinical and laboratory features of SSc occurring without detectable skin thickening (roughly 10% of SSc patients per Table 372-5 footnote)."},
+        {"q": "What do the letters of the historic CREST syndrome stand for?", "a": "Calcinosis cutis, Raynaud’s phenomenon, Esophageal dysmotility, Sclerodactyly, and Telangiectasia (a subset of lcSSc)."},
+        {"q": "What is the sensitivity and specificity of the ACR/EULAR classification criteria (Table 372-1), and what is their intended use?", "a": "They are &gt;90% specific and sensitive, and are intended for clinical research rather than clinical practice."},
+        {"q": "Which single item carries the highest weight (9) in Table 372-1?", "a": "Bilateral skin thickening of the fingers extending proximal to the metacarpophalangeal (MCP) joints."},
+        {"q": "Name three chemical or drug exposures listed in Table 372-2 that cause scleroderma-like skin induration.", "a": "Vinyl chloride, eosinophilia-myalgia syndrome (L-tryptophan contaminant), and nephrogenic systemic fibrosis (gadolinium exposure)."},
+        {"q": "What are the U.S. incidence, estimated cases, and female-to-male sex bias for SSc?", "a": "Incidence is 9–46 cases per million per year, with an estimated 100,000 U.S. cases and a 4.6:1 female-to-male ratio."},
+        {"q": "How does SSc differ in Black patients compared with overall female peak onset (65–74 years)?", "a": "Black patients have higher age-specific incidence and mortality, earlier age of onset, and more frequent dcSSc, ILD, worse prognosis, and premature death."},
+        {"q": "Compare monozygotic twin concordance in SSc with rheumatoid arthritis and state the first-degree relative risk.", "a": "SSc monozygotic twin concordance is 4.7% (vs 12.3% in RA), yet having an affected first-degree relative increases SSc risk 13-fold."},
+        {"q": "Which HLA class II alleles and candidate Raynaud’s gene are linked with SSc in GWAS studies?", "a": "HLA class II haplotypes include HLA-DRB1*11:04, DQA1*05:01, and DQB1*03:01; ADRA2A (α<sub>2a</sub>-adrenoreceptor signaling) is a candidate causal gene for Raynaud’s phenomenon."},
+        {"q": "Which cancer therapies have been linked to SSc-like illnesses, de novo SSc, or exacerbation?", "a": "Immune checkpoint inhibitors (such as PD-1 blockers) can trigger SSc-like illnesses, and radiation therapy is linked with de novo onset and exacerbation of preexisting SSc."},
+        {"q": "Are cigarette smoking or silicone breast implants epidemiologically linked to increased SSc risk?", "a": "No; unlike RA, cigarette smoking does not increase SSc risk, and large-scale epidemiologic studies found no increased SSc prevalence with silicone breast implants."},
+        {"q": "What are the three cardinal pathomechanistic processes of the SSc triad (Fig. 372-3)?", "a": "(1) Diffuse microangiopathy, (2) inflammation and autoimmunity, and (3) visceral and vascular fibrosis affecting multiple organs."},
+        {"q": "Which three inducible mouse models reproduce elements of SSc skin/lung fibrosis?", "a": "Repeated injection of bleomycin or angiotensin II, or transplantation of HLA-mismatched bone marrow or spleen cells (chronic GVHD-like model)."},
+        {"q": "Which vasoactive mediators become imbalanced following endothelial injury in SSc?", "a": "Vasodilatory nitric oxide and prostacyclin are disrupted while vasoconstricting endothelin-1 (and platelet-derived thromboxane) promote vasoconstriction and occlusion."},
+        {"q": "What transcription factor marks endothelial-mesenchymal transition (EndoMT)?", "a": "Nuclear localization of Snail1, accompanying loss of endothelial cell markers and transition into myofibroblasts."},
+        {"q": "How do arteriolar EndoMT and capillary EndoMT differ morphologically?", "a": "Arteriolar EndoMT causes fibroproliferative intimal/medial accumulation and luminal occlusion; capillary EndoMT causes endothelial loss, interstitial fibrosis, and rarefaction."},
+        {"q": "Why is CXCL4 described as an atypical chemokine in SSc pathogenesis?", "a": "Independent of CXCR3, it binds extracellular self-nucleic acids and chaperones them into cells to trigger endosomal TLRs, driving IL-6, type 2 cytokines, and myofibroblast differentiation."},
+        {"q": "Contrast T<sub>H</sub>2 cytokines versus the T<sub>H</sub>1 cytokine IFN-γ on fibroblast activation.", "a": "T<sub>H</sub>2 cytokines (IL-4, IL-13, IL-33, TSLP) activate fibroblasts, whereas IFN-γ blocks cytokine-mediated fibroblast activation and is antifibrotic."},
+        {"q": "What tumor genomic finding links contemporaneous cancer to anti–RNA polymerase III–positive SSc?", "a": "The tumor commonly harbors genomic alterations in <em>RNApol3</em>, eliciting autoantigen-specific T-cell immunity and cross-reactive antibodies."},
+        {"q": "Match the three classic immunofluorescence patterns in Table 372-4 to prototype SSc antibodies.", "a": "Discrete speckled (centromere; printed “Discreet”): anticentromere (lcSSc). Speckled: Scl-70, RNA polymerase III (dcSSc), Ku, U1-RNP, U11/U12 RNP. Nucleolar: U3-RNP, Th/To (printed “Th/T<sub>0</sub>”), PM/Scl."},
+        {"q": "Which total score and domain rule apply in the original 2013 ACR/EULAR classification criteria (van den Hoogen et al., 2013)?", "a": "A total score of ≥9 classifies definite SSc (bilateral skin thickening proximal to the MCP joints counts 9 alone), and only the highest subitem weight within each domain is counted."},
+        {"q": "Which endogenous ligands activate TLR4 and TLR8/TLR9 on fibroblasts to perpetuate nonresolving fibrosis?", "a": "TLR4: EDA-fibronectin, tenascin-C, and HMGB1. TLR8/TLR9: mitochondrial DNA and other self-nucleic acids."},
+        {"q": "What explains loss of subcutaneous white adipose tissue and myofibroblast persistence in SSc skin?", "a": "Adipocyte-mesenchymal transition replaces fat with myofibroblasts, and upregulation of antiapoptotic BCL-X<sub>L</sub> may help myofibroblasts evade apoptosis."},
+        {"q": "What characterizes the explanted “scleroderma phenotype” of SSc fibroblasts ex vivo?", "a": "Increased collagen production, spontaneous ROS generation, shortened primary (nonmotile) cilia, prominent stress fibers, and constitutive α-smooth-muscle actin expression."},
+        {"q": "Which interstitial pneumonia pattern is most common in SSc lungs, and what stain best highlights pulmonary arterial intimal thickening?", "a": "NSIP (variable fibrosis with mild chronic inflammation) is most common; elastin stain best demonstrates pulmonary arterial intimal thickening."},
+        {"q": "Why does SSc commonly involve the lower esophagus while sparing the upper third?", "a": "SSc causes atrophy and fibrosis of the muscularis propria smooth muscle in the lower esophagus, whereas the striated muscle of the upper third is generally spared."},
+        {"q": "Name the acute glomerular/arteriolar lesions of scleroderma renal crisis and three biopsy predictors of irreversible failure.", "a": "Fibrinoid necrosis of afferent arterioles, onion-skin intimal proliferation, and ischemic glomerular collapse. Irreversibility predictors: extensive vascular thrombosis, glomerular collapse, and peritubular capillary deposits."},
+        {"q": "What cardiac conduction structure and placental abnormality are characteristically affected in SSc?", "a": "Cardiac conduction fibrosis particularly involves the sinoatrial node; SSc placentas show decidual vasculopathy, linked to poor perinatal outcomes and fetal death."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 372 · Systemic Sclerosis (Scleroderma) and Related Disorders">[
+        {"q": "A 52-year-old woman has a 7-year history of severe Raynaud’s phenomenon with digital pitting scars, mild arthralgias, facial telangiectasia, and skin induration confined to her fingers and forearms distal to the elbows. Her ANA shows a discrete speckled (centromere) pattern. Which late complication is most characteristic of this subset?", "options": ["Early scleroderma renal crisis (&lt;4 years from onset)", "Palpable tendon friction rubs with rapidly progressive truncal thickening", "Isolated pulmonary arterial hypertension", "Contemporaneous cancer driven by mutated <em>RNApol3</em>"], "answer": 2, "explain": "Long-standing Raynaud’s preceding distal skin involvement (trunk spared) with anticentromere antibodies defines lcSSc, where PAH is frequent, late, and may occur isolated. Early renal crisis, tendon friction rubs, and mutated <em>RNApol3</em>-associated cancer track with dcSSc (especially anti–RNA polymerase III)."},
+        {"q": "Using Table 372-1, which finding alone carries the single highest weight (9) toward ACR/EULAR classification of SSc?", "options": ["Bilateral skin thickening of fingers extending proximal to MCP joints", "Sclerodactyly limited to fingers distal to MCP joints", "Positive Scl-70 antibody plus Raynaud’s phenomenon", "Digital tip ulcer combined with abnormal nailfold capillaries"], "answer": 0, "explain": "In Table 372-1, bilateral skin thickening extending proximal to the MCP joints carries a weight of 9—the single highest score (sufficient alone under the ≥9 threshold of the 2013 ACR/EULAR source criteria). Sclerodactyly alone scores 4; Scl-70 (3) plus Raynaud’s (3) totals 6; tip ulcer (2) plus nailfold capillaries (2) totals 4."},
+        {"q": "A 44-year-old Black man presents with rapidly ascending skin thickening over the forearms, chest, and thighs, tendon friction rubs, and worsening dyspnea within 18 months of Raynaud’s onset. Which epidemiologic and subset statement matches the textbook?", "options": ["SSc rarely affects Black patients, so a localized mimic like morphea is far more likely", "His onset is older than the typical female peak of 65–74 years", "Diffuse cutaneous SSc spares visceral organs for decades before ILD develops", "Black patients show earlier onset, higher risk of dcSSc and ILD, and worse prognosis with greater premature death"], "answer": 3, "explain": "While peak onset in women overall is 65–74 years, Black patients have earlier onset, higher age-specific incidence and mortality, and greater likelihood of dcSSc, ILD, worse prognosis, and premature death. ILD in dcSSc is frequent, early, and potentially severe."},
+        {"q": "Which pairing of genetic evidence accurately reflects the modest heritability of SSc described in the text?", "options": ["Monozygotic twin concordance 12.3% (matching RA) and general population prevalence 1.6%", "Monozygotic twin concordance 4.7% (lower than 12.3% in RA), with 1.6% of patients having an affected first-degree relative", "First-degree relative risk increased 2-fold with no shared autoimmune disease loci", "<em>CTGF</em> and <em>CD226</em> exclusively linked to Raynaud’s phenomenon"], "answer": 1, "explain": "SSc shows low monozygotic twin concordance (4.7% vs 12.3% in RA), yet 1.6% of SSc patients have an affected first-degree relative (printed as 0.026 in the book for the general population; 0.026% in Arnett et al., 2001), a 13-fold risk increase. <em>ADRA2A</em>—not <em>CTGF/CD226</em>—is the candidate causal gene for Raynaud’s."},
+        {"q": "A 58-year-old woman with dcSSc is evaluated for new breast cancer and asks whether radiation therapy could worsen her scleroderma or whether past silicone breast implants caused it. Which statement is supported by the chapter?", "options": ["Silicone breast implants double SSc prevalence, while radiation therapy improves dermal fibrosis", "Cigarette smoking is the strongest modifiable risk factor for SSc, similar to RA", "Radiation therapy is linked to de novo SSc and exacerbation of preexisting SSc, whereas large studies found no increased SSc prevalence with silicone implants", "Parvovirus B19 and CMV have been proven as direct causal agents of SSc"], "answer": 2, "explain": "Radiation therapy for cancer is linked with both de novo onset and exacerbation of preexisting SSc, whereas large-scale epidemiologic studies did not find increased prevalence with silicone breast implants. Unlike RA, smoking does not increase SSc risk, and direct causal evidence for viruses is lacking."},
+        {"q": "During a cold-induced vasospastic crisis in secondary Raynaud’s phenomenon, which neurovascular and endothelial mediator profile best explains digital ischemia?", "options": ["Increased CGRP and nitric oxide with decreased endothelin-1", "Heightened α<sub>2</sub>-adrenergic sensitivity, impaired CGRP, reduced NO/prostacyclin, and elevated endothelin-1 and thromboxane", "Unopposed prostacyclin excess causing arterial thrombosis", "Isolated loss of ICAM-1 preventing leukocyte-endothelial adhesion"], "answer": 1, "explain": "Raynaud’s involves impaired sensory afferent CGRP and heightened vascular smooth-muscle α<sub>2</sub>-adrenergic sensitivity. Endothelial injury disrupts vasodilatory NO and prostacyclin while favoring endothelin-1, ICAM-1 upregulation, platelet aggregation, and thromboxane release."},
+        {"q": "Nailfold capillaroscopy in a patient with SSc reveals striking capillary dropout (rarefaction), while biopsy of a small renal arteriole shows concentric intimal/medial occlusion. How does EndoMT account for both findings?", "options": ["EndoMT occurs only in capillaries and spares arterioles", "EndoMT suppresses Snail1 so endothelial cells proliferate into normal vessels", "EndoMT triggers reversible vasospasm without structural remodeling", "In arterioles, EndoMT-derived myofibroblasts accumulate in intima/media (luminal occlusion); in capillaries, endothelial loss plus interstitial myofibroblasts drive rarefaction"], "answer": 3, "explain": "EndoMT involves loss of endothelial markers and nuclear localization of Snail1. In arterioles/small arteries it drives fibroproliferative intimal/medial occlusion; in capillaries it produces destructive endothelial loss and interstitial myofibroblasts, manifesting as rarefaction on nailfold capillaroscopy."},
+        {"q": "Why is the chemokine CXCL4 (elevated in serum of SSc patients) considered a promising therapeutic target rather than a passive bystander?", "options": ["It acts independent of CXCR3 as a self-nucleic acid chaperone activating endosomal TLRs, drives IL-6/type 2 cytokines and myofibroblasts, and predicts disease progression", "It strictly signals through CXCR3 to expand antifibrotic IFN-γ–producing T<sub>H</sub>1 cells", "It clears extracellular self-nucleic acids to silence endosomal TLRs", "It selectively prevents platelet aggregation and enhances angiogenesis"], "answer": 0, "explain": "CXCL4 is an atypical cationic chemokine that bypasses CXCR3 to chaperone self-nucleic acids into cells and activate endosomal TLRs. It exerts proinflammatory, antiangiogenic, and profibrotic effects (including monocyte reprogramming and myofibroblast differentiation), and serum levels predict progression."},
+        {"q": "A 61-year-old man develops rapid-onset diffuse skin thickening, joint contractures, tendon friction rubs, and iron-deficiency anemia from gastric antral vascular ectasia (GAVE). Serology shows a speckled ANA pattern. Which autoantibody and surveillance priority match Table 372-4?", "options": ["Anticentromere — expect frequent digital ulcers and negligible renal crisis risk", "Anti-PM/Scl — anticipate isolated overlap myositis without visceral skin progression", "Anti–RNA polymerase III — screen for scleroderma renal crisis and contemporaneous cancer", "Anti-Ku — diagnose isolated lcSSc with zero risk of SLE overlap"], "answer": 2, "explain": "Anti–RNA polymerase III (speckled, dcSSc) strongly associates with rapidly progressive skin thickening, tendon friction rubs, joint contractures, GAVE, renal crisis, and contemporaneous cancers (while digital ulcers are rare). Anticentromere fits lcSSc with prominent digital ulcers/calcinosis and rare renal crisis."},
+        {"q": "A patient with SSc-overlap syndrome tests positive for nucleolar-pattern ANA with antibodies to U3-RNP (fibrillarin). Which clinical spectrum aligns with Table 372-4?", "options": ["Pure localized morphea with no visceral risk", "Older-age onset isolated ILD restricted solely to overlap syndromes", "Exclusively SLE without PAH or GI risk", "PAH, ILD, scleroderma renal crisis, gastrointestinal involvement, and myositis in either dcSSc or lcSSc"], "answer": 3, "explain": "Anti–U3-RNP (fibrillarin) produces a nucleolar pattern across dc/lcSSc and carries broad, severe organ risk: PAH, ILD, scleroderma renal crisis, GI involvement, and myositis. Ro52/TRIM21 marks overlap older-age onset ILD; Ku marks SLE/myositis overlap."},
+        {"q": "In chronic fibrotic SSc skin, normal subcutaneous white adipose tissue is strikingly replaced by dense collagen, and myofibroblasts fail to clear after tissue injury. Which pair of mechanisms explains these two findings?", "options": ["Lipoma hyperplasia and excessive IFN-γ–mediated fibroblast apoptosis", "Adipocyte-mesenchymal transition into myofibroblasts and apoptosis evasion via BCL-X<sub>L</sub> upregulation", "Complement-mediated adipocyte lysis and loss of BCL-X<sub>L</sub> expression", "Enhanced revascularization by bone marrow endothelial progenitor cells"], "answer": 1, "explain": "Intradermal/subcutaneous mesenchymal stem cells and mature adipocytes can transdifferentiate into myofibroblasts (adipocyte-mesenchymal transition), explaining subcutaneous fat loss. Myofibroblast persistence is linked to apoptosis evasion through BCL-X<sub>L</sub> upregulation, not loss of BCL-X<sub>L</sub>."},
+        {"q": "A biopsy from a patient with early SSc-associated ILD demonstrates diffuse alveolar septal fibrosis with mild chronic T-lymphocyte, macrophage, and eosinophil infiltrates, lacking prominent fibroblastic foci. Which pattern is this, and how does it compare with idiopathic pulmonary fibrosis (IPF)?", "options": ["NSIP — the most common ILD pattern in SSc; UIP with fibrotic foci (classic for IPF) is less common", "UIP — the most common pattern in SSc and rare in IPF", "Lymphocytic bronchiolitis — the dominant cause of SSc renal crisis", "Pulmonary venoocclusive disease — sparing alveolar septa and pulmonary arteries"], "answer": 0, "explain": "NSIP (variable interstitial fibrosis with mild T-cell, macrophage, and eosinophil inflammation) is the most common lung pattern in SSc. UIP, characterized by spatial/temporal heterogeneity and fibrotic foci (a hallmark of IPF), is less common in SSc."},
+        {"q": "A patient with early dcSSc presents with sudden malignant hypertension, thrombocytopenia, and intravascular hemolysis. Kidney biopsy reveals acute fibrinoid necrosis of afferent arterioles, onion-skin intimal proliferation, and ischemic glomerular collapse. What does this represent, and which finding predicts irreversible renal failure?", "options": ["Chronic ischemic nephrosclerosis with benign minimal-change glomeruli", "Rheumatoid pannus-associated secondary amyloidosis of the arcuate arteries", "Immune-complex crescentic nephritis with normal arterioles and preserved platelets", "Scleroderma renal crisis mimicking thrombotic microangiopathy (e.g., atypical HUS); extensive thrombosis, glomerular collapse, and peritubular capillary deposits predict irreversibility"], "answer": 3, "explain": "Acute afferent arteriolar fibrinoid necrosis, onion-skin intimal proliferation, ischemic glomerular collapse, thrombosis, consumptive thrombocytopenia, and intravascular hemolysis define scleroderma renal crisis (resembling atypical HUS). Extensive vascular thrombosis, glomerular collapse, and peritubular capillary deposits predict irreversible failure."},
+        {"q": "Which contrast between SSc pathology and a classic mimicking disorder is accurate?", "options": ["SSc destroys the striated upper third of the esophagus while sparing the lower smooth muscle", "SSc synovitis becomes fibrotic with uncommon pannus/bone resorption (distinct from acro-osteolysis), and its GI pathology targets the lower esophagus while sparing the upper third", "SSc hand synovitis characteristically forms invasive pannus and marginal bone erosions identical to RA", "SSc placentas are uniquely protected from vasculopathy and show normal perinatal outcomes"], "answer": 1, "explain": "SSc causes fibrotic synovitis where RA-like pannus formation and bone resorption (distinct from acro-osteolysis) are uncommon, and targets smooth muscle in the lower esophagus while sparing the striated upper third. SSc placentas show decidual vasculopathy associated with poor perinatal outcomes and fetal death."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

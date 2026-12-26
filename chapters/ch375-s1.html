@@ -1,0 +1,1223 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 375 · The Vasculitis Syndromes — Part 11</title>
+<meta name="description" content="Interactive Harrison’s 22e study lesson on vasculitis classification, pathogenesis (immune complexes, ANCA, T-cell granulomas), diagnostic algorithm, mimics, immunosuppressant toxicity monitoring, and granulomatosis with polyangiitis diagnosis and treatment.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+  /* Scoped Slide Lab styles — ch375-s1 */
+  #w-mechanism-sorter .ms-pool,
+  #w-mechanism-sorter .ms-bins { display: grid; gap: 10px; }
+  #w-mechanism-sorter .ms-bins { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); margin-top: 12px; }
+  #w-mechanism-sorter .ms-bin {
+    border: 1px solid var(--line-strong);
+    background: var(--bg);
+    padding: 10px;
+    border-radius: var(--radius);
+    min-width: 0;
+  }
+  #w-mechanism-sorter .ms-bin-head {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 8px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--line);
+  }
+  #w-mechanism-sorter .ms-chip-list { display: flex; flex-wrap: wrap; gap: 6px; min-height: 36px; }
+  #w-mechanism-sorter .ms-chip {
+    font-family: var(--font-body);
+    font-size: 0.85rem;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    color: var(--ink);
+    padding: 6px 10px;
+    border-radius: var(--radius);
+    cursor: pointer;
+    text-align: left;
+  }
+  #w-mechanism-sorter .ms-chip[aria-pressed="true"] {
+    background: var(--accent);
+    color: var(--on-accent);
+    border-color: var(--accent);
+  }
+  #w-mechanism-sorter .ms-chip.ms-placed { cursor: default; font-size: 0.8rem; background: var(--good-soft); border-color: var(--good); color: var(--ink); }
+  #w-mechanism-sorter .ms-chip.ms-overlap { background: var(--warn-soft); border-color: var(--warn); }
+  #w-mechanism-sorter .ms-bin-btn {
+    width: 100%;
+    margin-top: 8px;
+    padding: 6px 8px;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    border: 1px dashed var(--line-strong);
+    background: var(--surface);
+    color: var(--ink);
+    cursor: pointer;
+    border-radius: var(--radius);
+  }
+  #w-mechanism-sorter .ms-bin-btn:hover,
+  #w-mechanism-sorter .ms-bin-btn:focus-visible { border-color: var(--accent); color: var(--accent); }
+  #w-mechanism-sorter .ms-matrix { width: 100%; border-collapse: collapse; font-size: 0.88rem; margin-top: 8px; }
+  #w-mechanism-sorter .ms-matrix th,
+  #w-mechanism-sorter .ms-matrix td { border-bottom: 1px solid var(--line); padding: 6px 8px; text-align: left; vertical-align: top; }
+  #w-mechanism-sorter .ms-matrix th { font-family: var(--font-mono); font-size: 0.7rem; text-transform: uppercase; color: var(--muted); }
+  #w-mechanism-sorter .ms-mark { font-family: var(--font-mono); font-weight: 600; color: var(--accent); }
+
+  #w-diagnostic-walkthrough .dw-layout { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); align-items: start; }
+  #w-diagnostic-walkthrough .dw-stem {
+    border-left: 3px solid var(--info);
+    background: var(--info-soft);
+    padding: 10px 12px;
+    margin: 0 0 12px;
+    font-size: 0.94rem;
+    color: var(--ink);
+  }
+  #w-diagnostic-walkthrough .dw-step-label {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+    margin: 0 0 6px;
+  }
+  #w-diagnostic-walkthrough .dw-svg-wrap { border: 1px solid var(--line); background: var(--bg); padding: 8px; border-radius: var(--radius); overflow-x: auto; }
+  #w-diagnostic-walkthrough .dw-svg-wrap svg { display: block; width: 100%; height: auto; }
+
+  #w-toxicity-monitor .tm-panels { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); margin-top: 12px; }
+  #w-toxicity-monitor .tm-card {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    padding: 10px 12px;
+    border-radius: var(--radius);
+    min-width: 0;
+  }
+  #w-toxicity-monitor .tm-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 6px;
+  }
+  #w-toxicity-monitor .tm-list { margin: 0; padding-left: 18px; font-size: 0.9rem; }
+  #w-toxicity-monitor .tm-list li { margin-bottom: 4px; }
+  #w-toxicity-monitor .tm-cbc { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); }
+
+  #w-gpa-organ-explorer .go-bars { display: grid; gap: 8px; margin-top: 12px; }
+  #w-gpa-organ-explorer .go-row {
+    display: grid;
+    grid-template-columns: minmax(115px, 175px) 1fr auto;
+    gap: 8px;
+    align-items: center;
+    font-size: 0.88rem;
+  }
+  #w-gpa-organ-explorer .go-label { color: var(--ink); font-weight: 500; min-width: 0; }
+  #w-gpa-organ-explorer .go-sys { font-family: var(--font-mono); font-size: 0.68rem; text-transform: uppercase; color: var(--muted); display: block; }
+  #w-gpa-organ-explorer .go-track { position: relative; height: 18px; background: var(--surface-2); border: 1px solid var(--line); }
+  #w-gpa-organ-explorer .go-course { position: absolute; left: 0; top: 0; bottom: 0; background: var(--accent-soft); border-right: 2px solid var(--accent); }
+  #w-gpa-organ-explorer .go-onset { position: absolute; left: 0; top: 0; bottom: 0; background: var(--accent); }
+  #w-gpa-organ-explorer .go-vals { font-family: var(--font-mono); font-size: 0.78rem; color: var(--ink-soft); white-space: nowrap; text-align: right; }
+  #w-gpa-organ-explorer .go-legend { display: flex; flex-wrap: wrap; gap: 14px; font-size: 0.82rem; color: var(--ink-soft); margin-top: 8px; }
+  #w-gpa-organ-explorer .go-swatch { display: inline-block; width: 12px; height: 12px; vertical-align: -2px; margin-right: 5px; border: 1px solid var(--accent); }
+  #w-gpa-organ-explorer .go-swatch.onset { background: var(--accent); }
+  #w-gpa-organ-explorer .go-swatch.course { background: var(--accent-soft); }
+  @media (max-width: 480px) {
+    #w-gpa-organ-explorer .go-row { grid-template-columns: 1fr auto; }
+    #w-gpa-organ-explorer .go-track { grid-column: 1 / -1; }
+  }
+
+  #w-gpa-regimen-builder .gr-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); }
+  #w-gpa-regimen-builder .gr-group-title {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 10px 0 6px;
+  }
+  #w-gpa-regimen-builder .gr-block {
+    border-left: 3px solid var(--accent);
+    background: var(--bg);
+    padding: 8px 12px;
+    margin-top: 8px;
+    font-size: 0.92rem;
+  }
+  #w-gpa-regimen-builder .gr-block.warn { border-left-color: var(--warn); background: var(--warn-soft); }
+  #w-gpa-regimen-builder .gr-block.bad { border-left-color: var(--bad); background: var(--bad-soft); }
+  #w-gpa-regimen-builder .gr-block.good { border-left-color: var(--good); background: var(--good-soft); }
+
+  @media (pointer: coarse) {
+    #w-mechanism-sorter .ms-chip,
+    #w-mechanism-sorter .ms-bin-btn { min-height: 44px; }
+  }
+</style>
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch375-s1.js"></script>
+</head>
+<body data-root=".." data-ch="375" data-section="ch375-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 375</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 3</span>
+    </p>
+    <h1>The Vasculitis Syndromes</h1>
+    <div class="folio-meta">
+      <span>The Vasculitis Syndromes</span>
+      <span>Carol A. Langford, Anthony S. Fauci</span>
+      <span>50 min read</span>
+      <span>3 figures</span>
+      <span>5 tables</span>
+    </div>
+    <p class="folio-lede">Vasculitis spans isolated skin eruptions to fulminant pulmonary–renal failure, and the wrong diagnostic shortcut can trigger fatal immunosuppression during occult infection or miss irreversible organ ischemia. This section builds the diagnostic algorithm, pathogenic frameworks, immunosuppressant safety rules, and evidence-based management of granulomatosis with polyangiitis—the prototype severe systemic vasculitis.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Classify vasculitis syndromes as primary (including single-organ) or secondary to a probable etiology or systemic disease.</li>
+        <li>Distinguish immune-complex deposition, ANCA-mediated neutrophil activation, and T-cell/granuloma pathways, including the evidence for and against a primary pathogenic role of ANCA.</li>
+        <li>Execute the stepwise diagnostic workup to exclude vasculitis mimics, choose biopsy versus arteriography, and apply the branching treatment algorithm.</li>
+        <li>Formulate toxicity-prevention and laboratory monitoring plans for conventional and biologic immunosuppressants, including CBC floors, TPMT testing, HBV screening, and <i>Pneumocystis jirovecii</i> prophylaxis.</li>
+        <li>Recognize the clinicopathologic spectrum of granulomatosis with polyangiitis and distinguish it from midline destructive lesions, cocaine/levamisole injury, and lymphomatoid granulomatosis.</li>
+        <li>Select induction, maintenance, adjunctive, and organ-specific therapies for severe versus nonsevere granulomatosis with polyangiitis, and identify biologics shown not to work.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li><b>Definition drives presentation:</b> inflammation and damage of blood vessels narrow the lumen and cause downstream ischemia across any vessel type, size, or location.</li>
+        <li><b>Exclude mimics first:</b> infectious, thrombotic, neoplastic, and drug-toxic mimics must be ruled out—especially before empirical immunosuppression in a deteriorating patient.</li>
+        <li><b>ANCA is a diagnostic clue, not a disease-activity meter:</b> anti-PR3 PPV is 90% in active glomerulonephritis but falls to 30–60% in isolated sinus/lung disease, and rising titers alone never justify escalating therapy.</li>
+        <li><b>Drug safety saves lives:</b> immunosuppression carries fatal infection and malignancy risks; monitor WBC (&gt;3000/μL), neutrophils (&gt;1500/μL), TPMT, HBV, immunoglobulins, bladder risk, and <i>P. jirovecii</i> prophylaxis.</li>
+        <li><b>Two-phase GPA therapy:</b> stratify severe (active GN is always severe) versus nonsevere disease; induce remission (cyclophosphamide or rituximab + glucocorticoids ± avacopan), then usually maintain for at least 2 years.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="definition" data-toc="Definition">
+    <h2>Definition</h2>
+    <p><b>Start with the core lesion:</b> <dfn data-tip="Inflammation of and damage to blood vessels, usually compromising the lumen and causing downstream tissue ischemia."><i>vasculitis</i></dfn> is a clinicopathologic process characterized by inflammation of and damage to blood vessels. The vessel lumen is usually compromised, and this is associated with ischemia of the tissues supplied by the involved vessel.</p>
+    <div class="compare">
+      <div>
+        <h4>Why Presentations Vary</h4>
+        <ul>
+          <li>Any <b>type, size, and location</b> of blood vessel may be involved, creating a broad and heterogeneous group of syndromes.</li>
+          <li>Distribution spans a <b>single organ</b> (such as the skin) to simultaneous involvement of <b>several organ systems</b>.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Primary vs. Secondary Context</h4>
+        <ul>
+          <li><b>Primary or sole manifestation:</b> vasculitis and its consequences stand alone as the disease.</li>
+          <li><b>Secondary component:</b> vasculitis arises as part of another underlying disease.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="reveal" data-q="A patient presents with focal skin purpura, while another presents with simultaneous sinus, lung, and kidney failure. Why can both result from the same clinicopathologic process?">
+      <p>Because vasculitis is defined by vessel-wall inflammation and lumen-narrowing ischemia—and <strong>any vessel type, size, or location</strong> can be targeted. Involvement may remain confined to a single organ (such as the skin) or strike multiple organ systems simultaneously, either as a primary disease or secondary to another condition.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="classification" data-toc="Classification">
+    <h2>Classification</h2>
+    <p><b>Expect both heterogeneity and overlap:</b> the vasculitic syndromes as a group have a great deal of heterogeneity while also possessing a considerable degree of overlap. Table 375-1 lists the major vasculitis syndromes, divided into primary syndromes (including single-organ forms) and secondary syndromes (associated with a probable etiology or systemic disease). The distinguishing and overlapping features of these syndromes are discussed below.</p>
+    <div class="table-block" id="table-375-1">
+      <p class="table-cap"><span class="t-label">Table 375-1</span><span class="t-title">Vasculitis Syndromes</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th scope="col">PRIMARY VASCULITIS SYNDROMES</th>
+      <th scope="col">SECONDARY VASCULITIS SYNDROMES</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>
+      <ul>
+      <li>Granulomatosis with polyangiitis</li>
+      <li>Microscopic polyangiitis</li>
+      <li>Eosinophilic granulomatosis with polyangiitis (Churg-Strauss)</li>
+      <li>IgA vasculitis (Henoch-Schönlein)</li>
+      <li>Cryoglobulinemic vasculitis</li>
+      <li>Polyarteritis nodosa</li>
+      <li>Kawasaki disease</li>
+      <li>Giant cell arteritis</li>
+      <li>Takayasu arteritis</li>
+      <li>Behçet’s disease</li>
+      <li>Cogan’s syndrome</li>
+      <li>Single-organ vasculitis
+      <ul>
+      <li>Cutaneous leukocytoclastic angiitis</li>
+      <li>Cutaneous arteritis</li>
+      <li>Primary central nervous system vasculitis</li>
+      <li>Isolated aortitis</li>
+      </ul>
+      </li>
+      </ul>
+      </td>
+      <td>
+      <ul>
+      <li>Vasculitis associated with probable etiology
+      <ul>
+      <li>Drug-induced vasculitis</li>
+      <li>Hepatitis C virus–associated cryoglobulinemic vasculitis</li>
+      <li>Hepatitis B virus–associated vasculitis</li>
+      <li>Cancer-associated vasculitis</li>
+      </ul>
+      </li>
+      <li>Vasculitis associated with systemic disease
+      <ul>
+      <li>Lupus vasculitis</li>
+      <li>Rheumatoid vasculitis</li>
+      <li>Sarcoid vasculitis</li>
+      <li>Others</li>
+      </ul>
+      </li>
+      </ul>
+      </td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note"><i>Source:</i> Adapted from JC Jennette et al: <i>Arthritis Rheum</i> 65:1, 2013.</p>
+    </div>
+    <div class="reveal" data-q="Which two subgroups make up the Secondary Vasculitis Syndromes in Table 375-1, and where is isolated aortitis classified?">
+      <p><strong>Secondary vasculitis syndromes</strong> split into (1) vasculitis associated with a <em>probable etiology</em> (drug-induced, HCV-associated cryoglobulinemic, HBV-associated, and cancer-associated vasculitis) and (2) vasculitis associated with <em>systemic disease</em> (lupus, rheumatoid, sarcoid, and others). <strong>Isolated aortitis</strong> sits under <strong>Primary vasculitis syndromes</strong> as one of the four listed single-organ vasculitides.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pathophysiology-and-pathogenesis" data-toc="Pathogenesis">
+    <h2>Pathophysiology and Pathogenesis</h2>
+    <p><b>Bottom line:</b> most vasculitic syndromes are assumed to be mediated at least in part by immunopathogenic mechanisms responding to certain antigenic stimuli—yet the evidence is largely indirect and may reflect epiphenomena rather than true causality. Why some individuals develop vasculitis after a given antigenic stimulus while others do not remains unknown; likely contributors include <b>genetic predisposition</b>, <b>environmental exposures</b>, and the <b>regulatory mechanisms</b> governing the immune response to certain antigens.</p>
+    <aside class="callout key">
+      <p class="callout-title">Three Prominent Hypothesized Mechanisms</p>
+      <p>Immune complex formation, antineutrophil cytoplasmic antibodies (ANCA), and pathogenic T lymphocyte responses (Table 375-2) stand among the prominent hypothesized mechanisms, though the pathogenesis of individual forms of vasculitis remains complex and varied.</p>
+    </aside>
+    <div class="table-block" id="table-375-2">
+      <p class="table-cap"><span class="t-label">Table 375-2</span><span class="t-title">Potential Mechanisms of Vessel Damage in Vasculitis Syndromes</span></p>
+      <table class="data">
+      <tbody>
+      <tr><th scope="rowgroup">Pathogenic immune-complex formation and/or deposition</th></tr>
+      <tr><td>IgA vasculitis (Henoch-Schönlein)</td></tr>
+      <tr><td>Lupus vasculitis</td></tr>
+      <tr><td>Serum sickness and cutaneous vasculitis syndromes</td></tr>
+      <tr><td>Hepatitis C virus–associated cryoglobulinemic vasculitis</td></tr>
+      <tr><td>Hepatitis B virus–associated vasculitis</td></tr>
+      <tr><th scope="rowgroup">Production of antineutrophilic cytoplasmic antibodies</th></tr>
+      <tr><td>Granulomatosis with polyangiitis</td></tr>
+      <tr><td>Microscopic polyangiitis</td></tr>
+      <tr><td>Eosinophilic granulomatosis with polyangiitis (Churg-Strauss)</td></tr>
+      <tr><th scope="rowgroup">Pathogenic T lymphocyte responses and granuloma formation</th></tr>
+      <tr><td>Giant cell arteritis</td></tr>
+      <tr><td>Takayasu arteritis</td></tr>
+      <tr><td>Granulomatosis with polyangiitis</td></tr>
+      <tr><td>Eosinophilic granulomatosis with polyangiitis (Churg-Strauss)</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note"><i>Source:</i> Reproduced with permission from MC Sneller, AS Fauci: Pathogenesis of vasculitis syndromes. <i>Med Clin North Am</i> 81:221, 1997.</p>
+    </div>
+
+    <div class="widget" id="w-mechanism-sorter">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Classifier</span>
+        <h4>Sort the Syndromes by Vessel-Damage Mechanism (Table 375-2)</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Tap a syndrome chip, then tap the mechanism bin(s) it belongs to. Note: two syndromes belong in <strong>both</strong> ANCA and T-cell/granuloma bins.</p>
+        <div class="ms-pool" aria-live="polite"><!-- built by ch375-s1.js --></div>
+      </div>
+    </div>
+
+    <h3>Pathogenic Immune-Complex Formation</h3>
+    <p><b>First proposed—rarely proven directly:</b> deposition of immune complexes was the first and most widely accepted pathogenic mechanism of vasculitis, yet a causal role has not been clearly established in most vasculitic syndromes. Circulating immune complexes need not deposit in blood vessels to cause vasculitis, and many patients with active vasculitis lack demonstrable circulating or deposited complexes. The actual antigen inside the immune complex has only rarely been identified.</p>
+    <div class="compare">
+      <div>
+        <h4>Hepatitis B Antigen (PAN-like)</h4>
+        <p>Hepatitis B antigen has been identified in both <b>circulating and deposited</b> immune complexes in a subset of patients with features of a systemic vasculitis clinically similar to polyarteritis nodosa (see “Polyarteritis Nodosa”).</p>
+      </div>
+      <div>
+        <h4>Hepatitis C Antigen (Cryoglobulinemic)</h4>
+        <p>Cryoglobulinemic vasculitis is strongly associated with hepatitis C virus infection; <b>hepatitis C virions</b> and <b>hepatitis C virus antigen-antibody complexes</b> have been identified in the cryoprecipitates of these patients (see “Cryoglobulinemic Vasculitis”).</p>
+      </div>
+    </div>
+    <p>The mechanisms of tissue damage in immune complex–mediated vasculitis resemble those described for <b>serum sickness</b>:</p>
+    <ol class="steps">
+      <li><b>Complex formation in antigen excess</b>Antigen-antibody complexes form in antigen excess while platelets or mast cells (via IgE-triggered mechanisms) release vasoactive amines—histamine, bradykinin, and leukotrienes—that increase vessel-wall permeability.</li>
+      <li><b>Deposition &amp; complement activation</b>Complexes deposit in permeable vessel walls and activate complement components, particularly <b>C5a</b>, which is strongly chemotactic for neutrophils.</li>
+      <li><b>Neutrophil infiltration &amp; enzyme injury</b>Neutrophils infiltrate the vessel wall, phagocytose immune complexes, and release intracytoplasmic enzymes that damage the vessel wall.</li>
+      <li><b>Subacute/chronic narrowing &amp; ischemia</b>Mononuclear cells infiltrate the vessel wall, compromising the vessel lumen and causing ischemic changes in supplied tissues.</li>
+    </ol>
+    <details class="more">
+      <summary>Why do only certain complexes cause vasculitis—and only in certain vessels? <span class="hint">5 variables</span></summary>
+      <div class="body">
+        <ul>
+          <li>Ability of the <b>reticuloendothelial system</b> to clear circulating complexes from the blood</li>
+          <li><b>Size and physicochemical properties</b> of the immune complexes</li>
+          <li>Relative degree of <b>turbulence of blood flow</b></li>
+          <li><b>Intravascular hydrostatic pressure</b> in different vessels</li>
+          <li>Preexisting <b>integrity of the vessel endothelium</b></li>
+        </ul>
+      </div>
+    </details>
+
+    <h3>Antineutrophil Cytoplasmic Antibodies</h3>
+    <p><b>Shared autoantibodies, distinct syndromes:</b> ANCA are antibodies directed against certain proteins in the cytoplasmic granules of neutrophils and monocytes. They occur in a high percentage of patients with active granulomatosis with polyangiitis and microscopic polyangiitis, and in a lower percentage of patients with eosinophilic granulomatosis with polyangiitis. Because these diseases share ANCA positivity and small-vessel vasculitis, they are grouped collectively as <b>“ANCA-associated vasculitis”</b>—yet because each possesses a unique clinical phenotype, they should continue to be viewed as separate entities.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="cANCA (PR3)">
+        <p><b><i>Cytoplasmic ANCA</i> (cANCA)</b> refers to the diffuse, granular cytoplasmic staining pattern observed by immunofluorescence microscopy when serum antibodies bind to indicator neutrophils.</p>
+        <ul>
+          <li><b>Major antigen:</b> <b>proteinase-3</b>, a 29-kDa neutral serine proteinase present in neutrophil azurophilic granules.</li>
+          <li><b>Disease link:</b> more than <b>90%</b> of patients with active granulomatosis with polyangiitis have detectable antibodies to proteinase-3 (see below).</li>
+        </ul>
+      </div>
+      <div class="tab" data-label="pANCA (MPO)">
+        <p><b><i>Perinuclear ANCA</i> (pANCA)</b> refers to the more localized perinuclear or nuclear staining pattern of the indicator neutrophils.</p>
+        <ul>
+          <li><b>Major target:</b> the enzyme <b>myeloperoxidase</b>—the only pANCA target convincingly associated with vasculitis.</li>
+          <li><b>Disease links:</b> reported in a variable percentage of patients with microscopic polyangiitis, eosinophilic granulomatosis with polyangiitis, isolated necrotizing crescentic glomerulonephritis, and granulomatosis with polyangiitis (see below).</li>
+        </ul>
+      </div>
+      <div class="tab" data-label="Non-MPO pANCA">
+        <p>Other targets can also produce a pANCA staining pattern—yet are <b>not</b> convincingly associated with vasculitis:</p>
+        <ul>
+          <li><b>Alternative antigens:</b> elastase, cathepsin G, lactoferrin, lysozyme, and bactericidal/permeability-increasing protein.</li>
+          <li><b>Nonvasculitic settings:</b> rheumatic and nonrheumatic autoimmune diseases, inflammatory bowel disease, certain drugs, and infections such as endocarditis and bacterial airway infections in patients with cystic fibrosis.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>It remains unclear why patients develop antibodies to myeloperoxidase or proteinase-3, or exactly what role these antibodies play in disease pathogenesis. Weigh the evidence supporting a direct role against the clinical contradictions:</p>
+    <ol class="steps">
+      <li><b>Priming &amp; translocation (<i>in vitro</i>)</b>Proteinase-3 and myeloperoxidase sit inside azurophilic granules and lysosomes of resting neutrophils and monocytes, apparently inaccessible to serum antibodies. Priming by <b>TNF-α</b>, <b>IL-1</b>, or alternative complement cascade activation translocates them to the cell membrane, exposing them to extracellular ANCA.</li>
+      <li><b>Degranulation &amp; endothelial killing</b>ANCA-bound neutrophils degranulate, produce reactive oxygen species that damage tissue, and adhere to and kill endothelial cells <i>in vitro</i>.</li>
+      <li><b>Cytokine amplification</b>Activation of neutrophils and monocytes by ANCA induces release of proinflammatory cytokines such as <b>IL-1</b> and <b>IL-8</b>.</li>
+    </ol>
+    <div class="compare">
+      <div>
+        <h4>Supporting a Direct Pathogenic Role</h4>
+        <ul>
+          <li><i>In vitro</i> priming → membrane translocation → degranulation, reactive oxygen species, endothelial cell killing, and IL-1/IL-8 release.</li>
+          <li>Adoptive transfer experiments in genetically engineered mice provide further evidence for a direct pathogenic role <i>in vivo</i>.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Arguing Against a Primary Pathogenic Role</h4>
+        <ul>
+          <li>Patients may have <b>active</b> granulomatosis with polyangiitis in the <b>absence</b> of ANCA.</li>
+          <li>Absolute height of antibody titers does <b>not</b> correlate well with disease activity.</li>
+          <li>Patients in <b>remission</b> may continue to have high ANCA levels for years (see below).</li>
+        </ul>
+      </div>
+    </div>
+    <div class="reveal" data-q="A patient with ulcerative colitis or bacterial endocarditis has a positive pANCA on immunofluorescence. Why does this not establish ANCA-associated vasculitis?">
+      <p>Because a pANCA pattern can arise from antibodies against <strong>non-myeloperoxidase targets</strong> (elastase, cathepsin G, lactoferrin, lysozyme, or bactericidal/permeability-increasing protein). <strong>Only antibodies to myeloperoxidase</strong> have been convincingly associated with vasculitis; non-MPO pANCA is seen in autoimmune diseases, inflammatory bowel disease, certain drugs, endocarditis, and bacterial airway infections in cystic fibrosis.</p>
+    </div>
+
+    <h3>Pathogenic T Lymphocyte Responses and Granuloma Formation</h3>
+    <p><b>Cellular immunity inside the vessel wall:</b> the histopathologic feature of granulomatous vasculitis provides evidence supporting pathogenic T lymphocyte responses and cell-mediated immune injury. Activated vascular endothelial cells behave as active immunologic participants:</p>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Antigen Presentation</span>
+        <h4>HLA Class II Expression</h4>
+        <p>Following activation by cytokines such as <b>interferon (IFN) γ</b>, endothelial cells express HLA class II molecules—allowing interaction with <b>CD4+ T lymphocytes</b> in a manner similar to antigen-presenting macrophages.</p>
+      </div>
+      <div class="card">
+        <span class="tag">T-Cell Activation</span>
+        <h4>IL-1 Secretion</h4>
+        <p>Endothelial cells can secrete <b>IL-1</b>, which may activate T lymphocytes and initiate or propagate <i>in situ</i> immunologic processes within the blood vessel.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Leukocyte Adhesion</span>
+        <h4>ELAM-1 &amp; VCAM-1</h4>
+        <p><b>IL-1</b> and <b>TNF-α</b> potently induce endothelial-leukocyte adhesion molecule 1 (<b>ELAM-1</b>) and vascular cell adhesion molecule 1 (<b>VCAM-1</b>), enhancing leukocyte adhesion to endothelial cells in the vessel wall.</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="How can IFN-γ, IL-1, and TNF-α turn the vascular endothelium from a passive lining into an amplifier of granulomatous inflammation?">
+      <p><strong>IFN-γ</strong> induces <strong>HLA class II</strong> so endothelial cells can interact with CD4+ T lymphocytes like antigen-presenting macrophages; endothelial-derived <strong>IL-1</strong> activates T cells <i>in situ</i>; and <strong>IL-1 plus TNF-α</strong> induce <strong>ELAM-1 and VCAM-1</strong>, recruiting and anchoring leukocytes to the vessel wall.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="approach-to-the-patient" data-toc="Approach">
+    <h2>Approach to the Patient</h2>
+    <h3>General Principles of Diagnosis</h3>
+    <p><b>Think of vasculitis in any unexplained systemic illness</b>—especially when a patient displays one or more of the following suggestive clinical features:</p>
+    <div class="flip-grid">
+      <div class="flip"><div class="front">Skin</div><div class="back"><b>Palpable purpura</b> — suggestive cutaneous sign of possible vasculitis.</div></div>
+      <div class="flip"><div class="front">Lung + Urine</div><div class="back"><b>Pulmonary infiltrates and microscopic hematuria</b> — combined respiratory and renal clue.</div></div>
+      <div class="flip"><div class="front">Upper Airway</div><div class="back"><b>Chronic sinusitis</b> — persistent upper-airway feature that should prompt consideration of vasculitis.</div></div>
+      <div class="flip"><div class="front">Peripheral Nerve</div><div class="back"><b>Mononeuritis multiplex</b> — suggestive peripheral nerve manifestation of vasculitis.</div></div>
+      <div class="flip"><div class="front">Vascular</div><div class="back"><b>Unexplained ischemic events</b> — potential consequence of vessel lumen compromise.</div></div>
+      <div class="flip"><div class="front">Kidney + Systemic</div><div class="back"><b>Glomerulonephritis with evidence of multisystem disease</b> — key systemic presentation suggesting vasculitis.</div></div>
+    </div>
+    <aside class="callout pitfall">
+      <p class="callout-title">First Mandatory Step · Exclude Mimics</p>
+      <p>Because many nonvasculitic diseases produce these same abnormalities, the <b>first step</b> in evaluating suspected vasculitis is to exclude conditions that mimic vasculitis (Table 375-3). Excluding <b>infectious diseases</b> with overlapping features is particularly critical—especially when the patient’s clinical condition is deteriorating rapidly and empirical immunosuppressive treatment is being contemplated.</p>
+    </aside>
+    <p>Once mimics are excluded, follow progressive steps to establish the diagnosis and, where possible, determine the category of vasculitis syndrome (Fig. 375-1). Precision matters because several syndromes demand aggressive glucocorticoids and other immunosuppressive agents, whereas others usually resolve spontaneously and need symptomatic treatment only.</p>
+    <div class="compare">
+      <div>
+        <h4>Biopsy of Involved Tissue</h4>
+        <p>The definitive diagnosis of vasculitis is usually made by <b>biopsy of involved tissue</b>. Avoid “blind” biopsies of organs with no subjective or objective evidence of involvement—their yield is very low.</p>
+      </div>
+      <div>
+        <h4>Targeted Arteriography</h4>
+        <p>When syndromes such as <b>polyarteritis nodosa</b>, <b>Takayasu arteritis</b>, or <b>primary central nervous system (CNS) vasculitis</b> are suspected, perform an <b>arteriogram</b> of organs with suspected involvement.</p>
+      </div>
+    </div>
+    <div class="table-block" id="table-375-3">
+      <p class="table-cap"><span class="t-label">Table 375-3</span><span class="t-title">Conditions That Can Mimic Vasculitis</span></p>
+      <table class="data">
+      <tbody>
+      <tr><th scope="rowgroup">Infectious Diseases</th></tr>
+      <tr><td>Bacterial endocarditis</td></tr>
+      <tr><td>Disseminated gonococcal infection</td></tr>
+      <tr><td>Pulmonary histoplasmosis</td></tr>
+      <tr><td>Coccidioidomycosis</td></tr>
+      <tr><td>Syphilis</td></tr>
+      <tr><td>Lyme disease</td></tr>
+      <tr><td>Rocky Mountain spotted fever</td></tr>
+      <tr><td>Whipple’s disease</td></tr>
+      <tr><th scope="rowgroup">Coagulopathies/Thrombotic Microangiopathies</th></tr>
+      <tr><td>Antiphospholipid syndrome</td></tr>
+      <tr><td>Thrombotic thrombocytopenic purpura</td></tr>
+      <tr><th scope="rowgroup">Neoplasms</th></tr>
+      <tr><td>Atrial myxoma</td></tr>
+      <tr><td>Lymphoma</td></tr>
+      <tr><td>Carcinomatosis</td></tr>
+      <tr><th scope="rowgroup">Drug Toxicity</th></tr>
+      <tr><td>Cocaine</td></tr>
+      <tr><td>Levamisole</td></tr>
+      <tr><td>Amphetamines</td></tr>
+      <tr><td>Ergot alkaloids</td></tr>
+      <tr><td>Methysergide</td></tr>
+      <tr><td>Arsenic</td></tr>
+      <tr><th scope="rowgroup">Other</th></tr>
+      <tr><td>Sarcoidosis</td></tr>
+      <tr><td>Atheroembolic disease</td></tr>
+      <tr><td>Antiglomerular basement membrane disease (Goodpasture’s syndrome)</td></tr>
+      <tr><td>Amyloidosis</td></tr>
+      <tr><td>Migraine</td></tr>
+      <tr><td>Fibromuscular dysplasia</td></tr>
+      <tr><td>Heritable disorders of connective tissue</td></tr>
+      <tr><td>Segmental arterial mediolysis (SAM)</td></tr>
+      <tr><td>Reversible cerebral vasoconstrictive syndrome</td></tr>
+      </tbody>
+      </table>
+    </div>
+    <figure class="fig" id="fig-375-1">
+      <img src="../assets/img/ch375/fig375-1.png" alt="Flowchart with shadowed white boxes, oval “Yes”/“No” pills, and dark blue arrows on a light blue background. Arrows from “Presentation of patient with suspected vasculitis,” “Clinical findings,” “Laboratory workup,” “Biopsy,” and “Angiogram where appropriate” all point into “Establish diagnosis.” From “Establish diagnosis,” arrows branch to: (1) “Properly categorize to a specific vasculitis syndrome” → “Characteristic syndrome (i.e., granulomatosis with polyangiitis PAN, Takayasu arteritis)” → bold “Treat vasculitis”; (2) “Determine pattern and extent of disease” (terminal box); (3) “Look for offending antigen” (Yes → “Remove antigen” → “Syndrome resolves”: Yes → “No further action”, No → bottom-right bold “Treat vasculitis”; No → same bottom-right bold “Treat vasculitis”); and (4) “Look for underlying disease” (Yes → “Treat underlying disease”; No → same bottom-right bold “Treat vasculitis”)." width="705" height="882">
+      <figcaption><b>Figure 375-1</b> Algorithm for the approach to a patient with suspected diagnosis of vasculitis. PAN, polyarteritis nodosa.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Start at the top box and notice all four diagnostic inputs (clinical findings, laboratory workup, biopsy, and angiogram where appropriate) converging into <b>Establish diagnosis</b>. Below that node, work through all parallel branches: categorize the syndrome, map pattern/extent, search for an offending antigen (remove it first—only treat vasculitis if it fails to resolve or no antigen exists), and search for an underlying disease (treat that disease if present).</p>
+      </aside>
+    </figure>
+
+    <div class="widget" id="w-diagnostic-walkthrough">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Algorithm</span>
+        <h4>Interactive Diagnostic &amp; Treatment Branching Trainer (Fig. 375-1)</h4>
+      </div>
+      <div class="w-body"><!-- built by ch375-s1.js --></div>
+    </div>
+
+    <div class="reveal" data-q="A patient has unexplained fever and purpura, and you are considering starting high-dose glucocorticoids tonight, though blood cultures are pending. Why is a blind skin-sparing muscle biopsy also inappropriate?">
+      <p>Two core errors: (1) <strong>infectious mimics</strong> such as bacterial endocarditis or disseminated gonococcal infection must be excluded first, particularly before empirical immunosuppression in a deteriorating patient; and (2) <strong>“blind” biopsies</strong> of organs without subjective or objective evidence of involvement have a very low diagnostic yield—always biopsy involved tissue instead.</p>
+    </div>
+
+    <h3>General Principles of Treatment</h3>
+    <p><b>Match therapy intensity to diagnosis, etiology, and risk:</b> once vasculitis is established, follow the therapeutic strategy in Fig. 375-1:</p>
+    <ol class="steps">
+      <li><b>Remove any recognized offending antigen</b>If an offending antigen precipitates the vasculitis, remove it where possible. Only treat the vasculitis directly if the syndrome fails to resolve.</li>
+      <li><b>Treat any associated underlying disease</b>If vasculitis is tied to an underlying infection, neoplasm, or connective tissue disease, treat that underlying condition.</li>
+      <li><b>Initiate syndrome-specific therapy</b>For a primary vasculitic disease, base regimens on published literature supporting efficacy for that particular syndrome—always weighing the <b>risk-versus-benefit ratio</b> carefully against substantial drug toxicities.</li>
+      <li><b>Match urgency to risk of irreversible organ damage</b>Start glucocorticoids and/or other immunosuppressants <b>immediately</b> in diseases with established irreversible organ dysfunction and high morbidity/mortality (<b>granulomatosis with polyangiitis</b> is the prototype). Avoid aggressive therapy when irreversible organ dysfunction is rare, such as <b>isolated idiopathic cutaneous vasculitis</b>.</li>
+      <li><b>Uncategorized systemic vasculitides &amp; steroid tapering</b>Start glucocorticoids when no standard therapy exists or the syndrome cannot be categorized; add another immunosuppressant if response is inadequate or remission requires an unacceptably toxic glucocorticoid dose. After improvement, continually attempt to taper glucocorticoids and discontinue when possible.</li>
+      <li><b>Assess relapse risk &amp; individualize</b>Choose non-glucocorticoid agents based on published efficacy, site and severity of organ involvement, and toxicity profile. Because most forms of vasculitis can relapse, plan for relapse risk alongside the chosen regimen. National and regional guidelines offer direction, but every patient requires individual decision-making incorporating patient-specific goals to achieve maximal efficacy with minimal toxicity.</li>
+    </ol>
+    <p>Physicians should be thoroughly aware of the acute and long-term side effects associated with the agents commonly used to treat different forms of vasculitis (Table 375-4). Morbidity and mortality can result from treatment itself, making toxicity monitoring and prevention an essential part of patient care.</p>
+    <div class="table-block" id="table-375-4">
+      <p class="table-cap"><span class="t-label">Table 375-4</span><span class="t-title">Major Toxic Side Effects of Drugs Used in the Treatment of Vasculitis<sup>a</sup></span></p>
+      <table class="data">
+      <tbody>
+      <tr><th colspan="2" scope="colgroup">CONVENTIONAL IMMUNOSUPPRESSIVE AGENTS</th></tr>
+      <tr><th colspan="2" scope="colgroup">Glucocorticoids</th></tr>
+      <tr>
+      <td>
+      <ul>
+      <li>Osteoporosis</li>
+      <li>Cataracts</li>
+      <li>Glaucoma</li>
+      <li>Diabetes mellitus</li>
+      <li>Electrolyte abnormalities</li>
+      <li>Metabolic abnormalities</li>
+      <li>Severe and opportunistic infections</li>
+      <li>Cushingoid features</li>
+      </ul>
+      </td>
+      <td>
+      <ul>
+      <li>Growth suppression in children</li>
+      <li>Hypertension</li>
+      <li>Avascular necrosis of bone</li>
+      <li>Myopathy</li>
+      <li>Alterations in mood</li>
+      <li>Psychosis</li>
+      <li>Pseudotumor cerebri</li>
+      <li>Peptic ulcer diathesis</li>
+      <li>Pancreatitis</li>
+      </ul>
+      </td>
+      </tr>
+      <tr><th colspan="2" scope="colgroup">Cyclophosphamide</th></tr>
+      <tr>
+      <td>
+      <ul>
+      <li>Bone marrow suppression</li>
+      <li>Cystitis</li>
+      <li>Bladder carcinoma</li>
+      <li>Gonadal suppression</li>
+      <li>Gastrointestinal intolerance</li>
+      </ul>
+      </td>
+      <td>
+      <ul>
+      <li>Hypogammaglobulinemia</li>
+      <li>Pulmonary fibrosis</li>
+      <li>Myelodysplasia</li>
+      <li>Oncogenesis</li>
+      <li>Teratogenicity</li>
+      <li>Severe and opportunistic infections</li>
+      </ul>
+      </td>
+      </tr>
+      <tr><th colspan="2" scope="colgroup">Methotrexate</th></tr>
+      <tr>
+      <td>
+      <ul>
+      <li>Gastrointestinal intolerance</li>
+      <li>Stomatitis</li>
+      <li>Bone marrow suppression</li>
+      <li>Hepatotoxicity (may lead to fibrosis or cirrhosis)</li>
+      </ul>
+      </td>
+      <td>
+      <ul>
+      <li>Pneumonitis</li>
+      <li>Teratogenicity</li>
+      <li>Severe and opportunistic infections</li>
+      </ul>
+      </td>
+      </tr>
+      <tr><th colspan="2" scope="colgroup">Azathioprine</th></tr>
+      <tr>
+      <td>
+      <ul>
+      <li>Gastrointestinal intolerance</li>
+      <li>Bone marrow suppression</li>
+      <li>Hepatotoxicity</li>
+      </ul>
+      </td>
+      <td>
+      <ul>
+      <li>Severe and opportunistic infections</li>
+      <li>Hypersensitivity</li>
+      </ul>
+      </td>
+      </tr>
+      <tr><th colspan="2" scope="colgroup">Mycophenolate mofetil</th></tr>
+      <tr>
+      <td>
+      <ul>
+      <li>Bone marrow suppression</li>
+      <li>Gastrointestinal intolerance</li>
+      </ul>
+      </td>
+      <td>
+      <ul>
+      <li>Severe and opportunistic infections</li>
+      <li>Teratogenicity</li>
+      </ul>
+      </td>
+      </tr>
+      <tr><th colspan="2" scope="colgroup">BIOLOGIC AGENTS AND SMALL-MOLECULE INHIBITORS</th></tr>
+      <tr><th colspan="2" scope="colgroup">Rituximab (granulomatosis with polyangiitis and microscopic polyangiitis)</th></tr>
+      <tr>
+      <td>
+      <ul>
+      <li>Infusion reactions</li>
+      <li>Progressive multifocal leukoencephalopathy</li>
+      <li>Mucocutaneous reactions</li>
+      <li>Hypogammaglobulinemia</li>
+      <li>Impaired vaccine response</li>
+      </ul>
+      </td>
+      <td>
+      <ul>
+      <li>Severe and opportunistic infections</li>
+      <li>Hepatitis B reactivation</li>
+      <li>Tumor lysis syndrome</li>
+      <li>Late-onset neutropenia</li>
+      </ul>
+      </td>
+      </tr>
+      <tr><th colspan="2" scope="colgroup">Tocilizumab (giant cell arteritis)<br>Sarilumab (polymyalgia rheumatica)</th></tr>
+      <tr>
+      <td>
+      <ul>
+      <li>Bone marrow suppression</li>
+      <li>Hepatotoxicity</li>
+      <li>Hyperlipidemia</li>
+      </ul>
+      </td>
+      <td>
+      <ul>
+      <li>Severe and opportunistic infections</li>
+      <li>Gastrointestinal perforation</li>
+      <li>Hypersensitivity reactions</li>
+      </ul>
+      </td>
+      </tr>
+      <tr><th colspan="2" scope="colgroup">Mepolizumab (eosinophilic granulomatosis with polyangiitis [Churg-Strauss])</th></tr>
+      <tr>
+      <td>
+      <ul>
+      <li>Hypersensitivity reactions</li>
+      </ul>
+      </td>
+      <td>
+      <ul>
+      <li>Opportunistic infections: herpes zoster</li>
+      </ul>
+      </td>
+      </tr>
+      <tr><th colspan="2" scope="colgroup">Apremilast (Behçet’s syndrome; see Chap. 376)</th></tr>
+      <tr>
+      <td>
+      <ul>
+      <li>Diarrhea, nausea, and vomiting</li>
+      <li>Depression</li>
+      </ul>
+      </td>
+      <td>
+      <ul>
+      <li>Weight decrease</li>
+      </ul>
+      </td>
+      </tr>
+      <tr><th colspan="2" scope="colgroup">Avacopan (severe granulomatosis with polyangiitis and microscopic polyangiitis)</th></tr>
+      <tr>
+      <td>
+      <ul>
+      <li>Hepatotoxicity</li>
+      <li>Hypersensitivity reactions</li>
+      </ul>
+      </td>
+      <td>
+      <ul>
+      <li>Hepatitis B reactivation</li>
+      <li>Serious infections</li>
+      </ul>
+      </td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note"><sup>a</sup>Consult the drug package insert for a full listing of side effects.</p>
+    </div>
+
+    <div class="widget" id="w-toxicity-monitor">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Safety Planner</span>
+        <h4>Immunosuppressant Monitoring &amp; CBC Floor Check</h4>
+      </div>
+      <div class="w-body"><!-- built by ch375-s1.js --></div>
+    </div>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Glucocorticoids</span>
+        <h4>Bone Loss &amp; Opportunistic Risk</h4>
+        <p>Addressing the risk of bone loss is important in <b>all patients</b> receiving glucocorticoids. Infection with <i>Pneumocystis jirovecii</i> and certain fungi can occur even when the WBC count is within normal limits, particularly in patients on glucocorticoids.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Cyclophosphamide</span>
+        <h4>Morning Dose, Hydration &amp; Bladder</h4>
+        <p>Give daily oral cyclophosphamide <b>all at once in the morning</b> with a large amount of fluid throughout the day to reduce bladder injury; continue monitoring for <b>bladder cancer indefinitely</b>. Check CBC <b>every 1–2 weeks for as long as the patient receives it</b> (maintain WBC <b>&gt;3000/μL</b> and neutrophils <b>&gt;1500/μL</b>).</p>
+      </div>
+      <div class="card">
+        <span class="tag">MTX · AZA · MMF</span>
+        <h4>CBC Floors, Folate &amp; TPMT</h4>
+        <p>Check CBC <b>every 1–2 weeks for the first 1–2 months</b>, then <b>once a month</b> thereafter. Keep WBC <b>&gt;3000/μL</b> and neutrophil count <b>&gt;1500/μL</b>. Pair methotrexate with <b>folic acid 1 mg daily</b> or <b>folinic acid 5–10 mg weekly (24 h after MTX)</b>; avoid MTX in renal insufficiency (renally eliminated). Assay <b>thiopurine methyltransferase (TPMT)</b>, an enzyme involved in the metabolism of azathioprine, before starting azathioprine (inadequate levels risk severe cytopenia).</p>
+      </div>
+      <div class="card">
+        <span class="tag">Biologics</span>
+        <h4>Rituximab, IL-6R &amp; Prophylaxis</h4>
+        <p>Administer <b>rituximab</b> in a skilled infusion center with premedications; <b>screen for hepatitis B</b> before starting and monitor <b>immunoglobulins</b>. For <b>tocilizumab and sarilumab</b>, check labs for cytopenias, hepatotoxicity, and hyperlipidemia at <b>4–8 weeks</b> after start and <b>every 3 months</b> thereafter.</p>
+      </div>
+    </div>
+    <aside class="callout pearl">
+      <p class="callout-title"><i>Pneumocystis jirovecii</i> Prophylaxis Rule</p>
+      <p>Base prophylaxis on the regimen. Patients with granulomatosis with polyangiitis or microscopic polyangiitis receiving induction with <b>glucocorticoids plus another immunosuppressive agent</b> should receive <b>trimethoprim-sulfamethoxazole (TMP-SMX)</b> or an alternative preventive medication. Strongly consider continuing <i>Pneumocystis</i> prophylaxis during <b>maintenance therapy</b> in most patients—particularly those receiving <b>rituximab</b> or with <b>persistent lymphopenia</b>.</p>
+    </aside>
+    <div class="reveal" data-q="A patient on glucocorticoids plus oral cyclophosphamide has a normal total WBC count of 7,200/μL. Does that reassure you against Pneumocystis jirovecii pneumonia? Why or why not?">
+      <p><strong>No.</strong> Opportunistic infections with <i>P. jirovecii</i> and certain fungi can occur even when the WBC count is within normal limits—particularly in patients receiving glucocorticoids. That is why GPA/MPA patients on induction with glucocorticoids plus another immunosuppressant require <strong>TMP-SMX</strong> (or another preventive agent), and continuation during maintenance should be strongly considered (especially with rituximab or persistent lymphopenia).</p>
+    </div>
+  </section>
+
+  <section class="sec" id="granulomatosis-with-polyangiitis" data-toc="GPA">
+    <h2>Granulomatosis with Polyangiitis</h2>
+    <h3>Definition</h3>
+    <aside class="callout def">
+      <p class="callout-title">Clinicopathologic Triad</p>
+      <p><i>Granulomatosis with polyangiitis</i> is a distinct clinicopathologic entity characterized by <b>granulomatous vasculitis of the upper and lower respiratory tracts</b> together with <b>glomerulonephritis</b>. Variable degrees of disseminated vasculitis involving both <b>small arteries and veins</b> may also occur.</p>
+    </aside>
+
+    <h3>Incidence and Prevalence</h3>
+    <div class="stats" aria-label="GPA epidemiology figures">
+      <div class="stat"><span class="n">3 / 100,000</span><span class="l">Estimated prevalence</span></div>
+      <div class="stat"><span class="n">1 : 1</span><span class="l">Male-to-female ratio</span></div>
+      <div class="stat"><span class="n">40–60 yr</span><span class="l">Mean age of onset</span></div>
+      <div class="stat"><span class="n">~15%</span><span class="l">Patients &lt;19 years of age</span></div>
+    </div>
+    <p>It is <b>extremely rare in blacks compared with whites</b>. Although it can be seen at any age, it only rarely occurs before adolescence.</p>
+
+    <h3>Pathology and Pathogenesis</h3>
+    <p><b>Hallmark lesion:</b> necrotizing vasculitis of <b>small arteries and veins</b> together with <b>granuloma formation</b>, which may be either <b>intravascular or extravascular</b> (Fig. 375-2). Beyond the classic triad of upper respiratory tract, lower respiratory tract, and kidney, virtually any organ can be involved with vasculitis, granuloma, or both.</p>
+    <div class="tabs">
+      <div class="tab" data-label="Lung">
+        <p>Lung involvement typically appears as <b>multiple, bilateral, nodular or cavitary infiltrates</b> (Fig. 375-3), which on biopsy can reveal <b>necrotizing granulomatous vasculitis</b>.</p>
+      </div>
+      <div class="tab" data-label="Upper Airway">
+        <p>Upper airway lesions—particularly those in the <b>sinuses and nasopharynx</b>—typically reveal <b>inflammation, necrosis, and granuloma formation</b>, with or without vasculitis.</p>
+      </div>
+      <div class="tab" data-label="Kidney">
+        <p>In its earliest form, renal involvement is a <b>focal and segmental glomerulitis</b> that may evolve into a <b>rapidly progressive crescentic glomerulonephritis</b>. Granuloma formation is only <b>rarely</b> seen on renal biopsy. Unlike other forms of glomerulonephritis, immune complex deposition is absent (<b>pauci-immune glomerulonephritis</b>).</p>
+      </div>
+    </div>
+    <div class="fig-row">
+      <figure class="fig" id="fig-375-2">
+        <img src="../assets/img/ch375/fig375-2.png" alt="Unlabeled pink-and-purple histologic micrograph (no scale bar or arrows) showing irregular paler pink central and lower-central zones bordered by denser bands of dark purple nuclei, a dense dark-purple cellular cluster in the lower left, a smaller purple cluster left of center, and a small open rounded vessel lumen containing bright pink-red cells in the upper right with purple nuclei within and adjacent to its wall and in a looser pale cellular area below it." width="705" height="532">
+        <figcaption><b>Figure 375-2</b> Lung histology in granulomatosis with polyangiitis. This area of geographic necrosis has a serpiginous border of histiocytes and giant cells surrounding a central necrotic zone. Vasculitis is also present with neutrophils and lymphocytes infiltrating the wall of a small arteriole (upper right). (Courtesy of William D. Travis, MD; with permission.)</figcaption>
+        <aside class="callout note fig-explain">
+          <p class="callout-title">How to read it</p>
+          <p>Spot the two hallmarks together: the irregular paler pink <b>central necrotic zone</b> ringed by a winding purple border of histiocytes and giant cells (geographic necrosis), and the open rounded <b>small arteriole</b> in the upper right infiltrated by dark inflammatory nuclei within and around its wall (vasculitis).</p>
+        </aside>
+      </figure>
+      <figure class="fig" id="fig-375-3">
+        <img src="../assets/img/ch375/fig375-3.png" alt="Axial chest CT scan on lung windows, labeled R (lower left) and L (lower right) with an unlabeled vertical tick-mark scale (6 ticks) along the left margin, showing multiple bilateral thick-walled cavitary lesions: one rounded cavity in the anterior/mid right lung field (viewer’s left), multiple clustered cavities in the posterior right lung field, and two rounded cavities in the lateral left lung field (viewer’s right)." width="534" height="375">
+        <figcaption><b>Figure 375-3</b> Computed tomography scan of a patient with granulomatosis with polyangiitis. The patient developed multiple, bilateral, and cavitary infiltrates.</figcaption>
+        <aside class="callout note fig-explain">
+          <p class="callout-title">How to read it</p>
+          <p>On lung windows, look for <b>bilateral, thick-walled air-filled cavities</b> (dark centers inside paler rings): one rounded lesion in the anterior/mid right lung (viewer’s left), clustered cavities posteriorly on the right, and two rounded cavities laterally on the left (viewer’s right).</p>
+        </aside>
+      </figure>
+    </div>
+    <div class="compare">
+      <div>
+        <h4>Antigen Trigger &amp; <i>S. aureus</i> Caveat</h4>
+        <p>Although immunopathogenesis remains unclear, upper-airway and lung granulomatous vasculitis suggests an <b>aberrant cell-mediated immune response</b> to an exogenous or endogenous antigen entering through or residing in the upper airway. Chronic nasal carriage of <i>Staphylococcus aureus</i> is reported to be associated with a <b>higher relapse rate</b>—however, there is <b>no evidence for a role of this organism in the pathogenesis</b> of the disease.</p>
+      </div>
+      <div>
+        <h4>Unbalanced T<sub>H</sub>1-Type Cytokine Profile &amp; ANCA</h4>
+        <p>Peripheral blood mononuclear cells secrete increased <b>IFN-γ</b> (but <i>not</i> IL-4, IL-5, or IL-10) compared with healthy controls. <b>TNF-α</b> from PBMCs and CD4+ T cells is elevated, and monocytes produce increased <b>IL-12</b>—an unbalanced <b>T<sub>H</sub>1-type</b> cytokine pattern with potential pathogenic and therapeutic implications. A high percentage of patients also develop <b>ANCA</b> (see above).</p>
+      </div>
+    </div>
+
+    <h3>Clinical and Laboratory Manifestations</h3>
+    <p><b>Organ-by-organ burden:</b> the NIH series of 158 patients (Table 375-5) shows how frequently GPA begins in the upper airways and then accumulates renal, lung, ocular, and neurologic manifestations over the disease course. <i>Note:</i> broader text figures below (e.g., upper airways 95%, eyes 52%, cardiac 8%, nervous system 23%) reflect overall clinical frequencies alongside the 1992 NIH cohort values in Table 375-5.</p>
+    <div class="table-block" id="table-375-5">
+      <p class="table-cap"><span class="t-label">Table 375-5</span><span class="t-title">Granulomatosis with Polyangiitis: Frequency of Clinical Manifestations in 158 Patients Studied at the National Institutes of Health</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th scope="col">MANIFESTATION</th>
+      <th scope="col">PERCENTAGE AT DISEASE ONSET</th>
+      <th scope="col">PERCENTAGE THROUGHOUT COURSE OF DISEASE</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr><th scope="row">Kidney</th><td></td><td></td></tr>
+      <tr><td>Glomerulonephritis</td><td>18</td><td>77</td></tr>
+      <tr><th scope="row">Ear/Nose/Throat</th><th>73</th><th>92</th></tr>
+      <tr><td>Sinusitis</td><td>51</td><td>85</td></tr>
+      <tr><td>Nasal disease</td><td>36</td><td>68</td></tr>
+      <tr><td>Otitis media</td><td>25</td><td>44</td></tr>
+      <tr><td>Hearing loss</td><td>14</td><td>42</td></tr>
+      <tr><td>Subglottic stenosis</td><td>1</td><td>16</td></tr>
+      <tr><td>Ear pain</td><td>9</td><td>14</td></tr>
+      <tr><td>Oral lesions</td><td>3</td><td>10</td></tr>
+      <tr><th scope="row">Lung</th><th>45</th><th>85</th></tr>
+      <tr><td>Pulmonary infiltrates</td><td>25</td><td>66</td></tr>
+      <tr><td>Pulmonary nodules</td><td>24</td><td>58</td></tr>
+      <tr><td>Hemoptysis</td><td>12</td><td>30</td></tr>
+      <tr><td>Pleuritis</td><td>10</td><td>28</td></tr>
+      <tr><th scope="row">Eyes</th><td></td><td></td></tr>
+      <tr><td>Conjunctivitis</td><td>5</td><td>18</td></tr>
+      <tr><td>Dacryocystitis</td><td>1</td><td>18</td></tr>
+      <tr><td>Scleritis</td><td>6</td><td>16</td></tr>
+      <tr><td>Proptosis</td><td>2</td><td>15</td></tr>
+      <tr><td>Eye pain</td><td>3</td><td>11</td></tr>
+      <tr><td>Visual loss</td><td>0</td><td>8</td></tr>
+      <tr><td>Retinal lesions</td><td>0</td><td>4</td></tr>
+      <tr><td>Corneal lesions</td><td>0</td><td>1</td></tr>
+      <tr><td>Iritis</td><td>0</td><td>2</td></tr>
+      <tr><th scope="row">Other<sup>a</sup></th><td></td><td></td></tr>
+      <tr><td>Arthralgias/arthritis</td><td>32</td><td>67</td></tr>
+      <tr><td>Fever</td><td>23</td><td>50</td></tr>
+      <tr><td>Cough</td><td>19</td><td>46</td></tr>
+      <tr><td>Skin abnormalities</td><td>13</td><td>46</td></tr>
+      <tr><td>Weight loss (&gt;10% body weight)</td><td>15</td><td>35</td></tr>
+      <tr><td>Peripheral neuropathy</td><td>1</td><td>15</td></tr>
+      <tr><td>Central nervous system disease</td><td>1</td><td>8</td></tr>
+      <tr><td>Pericarditis</td><td>2</td><td>6</td></tr>
+      <tr><td>Hyperthyroidism</td><td>1</td><td>3</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note"><sup>a</sup>Fewer than 1% had parotid, pulmonary artery, breast, or lower genitourinary (urethra, cervix, vagina, testicular) involvement. <i>Source:</i> GS Hoffman et al: <i>Ann Intern Med</i> 116:488, 1992.</p>
+    </div>
+
+    <div class="widget" id="w-gpa-organ-explorer">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Cohort Data</span>
+        <h4>GPA Onset vs. Disease-Course Gap Explorer (NIH Cohort, n = 158)</h4>
+      </div>
+      <div class="w-body"><!-- built by ch375-s1.js --></div>
+    </div>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Upper Airways · 95%</span>
+        <h4>Sinonasal, Ear &amp; Subglottic Airway</h4>
+        <p>Severe paranasal sinus pain and drainage, purulent or bloody nasal discharge, with or without mucosal ulceration. Nasal septal perforation may lead to <b>saddle nose deformity</b>. Serous otitis media stems from eustachian tube blockage. <b>Subglottic stenosis</b> (active disease or scarring) occurs in <b>~16%</b> and can cause severe airway obstruction.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Lungs · 85–90%</span>
+        <h4>Cough, Hemoptysis or Silent Disease</h4>
+        <p>Presents as cough, hemoptysis, dyspnea, and chest discomfort—yet active disease can be <b>asymptomatic in up to 30%</b>. Endobronchial disease (active or fibrous scarring) may cause obstruction with atelectasis.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Eyes · 52%</span>
+        <h4>Conjunctivitis to Proptosis</h4>
+        <p>Ranges from mild conjunctivitis to dacryocystitis, episcleritis, scleritis, granulomatous sclerouveitis, ciliary vessel vasculitis, and <b>retroorbital mass lesions</b> causing proptosis.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Skin · 46% | Cardiac · 8% | Neuro · 23%</span>
+        <h4>Extrapulmonary Signatures</h4>
+        <p><b>Skin:</b> papules, vesicles, palpable purpura, ulcers, or subcutaneous nodules (biopsy: vasculitis, granuloma, or both). <b>Cardiac:</b> pericarditis, coronary vasculitis, or rarely cardiomyopathy. <b>Nervous system:</b> cranial neuritis, mononeuritis multiplex, or rarely cerebral vasculitis and/or granuloma.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Kidney · 77%</span>
+        <h4>Dominant Driver of Mortality</h4>
+        <p>If untreated, renal disease accounts directly or indirectly for <b>most mortality</b>. It may smolder as mild glomerulitis (proteinuria, hematuria, RBC casts), but once renal functional impairment is clinically detectable, <b>rapidly progressive renal failure</b> usually ensues without appropriate treatment.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Systemic · Fever Pitfall</span>
+        <h4>Nonspecific Features &amp; Secondary Infection</h4>
+        <p>Active disease brings malaise, weakness, arthralgias, anorexia, and weight loss. <b>Fever</b> may signal active vasculitis—but <b>more often reflects secondary infection</b>, usually of the upper airway.</p>
+      </div>
+    </div>
+    <div class="compare">
+      <div>
+        <h4>Characteristic Laboratory Findings</h4>
+        <ul>
+          <li>Elevated <b>ESR and/or CRP</b>, anemia, leukocytosis, mild hypergammaglobulinemia, and <b>thrombocytosis</b> (acute-phase reactant).</li>
+          <li><b>Antiproteinase-3 ANCA:</b> ~<b>90%</b> positive in active disease; sensitivity drops to ~<b>60–70%</b> in the absence of active disease.</li>
+          <li>Small percentage carry <b>antimyeloperoxidase</b> rather than anti-PR3 antibodies; <b>up to 20%</b> may lack ANCA.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Venous Thrombotic Event (VTE) Risk</h4>
+        <p>Patients with granulomatosis with polyangiitis have an <b>increased incidence of venous thrombotic events</b>. Routine anticoagulation for all patients is <b>not recommended</b>, but heightened awareness for deep-vein thrombosis or pulmonary emboli is warranted.</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="In the NIH cohort (Table 375-5), only 18% of patients had glomerulonephritis at onset, yet 77% developed it during the course. Which other manifestation starts at just 1% and climbs markedly—and what does a new fever in a patient with GPA most commonly represent?">
+      <p>Both <strong>subglottic stenosis</strong> (1% → 16%) and <strong>peripheral neuropathy</strong> (1% → 15%)—along with dacryocystitis (1% → 18%) and CNS disease (1% → 8%)—rarely present at onset but emerge later. A new <strong>fever</strong> in GPA may indicate disease activity, yet <strong>more often reflects secondary infection</strong>, usually of the upper airway.</p>
+    </div>
+
+    <h3>Diagnosis</h3>
+    <p><b>Confirm with compatible clinicopathologic tissue:</b> the diagnosis can be established by demonstrating <b>necrotizing granulomatous vasculitis on tissue biopsy</b> in a patient with compatible clinical features.</p>
+    <div class="compare">
+      <div>
+        <h4>Biopsy Site Diagnostic Yield</h4>
+        <ul>
+          <li><b>Lung (pulmonary tissue):</b> <b>highest diagnostic yield</b>, almost invariably revealing granulomatous vasculitis.</li>
+          <li><b>Upper airway tissue:</b> usually reveals acute and chronic inflammation, but can show granulomas and/or vasculitis.</li>
+          <li><b>Kidney:</b> confirms <b>pauci-immune glomerulonephritis</b> (Chaps. A4 and A14), differentiating it from other glomerular diseases (Chap. 326).</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Positive ANCA Predictive Value</h4>
+        <ul>
+          <li><b>Active glomerulonephritis:</b> predictive value is <b>90%</b>.</li>
+          <li><b>Sinus and/or lung disease <i>without</i> renal disease:</b> drops to <b>30–60%</b>—<b>tissue biopsy is typically necessary</b> to rule out infection or malignancy mimicking GPA with a false-positive ANCA.</li>
+          <li>Also pursue biopsy whenever features are <b>clinically inconsistent</b> or <b>ANCA is absent</b>.</li>
+        </ul>
+      </div>
+    </div>
+    <aside class="callout case">
+      <p class="callout-title">Bedside Decision Check · Isolated Sinus &amp; Lung Nodules</p>
+      <p>A 48-year-old patient presents with chronic sinusitis and bilateral pulmonary nodules, normal serum creatinine, bland urinalysis (no glomerulonephritis), and a positive ANCA. Because renal disease is absent, the predictive value of this positive ANCA is only <b>30–60%</b>—do <b>not</b> skip tissue biopsy, as infection or malignancy can present identically with a false-positive ANCA.</p>
+    </aside>
+
+    <h4>Differential Diagnosis &amp; Key Mimics</h4>
+    <p>When all typical features are not present simultaneously, differentiate GPA carefully across these categories:</p>
+    <div class="tabs">
+      <div class="tab" data-label="Midline Destructive &amp; NK/T">
+        <p><b>Midline destructive diseases</b> cause extreme tissue destruction and mutilation localized to midline upper-airway structures and sinuses; <b>erosion through the skin of the face</b> commonly occurs—extremely rare in GPA. Although vessels sit inside intense inflammation and necrosis, <b>primary vasculitis is not seen</b>.</p>
+        <p><b><i>Extranodal natural killer (NK)/T-cell lymphoma (nasal type)</i></b> is an important cause: histology shows polymorphous atypical lymphoid cells with an NK-cell immunophenotype, typically Epstein-Barr virus (Chap. 199). Treatment depends on dissemination; localized lesions respond to irradiation.</p>
+      </div>
+      <div class="tab" data-label="Cocaine &amp; Levamisole">
+        <p><b>Cocaine-induced midline destructive lesions</b> mimic isolated upper-airway GPA and can carry ANCA targeting <b>human neutrophil elastase</b>, complicating serologic differentiation.</p>
+        <p><b>Levamisole adulteration</b> of cocaine frequently causes <b>cutaneous infarction</b> and serologic changes mimicking vasculitis. Clue: <b>granulocytopenia</b> is common in levamisole-induced disease and is <b>not</b> associated with GPA.</p>
+      </div>
+      <div class="tab" data-label="Lymphomatoid Granulomatosis">
+        <p><b><i>Lymphomatoid granulomatosis</i></b> is an <b>Epstein-Barr virus–positive B-cell proliferation</b> accompanied by an exuberant T-cell reaction involving lung, skin, CNS, and kidney.</p>
+        <p>Unlike GPA’s classic inflammatory vasculitis, it displays <b>angiocentric, angioinvasive perivascular infiltration</b> of atypical lymphocytoid and plasmacytoid mononuclear cells into nonlymphoid tissue. <b>Up to 50%</b> of patients may develop a true malignant lymphoma.</p>
+      </div>
+      <div class="tab" data-label="Other Mimics">
+        <p>Also differentiate GPA from:</p>
+        <ul>
+          <li>Other vasculitides</li>
+          <li><b>Antiglomerular basement membrane disease (Goodpasture’s syndrome)</b> (Chap. 326)</li>
+          <li><b>Relapsing polychondritis</b> (<a href="ch378-s1.html">Chap. 378</a>)</li>
+          <li>Tumors of the upper airway or lung &amp; noninfectious granulomatous diseases</li>
+          <li>Infections: <b>histoplasmosis</b> (Chap. 218), <b>endocarditis</b> (Chap. 133), <b>mucocutaneous leishmaniasis</b> (Chap. 233), and <b>rhinoscleroma</b> (Chap. 166)</li>
+        </ul>
+      </div>
+    </div>
+    <aside class="callout pitfall">
+      <p class="callout-title">Critical Safety Rule · No Radiation for GPA</p>
+      <p>Although localized extranodal NK/T-cell lymphoma (nasal type) responds to irradiation, <b>upper airway lesions should never be irradiated in granulomatosis with polyangiitis.</b></p>
+    </aside>
+    <div class="reveal" data-q="What three clues distinguish cocaine/levamisole-induced midline disease and lymphomatoid granulomatosis from granulomatosis with polyangiitis?">
+      <p>(1) <strong>Cocaine midline destructive lesions</strong> may show ANCA targeting <strong>human neutrophil elastase</strong> (not PR3/MPO) and lack primary vasculitis; (2) <strong>levamisole adulteration</strong> causes cutaneous infarction plus <strong>granulocytopenia</strong> (not associated with GPA); and (3) <strong>lymphomatoid granulomatosis</strong> is an <strong>EBV-positive B-cell proliferation</strong> with angiocentric atypical mononuclear infiltration (up to 50% progress to malignant lymphoma).</p>
+    </div>
+  </section>
+
+  <section class="sec" id="treatment" data-toc="Treatment">
+    <h2>Treatment</h2>
+    <h3>Granulomatosis with Polyangiitis</h3>
+    <p><b>Dramatic historical shift—with persistent relapse risk:</b> prior to effective therapy, granulomatosis with polyangiitis was universally fatal within a few months of diagnosis. Glucocorticoids alone gave some symptomatic improvement with little effect on the ultimate course. Cyclophosphamide transformed outcomes:</p>
+    <div class="stats" aria-label="GPA treatment outcome benchmarks">
+      <div class="stat"><span class="n">&gt;90%</span><span class="l">Marked improvement with CYC</span></div>
+      <div class="stat"><span class="n">75%</span><span class="l">Complete remission</span></div>
+      <div class="stat"><span class="n">&gt;80%</span><span class="l">5-year patient survival</span></div>
+      <div class="stat"><span class="n">50–70%</span><span class="l">Later ≥1 relapse</span></div>
+    </div>
+    <div class="compare">
+      <div>
+        <h4>Confirming Relapse vs. ANCA Pitfall</h4>
+        <p>Base relapse on <b>objective evidence of disease activity</b>, carefully ruling out infection, medication toxicity, or chronic disease sequelae. Many patients in remission stay ANCA-positive for years—<b>do not use ANCA changes as a measure of disease activity</b>. In a large prospective study, <b>only 43%</b> relapsed within 1 year of a rise in ANCA levels; a rise alone should <b>not</b> trigger reinstitution or escalation of immunosuppression.</p>
+      </div>
+      <div>
+        <h4>Damage &amp; Two-Phase Strategy</h4>
+        <p>Reinduction after relapse is almost always achieved, though many patients accumulate irreversible damage (renal insufficiency, neurologic impairment, hearing loss, subglottic stenosis, saddle nose deformity, chronic sinus dysfunction). Patients with irreversible renal failure who achieve remission have undergone successful <b>renal transplantation</b>. Therapy has two phases: <b>induction</b> followed by <b>maintenance</b>, guided by published data, individual patient factors (contraindications, relapse history, and comorbidities), and disease-severity stratification.</p>
+      </div>
+    </div>
+    <aside class="callout key">
+      <p class="callout-title">How Severity Is Defined</p>
+      <p><b>Severe disease</b> carries life- or organ-threatening manifestations—based on <i>both</i> degree of involvement and organ affected. Pulmonary nodules without respiratory compromise are <b>nonsevere</b>, whereas alveolar hemorrhage is <b>severe</b>. <b>Active glomerulonephritis is always considered severe disease even when renal function remains normal.</b></p>
+    </aside>
+
+    <div class="widget" id="w-gpa-regimen-builder">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Decision Simulator</span>
+        <h4>GPA Induction, Maintenance &amp; Organ-Specific Regimen Selector</h4>
+      </div>
+      <div class="w-body"><!-- built by ch375-s1.js --></div>
+    </div>
+
+    <h4>Remission Induction of Severe Disease</h4>
+    <p><b>Core formula:</b> combine either <b>cyclophosphamide</b> or <b>rituximab</b> with <b>glucocorticoids</b>, and consider adjunctive <b>avacopan</b>.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Glucocorticoids</span>
+        <h4>Reduced-Dose Evidence</h4>
+        <p>Historically given as <b>prednisone 1 mg/kg per day</b> for the first month followed by tapering. In a randomized trial, a <b>reduced-dose glucocorticoid regimen</b> was noninferior to standard-dose and carried a <b>lower rate of serious infection</b>. For life-threatening disease, <b>methylprednisolone 1000 mg daily for 3 days</b> has been used.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Avacopan · C5aR Inhibitor</span>
+        <h4>Steroid-Sparing Option</h4>
+        <p>Studied in an RCT as an alternative to glucocorticoids with CYC or RTX. At <b>52 weeks</b>, sustained remission was <b>higher</b> with avacopan than prednisone, with a <b>similar rate of serious adverse events</b>. Most patients received glucocorticoids in the first few weeks, yet total exposure remained markedly less—supporting rapid glucocorticoid withdrawal.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Plasma Exchange</span>
+        <h4>Narrow Indications Only</h4>
+        <p>Large RCT showed <b>no added benefit</b> for composite ESRD or death (fulminant cases remain controversial; few ventilated alveolar hemorrhage patients were enrolled, and a retrospective study also showed no benefit). Meta-analysis: active GN with <b>Cr &gt;5.7 mg/dL</b> had improved renal function but <b>more serious infections</b>. <b>Use when anti-GBM autoantibody is co-positive</b> (Chap. 326). Separate from rituximab by <b>≥48 h</b>.</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="A patient with newly diagnosed severe GPA and positive MPO-ANCA is started on rituximab and concurrently needs plasma exchange for co-positive anti-GBM antibody. What timing rule applies, and why?">
+      <p>Separate plasma exchange and rituximab by <strong>at least 48 hours</strong> to avoid removal of rituximab during plasma exchange. Co-positivity for anti-GBM autoantibody (Chap. 326) is the clear indication for plasma exchange in GPA/MPA, whereas routine adjunctive plasma exchange showed no benefit on composite ESRD or death in the large randomized trial.</p>
+    </div>
+
+    <h4>Cyclophosphamide Induction for Severe Disease</h4>
+    <p>Daily cyclophosphamide plus glucocorticoids was the first regimen proven to induce remission and prolong survival. Because cyclophosphamide is <b>renally eliminated</b>, consider dosage reduction in renal insufficiency.</p>
+    <div class="compare">
+      <div>
+        <h4>Daily Oral Regimen (Favored by Authors)</h4>
+        <ul>
+          <li><b>2 mg/kg per day orally</b> (RCT arm: 2 mg/kg daily × 3 months, then 1.5 mg/kg daily).</li>
+          <li><b>Lower frequency of relapse</b> compared with IV pulse.</li>
+          <li>More leukopenia occurred in the trial—likely related to reduced blood count monitoring after the first month.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Intermittent IV Regimen</h4>
+        <ul>
+          <li><b>15 mg/kg IV</b>: three infusions given every 2 weeks, then every 3 weeks thereafter.</li>
+          <li><b>Similar rate of remission</b> compared with daily oral, but <b>higher frequency of relapse</b>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>Rituximab Induction for Severe Disease</h4>
+    <p><b>Rituximab (anti-CD20)</b> is proven effective for both GPA and microscopic polyangiitis. In two randomized trials in severe active GPA or MPA, <b>rituximab 375 mg/m² once a week for 4 weeks</b> plus glucocorticoids matched cyclophosphamide plus glucocorticoids for remission induction—and in the trial that also enrolled <b>relapsing disease</b>, rituximab was <b>statistically superior</b> to cyclophosphamide.</p>
+    <div class="compare">
+      <div>
+        <h4>Rituximab vs. Cyclophosphamide Trade-Offs</h4>
+        <ul>
+          <li>Rituximab avoids cyclophosphamide’s <b>bladder toxicity</b> and <b>infertility</b> risks—yet adverse event rates were <b>similar</b> in both arms in both RCTs.</li>
+          <li>Individualize by severity, newly diagnosed vs. relapsing status, contraindications, fertility concerns, and toxicity risk.</li>
+          <li><b>Daily cyclophosphamide + glucocorticoids may be favored</b> in RPGN with <b>Cr &gt;4.0 mg/dL</b> or <b>pulmonary hemorrhage requiring mechanical ventilation</b>.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Combining or Switching Agents</h4>
+        <ul>
+          <li><b>No evidence</b> to date that combining cyclophosphamide and rituximab for induction increases efficacy—and combined use raises concern for additive toxicity, particularly <b>infection</b>.</li>
+          <li>Switching from cyclophosphamide to rituximab (or vice versa) may be needed in cases of <b>toxicity</b> or rare <b>inefficacy</b>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h4>Remission Maintenance of Severe Disease</h4>
+    <p>When cyclophosphamide is used for induction, <b>stop after 3–6 months</b> and switch to a maintenance agent with published randomized trial experience:</p>
+    <div class="tabs">
+      <div class="tab" data-label="Rituximab">
+        <p><b>Lower relapse rate than azathioprine:</b> <b>500 mg for two doses, then 500 mg every 6 months</b> reduced relapse compared with azathioprine 2 mg/kg per day. Following rituximab induction, an RCT also showed lower relapse with rituximab than azathioprine.</p>
+        <p>Maintenance doses have not been directly compared; in that trial, <b>1000 mg every 4 months</b> was <i>not</i> associated with a longer length of sustained remission after discontinuation. Relapses occur after stopping, and longer-term use risks <b>hypogammaglobulinemia</b>—weigh continuation beyond 2 years individually.</p>
+      </div>
+      <div class="tab" data-label="Azathioprine">
+        <p><b>2 mg/kg per day</b> orally (after baseline <b>TPMT</b> assay). Demonstrated similar toxicity and relapse rates to methotrexate in a randomized trial, but higher relapse rates than rituximab maintenance.</p>
+      </div>
+      <div class="tab" data-label="Methotrexate">
+        <p>Administered orally or subcutaneously: start at <b>15 mg/week</b>, increase by <b>2.5 mg every 2 weeks</b> up to <b>20–25 mg/week</b> (with folic or folinic acid; contraindicated in renal insufficiency). RCT versus azathioprine showed <b>similar toxicity and relapse rates</b>.</p>
+      </div>
+      <div class="tab" data-label="Mycophenolate Mofetil">
+        <p><b>1000 mg twice a day</b>—reserved for patients unable to receive methotrexate or azathioprine, or who relapsed on them. Sustains remission in that setting, but carries a <b>higher rate of relapse compared with azathioprine</b>.</p>
+      </div>
+    </div>
+    <aside class="callout note">
+      <p class="callout-title">Optimal Duration of Maintenance Therapy</p>
+      <p>Optimal duration remains uncertain. Whether maintaining <b>prednisone 5 mg/d</b> brings greater risks or benefits is unclear. Azathioprine, methotrexate, or mycophenolate mofetil are usually given for a <b>minimum of 2 years</b>; because relapse risk rises after stopping, individualize continuing versus tapering over a <b>6- to 12-month period</b>. Patients with significant organ damage or prior relapse may benefit from longer-term therapy.</p>
+    </aside>
+
+    <h4>Remission Induction and Maintenance of Nonsevere Disease</h4>
+    <p>For disease that is <b>not</b> immediately organ- or life-threatening, <b>methotrexate</b> or <b>mycophenolate mofetil</b> together with glucocorticoids (often initiated at a lower dose) may both induce and maintain remission. <b>Rituximab</b> can also be used weighing risks and benefits. Cyclophosphamide is <b>rarely, if ever, justified</b> in nonsevere GPA. There are <b>no published studies to date</b> supporting avacopan in nonsevere disease.</p>
+
+    <h4>Other Biologic Agents</h4>
+    <aside class="callout evidence">
+      <p class="callout-title">Biologics That Failed in GPA Trials</p>
+      <ul>
+        <li><b>Etanercept (TNF inhibitor):</b> failed to sustain remission as adjunctive therapy—<b>should not be used</b> in granulomatosis with polyangiitis.</li>
+        <li><b>Belimumab (anti-B lymphocyte stimulator):</b> adjunctive to azathioprine maintenance showed <b>no added benefit</b> in reducing relapse risk.</li>
+        <li><b>Abatacept (CTLA4-Ig):</b> RCT in nonsevere relapsing disease did <b>not</b> reduce relapse, disease worsening, or failure to achieve remission.</li>
+      </ul>
+    </aside>
+
+    <h4>Organ-Specific Treatment</h4>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Active vs. Damage</span>
+        <h4>Differentiate Before Escalating</h4>
+        <p>Not all GPA manifestations require or respond to immunosuppressive therapy; always separate active inflammation from irreversible scarring or damage.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Sinonasal Disease</span>
+        <h4>Local Care &amp; TMP-SMX Limit</h4>
+        <p>Disrupted mucociliary barrier requires local care with <b>moisturization and humidification</b>. Reports note <b>TMP-SMX</b> may help GPA <i>isolated</i> to sinonasal tissues—but it must <b>never be used alone</b> for active GPA involving other organs.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Subglottic Stenosis</span>
+        <h4>Endoscopic Intervention</h4>
+        <p>Subglottic stenosis frequently scars and responds optimally to <b>nonmedical intervention with dilation and glucocorticoid injection</b>.</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="A patient with GPA in remission on azathioprine for 2 years asks why his physician does not add etanercept or belimumab to prevent future relapse—and asks whether TMP-SMX alone could replace maintenance therapy for lingering nasal crusting. How do you answer?">
+      <p>Neither <strong>etanercept</strong> (TNF inhibitor; should not be used in GPA) nor <strong>belimumab</strong> (no added benefit with azathioprine) reduces relapse in GPA; <strong>abatacept</strong> also failed in nonsevere relapsing disease. <strong>TMP-SMX</strong> may help disease isolated strictly to sinonasal tissues but must <strong>never</strong> be used alone for active GPA involving other organs—and lingering crusting from damaged mucociliary barrier needs local moisturization and humidification.</p>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 375 · The Vasculitis Syndromes">[
+        {"q": "How is vasculitis defined clinicopathologically?", "a": "Inflammation of and damage to blood vessels, usually compromising the lumen and causing ischemia of supplied tissues; any type, size, or location of vessel may be affected."},
+        {"q": "Which four entities make up Single-Organ Vasculitis under Primary Vasculitis Syndromes (Table 375-1)?", "a": "Cutaneous leukocytoclastic angiitis, cutaneous arteritis, primary central nervous system vasculitis, and isolated aortitis."},
+        {"q": "Which two subgroups compose Secondary Vasculitis Syndromes in Table 375-1?", "a": "Vasculitis associated with probable etiology (drug-induced, HCV cryoglobulinemic, HBV-associated, cancer-associated) and vasculitis associated with systemic disease (lupus, rheumatoid, sarcoid, others)."},
+        {"q": "Which two syndromes appear under both ANCA production and T-cell/granuloma mechanisms in Table 375-2?", "a": "Granulomatosis with polyangiitis and eosinophilic granulomatosis with polyangiitis (Churg-Strauss)."},
+        {"q": "In which two vasculitides has a specific viral antigen been identified inside immune complexes?", "a": "Hepatitis B antigen (in circulating and deposited complexes in PAN-like systemic vasculitis) and hepatitis C virions/complexes (in cryoprecipitates of cryoglobulinemic vasculitis)."},
+        {"q": "What is the key complement mediator driving neutrophil chemotaxis in the serum-sickness model?", "a": "C5a, generated when antigen-antibody complexes deposited in permeable vessel walls activate complement."},
+        {"q": "What is the major antigen target of cANCA, and what is its molecular size?", "a": "Proteinase-3, a 29-kDa neutral serine proteinase in neutrophil azurophilic granules (present in >90% of active GPA)."},
+        {"q": "Which pANCA antigen target is convincingly associated with vasculitis, and what are nonvasculitic pANCA targets?", "a": "Myeloperoxidase is the only pANCA target convincingly linked to vasculitis. Elastase, cathepsin G, lactoferrin, lysozyme, and bactericidal/permeability-increasing protein can produce pANCA in nonvasculitic conditions."},
+        {"q": "Give two clinical observations that argue against a primary pathogenic role for ANCA.", "a": "Active GPA can occur without ANCA; antibody titer height does not correlate well with disease activity; and patients in remission may keep high ANCA levels for years."},
+        {"q": "How do IFN-γ, IL-1, and TNF-α engage endothelial cells in granulomatous vasculitis?", "a": "IFN-γ induces HLA class II (CD4+ T-cell interaction); endothelial IL-1 activates T cells in situ; and IL-1 plus TNF-α induce ELAM-1 and VCAM-1 for leukocyte adhesion."},
+        {"q": "What is the first mandatory step when evaluating a patient with suspected vasculitis?", "a": "Exclude conditions that mimic vasculitis (Table 375-3)—especially infectious diseases, particularly if the patient is deteriorating rapidly and empirical immunosuppression is contemplated."},
+        {"q": "For which three suspected vasculitides is arteriography of suspected organs specifically recommended?", "a": "Polyarteritis nodosa, Takayasu arteritis, and primary central nervous system vasculitis."},
+        {"q": "Why should “blind” biopsies be avoided in suspected vasculitis?", "a": "Biopsies of organs with no subjective or objective evidence of involvement have a very low diagnostic yield; always biopsy involved tissue."},
+        {"q": "What CBC safety floors must be maintained during immunosuppressive therapy for vasculitis?", "a": "WBC count >3000/μL and neutrophil count >1500/μL."},
+        {"q": "How do CBC monitoring schedules differ between cyclophosphamide and MTX/AZA/MMF?", "a": "Cyclophosphamide: every 1–2 weeks for as long as the patient takes it. MTX, AZA, or MMF: every 1–2 weeks for the first 1–2 months, then once monthly thereafter."},
+        {"q": "How should daily oral cyclophosphamide be taken to reduce bladder injury, and how long is bladder cancer monitored?", "a": "Take the entire daily dose at once in the morning with abundant fluids throughout the day; monitor for bladder cancer indefinitely."},
+        {"q": "What folate rescue options accompany methotrexate, and when is methotrexate contraindicated?", "a": "Folic acid 1 mg daily or folinic acid 5–10 mg weekly given 24 h after methotrexate. It is renally eliminated and contraindicated in renal insufficiency."},
+        {"q": "What baseline enzyme test is required before azathioprine, and what screening/monitoring applies to rituximab?", "a": "Assay thiopurine methyltransferase (TPMT) before azathioprine. Screen for hepatitis B before rituximab and monitor immunoglobulins during use."},
+        {"q": "What is the laboratory toxicity monitoring schedule for tocilizumab and sarilumab?", "a": "4–8 weeks after starting therapy and every 3 months thereafter (for cytopenias, hepatotoxicity, and hyperlipidemia)."},
+        {"q": "When is Pneumocystis jirovecii prophylaxis indicated in GPA or MPA?", "a": "Use TMP-SMX (or alternative) during induction with glucocorticoids plus another immunosuppressant; strongly consider continuing during maintenance, especially with rituximab or persistent lymphopenia."},
+        {"q": "What is the epidemiology of GPA (prevalence, sex ratio, mean age, pediatric share)?", "a": "Prevalence 3 per 100,000; male-to-female 1:1; mean onset 40–60 years; ~15% <19 years; extremely rare in blacks compared with whites."},
+        {"q": "What is the relationship between chronic nasal S. aureus carriage and GPA?", "a": "Associated with a higher relapse rate, but there is no evidence that S. aureus plays a role in disease pathogenesis."},
+        {"q": "What T-cell cytokine pattern is seen in GPA peripheral blood?", "a": "Unbalanced T<sub>H</sub>1-type pattern: elevated IFN-γ (not IL-4, IL-5, or IL-10), elevated TNF-α from PBMCs/CD4+ T cells, and elevated IL-12 from monocytes."},
+        {"q": "How does a positive ANCA’s predictive value differ between active GN and isolated sinus/lung GPA?", "a": "90% predictive value with active glomerulonephritis, versus 30–60% in sinus and/or lung disease without renal disease (necessitating biopsy to exclude infection or malignancy)."},
+        {"q": "What distinguishes cocaine/levamisole-induced midline disease from GPA?", "a": "Cocaine lesions may carry ANCA targeting human neutrophil elastase and lack primary vasculitis; levamisole adulteration causes cutaneous infarction and granulocytopenia (not seen in GPA)."},
+        {"q": "What defines lymphomatoid granulomatosis, and what is its risk of malignant lymphoma?", "a": "An EBV-positive B-cell proliferation with exuberant T-cell reaction showing angiocentric, angioinvasive infiltration (not classic vasculitis); up to 50% may develop malignant lymphoma."},
+        {"q": "What is the timing rule when plasma exchange is used concurrently with rituximab?", "a": "Separate plasma exchange and rituximab by at least 48 hours to prevent removal of rituximab. Anti-GBM co-positivity is a clear indication for plasma exchange."},
+        {"q": "How do etanercept, belimumab, and abatacept perform in GPA?", "a": "None are effective: etanercept failed to sustain remission (do not use), belimumab added no relapse benefit to azathioprine, and abatacept failed in nonsevere relapsing disease."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 375 · The Vasculitis Syndromes">[
+        {"q": "A 56-year-old man has fever, weight loss, new murmur, microscopic hematuria, and palpable purpura. Blood cultures are pending. What is the single most appropriate initial principle?", "options": ["Start empiric methylprednisolone 1000 mg daily while awaiting cultures", "Exclude infectious mimics such as bacterial endocarditis before initiating immunosuppression", "Perform a blind quadriceps muscle biopsy to establish vasculitis", "Order pANCA immunofluorescence to definitively rule out infection"], "answer": 1, "explain": "Excluding infectious mimics (especially bacterial endocarditis) is mandatory before starting immunosuppression, particularly in a deteriorating patient. Blind biopsies of uninvolved organs have very low yield, and endocarditis itself can trigger a false-positive non-MPO pANCA."},
+        {"q": "Which autoantibody pattern and antigen pair is most strongly linked to active granulomatosis with polyangiitis (>90%)?", "options": ["pANCA targeting human neutrophil elastase", "pANCA targeting bactericidal/permeability-increasing protein", "cANCA targeting lactoferrin", "cANCA targeting proteinase-3 (29-kDa serine proteinase)"], "answer": 3, "explain": "Diffuse granular cANCA targeting proteinase-3 (a 29-kDa neutral serine proteinase) occurs in >90% of active GPA. Elastase is linked to cocaine-induced midline lesions, and BPI or lactoferrin produce nonvasculitic pANCA patterns."},
+        {"q": "Which observation from Table 375-2 correctly identifies the overlap between ANCA-associated and T-cell/granulomatous mechanisms?", "options": ["GPA and EGPA appear in both categories; microscopic polyangiitis appears only under ANCA", "Microscopic polyangiitis and Takayasu arteritis share granuloma formation", "Giant cell arteritis and polyarteritis nodosa appear under ANCA production", "IgA vasculitis appears under both immune complexes and T-cell granulomas"], "answer": 0, "explain": "Table 375-2 lists GPA and EGPA under both ANCA production and pathogenic T-cell/granuloma responses, whereas microscopic polyangiitis is listed only under ANCA production (and GCA/Takayasu only under T-cell/granuloma)."},
+        {"q": "A patient with ulcerative colitis has a positive pANCA on immunofluorescence without renal, lung, or ENT vasculitis features. How should this be interpreted?", "options": ["Early ANCA-associated vasculitis requiring low-dose methotrexate", "Classic anti-MPO positivity confirming microscopic polyangiitis", "Likely non-MPO pANCA (e.g., elastase, cathepsin G, lactoferrin, lysozyme, or BPI) seen in nonvasculitic conditions", "Definitive proof of imminent immune-complex deposition"], "answer": 2, "explain": "Only antibodies to myeloperoxidase are convincingly associated with vasculitis. Non-MPO pANCA targets produce the same immunofluorescence pattern in inflammatory bowel disease, autoimmune diseases, certain drugs, endocarditis, and cystic fibrosis airway infections."},
+        {"q": "A 45-year-old woman begins azathioprine 2 mg/kg/d for vasculitis maintenance. Which baseline assay and CBC monitoring schedule apply?", "options": ["G6PD assay; CBC every 6 months", "Serum IgG only; CBC every 1–2 weeks indefinitely", "TPMT assay; CBC every 1–2 weeks for 1–2 months, then monthly", "HBV core antibody only; CBC at 4–8 weeks then every 3 months"], "answer": 2, "explain": "Thiopurine methyltransferase (TPMT) must be assayed before azathioprine because low levels risk severe cytopenia. For AZA, MTX, and MMF, check CBC q1–2 wk for the first 1–2 months and monthly thereafter (indefinite q1–2 wk applies to cyclophosphamide; 4–8 wk then q3 mo applies to tocilizumab/sarilumab)."},
+        {"q": "A patient receiving daily oral cyclophosphamide and prednisone for GPA has a WBC count of 6,800/μL and neutrophil count of 4,900/μL. Which infection-prevention statement is correct?", "options": ["Normal WBC rules out Pneumocystis jirovecii risk, so prophylaxis can be withheld", "TMP-SMX or alternative Pneumocystis prophylaxis is still required during induction", "Daily cyclophosphamide should be split at bedtime to minimize daytime dehydration", "Bladder cancer surveillance can stop 6 months after finishing cyclophosphamide"], "answer": 1, "explain": "Pneumocystis jirovecii and fungal infections occur even when WBC is normal, especially on glucocorticoids—so prophylaxis is required during GPA/MPA induction with glucocorticoids plus another immunosuppressant. Oral CYC is taken all at once in the morning with fluids, and bladder cancer monitoring continues indefinitely."},
+        {"q": "A 52-year-old man presents with chronic sinusitis and bilateral cavitary lung nodules. Urinalysis is normal and creatinine is 0.9 mg/dL. PR3-ANCA is positive. What is the best next step?", "options": ["Treat empirically with cyclophosphamide because positive ANCA has a 90% predictive value", "Obtain tissue biopsy to exclude infection or malignancy before treating as GPA", "Administer localized nasal radiation therapy while awaiting repeat ANCA", "Start TMP-SMX monotherapy because the lungs are cavitary without renal failure"], "answer": 1, "explain": "Without active glomerulonephritis, the predictive value of a positive ANCA drops to 30–60%, so tissue biopsy is typically needed to rule out infection or malignancy. Upper-airway lesions in GPA must never be irradiated, and TMP-SMX must never be used alone for active GPA beyond isolated sinonasal disease."},
+        {"q": "A 34-year-old man with destructive midline nasal disease develops cutaneous infarction, granulocytopenia, and a positive elastase-ANCA. Which etiology fits best?", "options": ["Granulomatosis with polyangiitis", "Extranodal NK/T-cell lymphoma (nasal type)", "Relapsing polychondritis", "Cocaine adulterated with levamisole"], "answer": 3, "explain": "Cocaine-induced midline lesions can produce ANCA targeting human neutrophil elastase, while levamisole adulteration causes cutaneous infarction and granulocytopenia—a finding not associated with GPA. NK/T-cell lymphoma is EBV-associated with atypical lymphoid cells rather than elastase-ANCA/granulocytopenia."},
+        {"q": "Which pathologic finding most sharply separates lymphomatoid granulomatosis from granulomatosis with polyangiitis?", "options": ["Presence of necrotizing granulomas with geographic necrosis", "Angiocentric, angioinvasive infiltration by EBV-positive atypical B-cell mononuclear cells with T-cell reaction", "Focal and segmental pauci-immune crescentic glomerulonephritis", "Leukocytoclastic venulitis with IgA deposition"], "answer": 1, "explain": "Lymphomatoid granulomatosis is an EBV-positive B-cell proliferation (up to 50% progress to malignant lymphoma) causing angiocentric atypical mononuclear infiltration rather than classic inflammatory vasculitis. Geographic necrosis and pauci-immune GN characterize GPA."},
+        {"q": "A patient with GPA in clinical remission for 18 months feels completely well with normal urine sediment, but her PR3-ANCA titer doubles. What is the appropriate action?", "options": ["Immediately reinduce with rituximab 375 mg/m² weekly × 4", "Double prednisone dose for 4 weeks and repeat ANCA", "Monitor clinically without escalating therapy based on ANCA rise alone", "Add adjunctive etanercept to prevent impending flare"], "answer": 2, "explain": "In a large prospective study, only 43% of GPA patients relapsed within 1 year of an ANCA rise. Relapse must be based on objective disease activity, never ANCA titers alone. Etanercept failed in GPA and should not be used."},
+        {"q": "A 61-year-old man has newly diagnosed GPA with active hematuria, RBC casts, and normal serum creatinine (0.9 mg/dL). How should his disease be stratified and initially treated?", "options": ["Nonsevere; methotrexate plus low-dose prednisone", "Nonsevere; TMP-SMX monotherapy with humidification", "Severe; plasma exchange alone followed by abatacept", "Severe; cyclophosphamide or rituximab plus glucocorticoids (± avacopan)"], "answer": 3, "explain": "Active glomerulonephritis is always classified as severe disease even when renal function remains normal—requiring induction with cyclophosphamide or rituximab plus glucocorticoids (with consideration of adjunctive avacopan). Methotrexate is for nonsevere disease, and abatacept failed in nonsevere relapsing GPA."},
+        {"q": "In which patient with severe GPA is daily oral cyclophosphamide (plus glucocorticoids) most favored over rituximab, and when is plasma exchange clearly indicated?", "options": ["Relapsing disease in a young woman wanting fertility; routine plasma exchange for all GN", "RPGN with creatinine >4.0 mg/dL or mechanically ventilated alveolar hemorrhage; plasma exchange if anti-GBM co-positive", "Isolated nodular lung disease; plasma exchange for a rising ANCA titer", "Subglottic scarring without active inflammation; plasma exchange before dilation"], "answer": 1, "explain": "Daily CYC + glucocorticoids may be favored in RPGN with Cr >4.0 mg/dL or pulmonary hemorrhage requiring mechanical ventilation, while rituximab was superior in relapsing disease and avoids bladder/fertility risks. Plasma exchange is clearly indicated when anti-GBM autoantibody is co-positive (separated ≥48 h from RTX)."},
+        {"q": "Which induction-to-maintenance comparison is supported by randomized trial data cited in the chapter?", "options": ["IV pulse cyclophosphamide yields a lower relapse rate than daily oral cyclophosphamide", "Mycophenolate mofetil sustains remission better than azathioprine", "Rituximab (500 mg × 2, then 500 mg q6mo) yields a lower relapse rate than azathioprine 2 mg/kg/d", "Combining cyclophosphamide and rituximab simultaneously improves induction remission"], "answer": 2, "explain": "Rituximab maintenance (500 mg × 2, then q6mo) lowered relapse rates versus AZA 2 mg/kg/d. IV CYC had higher relapse than daily oral CYC; MMF had higher relapse than AZA; and combined CYC + RTX has no proven efficacy advantage and adds infection risk."},
+        {"q": "A patient with established GPA in remission develops severe airway obstruction from scarred subglottic stenosis without active renal or lung disease. What is the optimal management?", "options": ["Local dilation and glucocorticoid injection", "High-dose intravenous cyclophosphamide pulse", "Upper-airway external beam irradiation", "Belimumab added to oral azathioprine"], "answer": 0, "explain": "Scarred subglottic stenosis frequently represents damage rather than active vasculitis and responds optimally to nonmedical endoscopic dilation and glucocorticoid injection. Upper-airway irradiation is strictly contraindicated in GPA, and belimumab showed no benefit in GPA trials."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

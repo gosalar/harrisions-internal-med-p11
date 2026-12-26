@@ -1,0 +1,842 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 364 · Anaphylaxis — Part 11</title>
+<meta name="description" content="Interactive MD-level lesson on Anaphylaxis (Harrison's 22e Ch. 364): pathophysiology, IgE and non-IgE mechanisms, tryptase 20% + 2 rule, differential diagnosis, IM epinephrine management, and prevention.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch364-s1.js"></script>
+<style>
+  #w-mediator-lab .med-legend,
+  #w-tryptase-calc .trypt-presets,
+  #w-acute-walkthrough .walk-steps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  #w-mediator-lab .w-svg text,
+  #w-tryptase-calc .w-svg text {
+    fill: var(--ink);
+    font-family: var(--font-body);
+  }
+  #w-mediator-lab .w-svg .svg-sub,
+  #w-tryptase-calc .w-svg .svg-sub {
+    fill: var(--muted);
+  }
+  #w-mediator-lab .w-svg rect {
+    transition: fill 0.16s ease, stroke 0.16s ease;
+  }
+  #w-mechanism-sorter .sort-card {
+    background: var(--bg);
+    border: 1px solid var(--line-strong);
+    border-left: 3px solid var(--accent);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 12px;
+  }
+  #w-mechanism-sorter .sort-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 6px;
+  }
+  #w-mechanism-sorter .sort-prompt {
+    font-size: 15.5px;
+    font-weight: 600;
+    color: var(--ink);
+    margin: 0;
+  }
+  #w-mechanism-sorter .sort-actions,
+  #w-acute-walkthrough .walk-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+    align-items: center;
+  }
+  #w-tryptase-calc .trypt-metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  #w-tryptase-calc .trypt-cell {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 8px 10px;
+  }
+  #w-tryptase-calc .trypt-k {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+  }
+  #w-tryptase-calc .trypt-v {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 650;
+    color: var(--ink);
+  }
+  #w-acute-walkthrough .walk-pill {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    padding: 4px 8px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--muted);
+  }
+  #w-acute-walkthrough .walk-pill.active {
+    background: var(--accent);
+    color: var(--on-accent);
+    border-color: var(--accent);
+  }
+  #w-acute-walkthrough .walk-pill.done {
+    background: var(--good-soft);
+    color: var(--good);
+    border-color: var(--good);
+  }
+  #w-acute-walkthrough .walk-stem {
+    background: var(--bg);
+    border: 1px solid var(--line-strong);
+    border-left: 3px solid var(--info);
+    border-radius: var(--radius);
+    padding: 12px 15px;
+    margin-bottom: 12px;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  #w-acute-walkthrough .w-choices {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  #w-acute-walkthrough .w-choices button {
+    text-align: left;
+  }
+</style>
+</head>
+<body data-root=".." data-ch="364" data-section="ch364-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 364</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 1</span>
+    </p>
+    <h1>Anaphylaxis</h1>
+    <div class="folio-meta">
+      <span>Anaphylaxis</span>
+      <span>David Hong, Joshua A. Boyce</span>
+      <span>20 min read</span>
+      <span>1 table</span>
+    </div>
+    <p class="folio-lede">Anaphylaxis progresses from benign cutaneous flushing to fatal upper-airway obstruction or shock within minutes, demanding instant intramuscular epinephrine and disciplined follow-up to prevent recurrence. Mastering its IgE and non-IgE pathways, acute tryptase interpretation, and mimics equips internists to act decisively at the bedside and coordinate targeted tolerance or desensitization strategies.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Recognize uniphasic versus biphasic anaphylaxis and localize fatal airway, cardiovascular, gastrointestinal, and cutaneous manifestations.</li>
+        <li>Link mast cell, basophil, and eosinophil mediators—including histamine, cysteinyl leukotrienes, PGD<sub>2</sub>, PAF, and proteases—to target-organ injury.</li>
+        <li>Distinguish IgE-mediated triggers (drugs, haptens, Hymenoptera, alpha-gal) from non-IgE pathways (MRGPRX2, complement, OSCS contact activation, scombroid).</li>
+        <li>Apply Table 364-1 and the “20% + 2” serum tryptase rule within the proper biomarker window while accounting for hereditary alpha-tryptasemia (HAT).</li>
+        <li>Execute urgent IM epinephrine dosing, airway and beta-blocker management, and long-term prevention through avoidance, VIT, peanut tolerance induction, or desensitization.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>Cutaneous findings appear in &gt;90% of episodes, but mortality stems from hypotension, hypoxia, or both—with about 10–20% of reactions recurring biphasically about 1 h or longer after initial resolution.</li>
+        <li>Non-IgE mast cell activation (via <dfn data-tip="A G protein–coupled receptor highly expressed on skin mast cells that triggers direct degranulation to NMBDs, quinolones, and icatibant.">MRGPRX2</dfn>, complement, or contact activation) mimics IgE-mediated anaphylaxis and can strike on the very first exposure.</li>
+        <li>Serum tryptase peaks 60–90 min post-onset (measurable up to 5 h) and outperforms histamine (&lt;1 h); an acute level ≥20% above baseline plus 2 ng/mL confirms significant mast cell activation.</li>
+        <li>Intramuscular epinephrine (0.3–0.5 mL of 1:1000 [1 mg/mL], repeated every 5–20 min) is first-choice therapy—failure to give it within the first 20 min is a risk factor for poor outcomes; antihistamines and glucocorticoids are ancillary.</li>
+        <li>Long-term protection extends beyond avoidance: Hymenoptera venom immunotherapy (VIT), early peanut introduction (LEAP), peanut OIT, and half-life–maintained drug desensitization each target a distinct mechanism.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="background">
+    <h2>Background</h2>
+
+    <aside class="callout def">
+      <p class="callout-title">Definition · Anaphylaxis</p>
+      <p>Anaphylaxis is a potentially life-threatening systemic allergic reaction involving one or more organ systems that typically occurs within seconds to minutes of exposure to the anaphylactic trigger, most often a drug, food, or Hymenoptera sting.</p>
+    </aside>
+
+    <div class="stats" aria-label="Historical and onset milestones">
+      <div class="stat"><span class="n">Seconds–min</span><span class="l">Typical onset after trigger</span></div>
+      <div class="stat"><span class="n">1902</span><span class="l">First described (Richet &amp; Portier)</span></div>
+      <div class="stat"><span class="n">2–3 wk</span><span class="l">Re-exposure interval in dogs</span></div>
+      <div class="stat"><span class="n">1913</span><span class="l">Nobel Prize (Charles Richet)</span></div>
+    </div>
+
+    <ol class="timeline">
+      <li><span class="when">1902</span>The term <i>anaphylaxis</i> was first described in 1902 by Charles Richet and Paul Portier who attempted to immunize dogs against sea anemone toxin in the same way Pasteur was able to vaccinate individuals against the smallpox virus. To their surprise, repeated administration of small, sublethal doses of sea anemone toxin reliably induced acute-onset death when readministered 2–3 weeks after initial “vaccination” to the toxin. The phenomenon was termed ana (anti)-phylaxis (“protection or guarding”) because vaccination with anemone toxin resulted in the opposite intended immune effect.</li>
+      <li><span class="when">1913</span>Charles Richet was awarded the Nobel Prize in Physiology or Medicine in 1913 for this work which led to further insights into hypersensitivity and mast cell biology.</li>
+    </ol>
+
+    <div class="reveal" data-q="Why did Richet and Portier choose the term ana-phylaxis instead of describing the reaction as a failure to immunize?">
+      <p>Because repeated sublethal dosing did not leave the dogs merely unprotected—it actively produced the <strong>opposite</strong> of protection (<em>ana</em> = anti, <em>phylaxis</em> = “protection or guarding”), reliably triggering acute-onset death 2–3 weeks after initial exposure.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="clinical-manifestations">
+    <h2>Clinical Manifestations</h2>
+
+    <div class="stats" aria-label="Clinical presentation rates">
+      <div class="stat"><span class="n">80–90%</span><span class="l">Uniphasic episodes</span></div>
+      <div class="stat"><span class="n">~10–20%</span><span class="l">Biphasic (return ~≥1 h later)</span></div>
+      <div class="stat"><span class="n">&gt;90%</span><span class="l">Cutaneous manifestations</span></div>
+      <div class="stat"><span class="n">≤48 h</span><span class="l">Typical urticaria persistence</span></div>
+    </div>
+
+    <div class="compare">
+      <div>
+        <h4>Uniphasic Course (80–90%)</h4>
+        <p>While 80–90% of anaphylactic episodes are uniphasic, symptoms peak and resolve once without a secondary flare after initial treatment.</p>
+      </div>
+      <div>
+        <h4>Biphasic Course (10–20%)</h4>
+        <p>About 10–20% of cases are biphasic, in which anaphylactic symptoms return about an hour or longer after resolution of initial symptoms.</p>
+      </div>
+    </div>
+
+    <p>Anaphylactic reactions are particularly dangerous when hypotension or hypoxia occurs, leading potentially to cardiovascular collapse or respiratory failure, respectively. There may be upper or lower airway obstruction or both.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Upper &amp; Lower Airway">
+        <p>Laryngeal edema may be experienced as a “lump” in the throat, hoarseness, or stridor, whereas bronchial obstruction is associated with a feeling of tightness in the chest and/or audible wheezing. Patients with underlying asthma are predisposed to severe involvement of the lower airways and increased mortality associated with anaphylaxis.</p>
+        <div class="compare">
+          <div>
+            <h4>Fatal Bronchial Obstruction (Autopsy)</h4>
+            <p>In fatal cases with clinical bronchial obstruction, the lungs show marked hyperinflation on gross and microscopic examination. The microscopic findings in the bronchi, however, are limited to luminal secretions, peribronchial congestion, submucosal edema, and eosinophilic infiltration, and the acute emphysema is attributed to intractable bronchospasm that subsides with death.</p>
+          </div>
+          <div>
+            <h4>Fatal Mechanical Angioedema (Autopsy)</h4>
+            <p>Angioedema resulting in death by mechanical obstruction occurs in the epiglottis and larynx. This process can also be evident in the hypopharynx and trachea. On microscopic examination, there is wide separation of the collagen fibers and the glandular elements. Vascular congestion and eosinophilic infiltration may also be present.</p>
+          </div>
+        </div>
+      </div>
+      <div class="tab" data-label="Cardiovascular">
+        <p>Patients dying of vascular collapse without antecedent hypoxia from respiratory insufficiency have visceral congestion with a presumed loss of intravascular fluid volume.</p>
+        <p>The associated electrocardiographic abnormalities in some patients, with or without infarction, may reflect a primary cardiac event mediated by mast cells (which are prominent near the coronary vessels) or may be secondary to a critical reduction in intravascular volume.</p>
+      </div>
+      <div class="tab" data-label="Gastrointestinal">
+        <p>Gastrointestinal manifestations represent another severe presentation of anaphylaxis and include nausea, vomiting, crampy abdominal pain, and/or fecal incontinence.</p>
+        <p>Angioedema of the bowel wall may also cause sufficient intravascular volume depletion to precipitate cardiovascular collapse.</p>
+      </div>
+      <div class="tab" data-label="Cutaneous (&gt;90%)">
+        <p>Cutaneous manifestations are among the most common presentations of anaphylaxis (&gt;90% of cases). Symptoms include urticarial eruptions, flushing with diffuse erythema, and/or a feeling of generalized warmth.</p>
+        <p>Urticarial eruptions are intensely pruritic and may be localized or disseminated. They may coalesce to form large urticarial plaques but seldom persist beyond 48 h.</p>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Three Pathways to Fatal Collapse Beyond Skin Findings</p>
+      <p>Although cutaneous symptoms appear in &gt;90% of cases, severe presentations can kill through airway obstruction (especially lower-airway compromise in underlying asthma), bowel-wall angioedema with intravascular volume depletion, or primary vascular collapse and coronary-adjacent mast cell cardiac events.</p>
+    </aside>
+
+    <div class="reveal" data-q="At autopsy, why does a fatal bronchial-obstruction case show marked lung hyperinflation with surprisingly limited histologic changes inside the bronchi?">
+      <p>Because the acute emphysema reflects <strong>intractable functional bronchospasm</strong> that relaxes and subsides with death—leaving only luminal secretions, peribronchial congestion, submucosal edema, and eosinophilic infiltration under the microscope. By contrast, mechanical angioedema of the epiglottis and larynx shows wide separation of collagen fibers and glandular elements.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pathophysiology">
+    <h2>Pathophysiology</h2>
+    <p>Many of the important early mediators of anaphylaxis are derived from mast cells, basophils, and eosinophils. The actions of these anaphylactic mediators are likely additive or synergistic at the target tissues.</p>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Preformed · Rapid Degranulation</span>
+        <h4>Granule Mediators (Mast Cells &amp; Basophils)</h4>
+        <p>Mast cells contain preformed granules comprised of histamine, proteases (tryptase, chymase), proteoglycans (heparin, chondroitin sulfate), and tumor necrosis factor-α, which are rapidly released into surrounding tissue upon cell activation, a process known as degranulation. Basophils, like mast cells, contain and release histamine.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Newly Synthesized · Lipid Mediators</span>
+        <h4>Arachidonic Acid–Derived Products</h4>
+        <p>Mast cells, basophils, and eosinophils are also sources of arachidonic acid–derived products, which include cysteinyl leukotrienes, prostaglandins, and platelet-activating factor (PAF).</p>
+      </div>
+    </div>
+
+    <div class="compare">
+      <div>
+        <h4>Vascular, Airway &amp; Cutaneous Effects</h4>
+        <ul>
+          <li>Histamine release results in flushing, urticaria, pruritus, and, in high concentrations, hypotension and tachycardia.</li>
+          <li>Cysteinyl leukotrienes and prostaglandin D<sub>2</sub> cause bronchoconstriction and increased microvascular permeability.</li>
+          <li>Prostaglandin D<sub>2</sub> causes cutaneous flushing and attracts eosinophils and basophils to the site of mast cell activation.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Severity Modifier &amp; Secondary Cascades</h4>
+        <ul>
+          <li>Serum PAF levels correlate with anaphylaxis severity and are inversely proportional to the constitutive level of PAF acetylhydrolase, which is necessary for PAF inactivation.</li>
+          <li>Tryptase and chymase can activate complement and coagulation pathways. Activation of these pathways results in production of the anaphylatoxins, C3a and C5a, and activation of the kallikrein-kinin system, which regulates blood pressure and vascular permeability.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="widget" id="w-mediator-lab">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Mediator &amp; Target-Organ Circuit Explorer</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Select a mediator class to trace its cellular source, release pathway, and downstream clinical effects:</p>
+        <div class="w-choices med-legend" role="group" aria-label="Anaphylaxis mediators">
+          <button type="button" data-med="histamine" aria-pressed="true">Histamine</button>
+          <button type="button" data-med="proteases" aria-pressed="false">Tryptase &amp; Chymase</button>
+          <button type="button" data-med="proteoglycans" aria-pressed="false">Heparin / CS / TNF-α</button>
+          <button type="button" data-med="cyslt" aria-pressed="false">Cysteinyl LTs</button>
+          <button type="button" data-med="pgd2" aria-pressed="false">Prostaglandin D<sub>2</sub></button>
+          <button type="button" data-med="paf" aria-pressed="false">PAF / PAF-AH</button>
+        </div>
+        <div class="w-grid">
+          <div class="w-out" aria-live="polite">
+            <div class="w-big" id="med-title">Histamine</div>
+            <p class="w-note" id="med-source">Preformed granule · Mast cells &amp; basophils</p>
+            <p id="med-effect">Causes flushing, urticaria, pruritus, and—at high concentrations—hypotension and tachycardia.</p>
+          </div>
+          <div>
+            <svg class="w-svg" viewBox="0 0 420 228" role="img" aria-label="Schematic linking effector cells to preformed granules, arachidonic acid lipids, downstream complement and kinin cascades, and target organs">
+              <rect id="m-src-pre" x="12" y="14" width="186" height="50" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="2"/>
+              <text x="105" y="34" text-anchor="middle" font-size="12" font-weight="600">Preformed Granules</text>
+              <text class="svg-sub" x="105" y="51" text-anchor="middle" font-size="10.5">Histamine · Proteases · TNF-α</text>
+
+              <rect id="m-src-aa" x="222" y="14" width="186" height="50" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="2"/>
+              <text x="315" y="34" text-anchor="middle" font-size="12" font-weight="600">Arachidonic Acid Lipids</text>
+              <text class="svg-sub" x="315" y="51" text-anchor="middle" font-size="10.5">CysLTs · PGD₂ · PAF</text>
+
+              <path d="M105 64 V86 M315 64 V86" fill="none" stroke="var(--line-strong)" stroke-width="1.6"/>
+
+              <rect id="m-mid-casc" x="12" y="86" width="186" height="46" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="2"/>
+              <text x="105" y="106" text-anchor="middle" font-size="11.5" font-weight="600">Complement &amp; Kinins</text>
+              <text class="svg-sub" x="105" y="122" text-anchor="middle" font-size="10">C3a, C5a · Kallikrein-kinin</text>
+
+              <rect id="m-mid-pah" x="222" y="86" width="186" height="46" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="2"/>
+              <text x="315" y="106" text-anchor="middle" font-size="11.5" font-weight="600">PAF-AH Clearance</text>
+              <text class="svg-sub" x="315" y="122" text-anchor="middle" font-size="10">Inverse to anaphylaxis severity</text>
+
+              <path d="M105 132 V143 H74 V154 M105 143 H210 V154 M315 132 V143 H346 V154 M315 143 H210" fill="none" stroke="var(--line-strong)" stroke-width="1.6"/>
+
+              <rect id="m-org-skin" x="12" y="154" width="124" height="58" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="2"/>
+              <text x="74" y="177" text-anchor="middle" font-size="11.5" font-weight="600">Skin &amp; Cells</text>
+              <text class="svg-sub" x="74" y="194" text-anchor="middle" font-size="10">Flushing · Urticaria</text>
+
+              <rect id="m-org-air" x="148" y="154" width="124" height="58" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="2"/>
+              <text x="210" y="177" text-anchor="middle" font-size="11.5" font-weight="600">Airways</text>
+              <text class="svg-sub" x="210" y="194" text-anchor="middle" font-size="10">Bronchoconstriction</text>
+
+              <rect id="m-org-vasc" x="284" y="154" width="124" height="58" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="2"/>
+              <text x="346" y="177" text-anchor="middle" font-size="11.5" font-weight="600">Vasculature</text>
+              <text class="svg-sub" x="346" y="194" text-anchor="middle" font-size="10">Permeability · Shock</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Why do two patients exposed to the same trigger experience vastly different reaction severity based on PAF biology, and how do mast-cell proteases amplify vascular leak?">
+      <p><strong>Serum PAF levels</strong> correlate directly with anaphylaxis severity and vary inversely with constitutive <strong>PAF acetylhydrolase</strong>, the enzyme required to inactivate PAF. Meanwhile, preformed <strong>tryptase and chymase</strong> activate complement and coagulation pathways, producing anaphylatoxins (C3a, C5a) and stimulating the kallikrein-kinin system to regulate blood pressure and vascular permeability.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="predisposing-factors-and-mechanisms">
+    <h2>Predisposing Factors and Mechanisms</h2>
+    <p>Because the most dangerous manifestations of anaphylaxis involve the cardiovascular and/or respiratory systems, preexisting asthma and underlying cardiovascular disease could lead to more rapid decompensation from anaphylaxis.</p>
+
+    <div class="compare">
+      <div>
+        <h4>NOT Generally Linked to Atopy</h4>
+        <ul>
+          <li>Atopy is not generally thought to be a risk factor for anaphylaxis from <strong>drug reactions</strong></li>
+          <li>Atopy is not generally thought to be a risk factor for <strong>Hymenoptera stings</strong></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Associated with Atopy</h4>
+        <ul>
+          <li>Radiocontrast sensitivity</li>
+          <li>Exercise-induced anaphylaxis</li>
+          <li>Idiopathic anaphylaxis</li>
+          <li>Allergy to foods or latex</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Hymenoptera Stings &amp; Underlying Systemic Mastocytosis</p>
+      <p>Severe Hymenoptera-induced anaphylaxis (generally with prominent hypotension) is the most common initial presentation for patients with underlying systemic mastocytosis. For this reason, it is important to check a baseline tryptase (a reflection of mast cell burden) in patients who present with sting-induced anaphylaxis to screen for this condition. Hymenoptera allergy is also more likely in patients whose occupations (i.e., beekeepers, trash haulers, and landscape workers) place them in regular proximity to stinging insects.</p>
+    </aside>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">IgE-Mediated · Sensitization</span>
+        <h4>FcεRI Cross-Linking</h4>
+        <p>Most commonly, allergen-induced cross-linking of IgE-bound FcεRI receptors on mast cells and basophils initiates the signal transduction events leading to hypersensitivity syndromes, including anaphylaxis. The generation of allergen-specific IgE is the end result of sensitization via the adaptive immune system. While the mechanisms underlying sensitization are beyond the scope of this chapter, environmental factors, innate immune responses, and cytokines are among the many variables leading to antigen-specific IgE production by B cells and plasma cells.</p>
+      </div>
+      <div class="card">
+        <span class="tag">IgE-Mediated · Drug Exposure</span>
+        <h4>Repeated Exposure &amp; Haptens</h4>
+        <p>IgE-mediated drug allergies are most common with antibiotics and certain chemotherapy drugs, though theoretically, they can occur with almost any medication. As is the case with environmental allergies, repeated exposure to the allergy-causing antigen is an important risk factor to keep in mind when evaluating patients with anaphylaxis. Drugs can also function as haptens that form immunogenic conjugates with host proteins. The conjugating hapten may be the parent compound, a nonenzymatically derived storage product, or a metabolite formed in the host.</p>
+      </div>
+    </div>
+
+    <div class="hbars" aria-label="Carboplatin hypersensitivity incidence by lifetime infusions">
+      <div class="hbar"><span class="lab">Carboplatin ≥7 infusions</span><span class="track"><span class="fill" style="--v:27%"></span><span class="val">27%</span></span></div>
+      <div class="hbar"><span class="lab">Carboplatin ≥15 infusions</span><span class="track"><span class="fill" style="--v:46%"></span><span class="val">46%</span></span></div>
+    </div>
+    <p class="w-note">In the case of allergy to carboplatin, the incidence of hypersensitivity is 27% in patients who have had ≥7 lifetime infusions and as high as 46% in patients who have had ≥15 lifetime infusions. Similarly, patients with cystic fibrosis have a relatively high incidence of allergic reactions to IV antibiotics, particularly beta-lactams, that they receive periodically for intermittent “clean-outs” to maintain airway clearance.</p>
+
+    <aside class="callout case">
+      <p class="callout-title">Clinical Pattern · Cetuximab, Lone Star Ticks &amp; Alpha-Gal Syndrome (AGS)</p>
+      <p>Recombinant biologics in some cases can also induce the formation of IgE against the proteins or against glycosylated structures that serve as immunogens. Outbreaks of anaphylaxis to the epidermal growth factor receptor (EGFR) antibody, cetuximab, have been reported in association with elevated titers of serum IgE to alpha-1,3-galactose (alpha-gal), an oligosaccharide found in nonprimate mammals. Cetuximab is derived from a mouse cell line expressing a transferase that tags the Fab′ portion of the cetuximab heavy chain with alpha-gal. Interestingly, patients with a history of multiple bites from <i>Amblyomma americanum</i> ticks commonly found in the Carolinas, Arkansas, and Tennessee are more likely to have anti-alpha-gal IgE as compared to patients living outside those states. A subset of individuals with anti-alpha-gal IgE can develop episodes of delayed-onset anaphylaxis about 3–6 h after consuming mammalian meat (beef, lamb, or pork) in a condition now known as alpha-gal syndrome (AGS). The mechanisms behind AGS are not yet well understood.</p>
+    </aside>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">alpha-1,3-galactose (alpha-gal)</span>; the full chemical name of the oligosaccharide epitope is galactose-alpha-1,3-galactose (as also printed in this chapter’s own Further Reading entry, Chung CH et al., 2008).</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/18337601/">Chung CH et al., N Engl J Med 358:1109–1117, 2008 (PMID 18337601)</a>
+    </aside>
+
+    <div class="reveal" data-q="Why does repeated exposure drive carboplatin and beta-lactam anaphylaxis in cystic fibrosis—and why can cetuximab trigger anaphylaxis on the very first infusion in certain U.S. states?">
+      <p>Repeated infusions give the adaptive immune system serial opportunities to generate antigen-specific IgE (carboplatin risk jumps from <strong>27% at ≥7</strong> to <strong>46% at ≥15</strong> infusions; CF patients receive periodic IV beta-lactam “clean-outs”). In <strong>cetuximab</strong> outbreaks, patients already carry preformed <strong>anti-alpha-gal IgE</strong>—strongly associated with multiple <em>Amblyomma americanum</em> tick bites in the Carolinas, Arkansas, and Tennessee—which binds alpha-gal tagged onto the Fab′ heavy chain of cetuximab by its mouse producer cell line.</p>
+    </div>
+
+    <p>It is also important to remember that allergic reactions caused by the effector cells and mediators described previously can be triggered by a variety of mechanisms that may not require the presence of sensitizing IgE. Non-IgE-mediated mast cell activation secondary to certain drugs is clinically indistinguishable from classical IgE-mediated hypersensitivity reactions but can occur with first known exposure since there is no prior need for mast cell sensitization by IgE.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="MRGPRX2 Drugs">
+        <p>MRGPRX2, a G protein–coupled receptor that is highly expressed in skin mast cells, has been shown in mouse models and <i>in vitro</i> studies using human cells to induce mast cell activation and mediator release secondary to neuromuscular blocking drugs (NMBDs), quinolones, and icatibant.</p>
+        <p>These findings are clinically significant since NMBDs are needed for procedures done under general anesthesia while quinolones are a commonly used antibiotic family. Icatibant, a bradykinin-2 receptor antagonist administered by subcutaneous injection for the treatment of acute attacks of hereditary angioedema, is known to frequently result in local injection site reactions.</p>
+      </div>
+      <div class="tab" data-label="Paclitaxel vs Abraxane">
+        <p>Another example of non-IgE-mediated anaphylaxis is demonstrated with paclitaxel, a chemotherapy agent most commonly used in combination with carboplatin to treat ovarian cancer. It is derived from yew tree bark and needles that require polyethoxylated castor oil (Cremophor) to be solubilized into aqueous solution. Cremophor has been shown <i>in vitro</i> to activate the complement cascade, resulting in complement-dependent histamine release from mast cells and basophils.</p>
+        <p>A version of paclitaxel that is solubilized by being bound to albumin nanoparticles, Abraxane, has a far lower rate of hypersensitivity, especially for patients who have had infusion reactions to Cremophor-solubilized paclitaxel. Reactions such as flushing, hives, angioedema, and/or anaphylaxis to radiocontrast, opiates, vancomycin, and nonsteroidal anti-inflammatory drugs (NSAIDs) are other examples of non-IgE-mediated hypersensitivity.</p>
+      </div>
+      <div class="tab" data-label="Scombroid Poisoning">
+        <p>An example of non-IgE-mediated food anaphylaxis is scombroid poisoning, caused by the ingestion of a pharmacologically significant dose of histamine from contaminated fish. This is most commonly associated with fish that are rich in histidine, such as mahi-mahi, mackerel, and tuna. If improperly stored, surface contaminant bacteria expressing histidine decarboxylase convert histidine into histamine, which is not broken down by baking or broiling.</p>
+        <p>Scombroid poisoning leads to symptoms including flushing, oropharyngeal pruritis/angioedema, nausea/vomiting, and lightheadedness. Symptoms are often self-limited but still treatable with antihistamines and, if needed, epinephrine. Because the source of histamine is exogenous, tryptase levels are not elevated.</p>
+      </div>
+      <div class="tab" data-label="2008 IV Heparin (OSCS)">
+        <p>A final example of non-IgE-mediated anaphylaxis occurred in clustered cases of anaphylaxis to IV unfractionated heparin in Europe and North America in 2008. Cases were attributable to specific lots of heparin found to be enriched in a contaminant, oversulfated chondroitin sulfate (OSCS). OSCS is able to activate the contact activation system, leading to the generation of bradykinin and the anaphylatoxins C3a and C5a, which led to the anaphylactic symptoms. Heparin is now routinely screened for this contaminant to prevent further outbreaks.</p>
+      </div>
+    </div>
+
+    <div class="widget" id="w-mechanism-sorter">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Classifier</span>
+        <h4>IgE vs Non-IgE Trigger Mechanism Sorter</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Classify each bedside trigger into its primary pathway from this chapter:</p>
+        <div class="sort-card">
+          <div class="sort-meta">
+            <span id="ms-count">Case 1 of 8</span>
+            <span id="ms-score">Score: 0 / 0</span>
+          </div>
+          <p class="sort-prompt" id="ms-prompt">Loading trigger scenario…</p>
+        </div>
+        <div class="w-choices" role="group" aria-label="Trigger mechanism categories">
+          <button type="button" data-cat="ige" aria-pressed="false">IgE-Mediated (FcεRI)</button>
+          <button type="button" data-cat="mrgprx2" aria-pressed="false">MRGPRX2 Direct MC Activation</button>
+          <button type="button" data-cat="cascade" aria-pressed="false">Complement / Contact System (Non-IgE)</button>
+          <button type="button" data-cat="exog" aria-pressed="false">Exogenous Histamine</button>
+        </div>
+        <div class="w-feedback" id="ms-feedback" hidden aria-live="polite"></div>
+        <div class="sort-actions">
+          <button type="button" class="btn primary" id="ms-next" hidden>Next trigger →</button>
+          <button type="button" class="btn" id="ms-reset">Restart sorter</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A diner develops flushing, oropharyngeal angioedema, nausea, and lightheadedness shortly after eating thoroughly broiled mahi-mahi. Why didn't cooking prevent it, and what will the acute serum tryptase show?">
+      <p>Surface bacteria on improperly stored histidine-rich fish (mahi-mahi, mackerel, tuna) express histidine decarboxylase and convert histidine into <strong>histamine, which is not broken down by baking or broiling</strong>. Because the histamine is <strong>exogenous</strong> (not released by mast cell degranulation), <strong>serum tryptase is not elevated</strong>—even though antihistamines and epinephrine remain useful treatments.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="diagnosis">
+    <h2>Diagnosis</h2>
+    <p>The diagnosis of an anaphylactic reaction depends primarily on a history revealing the onset of symptoms and signs within seconds to minutes after the putative trigger is encountered. An exception is delayed anaphylaxis to mammalian meats in patients with AGS. Table 364-1 lists other possibilities to consider on the differential for IgE-mediated anaphylaxis.</p>
+
+    <ol class="steps">
+      <li><b>Confirm timing &amp; suspect trigger</b>Anchor the history to exposure occurring seconds to minutes before onset—keeping delayed alpha-gal syndrome (AGS, 3–6 h after mammalian meat) as the notable exception.</li>
+      <li><b>Identify the specific cause</b>Every attempt to identify the specific cause or causes should be made to minimize the risk of recurrent anaphylaxis. If a particular drug or food is suspected, skin or serum-specific IgE testing can be useful to confirm clinical suspicions. If a specific trigger cannot be identified by history or testing, a workup of underlying baseline atopic diatheses may be useful to identify risk factors that could play potential contributory roles alone or in concert.</li>
+      <li><b>Sample acute biomarkers within window</b>In the acute setting, laboratory biomarkers of mast cell degranulation may be useful to document the severity of an anaphylactic episode. Follow up an elevated acute tryptase with a baseline measurement once clinically stable.</li>
+    </ol>
+
+    <div class="table-block" id="table-364-1" data-filter>
+      <p class="table-cap"><span class="t-label">Table 364-1</span><span class="t-title">Differential Diagnoses for IgE-Mediated Anaphylaxis</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th scope="col">CONDITION</th>
+      <th scope="col">DISTINGUISHED BY</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Mastocytosis</td>
+      <td>Elevated baseline tryptase, spindle-shaped mast cells (MCs) on bone marrow</td>
+      </tr>
+      <tr>
+      <td>Pheochromocytoma</td>
+      <td>Elevated urine metanephrines</td>
+      </tr>
+      <tr>
+      <td>Carcinoid syndrome</td>
+      <td>Elevated urine 5-hydroxyindoleacetic acid</td>
+      </tr>
+      <tr>
+      <td>Hereditary angioedema</td>
+      <td>Decreased C4 during attacks</td>
+      </tr>
+      <tr>
+      <td>Acquired angioedema</td>
+      <td>Decreased C1q</td>
+      </tr>
+      <tr>
+      <td>Systemic capillary leak syndrome</td>
+      <td>Severe hypotension on presentation with lack of response to first-line hypersensitivity medications (epinephrine, antihistamines)</td>
+      </tr>
+      <tr>
+      <td>Scombroid poisoning</td>
+      <td>Tryptase not elevated; negative skin test and oral challenge to fish</td>
+      </tr>
+      <tr>
+      <td>Drugs (opiates, neuromuscular blocking agents, vancomycin), computed tomography radiocontrast</td>
+      <td>Direct MC degranulation triggered through MRGPRX2 receptor or other as-yet-undetermined mechanism</td>
+      </tr>
+      </tbody>
+      </table>
+    </div>
+
+    <div class="compare">
+      <div>
+        <h4>Serum Histamine (Short Window)</h4>
+        <p>The most obvious serum biomarker to assay, histamine, has an extremely short serum half-life with a measurable time-window that expires &lt;1 h from the onset of anaphylaxis.</p>
+      </div>
+      <div>
+        <h4>Serum Tryptase (Preferred Window)</h4>
+        <p>A more practical and reliable biomarker is serum tryptase, which is released from mast cells, peaks 60–90 min after the onset of anaphylaxis, and can be measured as long as 5 h after the onset of anaphylaxis.</p>
+      </div>
+    </div>
+
+    <aside class="callout note">
+      <p class="callout-title">Baseline Variability · Hereditary Alpha-Tryptasemia (HAT) &amp; Pollen Seasons</p>
+      <p>It may be useful to follow up an elevated tryptase measurement in the acute setting with another measurement when the patient is clinically stable to establish a baseline reference since there is considerable variability of baseline serum tryptase (BST) within the general population. For example, ~6% of Western populations have hereditary alpha-tryptasemia (HAT), a mostly benign condition featuring elevated BST due to expression of an extra allele of <i>TPSAB1</i>, the gene that encodes alpha-tryptase. Some studies suggest that HAT may be a risk factor for severe anaphylaxis and is also overrepresented in patients with indolent mastocytosis. Another cause for temporarily elevated BST is high environmental allergen exposure, something that can occur, for example, in regions with distinct pollen seasons.</p>
+    </aside>
+
+    <aside class="callout key">
+      <p class="callout-title">2010 Working Group · The “20% + 2” Rule</p>
+      <p>A working group on mast cell disorders in 2010 came up with a formula to better interpret tryptase levels since (1) the range of “normal” BST is wide within the general population and (2) an acutely elevated tryptase for a given patient may still fall within normal parameters if their BST is low. The “20% + 2” rule stipulates that a tryptase level drawn in the setting of possible anaphylaxis that is 20% above the patient’s baseline plus 2 ng/mL is diagnostic for an acute event involving a clinically significant degree of mast cell activation.</p>
+    </aside>
+
+    <div class="widget" id="w-tryptase-calc">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Calculator</span>
+        <h4>Acute Tryptase “20% + 2” Rule &amp; Biomarker Window</h4>
+      </div>
+      <div class="w-body">
+        <div class="w-choices trypt-presets" role="group" aria-label="Example clinical scenarios">
+          <button type="button" data-preset="low" aria-pressed="true">Low BST (3 → 7 ng/mL, 75 min)</button>
+          <button type="button" data-preset="hat" aria-pressed="false">High BST / HAT example (14 → 17 ng/mL, 90 min)</button>
+          <button type="button" data-preset="late" aria-pressed="false">Late draw (5 → 10 ng/mL, 330 min)</button>
+          <button type="button" data-preset="early" aria-pressed="false">Early draw (4 → 12 ng/mL, 30 min)</button>
+        </div>
+        <div class="w-grid">
+          <div>
+            <div class="w-row">
+              <label for="tr-bst">Baseline serum tryptase (ng/mL)</label>
+              <output id="tr-bst-out" for="tr-bst">3.0 ng/mL</output>
+              <input id="tr-bst" type="range" min="1" max="30" value="3" step="0.5">
+            </div>
+            <div class="w-row">
+              <label for="tr-acute">Acute serum tryptase (ng/mL)</label>
+              <output id="tr-acute-out" for="tr-acute">7.0 ng/mL</output>
+              <input id="tr-acute" type="range" min="1" max="60" value="7" step="0.5">
+            </div>
+            <div class="w-row">
+              <label for="tr-time">Time from onset to blood draw (min)</label>
+              <output id="tr-time-out" for="tr-time">75 min</output>
+              <input id="tr-time" type="range" min="15" max="360" value="75" step="15">
+            </div>
+            <div class="trypt-metrics">
+              <div class="trypt-cell">
+                <span class="trypt-k">Formula Cutoff</span>
+                <span class="trypt-v" id="tr-thresh">5.6 ng/mL</span>
+              </div>
+              <div class="trypt-cell">
+                <span class="trypt-k">Acute Minus Cutoff</span>
+                <span class="trypt-v" id="tr-delta">+1.4 ng/mL</span>
+              </div>
+            </div>
+            <div class="w-feedback ok" id="tr-verdict" aria-live="polite">Loading calculation…</div>
+          </div>
+
+          <div>
+            <svg class="w-svg" viewBox="0 0 380 190" role="img" aria-label="Biomarker sampling timeline comparing histamine under 1 hour versus tryptase peak at 60 to 90 minutes and measurable window up to 5 hours">
+              <text x="16" y="24" font-size="11.5" font-weight="600">Biomarker Measurable Windows (Minutes Post-Onset)</text>
+
+              <!-- Axis -->
+              <line x1="24" y1="146" x2="356" y2="146" stroke="var(--line-strong)" stroke-width="1.5"/>
+              <text class="svg-sub" x="24" y="164" font-size="10" text-anchor="middle">0</text>
+              <text class="svg-sub" x="79" y="164" font-size="10" text-anchor="middle">60</text>
+              <text class="svg-sub" x="107" y="164" font-size="10" text-anchor="middle">90</text>
+              <text class="svg-sub" x="190" y="164" font-size="10" text-anchor="middle">180</text>
+              <text class="svg-sub" x="301" y="164" font-size="10" text-anchor="middle">300 (5 h)</text>
+              <text class="svg-sub" x="356" y="164" font-size="10" text-anchor="middle">360</text>
+
+              <!-- Histamine bar: 0 to 60 min (55.3 px wide) -->
+              <text x="24" y="54" font-size="11" font-weight="600">Histamine (&lt;1 h)</text>
+              <rect x="24" y="62" width="55" height="22" rx="2" fill="var(--warn-soft)" stroke="var(--warn)" stroke-width="1.5"/>
+
+              <!-- Tryptase bar: 0 to 300 min (276.7 px wide), Peak 60 to 90 min -->
+              <text x="24" y="104" font-size="11" font-weight="600">Serum Tryptase (up to 5 h · Peak 60–90 min)</text>
+              <rect x="24" y="112" width="277" height="22" rx="2" fill="var(--info-soft)" stroke="var(--info)" stroke-width="1.5"/>
+              <rect x="79" y="112" width="28" height="22" rx="0" fill="var(--accent)" stroke="var(--accent)" stroke-width="1"/>
+
+              <!-- Moving sample time marker -->
+              <line id="tr-marker-line" x1="93" y1="36" x2="93" y2="148" stroke="var(--bad)" stroke-width="2.4" stroke-dasharray="4 3"/>
+              <circle id="tr-marker-dot" cx="93" cy="123" r="5" fill="var(--bad)" stroke="var(--surface)" stroke-width="1.5"/>
+              <text id="tr-marker-label" x="93" y="180" font-size="10.5" font-weight="600" text-anchor="middle">Draw: 75 min</text>
+            </svg>
+            <p class="w-note" style="margin-top:8px;">Formula: <strong>(1.2 × BST) + 2 ng/mL</strong>. Note: an elevated baseline may reflect HAT (~6% of Western populations, extra <i>TPSAB1</i> allele), indolent mastocytosis, or heavy seasonal allergen exposure.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient has a baseline tryptase of 3 ng/mL and an acute level of 7 ng/mL drawn 75 minutes after a bee sting—why is that diagnostically significant even if 7 ng/mL sits within a lab's “normal” range? And what about a patient with HAT whose BST is 14 ng/mL and acute level is 17 ng/mL?">
+      <p>By the <strong>“20% + 2” rule</strong>, the threshold for BST 3 ng/mL is (1.2 × 3) + 2 = <strong>5.6 ng/mL</strong>, so 7 ng/mL confirms clinically significant acute mast cell activation despite appearing “normal” in isolation. For BST 14 ng/mL, the threshold is (1.2 × 14) + 2 = <strong>18.8 ng/mL</strong>, so 17 ng/mL does <strong>not</strong> meet the diagnostic rule—showing why individualized baseline comparison matters.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="treatment">
+    <h2>Treatment</h2>
+    <p>Early recognition of an anaphylactic reaction and appropriate intervention are critically important because severe, even fatal, complications can occur within minutes after symptoms first appear.</p>
+
+    <div class="stats" aria-label="Acute epinephrine dosing parameters">
+      <div class="stat"><span class="n">0.3–0.5 mL</span><span class="l">IM 1:1000 (1 mg/mL) epinephrine</span></div>
+      <div class="stat"><span class="n">5–20 min</span><span class="l">Repeat interval as needed</span></div>
+      <div class="stat"><span class="n">&lt;20 min</span><span class="l">Critical early window</span></div>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">First-Choice Therapy · Intramuscular Epinephrine</p>
+      <p>The treatment of first choice is intramuscular administration of 0.3–0.5 mL of 1:1000 (1 mg/mL) epinephrine, with repeated doses at 5- to 20-min intervals as needed for a severe reaction. The failure to use epinephrine within the first 20 min of symptoms is a risk factor for poor clinical outcomes in various studies of anaphylaxis.</p>
+    </aside>
+
+    <div class="compare">
+      <div>
+        <h4>Adrenergic Mechanism &amp; Beta-Blocker Risk</h4>
+        <p>Epinephrine provides both α- and β-adrenergic effects, resulting in vasoconstriction, bronchial smooth-muscle relaxation, and attenuation of enhanced venular permeability. Beta blockers may attenuate this response; therefore, an alternative antihypertensive may be considered in patients at high risk of needing emergency epinephrine.</p>
+      </div>
+      <div>
+        <h4>Refractory Shock, Airway &amp; Ancillary Agents</h4>
+        <ul>
+          <li>IV fluids and vasopressor agents may be administered in the acute medical setting if intractable hypotension occurs.</li>
+          <li>Oxygen alone via a nasal catheter or with nebulized albuterol may be helpful; however, either endotracheal intubation or a tracheostomy is mandatory for oxygen delivery if progressive hypoxia develops.</li>
+          <li>Ancillary agents such as antihistamines, glucocorticoids, and bronchodilators are also useful therapeutics to treat urticaria/angioedema and bronchospasm once the patient is hemodynamically stable.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="widget" id="w-acute-walkthrough">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Bedside Walkthrough</span>
+        <h4>Acute Anaphylaxis Management Decisions</h4>
+      </div>
+      <div class="w-body">
+        <div class="walk-steps" id="aw-steps" aria-label="Scenario progress">
+          <span class="walk-pill active">1. Initial</span>
+          <span class="walk-pill">2. Refractory</span>
+          <span class="walk-pill">3. Airway</span>
+          <span class="walk-pill">4. Stable Phase</span>
+        </div>
+        <div class="walk-stem" id="aw-stem">Loading clinical scenario…</div>
+        <div class="w-choices" id="aw-choices" role="group" aria-label="Management options"></div>
+        <div class="w-feedback" id="aw-feedback" hidden aria-live="polite"></div>
+        <div class="walk-actions">
+          <button type="button" class="btn primary" id="aw-next" hidden>Proceed to next step →</button>
+          <button type="button" class="btn" id="aw-reset">Restart scenario</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Why are antihistamines and glucocorticoids withheld as first-line monotherapy, and why should clinicians reconsider beta-blocker therapy in patients at high risk for anaphylaxis?">
+      <p><strong>Antihistamines and glucocorticoids are ancillary agents</strong> reserved for urticaria/angioedema and bronchospasm once the patient is hemodynamically stable; they do not provide the α- and β-adrenergic vasoconstriction, bronchodilation, and attenuation of venular permeability that IM epinephrine delivers (and delaying epinephrine beyond 20 min worsens outcomes). <strong>Beta blockers may attenuate the response to epinephrine</strong>, so an alternative antihypertensive may be considered in high-risk patients.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="prevention">
+    <h2>Prevention</h2>
+
+    <h3>Avoidance</h3>
+    <p>The simplest and most straightforward approach to the long-term management of a patient with a history of anaphylaxis is strict avoidance of known anaphylactic triggers and education on acute management, specifically, instructing the patient on proper use and indications for use of self-administered epinephrine.</p>
+    <aside class="callout pearl">
+      <p class="callout-title">When Avoidance Alone Is Not Enough</p>
+      <p>Lifelong avoidance is not easy if the trigger is an occupational exposure, Hymenoptera sting, a common food (i.e., peanut), or a drug representing the sole or best therapeutic option for the patient. Special management options may exist for these patients.</p>
+    </aside>
+
+    <h3>Venom Immunotherapy</h3>
+    <div class="stats" aria-label="Venom immunotherapy parameters">
+      <div class="stat"><span class="n">2–5 stings</span><span class="l">Maintenance dose equivalence</span></div>
+      <div class="stat"><span class="n">3–5 yr</span><span class="l">Recommended duration</span></div>
+      <div class="stat"><span class="n">Lifelong</span><span class="l">Severe resp./CV or mastocytosis</span></div>
+    </div>
+    <ol class="steps">
+      <li><b>Confirm IgE sensitization</b>Patients of any age who have had documented anaphylaxis from Hymenoptera sting should be formally evaluated and started on venom immunotherapy (VIT) if skin or serologic IgE testing confirms the history.</li>
+      <li><b>Escalate under specialist care</b>Immunotherapy is a means of “tolerizing” patients to allergen by means of serial subcutaneous administration of escalating doses of extract containing relevant allergen until a target maintenance dose is achieved. Anaphylaxis can sometimes occur during the course of administering immunotherapy extracts, so formulating extracts and administering them is typically done under the care of a specialist familiar with this type of treatment.</li>
+      <li><b>Maintain target dose &amp; define duration</b>In the case of Hymenoptera allergy, patients receive VIT extracts containing actual Hymenoptera venom with a maintenance dose equivalent to 2–5 stings. The recommended duration of treatment is 3–5 years; however, some patients who have experienced severe respiratory or cardiovascular anaphylaxis are put on lifelong therapy. Patients with mastocytosis may also require such lifelong treatment.</li>
+    </ol>
+
+    <h3>Preventative Tolerance Induction to Peanuts</h3>
+    <p>IgE sensitization to foods occurs most frequently in infants and young children, especially those with atopic dermatitis, and is a risk factor for anaphylaxis (although detection of specific IgE through skin or serum testing has relatively poor predictive value).</p>
+
+    <div class="stats" aria-label="Peanut allergy natural history and LEAP trial figures">
+      <div class="stat"><span class="n">~80%</span><span class="l">Peanut allergy persists lifelong</span></div>
+      <div class="stat"><span class="n">≥3 yr</span><span class="l">Western introduction age (late 1990s–2000s)</span></div>
+      <div class="stat"><span class="n">4–11 mo</span><span class="l">LEAP high-risk infant window</span></div>
+      <div class="stat"><span class="n">≥80%</span><span class="l">Peanut allergy prevented (LEAP)</span></div>
+    </div>
+
+    <p>While most allergy to egg, milk, soy, and/or wheat resolves spontaneously during childhood, ~80% of children with peanut allergy remain sensitive for life. A sharp rise in the prevalence of peanut allergy was also observed in the late 1990s to early 2000s, especially in countries with Western diets where the average age of peanut introduction was age ≥3 years. Curiously, in cultures where peanut was introduced much earlier into children’s diets, the prevalence of peanut allergy remained low.</p>
+
+    <aside class="callout evidence">
+      <p class="callout-title">Landmark Trial · Learning Early About Peanut Allergy (LEAP)</p>
+      <p>The landmark Learning Early About Peanut Allergy (LEAP) study demonstrated that early introduction of peanut protein to the diet of high-risk infants (4–11 months of age with atopic dermatitis and/or egg allergy) prevented the development of most (80% or more) peanut allergy compared with children who did not consume peanuts (avoidance group), even when IgE sensitization (based on positive skin test) had already developed at the time of study entry. While the induction of tolerance at an early age seems to be key to preventing clinical reactivity later in life, it is not yet clear if this principle holds true for other foods commonly associated with hypersensitivity reactions.</p>
+    </aside>
+
+    <aside class="callout key">
+      <p class="callout-title">Established Severe Peanut Allergy · Peanut Oral Immunotherapy (OIT)</p>
+      <p>A relatively new treatment for patients who already suffer from severe peanut allergy is peanut oral immunotherapy (OIT) in which patients receive a titrating regimen of precisely dosed peanut protein in the form of an oral capsule. The goal of peanut OIT is to raise a patient’s threshold tolerance for accidental peanut exposure before anaphylaxis occurs, and it is not a cure for peanut allergy. At the current time, peanut is the only food for which a U.S. Food and Drug Administration (FDA)-approved treatment exists, but research on developing OIT for other foods, such as milk and egg, remains ongoing.</p>
+    </aside>
+
+    <aside class="beyond" data-kind="correction" data-date="2024-02" data-label="Correction · 2024">
+      <p>The book prints <span class="book-as-printed">At the current time, peanut is the only food for which a U.S. Food and Drug Administration (FDA)-approved treatment exists</span>; since February 2024, the FDA has also approved omalizumab (Xolair) for adults and children aged 1 year and older with IgE-mediated food allergy to reduce Type I allergic reactions (including anaphylaxis) from accidental exposure to one or more foods, used in conjunction with food allergen avoidance (not for emergency treatment).</p>
+      <a class="source" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/103976s5245lbl.pdf">XOLAIR (omalizumab) Prescribing Information, FDA, Revised 2/2024</a>
+    </aside>
+
+    <div class="reveal" data-q="Contrast the clinical goal of early dietary peanut introduction (LEAP) versus peanut oral immunotherapy (OIT), and note why peanut receives special focus compared with egg or milk.">
+      <p><strong>LEAP (early introduction, 4–11 months)</strong> aims to <strong>prevent</strong> peanut allergy from developing in high-risk infants (80% or more reduction, even with positive baseline skin test). <strong>Peanut OIT</strong> treats patients who <strong>already</strong> have severe peanut allergy by raising their threshold tolerance against accidental exposure—it is <strong>not a cure</strong>. Unlike egg, milk, soy, or wheat (which usually resolve spontaneously), ~80% of children with peanut allergy remain sensitive for life.</p>
+    </div>
+
+    <h3>Desensitization</h3>
+    <div class="compare">
+      <div>
+        <h4>Mechanism, Protocol &amp; Maintenance</h4>
+        <p>For patients who have experienced anaphylaxis from drug allergy and whose treatment regimen requires the administration of the offending drug, desensitization may be a short-term treatment option to prevent reactions. Desensitization elicits a temporary state of tolerance to the drug in sensitized, clinically reactive patients. While it has been a proven technique for penicillin-allergic patients for decades, desensitization has more recently been proven to be effective for certain chemotherapy agents, especially platin-based chemotherapy agents that can induce IgE-mediated sensitization with repeated exposures. The exact mechanisms underlying desensitization are not fully understood; however, temporary tolerance can be achieved through the serial administration of gradually escalating doses of drug, starting from extremely low doses, over the course of hours. As long as the patient continues to receive the drug in question at regular intervals based on drug half-life, a “desensitized” state can also be maintained until the drug is no longer needed.</p>
+      </div>
+      <div>
+        <h4>IgE &amp; Non-IgE Scope · Specialist Role</h4>
+        <p>While drug desensitization certainly works for IgE-mediated reactions, it has been performed in cases of non-IgE-mediated anaphylaxis from Cremophor-solubilized paclitaxel as described earlier in this chapter. Drug desensitization has also been shown by multiple groups to work for non-IgE-mediated reactions from a variety of biologic agents, various chemotherapy drugs, and NSAIDs. Given the complexity and variety of possible drug reactions, the decision to desensitize, challenge, or avoid should be made in conjunction with an allergy specialist for complete evaluation and proper risk stratification of the different possible approaches to take.</p>
+      </div>
+    </div>
+
+    <div class="flip-grid" aria-label="Comparison flip cards for long-term tolerance strategies">
+      <div class="flip"><div class="front">VIT (Hymenoptera)</div><div class="back">Subcutaneous venom extracts to maintenance equal to 2–5 stings; 3–5 years (or lifelong for severe resp./CV anaphylaxis or mastocytosis).</div></div>
+      <div class="flip"><div class="front">Peanut OIT</div><div class="back">Titrating oral capsules of peanut protein to raise accidental-exposure threshold; not a cure for established allergy.</div></div>
+      <div class="flip"><div class="front">Drug Desensitization</div><div class="back">Escalating doses over hours for temporary tolerance; maintained only while dosed at regular half-life intervals. Works for IgE and non-IgE triggers.</div></div>
+    </div>
+
+    <div class="reveal" data-q="A patient completes a successful carboplatin desensitization during cycle 3 and returns 3 weeks later for cycle 4. Can they safely receive a standard single-bag infusion?">
+      <p><strong>No.</strong> Drug desensitization creates only a <strong>temporary</strong> state of tolerance maintained while the patient continues receiving the drug at regular intervals based on its <strong>half-life</strong>. Once the interval lapses (e.g., weeks between chemotherapy cycles), the patient must undergo desensitization again—guided by an allergy specialist.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Brennan PJ et al: Hypersensitivity reactions to mAbs: 105 desensitizations in 23 patients, from evaluation to treatment. J Allergy Clin Immunol 124:1259, 2009.</li>
+      <li>Castells MC et al: Hypersensitivity reactions to chemotherapy: Outcomes and safety of rapid desensitization in 413 cases. J Allergy Clin Immunol 122:574, 2008.</li>
+      <li>Chung CH et al: Cetuximab-induced anaphylaxis and IgE specific for galactose-alpha-1,3-galactose. N Engl J Med 358:1109, 2008.</li>
+      <li>Du Toit G et al: LEAP Study Team. Randomized trial of peanut consumption in infants at risk for peanut allergy. N Engl J Med 373:803, 2015.</li>
+      <li>Du Toit G et al: Immune Tolerance Network LEAP-On Study Team. Effect of avoidance on peanut allergy after early peanut consumption. N Engl J Med 374:1435, 2016.</li>
+      <li>Lieberman P et al: Anaphylaxis—A practice parameter update 2015. Ann Allergy Asthma Immunol 115:341, 2015.</li>
+      <li>McNeil BD et al: Identification of a mast cell-specific receptor crucial for pseudoallergic drug reactions. Nature 519:237, 2015.</li>
+      <li>Valent P et al: Why the 20% + 2 tryptase formula is a diagnostic gold standard for severe systemic mast cell activation and mast cell activation syndrome. Int Arch Allergy Immunol 180:44, 2019.</li>
+    </ul>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">N Engl J Med 373:803, 2015</span> for Du Toit G et al. (LEAP Study Team); the published citation is <i>N Engl J Med</i> 372:803–813, 2015.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/25705822/">Du Toit G et al., N Engl J Med 372:803–813, 2015 (PMID 25705822)</a>
+    </aside>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 364 · Anaphylaxis">[
+        {"q": "Who first described anaphylaxis, in what year, and using what animal model?", "a": "Charles Richet and Paul Portier in 1902, administering repeated sublethal doses of sea anemone toxin to dogs 2–3 weeks apart (Nobel Prize to Richet in 1913)."},
+        {"q": "What proportion of anaphylactic episodes are uniphasic versus biphasic?", "a": "80–90% are uniphasic; about 10–20% are biphasic, with symptoms returning about an hour or longer after initial resolution."},
+        {"q": "How common are cutaneous manifestations in anaphylaxis, and how long does urticaria usually last?", "a": "Cutaneous signs occur in &gt;90% of cases (urticaria, flushing, diffuse erythema, warmth); urticarial plaques seldom persist beyond 48 h."},
+        {"q": "How do fatal bronchial obstruction and fatal laryngeal angioedema differ on microscopy?", "a": "Bronchial obstruction causes marked lung hyperinflation with limited bronchial changes (luminal secretions, congestion, edema, eosinophils); angioedema of epiglottis/larynx shows wide separation of collagen fibers and glandular elements."},
+        {"q": "What may cause ECG abnormalities (with or without infarction) during anaphylaxis?", "a": "Either a primary cardiac event mediated by mast cells (prominent near coronary vessels) or a critical reduction in intravascular volume."},
+        {"q": "List the preformed mediators stored inside mast cell granules.", "a": "Histamine, proteases (tryptase, chymase), proteoglycans (heparin, chondroitin sulfate), and tumor necrosis factor-α (TNF-α)."},
+        {"q": "How do platelet-activating factor (PAF) and PAF acetylhydrolase relate to anaphylaxis severity?", "a": "Serum PAF levels correlate directly with anaphylaxis severity and are inversely proportional to constitutive PAF acetylhydrolase (required to inactivate PAF)."},
+        {"q": "Which downstream cascades are activated by mast-cell tryptase and chymase?", "a": "Complement and coagulation pathways, generating anaphylatoxins (C3a, C5a) and activating the kallikrein-kinin system (regulating blood pressure and vascular permeability)."},
+        {"q": "For which anaphylaxis triggers is atopy NOT generally a risk factor, versus associated?", "a": "Not generally a risk factor for drugs or Hymenoptera stings; associated with radiocontrast sensitivity, exercise-induced anaphylaxis, idiopathic anaphylaxis, foods, and latex."},
+        {"q": "What underlying condition must be screened for after severe Hymenoptera-induced anaphylaxis with hypotension?", "a": "Systemic mastocytosis—it is the most common initial presentation, so check a baseline serum tryptase."},
+        {"q": "How does carboplatin hypersensitivity incidence change with repeated infusions?", "a": "27% after ≥7 lifetime infusions and up to 46% after ≥15 lifetime infusions."},
+        {"q": "Why is cetuximab linked to anaphylaxis outbreaks in the Carolinas, Arkansas, and Tennessee?", "a": "Its mouse cell line tags the Fab′ heavy chain with alpha-1,3-galactose (alpha-gal); multiple <em>Amblyomma americanum</em> tick bites predispose patients to anti-alpha-gal IgE."},
+        {"q": "What clinical timing uniquely distinguishes alpha-gal syndrome (AGS) from typical food anaphylaxis?", "a": "Delayed-onset anaphylaxis ~3–6 h after eating mammalian meat (beef, lamb, or pork)."},
+        {"q": "Which three drugs trigger direct non-IgE mast cell activation via MRGPRX2?", "a": "Neuromuscular blocking drugs (NMBDs), quinolones, and icatibant (bradykinin-2 receptor antagonist causing frequent SC injection-site reactions)."},
+        {"q": "Why does Abraxane cause far fewer hypersensitivity reactions than standard paclitaxel?", "a": "Standard paclitaxel is solubilized in polyethoxylated castor oil (Cremophor), which activates complement in vitro; Abraxane binds paclitaxel to albumin nanoparticles without Cremophor."},
+        {"q": "How is scombroid poisoning distinguished from IgE-mediated fish allergy?", "a": "Exogenous histamine from bacterial histidine decarboxylase in improperly stored histidine-rich fish (mahi-mahi, mackerel, tuna); heat-stable, normal tryptase, negative skin test and oral challenge."},
+        {"q": "What caused the 2008 clustered IV unfractionated heparin anaphylaxis outbreaks?", "a": "Oversulfated chondroitin sulfate (OSCS) contaminant activating the contact system to generate bradykinin and anaphylatoxins C3a and C5a."},
+        {"q": "Compare the diagnostic sampling windows for serum histamine versus serum tryptase.", "a": "Histamine expires &lt;1 h post-onset; serum tryptase peaks at 60–90 min and remains measurable up to 5 h after onset."},
+        {"q": "What is hereditary alpha-tryptasemia (HAT), and how common is it in Western populations?", "a": "A mostly benign elevated BST trait in ~6% of Western populations caused by an extra allele of <em>TPSAB1</em> (encoding alpha-tryptase); overrepresented in indolent mastocytosis."},
+        {"q": "State the 2010 Working Group “20% + 2” rule for acute serum tryptase.", "a": "An acute tryptase ≥20% above baseline serum tryptase (BST) plus 2 ng/mL (1.2 × BST + 2) is diagnostic for clinically significant acute mast cell activation."},
+        {"q": "Give the first-choice epinephrine dose, route, repeat interval, and critical timing window.", "a": "IM 0.3–0.5 mL of 1:1000 (1 mg/mL) epinephrine, repeated every 5–20 min as needed; failure to administer within the first 20 min is a risk factor for poor outcomes."},
+        {"q": "Compare the treatment duration of Hymenoptera VIT versus drug desensitization.", "a": "VIT uses maintenance equal to 2–5 stings for 3–5 years (or lifelong for severe resp./CV anaphylaxis or mastocytosis). Drug desensitization is temporary and lasts only while dosed at regular half-life intervals."},
+        {"q": "How do hereditary angioedema and acquired angioedema differ on complement testing (Table 364-1)?", "a": "Hereditary angioedema shows decreased C4 during attacks; acquired angioedema shows decreased C1q."},
+        {"q": "Which urine tests distinguish pheochromocytoma and carcinoid syndrome from anaphylaxis (Table 364-1)?", "a": "Pheochromocytoma shows elevated urine metanephrines; carcinoid syndrome shows elevated urine 5-hydroxyindoleacetic acid."},
+        {"q": "What clinical feature distinguishes systemic capillary leak syndrome from IgE-mediated anaphylaxis (Table 364-1)?", "a": "Severe hypotension on presentation with lack of response to first-line hypersensitivity medications (epinephrine, antihistamines)."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 364 · Anaphylaxis">[
+        {"q": "A 44-year-old landscape worker experiences severe hypotension and loss of consciousness 8 minutes after a yellowjacket sting. He recovers after IM epinephrine. Which follow-up laboratory test and long-term therapy are most indicated?", "options": ["Serum histamine level at 24 h and strict avoidance alone", "Urine 5-HIAA and lifelong beta-blocker prophylaxis", "Baseline serum tryptase to screen for systemic mastocytosis and evaluation for venom immunotherapy (VIT)", "Serum C1q level and subcutaneous icatibant"], "answer": 2, "explain": "Severe Hymenoptera anaphylaxis with prominent hypotension is the most common initial presentation of underlying systemic mastocytosis, so baseline tryptase should be checked and confirmed sting allergy warrants VIT. Histamine expires in &lt;1 h, urine 5-HIAA screens for carcinoid, and C1q identifies acquired angioedema."},
+        {"q": "A 56-year-old woman receiving her 15th lifetime infusion of carboplatin for ovarian cancer develops diffuse urticaria, wheezing, and BP 78/46 mmHg. How does her cumulative exposure relate to risk and next steps?", "options": ["Risk reaches 46% at ≥15 lifetime infusions; future required therapy calls for allergy specialist–guided desensitization", "Risk plateaus at 5% after 7 infusions; switch to an oral antihistamine before future full-rate infusions", "Carboplatin reactions are strictly non-IgE MRGPRX2-mediated and cannot be desensitized", "Once desensitized in cycle 15, tolerance is permanent and cycle 16 can be given normally"], "answer": 0, "explain": "Carboplatin hypersensitivity rises from 27% (≥7 lifetime infusions) to 46% (≥15 lifetime infusions) via IgE sensitization. Desensitization enables temporary tolerance maintained only at regular half-life intervals—not permanently—and antihistamines alone do not prevent anaphylaxis."},
+        {"q": "A patient from Tennessee with a history of frequent tick bites develops severe abdominal cramping, urticaria, and hypotension 4.5 hours after eating grilled beef steak. What mechanism explains this presentation?", "options": ["Scombroid poisoning from bacterial histidine decarboxylase", "Cremophor-mediated complement activation", "Direct MRGPRX2 activation by dietary proteins", "Alpha-gal syndrome mediated by anti-alpha-gal IgE linked to <em>Amblyomma americanum</em> ticks"], "answer": 3, "explain": "Alpha-gal syndrome causes delayed-onset (3–6 h) anaphylaxis to mammalian meat (beef, lamb, pork) in patients with anti-alpha-gal IgE, strongly associated with multiple <em>Amblyomma americanum</em> bites in the Carolinas, Arkansas, and Tennessee. Scombroid follows fish ingestion with normal tryptase; Cremophor applies to IV paclitaxel."},
+        {"q": "During induction of general anesthesia, a patient with no prior surgical exposure develops flushing, hives, and hypotension minutes after receiving a neuromuscular blocking drug (NMBD). Which receptor most likely explains this first-exposure reaction?", "options": ["Bradykinin-2 receptor", "MRGPRX2 on skin mast cells", "FcεRI via preformed anti-alpha-gal IgE", "PAF acetylhydrolase"], "answer": 1, "explain": "MRGPRX2 is a G protein–coupled receptor highly expressed in skin mast cells that triggers direct non-IgE mast cell activation to NMBDs, quinolones, and icatibant—allowing reactions clinically indistinguishable from IgE allergy on first known exposure. Icatibant (not NMBDs) antagonizes bradykinin-2; PAF-AH inactivates PAF."},
+        {"q": "A patient with ovarian cancer developed flushing and hypotension during her first Cremophor-solubilized paclitaxel infusion. Switching to albumin nanoparticle–bound paclitaxel (Abraxane) greatly lowers recurrence risk because:", "options": ["Cremophor activates the complement cascade, triggering complement-dependent histamine release", "Albumin covalently blocks FcεRI cross-linking by IgE", "Abraxane inhibits histidine decarboxylase inside bacteria", "Abraxane prevents oversulfated chondroitin sulfate contamination"], "answer": 0, "explain": "Polyethoxylated castor oil (Cremophor) activates complement in vitro, causing complement-dependent histamine release from mast cells and basophils; Abraxane solubilizes paclitaxel with albumin nanoparticles and carries a far lower hypersensitivity rate. OSCS contaminated IV unfractionated heparin in 2008."},
+        {"q": "Three friends develop flushing, oropharyngeal angioedema, nausea, and lightheadedness 25 minutes after eating thoroughly broiled mahi-mahi at a restaurant. Which finding confirms scombroid poisoning over IgE-mediated fish allergy?", "options": ["Acute tryptase exceeding 20% + 2 above baseline", "Positive serum-specific IgE to mahi-mahi", "Normal acute tryptase with negative skin test and oral challenge to fish", "Low serum C4 during the attack"], "answer": 2, "explain": "Scombroid poisoning results from exogenous, heat-stable histamine generated by bacteria on improperly stored histidine-rich fish (mahi-mahi, mackerel, tuna). Because mast cells do not degranulate, tryptase is not elevated and fish allergy testing is negative. Low C4 during attacks defines hereditary angioedema (Table 364-1)."},
+        {"q": "A patient with baseline serum tryptase (BST) of 4.0 ng/mL develops anaphylaxis and has an acute serum tryptase of 6.5 ng/mL drawn 75 minutes post-onset. How do you interpret this result?", "options": ["Inconclusive because 75 minutes misses the tryptase peak window", "Confirms mast cell activation because 6.5 ng/mL exceeds the “20% + 2” cutoff", "Indicates hereditary alpha-tryptasemia (HAT) from an extra <em>TPSAB1</em> allele", "Falls below the “20% + 2” cutoff of 6.8 ng/mL (1.2 × 4.0 + 2.0) and does not confirm acute activation"], "answer": 3, "explain": "By the 2010 working group formula, (1.2 × 4.0) + 2.0 = 6.8 ng/mL. Because 6.5 ng/mL sits below 6.8 ng/mL, it does not meet the diagnostic rule for clinically significant acute mast cell activation—even though 75 minutes is squarely inside the optimal 60–90 min peak window."},
+        {"q": "A patient presents with severe hypotension unresponsive to first-line hypersensitivity medications (epinephrine, antihistamines). Comparing Table 364-1 mimics, which pairing is correct?", "options": ["Hereditary angioedema — decreased C1q", "Systemic capillary leak syndrome — severe hypotension unresponsive to epinephrine and antihistamines", "Pheochromocytoma — elevated urine 5-HIAA", "Carcinoid syndrome — elevated urine metanephrines"], "answer": 1, "explain": "Table 364-1 distinguishes systemic capillary leak syndrome by severe hypotension lacking response to first-line hypersensitivity drugs (epinephrine, antihistamines). Hereditary angioedema lowers C4 during attacks (acquired angioedema lowers C1q); pheochromocytoma elevates urine metanephrines, and carcinoid elevates urine 5-HIAA."},
+        {"q": "A 62-year-old man on metoprolol develops stridor, diffuse wheezing, and BP 76/48 mmHg after a medication infusion. What is the first-choice therapy and key airway threshold?", "options": ["Oral diphenhydramine plus observation; nasal cannula alone suffices for progressive hypoxia", "IV glucocorticoid bolus; wait for acute tryptase before repeating any medication", "IM epinephrine 0.3–0.5 mL of 1:1000 (1 mg/mL) repeated every 5–20 min; endotracheal intubation or tracheostomy is mandatory if progressive hypoxia develops", "Nebulized albuterol monotherapy because beta blockers block all epinephrine benefit"], "answer": 2, "explain": "IM epinephrine (0.3–0.5 mL of 1:1000 [1 mg/mL]) repeated every 5–20 min is first-choice; delaying beyond 20 min worsens outcomes. Although beta blockers may attenuate the response, epinephrine remains essential (with IV fluids/vasopressors for intractable hypotension), and intubation or tracheostomy is mandatory for progressive hypoxia."},
+        {"q": "A 6-month-old infant with severe atopic dermatitis and egg allergy has a small positive skin test to peanut but has never eaten it. According to the LEAP trial, what is the evidence-based implication?", "options": ["Strict avoidance until age ≥3 years is necessary to prevent sensitization", "Peanut oral immunotherapy capsules should be started immediately as a cure", "Early peanut introduction offers benefit only if baseline skin tests are strictly negative", "Early dietary introduction of peanut protein (4–11 months) prevented 80% or more of peanut allergy, even with baseline positive skin test"], "answer": 3, "explain": "LEAP demonstrated that early peanut introduction in high-risk infants (4–11 months with atopic dermatitis and/or egg allergy) prevented ≥80% of peanut allergy compared with avoidance—even when IgE sensitization (positive skin test) was already present at entry. Western delayed introduction (≥3 years) paralleled the late-1990s rise; peanut OIT treats established allergy and is not a cure."},
+        {"q": "Which statement correctly distinguishes histamine and tryptase in the emergency evaluation of anaphylaxis?", "options": ["Histamine remains elevated longer (up to 5 h) than tryptase (&lt;1 h)", "Histamine expires in &lt;1 h, whereas tryptase peaks at 60–90 min and is measurable up to 5 h post-onset", "Elevated baseline tryptase rules out anaphylaxis because it only reflects seasonal pollen", "Tryptase is always elevated in scombroid poisoning"], "answer": 1, "explain": "Histamine has an extremely short half-life (&lt;1 h window), making serum tryptase (peak 60–90 min, measurable to 5 h) far more practical. Baseline tryptase may be elevated in HAT (~6% of Western populations, extra <em>TPSAB1</em> allele), indolent mastocytosis, or pollen season—so compare acute levels against baseline using “20% + 2.” Scombroid does not elevate tryptase."},
+        {"q": "Why should patients who experience severe anaphylaxis and recover after their first epinephrine dose NOT be immediately dismissed from observation or risk assessment?", "options": ["About 10–20% of episodes are biphasic, returning about an hour or longer after initial symptom resolution", "Allergic urticarial plaques always persist beyond 48 h and become necrotic", "Patients with underlying asthma have reduced risk of lower-airway mortality", "Ancillary glucocorticoids cannot be given once the patient is hemodynamically stable"], "answer": 0, "explain": "While 80–90% of episodes are uniphasic, about 10–20% are biphasic—returning about an hour or longer after initial resolution. Urticaria seldom persists beyond 48 h, asthma raises lower-airway severity and mortality, and ancillary agents (antihistamines, glucocorticoids, bronchodilators) are specifically useful once hemodynamically stable."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,754 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 369 · Antiphospholipid Syndrome — Part 11</title>
+<meta name="description" content="Interactive MD study guide to Antiphospholipid Syndrome: β2GPI/LA testing, 2023 ACR/EULAR classification criteria, microvascular &amp; obstetric features, CAPS, and anticoagulation therapy.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch369-s1.js"></script>
+<style>
+  #w-feature-explorer .fe-bar-wrap,
+  #w-acr-eular-calc .ae-domain-grid,
+  #w-treatment-lab .tl-grid {
+    display: grid;
+    gap: 10px;
+  }
+  #w-feature-explorer .fe-toolbar,
+  #w-acr-eular-calc .ae-presets,
+  #w-treatment-lab .tl-mode-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  #w-feature-explorer .fe-summary {
+    font-family: var(--font-mono);
+    font-size: 0.82rem;
+    color: var(--muted);
+    margin: 0 0 10px;
+  }
+  #w-feature-explorer .fe-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+    gap: 8px 12px;
+    align-items: center;
+    padding: 5px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  #w-feature-explorer .fe-row:last-child {
+    border-bottom: 0;
+  }
+  #w-feature-explorer .fe-label {
+    font-size: 0.9rem;
+    color: var(--ink);
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  #w-feature-explorer .fe-domain-tag {
+    display: inline-block;
+    margin-left: 6px;
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    color: var(--muted);
+    letter-spacing: 0.04em;
+  }
+  #w-feature-explorer .fe-track-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-width: 0;
+  }
+  #w-feature-explorer .fe-track {
+    flex: 1 1 auto;
+    height: 10px;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: 1px;
+    overflow: hidden;
+  }
+  #w-feature-explorer .fe-fill {
+    display: block;
+    height: 100%;
+    background: var(--accent);
+  }
+  #w-feature-explorer .fe-val {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: var(--ink);
+    min-width: 3.1em;
+    text-align: right;
+  }
+  #w-acr-eular-calc .ae-group-title {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    margin: 10px 0 4px;
+    padding-bottom: 3px;
+    border-bottom: 1px solid var(--line);
+  }
+  #w-acr-eular-calc .ae-field {
+    display: grid;
+    gap: 4px;
+    min-width: 0;
+  }
+  #w-acr-eular-calc .ae-field label {
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  #w-acr-eular-calc .ae-field select {
+    width: 100%;
+    max-width: 100%;
+    font-size: 16px;
+    padding: 8px 10px;
+    background: var(--surface);
+    color: var(--ink);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    min-width: 0;
+  }
+  #w-acr-eular-calc .ae-scores {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  #w-acr-eular-calc .ae-score-box {
+    padding: 10px;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    border-radius: var(--radius);
+  }
+  #w-acr-eular-calc .ae-score-box .ae-k {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  #w-acr-eular-calc .ae-score-box .ae-v {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  #w-acr-eular-calc .ae-score-box.met {
+    border-color: var(--good);
+    background: var(--good-soft);
+  }
+  #w-acr-eular-calc .ae-score-box.met .ae-v {
+    color: var(--good);
+  }
+  #w-caps-check .caps-mimics {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+  }
+  #w-caps-check .caps-mimic-detail {
+    margin-top: 8px;
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+  }
+  #w-treatment-lab .tl-profile-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  #w-treatment-lab .tl-profile-item {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    padding: 8px 10px;
+    border-radius: var(--radius);
+  }
+  #w-treatment-lab .tl-profile-item span {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 5px;
+  }
+  #w-treatment-lab .tl-profile-badge {
+    display: inline-block;
+    padding: 3px 8px;
+    font-family: var(--font-mono);
+    font-size: 0.76rem;
+    font-weight: 600;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+  }
+  #w-treatment-lab .tl-profile-badge.high {
+    background: var(--bad-soft);
+    color: var(--bad);
+    border-color: var(--bad);
+  }
+  #w-treatment-lab .tl-profile-badge.low {
+    background: var(--good-soft);
+    color: var(--good);
+    border-color: var(--good);
+  }
+  #w-treatment-lab .tl-case-stem {
+    font-weight: 600;
+    color: var(--ink);
+    margin: 0 0 10px;
+  }
+  #w-treatment-lab .tl-progress {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  #w-treatment-lab .tl-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  @media (max-width: 560px) {
+    #w-feature-explorer .fe-row {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 4px;
+    }
+    #w-acr-eular-calc .ae-scores {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+</style>
+</head>
+<body data-root=".." data-ch="369" data-section="ch369-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 369</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 1</span>
+    </p>
+    <h1>Antiphospholipid Syndrome</h1>
+    <div class="folio-meta">
+      <span>Antiphospholipid Syndrome</span>
+      <span>Haralampos M. Moutsopoulos, Maria G. Tektonidou</span>
+      <span>15 min read</span>
+      <span>2 tables</span>
+    </div>
+    <p class="folio-lede">Antiphospholipid syndrome drives recurrent arterial and venous thrombosis, microvascular organ injury, and severe pregnancy morbidity—often in young adults and patients with SLE. Getting the serology, 2023 ACR/EULAR classification threshold, CAPS mimics, and VKA-versus-DOAC choices right prevents both preventable strokes and life-threatening multi-organ failure.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Distinguish ELISA assays (aCL, anti-β<sub>2</sub>GPI) from the three-step lupus anticoagulant procedure and non-classical antiphosphatidylserine/prothrombin testing, including the effect of anticoagulation.</li>
+        <li>Differentiate macrovascular, microvascular (livedo reticularis vs racemosa, aPL-nephropathy), cardiac valvular, obstetric, hematologic, and musculoskeletal manifestations of APS.</li>
+        <li>Apply the 2023 ACR/EULAR classification criteria (clinical and laboratory domain weights) and the four CAPS criteria while excluding key vascular and thrombotic microangiopathy mimics.</li>
+        <li>Select risk-stratified therapy across primary prevention, venous and arterial thrombosis, obstetric APS, refractory pregnancy complications, and catastrophic APS.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li><strong>Classical aPL target plasma proteins, not bare phospholipids:</strong> autoantibodies primarily bind β<sub>2</sub>GPI (five domains; anti–domain I IgG linked to thrombosis) and prothrombin; LA prolongs clotting <em>in vitro</em> without correction on mixing.</li>
+        <li><strong>Classification pairs unconfounded clinics with persistent serology:</strong> 2023 ACR/EULAR criteria require ≥ 3 clinical points and ≥ 3 laboratory points (moderate/high-titer antibodies on two occasions 12 weeks apart), excluding events with equally or more likely explanations.</li>
+        <li><strong>VKAs remain standard after thrombosis:</strong> target INR 2.0–3.0 for unprovoked venous thrombosis and 3.0–4.0 (or 2.0–3.0 ± LDA) for arterial thrombosis; DOACs increase arterial thrombosis odds compared with VKAs regardless of prior venous versus arterial event type.</li>
+        <li><strong>CAPS is a rapid microvascular emergency:</strong> simultaneous thrombosis in ≥ 3 organs developing in &lt; 1 week demands glucocorticoids, heparin, and plasma exchange or IVIG alongside trigger management—with rituximab or eculizumab for refractory disease.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="definitions" data-toc="Definitions &amp; Assays">
+    <h2>Definitions</h2>
+    <p>Antiphospholipid syndrome (APS) is an autoantibody-mediated acquired thrombophilia characterized by recurrent arterial or venous thrombosis, microvascular manifestations, and/or pregnancy morbidity. It affects primarily young females.</p>
+
+    <div class="cards" aria-label="Clinical patterns of APS">
+      <div class="card">
+        <span class="tag">Isolated Form</span>
+        <h4>Primary APS</h4>
+        <p>APS may occur alone (primary) without an accompanying systemic autoimmune diagnosis.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Associated Form</span>
+        <h4>Secondary APS</h4>
+        <p>APS may occur in association with other autoimmune diseases, mainly systemic lupus erythematosus (SLE).</p>
+      </div>
+      <div class="card">
+        <span class="tag">Emergency Form</span>
+        <h4>Catastrophic APS (CAPS)</h4>
+        <p>Catastrophic APS (CAPS) is a rare, life-threatening, rapidly progressive thromboembolic disease involving simultaneously three or more organs.</p>
+      </div>
+    </div>
+
+    <h3>Target Antigens and Laboratory Assays</h3>
+    <p>The major autoantibodies detected in APS patients are directed against <dfn data-tip="Plasma proteins such as β₂GPI and prothrombin that complex with phospholipids and serve as the true major autoantigen targets in APS.">phospholipid-binding plasma proteins</dfn> such as β<sub>2</sub>-glycoprotein I (β<sub>2</sub>GPI) and prothrombin. Tap each tab below to compare the antigen structure and assay steps:</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="β₂GPI &amp; Prothrombin">
+        <p>The plasma protein β<sub>2</sub>GPI is a 43-kDa plasma apolipoprotein, which consists of 326 amino acids arranged in five domains (I through V).</p>
+        <div class="compare">
+          <div>
+            <h4>Domain I (Prothrombotic Risk)</h4>
+            <p>The presence of anti–domain I IgG antibodies has been associated with increased thrombotic risk.</p>
+          </div>
+          <div>
+            <h4>Domain V (Antithrombotic Role)</h4>
+            <p>Recent evidence from animal studies has shown that the antithrombotic function of β<sub>2</sub>GPI is dependent on its fifth domain (domain V).</p>
+          </div>
+        </div>
+      </div>
+      <div class="tab" data-label="Lupus Anticoagulant (3-Step)">
+        <p>Another group of antibodies against phospholipid-binding proteins, termed <i>lupus anticoagulant</i> (LA), prolongs clotting time <i>in vitro</i>, which is not corrected by adding normal plasma.</p>
+        <ol class="steps">
+          <li><b>Screening</b>Including testing with activated partial thromboplastin time (aPTT) and dilute Russel viper venom test (DRVVT).</li>
+          <li><b>Mixing study</b>Evaluates whether adding normal plasma corrects the prolonged clotting time (in LA, it does not).</li>
+          <li><b>Confirmation</b>Final confirmatory step of the three-step LA testing procedure.</li>
+        </ol>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>The book prints <span class="book-as-printed">dilute Russel viper venom test (DRVVT)</span>; standard spelling is <strong>dilute Russell’s viper venom time</strong> (named for Russell’s viper, double <em>l</em>).</p>
+          <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/33462974/">Devreese KMJ et al., ISTH SSC Guidance, J Thromb Haemost 2020 (PMID 33462974)</a>
+        </aside>
+      </div>
+      <div class="tab" data-label="ELISA &amp; Non-classical aPL">
+        <p>Anticardiolipin and anti-β<sub>2</sub>GPI IgG/IgM antibodies are measured by standardized enzyme-linked immunosorbent assays (ELISA); β<sub>2</sub>GPI in combination with cardiolipin or β<sub>2</sub>GPI in the absence of cardiolipin serve as target antigens, respectively.</p>
+        <aside class="callout note">
+          <p class="callout-title">Beyond Classical Assays</p>
+          <p>In patients with features highly reminiscent of APS in the absence of classical antiphospholipid antibodies (aPL), testing for antiphosphatidylserine/prothrombin antibodies may have a valuable diagnostic role.</p>
+        </aside>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Interpreting LA During Anticoagulation</p>
+      <p>In patients receiving anticoagulation treatment, LA test positivity should be interpreted with caution.</p>
+    </aside>
+
+    <div class="reveal" data-q="In the three-step lupus anticoagulant (LA) procedure, what happens to the prolonged in vitro clotting time when normal plasma is added during the mixing study, and which patients may still warrant non-classical aPL testing?">
+      <p>Adding normal plasma <strong>fails to correct</strong> the prolonged <i>in vitro</i> clotting time in LA. When classical aPL are absent in a patient with features highly reminiscent of APS, testing for <strong>antiphosphatidylserine/prothrombin antibodies</strong> may have a valuable diagnostic role.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="epidemiology" data-toc="Epidemiology">
+    <h2>Epidemiology</h2>
+    <p>APS is uncommon in the general population but markedly enriched among patients with SLE:</p>
+
+    <div class="stats" aria-label="Epidemiologic estimates of APS and aPL">
+      <div class="stat"><span class="n">1–2</span><span class="l">APS incidence per 100,000 persons/year</span></div>
+      <div class="stat"><span class="n">40–50</span><span class="l">APS prevalence per 100,000 general population</span></div>
+      <div class="stat"><span class="n">1–5%</span><span class="l">aPL positivity in the general population</span></div>
+      <div class="stat"><span class="n">10–15%</span><span class="l">of them develop APS (1/3 of SLE carry aPL)</span></div>
+    </div>
+
+    <p>The incidence of APS is estimated to be 1–2 cases per 100,000 persons per year. The prevalence of APS in the general population is estimated to be 40–50 per 100,000. APL antibodies occur in 1–5% of the general population. Their prevalence increases with age; however, it is questionable whether they are able to induce thrombotic events in elderly individuals. Moreover, one-third of patients with SLE (<a href="ch368-s1.html">Chap. 368</a>) possess these antibodies and 10–15% of them develop APS.</p>
+
+    <div class="reveal" data-q="If one-third of patients with SLE carry aPL antibodies, does antibody positivity automatically mean clinical APS?">
+      <p>No. Roughly <strong>one-third</strong> of patients with SLE possess these antibodies, and <strong>10–15% of them</strong> develop APS—so antibody presence alone does not equal clinical syndrome. Similarly, aPL prevalence rises with age in the general population, though whether these antibodies induce thrombotic events in elderly individuals is questionable.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pathogenesis" data-toc="Pathogenesis">
+    <h2>Pathogenesis</h2>
+    <p>Endothelial injury in a genetically susceptible host initiates autoantibody formation, and subsequent aPL binding converts disrupted endothelium into a proinflammatory, prothrombotic surface:</p>
+
+    <ol class="steps">
+      <li><b>Initiating endothelial injury &amp; genetic background</b>The initiating events for the induction of antibodies to phospholipid-binding proteins seem to be endothelial injury induced by infections, oxidative stress, and major physical stresses such as surgery or trauma in an appropriate genetic background, given the previously demonstrated associations with alleles within the human leukocyte antigen (HLA) locus.</li>
+      <li><b>Apoptosis &amp; autoantigen presentation</b>These contributors seem to induce increased apoptosis of the vessel endothelial cells, autoantigen presentation, and subsequent initiation of autoimmune response.</li>
+      <li><b>Proinflammatory &amp; prothrombotic effector cascade</b>The binding of aPL to the disrupted endothelial cells leads to a proinflammatory and prothrombotic state involving monocytes and platelets activation, adhesion molecules and proinflammatory cytokines production, complement and neutrophil activation, neutrophil extracellular trap (NET) formation, and thrombus formation.</li>
+    </ol>
+
+    <aside class="callout key">
+      <p class="callout-title">Emerging Mechanism · Interferon Pathway</p>
+      <p>Recently, type I interferon pathway activation and an imbalance between type I and III interferons have been proposed as potential mechanisms of thrombotic events and APS-related obstetric complications.</p>
+    </aside>
+
+    <div class="reveal" data-q="Why are infections, surgery, or trauma highlighted in APS pathogenesis alongside HLA alleles?">
+      <p>In a susceptible <strong>HLA</strong> genetic background, physical and oxidative stresses—such as infections, surgery, or trauma—injure the endothelium, seem to induce increased apoptosis of vessel endothelial cells and autoantigen presentation, and help initiate the autoimmune response; aPL binding then drives monocyte/platelet, complement, neutrophil, and NET-mediated thrombosis.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="clinical-manifestations-and-laboratory" data-toc="Clinical Features &amp; Table 369-1">
+    <h2>Clinical Manifestations and Laboratory Findings</h2>
+    <p>Clinical manifestations include venous or arterial thrombosis, microvascular events, and/or pregnancy morbidity (Table 369-1). Explore each organ-system pattern below:</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Venous &amp; Arterial">
+        <div class="compare">
+          <div>
+            <h4>Venous Thrombosis</h4>
+            <p>Deep venous thrombosis occurs primarily in the lower extremities and often causes pulmonary emboli. Thrombosis of the pulmonary arteries leads to pulmonary hypertension and thrombosis of hepatic veins to Budd-Chiari syndrome. Cerebral venous thrombosis presents with signs and symptoms of intracranial hypertension and focal neurologic deficits. Other venous thrombosis manifestations include retinal vein thrombosis and renal, mesenteric, or splanchnic vein thrombosis.</p>
+          </div>
+          <div>
+            <h4>Arterial Thrombosis</h4>
+            <p>Arterial thrombosis affects more commonly the arteries of the brain and is manifested as transient ischemic attack, stroke, migraines, or cognitive dysfunction. Peripheral artery thrombosis presents with acute limb ischemia, ischemic leg ulcers, or digital gangrene. Thrombosis of other arteries leads to myocardial infarction, retinal artery occlusion, renal artery stenosis, and infarcts of spleen, liver, and adrenals.</p>
+          </div>
+        </div>
+      </div>
+      <div class="tab" data-label="Microvascular &amp; Renal">
+        <p>Microvascular manifestations include livedo reticularis, which consists of a mottled reticular vascular pattern that appears as a lace-like, purplish discoloration of the skin; livedo racemosa, characterized by a broken, irregular, and asymmetric pattern; and livedoid vasculopathy, which presents with painful papules or lower limb ulcers.</p>
+        <p>Another microvascular feature of APS is the so-called aPL-nephropathy, manifested with hypertension, proteinuria (mild to nephrotic range), hematuria, and mild renal insufficiency. Histologically, the acute phase is characterized by thrombotic microangiopathy lesions in the glomerular capillaries and/or arterioles. In a chronic phase, fibrous intima hyperplasia, fibrous and/or fibrocellular arteriolar occlusions, and focal cortical atrophy are present (Table 369-1). Additional rare microvascular manifestations are pulmonary hemorrhage, myocardial disease confirmed by magnetic resonance imaging or histologically, and adrenal hemorrhage.</p>
+      </div>
+      <div class="tab" data-label="Obstetric &amp; Fetal">
+        <p>Pregnancy morbidity manifests with prefetal (&lt;10 weeks of gestation) or fetal death, preeclampsia, eclampsia, and placental insufficiency with intrauterine fetal growth restriction, abnormal umbilical arterial Doppler, and/or infarctions of the placenta.</p>
+      </div>
+      <div class="tab" data-label="Cardiac, Heme &amp; MSK">
+        <p>Cardiac valve manifestations include valve thickening or vegetations. Libman-Sacks endocarditis consists of small (usually &lt;1 cm) valve vegetations, histologically characterized by organized platelet-fibrin microthrombi surrounded by growing fibroblasts and macrophages. Premature atherosclerosis has been also recognized as a feature of APS.</p>
+        <p>Thrombocytopenia and autoimmune hemolytic anemia are the main hematologic manifestations of APS. Musculoskeletal manifestations may also occur in APS including arthralgias/arthritis, avascular bone necrosis, bone marrow necrosis, nontraumatic fractures, and osteoporosis.</p>
+      </div>
+    </div>
+
+    <h3>Bedside Distinction Flip Cards</h3>
+    <div class="flip-grid">
+      <div class="flip"><div class="front">Livedo Reticularis vs Racemosa</div><div class="back"><strong>Reticularis:</strong> mottled, lace-like, purplish reticular pattern. <strong>Racemosa:</strong> broken, irregular, and asymmetric pattern (a clinical clue to microvascular APS).</div></div>
+      <div class="flip"><div class="front">Acute vs Chronic aPL-Nephropathy</div><div class="back"><strong>Acute:</strong> thrombotic microangiopathy in glomerular capillaries/arterioles. <strong>Chronic:</strong> fibrous intima hyperplasia, fibrous/fibrocellular arteriolar occlusions, and focal cortical atrophy.</div></div>
+      <div class="flip"><div class="front">Libman-Sacks Endocarditis</div><div class="back">Small (usually &lt;1 cm) valve vegetations made of organized platelet-fibrin microthrombi surrounded by growing fibroblasts and macrophages.</div></div>
+    </div>
+
+    <div class="widget" id="w-feature-explorer">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Frequency Atlas</span>
+        <h4>Clinical Feature Frequency Explorer (Table 369-1)</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Filter and sort the 29 reported frequencies from Table 369-1 (Cervera et al., 2002) by organ domain.</p>
+      </div>
+    </div>
+
+    <div class="table-block" id="table-369-1">
+      <p class="table-cap"><span class="t-label">Table 369-1</span><span class="t-title">Clinical Features of Antiphospholipid Syndrome</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th scope="col">MANIFESTATION</th>
+      <th scope="col">%</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr class="group"><th colspan="2" scope="colgroup">Venous Thrombosis and Skin Manifestations</th></tr>
+      <tr><td>Deep-vein thrombosis</td><td>39</td></tr>
+      <tr><td>Livedo reticularis</td><td>24</td></tr>
+      <tr><td>Pulmonary embolism</td><td>14</td></tr>
+      <tr><td>Superficial thrombophlebitis</td><td>12</td></tr>
+      <tr><td>Thrombosis in various other sites</td><td>11</td></tr>
+      <tr class="group"><th colspan="2" scope="colgroup">Arterial Thrombosis and Cardiac Manifestations</th></tr>
+      <tr><td>Stroke</td><td>20</td></tr>
+      <tr><td>Cardiac valve thickening/dysfunction and/or Libman-Sacks vegetations</td><td>14</td></tr>
+      <tr><td>Transient ischemic attack</td><td>11</td></tr>
+      <tr><td>Myocardial ischemia (infarction or angina) and coronary bypass graft thrombosis</td><td>10</td></tr>
+      <tr><td>Leg ulcers and/or digital gangrene</td><td>9</td></tr>
+      <tr><td>Arterial thrombosis in the extremities</td><td>7</td></tr>
+      <tr><td>Retinal artery thrombosis/amaurosis fugax</td><td>7</td></tr>
+      <tr><td>Ischemia of visceral organs or avascular necrosis of bone</td><td>6</td></tr>
+      <tr><td>Multi-infarct dementia</td><td>3</td></tr>
+      <tr class="group"><th colspan="2" scope="colgroup">Neurologic Manifestations of Uncertain Etiology</th></tr>
+      <tr><td>Migraine</td><td>20</td></tr>
+      <tr><td>Epilepsy</td><td>7</td></tr>
+      <tr><td>Chorea</td><td>1</td></tr>
+      <tr><td>Cerebellar ataxia</td><td>1</td></tr>
+      <tr><td>Transverse myelopathy</td><td>0.5</td></tr>
+      <tr class="group"><th scope="row">Renal Manifestations Due to Various Reasons (Renal Artery/Renal Vein/Glomerular Thrombosis, Fibrous Intima Hyperplasia)</th><td>3</td></tr>
+      <tr class="group"><th colspan="2" scope="colgroup">Musculoskeletal Manifestations</th></tr>
+      <tr><td>Arthralgias</td><td>39</td></tr>
+      <tr><td>Arthritis</td><td>27</td></tr>
+      <tr class="group"><th colspan="2" scope="colgroup">Obstetric Manifestations (Referred to the Number of Pregnancies)</th></tr>
+      <tr><td>Preeclampsia</td><td>10</td></tr>
+      <tr><td>Eclampsia</td><td>4</td></tr>
+      <tr class="group"><th colspan="2" scope="colgroup">Fetal Manifestations (Referred to the Number of Pregnancies)</th></tr>
+      <tr><td>Early fetal loss (&lt;10 weeks)</td><td>35</td></tr>
+      <tr><td>Late fetal loss (≥10 weeks)</td><td>17</td></tr>
+      <tr><td>Premature birth among the live births</td><td>11</td></tr>
+      <tr class="group"><th colspan="2" scope="colgroup">Hematologic Manifestations</th></tr>
+      <tr><td>Thrombocytopenia</td><td>30</td></tr>
+      <tr><td>Autoimmune hemolytic anemia</td><td>10</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note">Source: Adapted from R Cervera et al: Arthritis Rheum 46:1019, 2002.</p>
+    </div>
+
+    <div class="reveal" data-q="A patient with APS has hypertension, mild renal insufficiency, hematuria, and proteinuria. What distinguishes acute from chronic aPL-nephropathy on kidney biopsy?">
+      <p>The <strong>acute phase</strong> shows thrombotic microangiopathy lesions in glomerular capillaries and/or arterioles. The <strong>chronic phase</strong> shows fibrous intima hyperplasia, fibrous and/or fibrocellular arteriolar occlusions, and focal cortical atrophy.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="diagnosis-and-differential-diagnosis" data-toc="Diagnosis &amp; ACR/EULAR">
+    <h2>Diagnosis and Differential Diagnosis</h2>
+    <p>The diagnosis of APS should be seriously considered in cases of thrombosis, cerebral vascular accidents in individuals &lt;55 years of age, or pregnancy morbidity, in the presence of livedo reticularis or thrombocytopenia. In these cases, aPL antibodies should be measured.</p>
+
+    <aside class="callout key">
+      <p class="callout-title">2023 ACR/EULAR Classification Threshold</p>
+      <p>According to the 2023 American College of Rheumatology/European Alliance of Associations for Rheumatology (ACR/EULAR) classification criteria for APS, the presence of at least 3 points from clinical domains and 3 points from laboratory domains is required to classify APS. Clinical manifestations with other equally or more likely explanations than APS will not be counted. Clinical domains include (1) venous thromboembolism; (2) arterial thrombosis; (3) microvascular events; (4) obstetric complications; (5) cardiac valve disease; and (6) hematologic manifestations, as shown in Table 369-2. Laboratory domains include (1) LA, (2) anticardiolipin (aCL), and/or (3) anti-β<sub>2</sub>GPI antibodies, at moderate (40–79 units) or high titers (≥ 80 units) on two occasions 12 weeks apart.</p>
+    </aside>
+    <div class="table-block" id="table-369-2">
+      <p class="table-cap"><span class="t-label">Table 369-2</span><span class="t-title">2023 American College of Rheumatology/European Alliance of Associations for Rheumatology (ACR/EULAR) Classification Criteria for Antiphospholipid Syndrome</span></p>
+      <table class="data">
+      <thead>
+      <tr class="group">
+      <th colspan="2" scope="colgroup">Clinical Domains</th>
+      </tr>
+      <tr>
+      <th scope="col">DOMAINS/CRITERIA</th>
+      <th scope="col">POINTS</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr><td>Venous thromboembolism (VTE)</td><td></td></tr>
+      <tr><td>• With high-risk VTE profile</td><td>1</td></tr>
+      <tr><td>• Without a high-risk VTE profile</td><td>3</td></tr>
+      <tr><td>Microvascular events</td><td></td></tr>
+      <tr><td>Suspected (any of below)</td><td rowspan="5">2</td></tr>
+      <tr><td>• Livedo racemosa (exam)</td></tr>
+      <tr><td>• Livedoid vasculopathy lesions (exam)</td></tr>
+      <tr><td>• Acute/chronic aPL-nephropathy (exam or lab)</td></tr>
+      <tr><td>• Pulmonary hemorrhage (symptoms and imaging)</td></tr>
+      <tr><td>Established (any of below)</td><td rowspan="6">5</td></tr>
+      <tr><td>• Livedoid vasculopathy (pathology)</td></tr>
+      <tr><td>• Acute/chronic aPL-nephropathy (pathology)</td></tr>
+      <tr><td>• Pulmonary hemorrhage (BAL or pathology)</td></tr>
+      <tr><td>• Myocardial disease (imaging or pathology)</td></tr>
+      <tr><td>• Adrenal hemorrhage (imaging or pathology)</td></tr>
+      <tr><td>Cardiac valve disease</td><td></td></tr>
+      <tr><td>• Thickening</td><td>2</td></tr>
+      <tr><td>• Vegetation</td><td>4</td></tr>
+      <tr><td>Arterial thrombosis</td><td></td></tr>
+      <tr><td>• With high-risk CVD profile</td><td>2</td></tr>
+      <tr><td>• Without high-risk CVD profile</td><td>4</td></tr>
+      <tr><td>Obstetric complications</td><td></td></tr>
+      <tr><td>• &gt;3 consecutive prefetal (&lt;10 w) and/or early fetal deaths (10w0d–15w6d)</td><td>1</td></tr>
+      <tr><td>• Fetal death (16w0d–33w6d) in the absence of preeclampsia (PEC) with severe features or placental insufficiency (PI) with severe features</td><td>1</td></tr>
+      <tr><td>• PEC with severe features (&lt;34w0d) or PI with severe features (&lt;34w0d) with/without fetal death</td><td>3</td></tr>
+      <tr><td>• PEC with severe features (&lt;34w0d) and PI with severe features (&lt;34w0d) with/without fetal death</td><td>4</td></tr>
+      <tr><td>Hematologic manifestations</td><td></td></tr>
+      <tr><td>• Thrombocytopenia (otherwise unexplained lowest platelet count ever between 20 and 130 × 10<sup>9</sup>/L)</td><td>2</td></tr>
+      </tbody>
+      <tbody>
+      <tr class="group">
+      <th colspan="2" scope="colgroup">Laboratory Domains (aPL)</th>
+      </tr>
+      <tr>
+      <th scope="col">DOMAINS/CRITERIA</th>
+      <th scope="col">POINTS</th>
+      </tr>
+      <tr><td>Lupus anticoagulant (LA) test</td><td></td></tr>
+      <tr><td>• One time positive</td><td>1</td></tr>
+      <tr><td>• Persistent</td><td>5</td></tr>
+      <tr><td>Anticardiolipin (aCL) and/or anti-β<sub>2</sub>GPI antibodies (persistent)</td><td></td></tr>
+      <tr><td>• Moderate (40–79 units) or high (≥80 units) IgM aCL and/or anti-β<sub>2</sub>GPI</td><td>1</td></tr>
+      <tr><td>• Moderate (40–79 units) IgG aCL and/or anti-β<sub>2</sub>GPI</td><td>4</td></tr>
+      <tr><td>• High (≥80 units) positive IgG aCL or anti-β<sub>2</sub>GPI</td><td>5</td></tr>
+      <tr><td>• High (≥80 units) IgG aCL and anti-β<sub>2</sub>GPI</td><td>7</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: aPL, antiphospholipid antibody; anti-β<sub>2</sub>GPI, anti-β<sub>2</sub>-glycoprotein I; BAL, bronchoalveolar lavage; CVD, cardiovascular disease; Exam, physical examination; Lab, laboratory tests. Source: Modified with permission from R Zuo et al: The 2023 ACR/EULAR Antiphospholipid Syndrome Classification Criteria. Arthritis Rheumatol 75:1687, 2023.</p>
+    </div>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>Table 369-2 prints <span class="book-as-printed">&gt;3 consecutive prefetal (&lt;10 w) and/or early fetal deaths (10w0d–15w6d)</span>; the published 2023 ACR/EULAR classification criteria specify <strong>≥3 (3 or more)</strong> consecutive prefetal and/or early fetal deaths (1 point).</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11703567/">Ahn Y et al., Diagnosis and management of antiphospholipid syndrome, Aust Prescr 2024 (PMC11703567)</a>
+    </aside>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The source note prints <span class="book-as-printed">R Zuo et al</span>; the lead authors of the cited 2023 ACR/EULAR criteria article (<i>Arthritis Rheumatol</i> 75:1687–1702, 2023) are <strong>Barbhaiya M, Zuily S, et al.</strong> (as listed in Further Reading). R. Zuo is the final name in the alphabetical collaborators list, not the first author.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/37635643/">Barbhaiya M et al., Arthritis Rheumatol 2023 (PMID 37635643)</a>
+    </aside>
+
+    <div class="widget" id="w-acr-eular-calc">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Calculator</span>
+        <h4>2023 ACR/EULAR Classification Criteria Calculator</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Select the highest applicable finding in each clinical and laboratory domain from Table 369-2 to test whether a patient meets the ≥ 3 clinical + ≥ 3 laboratory threshold.</p>
+      </div>
+    </div>
+
+    <h3>Differential Diagnosis</h3>
+    <p>Differential diagnosis is based on the exclusion of other inherited or acquired causes of thrombophilia (Chap. 121), Coombs-positive hemolytic anemia (Chap. 105), and thrombocytopenia (Chap. 120). Livedo reticularis with or without a painful ulceration on the lower extremities may be also a manifestation of disorders affecting:</p>
+
+    <div class="compare">
+      <div>
+        <h4>(1) The Vascular Wall</h4>
+        <ul>
+          <li>Atherosclerosis</li>
+          <li>Polyarteritis nodosa</li>
+          <li>SLE</li>
+          <li>Cryoglobulinemia</li>
+          <li>Lymphomas</li>
+        </ul>
+      </div>
+      <div>
+        <h4>(2) The Vascular Lumen</h4>
+        <ul>
+          <li>Myeloproliferative disorders</li>
+          <li>Hypercholesterolemia</li>
+          <li>Other causes of thrombophilia</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Catastrophic APS (CAPS)</h3>
+    <p>Diagnosis of CAPS should be considered in patients with mainly microvascular thrombotic disease involving multiple organs in a short time period. A patient is classified as definite CAPS if all four of the following criteria are fulfilled and as probable CAPS when a combination of these criteria is present:</p>
+
+    <ol class="steps">
+      <li><b>Multi-organ involvement</b>Thrombosis in three or more organs/systems.</li>
+      <li><b>Rapid onset</b>Development in less than a week.</li>
+      <li><b>Histologic confirmation</b>Histologic evidence of small-vessel thrombosis in at least one organ.</li>
+      <li><b>Serologic positivity</b>aPL presence.</li>
+    </ol>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Thrombotic Microangiopathy Mimics</p>
+      <p>Because thrombotic microangiopathy (microangiopathic hemolytic anemia and severe thrombocytopenia) is a typical finding in CAPS, the differential diagnosis includes thrombotic thrombocytopenic purpura, hemolytic-uremic syndrome, disseminated intravascular coagulation, and heparin-induced thrombocytopenia.</p>
+    </aside>
+
+    <div class="widget" id="w-caps-check">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Checklist</span>
+        <h4>CAPS Criteria Classifier &amp; TMA Mimic Check</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Check the criteria fulfilled by the patient to distinguish definite CAPS from probable CAPS.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A 32-year-old woman has an unprovoked DVT (3 clinical points) and a single positive lupus anticoagulant test not yet repeated. Does she meet the 2023 ACR/EULAR classification threshold for APS?">
+      <p>No. A <strong>one-time positive LA</strong> awards only <strong>1 laboratory point</strong> (versus 5 points when persistent on repeat testing 12 weeks apart). Although her unprovoked VTE supplies 3 clinical points, she lacks the ≥ 3 laboratory points required to classify APS.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="treatment" data-toc="Treatment &amp; Regimens">
+    <h2>Treatment</h2>
+    <p>It has been increasingly appreciated that the risk of thrombotic and obstetric events is closely related to the underlying aPL profile. The latter depends on four factors:</p>
+
+    <div class="compare">
+      <div>
+        <h4>Higher-Risk aPL Profile</h4>
+        <ul>
+          <li>Type of autoantibodies: <strong>IgG</strong> (high risk)</li>
+          <li>Number of aPL antibodies: simultaneous presence of <strong>two or three</strong> classical autoantibodies</li>
+          <li>Titer: <strong>moderate-high titer</strong></li>
+          <li>Persistence: <strong>persistent</strong> aPL positivity in repeated measurements</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Lower-Risk aPL Profile</h4>
+        <ul>
+          <li>Type of autoantibodies: <strong>IgM</strong> (low risk)</li>
+          <li>Number of aPL antibodies: a <strong>single</strong> antibody</li>
+          <li>Titer: <strong>low</strong> titer</li>
+          <li>Persistence: non-persistent positivity</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>Thrombotic APS: VKAs vs DOACs</h3>
+    <p>Following the first thrombotic event, APS patients should be placed on vitamin K antagonists (VKAs) for life, aiming to achieve an international normalized ratio (INR) ranging from 2.0 to 3.0 in case of an unprovoked venous thrombosis. For patients with arterial thrombosis, the corresponding INR target should be 3.0–4.0 or 2.0–3.0 with or without low-dose aspirin (LDA, 75–100 mg daily), depending on the thrombotic/hemorrhagic patient profile.</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Direct Oral Anticoagulants (DOACs) in APS</p>
+      <p>Administration of direct oral anticoagulants (DOACs) recently has been shown to increase the risk of arterial events, especially in patients with triple positivity or previous arterial thrombosis. A recent meta-analysis of four open-label randomized controlled trials showed that prior thrombosis type (arterial vs venous) did not affect the increased odds of arterial thrombosis associated with DOACs compared to VKAs in APS.</p>
+    </aside>
+
+    <h3>Obstetric APS &amp; Recurrent Complications</h3>
+    <div class="tabs">
+      <div class="tab" data-label="Obstetric APS">
+        <p>In pregnant women with a history of obstetric APS, combination treatment with LDA and prophylactic dose of low-molecular-weight heparin (LMWH) is recommended.</p>
+      </div>
+      <div class="tab" data-label="Thrombotic APS in Pregnancy">
+        <p>In cases of thrombotic APS, LDA plus therapeutic LMWH dose should be administered.</p>
+      </div>
+      <div class="tab" data-label="Refractory Obstetric APS">
+        <p>When recurrent obstetric complications occur despite standard treatment, increasing the LMWH dose (from prophylactic to therapeutic) or administering oral hydroxychloroquine 400 mg/d or low-dose prednisolone in the first trimester are alternative options.</p>
+      </div>
+    </div>
+
+    <h3>Primary Prevention &amp; Nonpregnant Obstetric APS</h3>
+    <aside class="callout key">
+      <p class="callout-title">Low-Dose Aspirin (LDA) Indications</p>
+      <p>For asymptomatic individuals or SLE patients with a high-risk aPL profile and no evidence of a previous thrombotic event or pregnancy morbidity, prophylactic treatment with LDA is recommended. In nonpregnant women with a history of APS-related obstetric complications, independently of the presence of underlying SLE diagnosis, treatment with LDA seems to reduce the risk of a subsequent thrombotic event.</p>
+    </aside>
+
+    <h3>Catastrophic APS (CAPS)</h3>
+    <p>Patients with CAPS should be treated with combination therapy including glucocorticoids, heparin, and plasma exchange or intravenous immunoglobulin (IVIG) together with appropriate management of triggering events such as infections. For refractory CAPS, B-cell depletion (e.g., with rituximab) or complement inhibition (e.g., with eculizumab) therapies are alternative options.</p>
+
+    <div class="widget" id="w-treatment-lab">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Management</span>
+        <h4>APS Regimen Explorer &amp; Bedside Decision Lab</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Explore treatment regimens across clinical scenarios or test your choices on five bedside APS vignettes.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="If a triple-positive APS patient has only ever had an unprovoked venous thrombosis (no prior arterial stroke), does that make a DOAC safe instead of a VKA?">
+      <p>No. A meta-analysis of four open-label randomized controlled trials showed that <strong>prior thrombosis type (arterial vs venous) did not affect</strong> the increased odds of arterial thrombosis associated with DOACs compared to VKAs in APS. Lifelong <strong>VKA</strong> (INR 2.0–3.0 for unprovoked venous thrombosis) remains the recommended strategy.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Barbhaiya M et al: 2023 ACR/EULAR antiphospholipid syndrome classification criteria. Arthritis Rheumatol 75:1687, 2023.</li>
+      <li>Knight JS et al: Antiphospholipid syndrome: Advances in diagnosis, pathogenesis, and management. BMJ 380:e069717, 2023.</li>
+      <li>Tektonidou MG et al: EULAR recommendations for the management of antiphospholipid syndrome in adults. Ann Rheum Dis 78:1296, 2019.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 369 · Antiphospholipid Syndrome">
+      [
+        {"q": "Which target proteins—rather than bare phospholipids—are bound by the major autoantibodies in APS?", "a": "Phospholipid-binding plasma proteins such as β<sub>2</sub>-glycoprotein I (β<sub>2</sub>GPI) and prothrombin."},
+        {"q": "How do domain I and domain V of β<sub>2</sub>GPI differ in their clinical and biological roles?", "a": "Anti–domain I IgG antibodies are associated with increased thrombotic risk, whereas animal studies show β<sub>2</sub>GPI's antithrombotic function depends on domain V."},
+        {"q": "What are the target antigens in anticardiolipin (aCL) ELISA versus anti-β<sub>2</sub>GPI ELISA?", "a": "β<sub>2</sub>GPI combined with cardiolipin serves as the target in aCL ELISA; β<sub>2</sub>GPI without cardiolipin serves as the target in anti-β<sub>2</sub>GPI ELISA."},
+        {"q": "List the three steps of lupus anticoagulant (LA) testing and its key <em>in vitro</em> hallmark.", "a": "(1) Screening with aPTT and dilute Russel [standard spelling: Russell’s] viper venom test (DRVVT); (2) mixing study; (3) confirmation. LA prolongs clotting time <em>in vitro</em> without correction by normal plasma."},
+        {"q": "Which non-classical antibody test may help when classical aPL are negative despite strongly suggestive APS features?", "a": "Antiphosphatidylserine/prothrombin antibodies."},
+        {"q": "What fraction of patients with SLE carry aPL antibodies, and what fraction of them develop APS?", "a": "One-third of SLE patients possess aPL antibodies, and 10–15% of them develop APS (general population APS prevalence is 40–50 per 100,000; incidence 1–2 per 100,000/yr)."},
+        {"q": "Which innate immune pathway imbalance has recently been linked to thrombosis and obstetric complications in APS?", "a": "Type I interferon pathway activation and an imbalance between type I and type III interferons."},
+        {"q": "How does livedo racemosa differ visually from livedo reticularis?", "a": "Livedo reticularis is a mottled, lace-like, purplish reticular pattern; livedo racemosa has a broken, irregular, and asymmetric pattern."},
+        {"q": "Contrast acute versus chronic renal biopsy histology in aPL-nephropathy.", "a": "Acute phase: thrombotic microangiopathy in glomerular capillaries and/or arterioles. Chronic phase: fibrous intima hyperplasia, fibrous/fibrocellular arteriolar occlusions, and focal cortical atrophy."},
+        {"q": "What defines Libman-Sacks endocarditis histologically and morphologically?", "a": "Small (usually &lt;1 cm) valve vegetations composed of organized platelet-fibrin microthrombi surrounded by growing fibroblasts and macrophages."},
+        {"q": "What minimum point totals and repeat-testing interval define 2023 ACR/EULAR APS classification?", "a": "At least 3 clinical-domain points and at least 3 laboratory-domain points, with persistent LA (5 pts) or moderate (40–79 units)/high (≥80 units) IgG aCL and/or anti-β<sub>2</sub>GPI (4–7 pts) on two occasions 12 weeks apart (moderate/high IgM alone gives 1 pt)."},
+        {"q": "What are the four criteria for definite catastrophic APS (CAPS)?", "a": "(1) Thrombosis in ≥3 organs/systems; (2) development in &lt;1 week; (3) histologic evidence of small-vessel thrombosis in ≥1 organ; and (4) aPL presence."},
+        {"q": "Which four thrombotic microangiopathy (TMA) mimics must be considered in the differential diagnosis of CAPS?", "a": "Thrombotic thrombocytopenic purpura (TTP), hemolytic-uremic syndrome (HUS), disseminated intravascular coagulation (DIC), and heparin-induced thrombocytopenia (HIT)."},
+        {"q": "What four elements determine whether an aPL profile is high risk versus low risk?", "a": "Antibody isotype (IgG vs IgM), number of positive classical antibodies (double/triple vs single), titer (moderate-high vs low), and persistence on repeat testing."},
+        {"q": "What INR targets are recommended for lifelong VKA therapy after venous versus arterial thrombosis in APS?", "a": "Unprovoked venous thrombosis: INR 2.0–3.0. Arterial thrombosis: INR 3.0–4.0 or 2.0–3.0 ± low-dose aspirin (75–100 mg daily), depending on thrombotic/hemorrhagic profile."},
+        {"q": "What combination therapy treats acute CAPS, and what options exist for refractory disease?", "a": "Initial therapy: glucocorticoids, heparin, and plasma exchange or IVIG plus treatment of triggers (e.g., infections). Refractory CAPS: B-cell depletion (e.g., rituximab) or complement inhibition (e.g., eculizumab)."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 369 · Antiphospholipid Syndrome">
+      [
+        {"q": "A 29-year-old woman is evaluated for suspected APS while receiving anticoagulation. Which statement about β<sub>2</sub>GPI and laboratory assays is most accurate?", "options": ["β<sub>2</sub>GPI has three domains, and anti–domain V IgG drives thrombosis", "Mixing with normal plasma corrects a prolonged aPTT caused by lupus anticoagulant", "Anti–domain I IgG is linked to increased thrombotic risk, and LA positivity during anticoagulation requires cautious interpretation", "Anticardiolipin ELISA uses cardiolipin alone without any plasma protein antigen"], "answer": 2, "explain": "β<sub>2</sub>GPI consists of 326 amino acids across five domains (I–V); anti–domain I IgG correlates with increased thrombotic risk, while domain V mediates antithrombotic function in animal studies. LA testing is NOT corrected by normal plasma, aCL ELISA uses β<sub>2</sub>GPI combined with cardiolipin, and LA positivity during anticoagulation must be interpreted cautiously."},
+        {"q": "Which epidemiologic statement best reflects the burden of aPL antibodies and APS?", "options": ["One-third of patients with SLE carry aPL antibodies, and 10–15% of them develop APS", "APS prevalence in the general population is 1–5%", "Aging eliminates aPL antibodies from the elderly population", "Annual incidence of APS is 40–50 per 100,000 persons"], "answer": 0, "explain": "In the book's figures, aPL occur in 1–5% of the general population (and increase with age, though thrombotic significance in the elderly is questionable), whereas APS prevalence is 40–50 per 100,000 and incidence is 1–2 per 100,000 per year. One-third of SLE patients possess aPL, and 10–15% of them develop APS."},
+        {"q": "A 38-year-old woman with known APS develops hypertension, mild renal insufficiency, hematuria, and proteinuria. A renal biopsy shows fibrous intima hyperplasia, fibrocellular arteriolar occlusions, and focal cortical atrophy. How is this lesion best classified?", "options": ["Acute-phase aPL-nephropathy", "Livedoid vasculopathy", "Libman-Sacks endocarditis", "Chronic-phase aPL-nephropathy"], "answer": 3, "explain": "Chronic aPL-nephropathy is characterized histologically by fibrous intima hyperplasia, fibrous and/or fibrocellular arteriolar occlusions, and focal cortical atrophy. By contrast, acute aPL-nephropathy shows thrombotic microangiopathy lesions in glomerular capillaries and/or arterioles. Livedoid vasculopathy affects the skin, and Libman-Sacks affects cardiac valves."},
+        {"q": "Under the 2023 ACR/EULAR classification criteria (Table 369-2), which patient meets the threshold of ≥3 clinical points AND ≥3 laboratory points (assuming no more likely alternative explanation)?", "options": ["Unprovoked VTE (3 pts) + one-time positive LA (1 pt)", "Arterial thrombosis with high-risk CVD profile (2 pts) + unexplained thrombocytopenia 85 × 10<sup>9</sup>/L (2 pts) + persistent LA (5 pts)", "VTE with high-risk VTE profile (1 pt) + persistent IgG aCL 40–79 units (4 pts)", "Cardiac valve thickening (2 pts) + persistent high-titer IgG aCL and anti-β<sub>2</sub>GPI ≥80 units (7 pts)"], "answer": 1, "explain": "Option B scores 4 clinical points (2 for arterial thrombosis with high-risk CVD profile + 2 for thrombocytopenia between 20 and 130 × 10<sup>9</sup>/L) and 5 laboratory points (persistent LA), exceeding ≥3 in both domains. Option A fails lab (1 pt), Option C fails clinical (1 pt), and Option D fails clinical (2 pts)."},
+        {"q": "A 27-year-old man develops acute kidney injury, respiratory distress, and digital ischemia over 4 days following sepsis. Blood smear shows schistocytes with severe thrombocytopenia, and aPL is positive. Before skin or renal biopsy is available, which classification and key mimic list apply?", "options": ["Definite CAPS; exclude giant cell arteritis and polyarteritis nodosa", "Non-APS microvascular disease; biopsy is never part of CAPS criteria", "Probable CAPS; evaluate TMA mimics including TTP, HUS, DIC, and HIT", "Simple secondary APS; anticoagulation alone suffices"], "answer": 2, "explain": "Definite CAPS requires all four criteria, including histologic evidence of small-vessel thrombosis in ≥1 organ; without biopsy confirmation yet, a combination of criteria classifies as probable CAPS. Because thrombotic microangiopathy is typical, TTP, HUS, DIC, and HIT must be included in the differential diagnosis."},
+        {"q": "A 34-year-old woman with triple-positive APS experienced a first unprovoked DVT (no prior stroke or arterial event). She asks to switch from warfarin to a DOAC for convenience. What evidence guides counseling?", "options": ["Switch is discouraged: a meta-analysis of four open-label RCTs found prior thrombosis type (arterial vs venous) did not affect the increased odds of arterial thrombosis with DOACs versus VKAs", "A DOAC is equally safe because she has never had an arterial clot", "Switch is preferred when all three classical aPL assays are positive", "Stop anticoagulation entirely after 3 months since the DVT was her first event"], "answer": 0, "explain": "VKAs for life (target INR 2.0–3.0 for unprovoked VTE) remain recommended after the first thrombotic event. DOACs raise the risk of arterial events—especially in triple positivity or prior arterial thrombosis—and a meta-analysis of four open-label RCTs showed prior thrombosis type (arterial vs venous) did not alter those increased odds compared to VKAs."},
+        {"q": "A pregnant woman with prior obstetric APS (no prior thrombosis) suffers a recurrent pregnancy complication despite standard low-dose aspirin (LDA) plus prophylactic LMWH. Which next step aligns with the text's recommended alternatives?", "options": ["Switch from LMWH to a DOAC for the remainder of pregnancy", "Discontinue LDA because heparin alone provides full protection", "Start rituximab immediately as first-line obstetric therapy", "Increase LMWH from prophylactic to therapeutic dose, or consider oral hydroxychloroquine 400 mg/d or low-dose prednisolone in the first trimester"], "answer": 3, "explain": "Standard therapy for obstetric APS in pregnancy is LDA plus prophylactic LMWH (whereas thrombotic APS uses LDA plus therapeutic LMWH). When recurrent obstetric complications occur despite standard treatment, alternatives are escalating LMWH to therapeutic dosing, oral hydroxychloroquine 400 mg/d, or low-dose prednisolone in the first trimester. Rituximab is listed for refractory CAPS, not routine obstetric APS."},
+        {"q": "A patient with definite CAPS fails to improve despite glucocorticoids, heparin, plasma exchange, and broad-spectrum antibiotics for the triggering infection. Which therapies are alternative options for refractory CAPS?", "options": ["Low-dose aspirin monotherapy", "B-cell depletion (e.g., rituximab) or complement inhibition (e.g., eculizumab)", "Oral hydroxychloroquine 400 mg/d alone", "Transition to DOAC monotherapy"], "answer": 1, "explain": "For refractory CAPS failing glucocorticoids, heparin, plasma exchange or IVIG, and trigger management, the book specifies B-cell depletion (e.g., with rituximab) or complement inhibition (e.g., with eculizumab). Low-dose aspirin alone is reserved for primary prevention in asymptomatic/SLE high-risk profiles or nonpregnant obstetric APS, and DOACs increase the risk of arterial events compared to VKAs."}
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

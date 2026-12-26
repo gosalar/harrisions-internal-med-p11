@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 370 · Pathology — Part 11</title>
+<meta name="description" content="Rheumatoid arthritis pathology, pathogenesis, 2010 ACR-EULAR classification criteria, differential diagnosis, laboratory features, synovial fluid analysis, and joint imaging.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+  #w-synovial-atlas .sa-stage { display: grid; gap: 12px; min-width: 0; }
+  #w-synovial-atlas .sa-layer { transition: opacity 0.2s ease; }
+  #w-synovial-atlas .sa-layer.dim { opacity: 0.28; }
+  #w-synovial-atlas .sa-layer.hi rect,
+  #w-synovial-atlas .sa-layer.hi path,
+  #w-synovial-atlas .sa-layer.hi ellipse { stroke: var(--accent); stroke-width: 2.6; }
+  #w-synovial-atlas .sa-legend { display: flex; flex-wrap: wrap; gap: 8px 14px; font-family: var(--font-mono); font-size: 11px; color: var(--muted); }
+  #w-synovial-atlas .sa-dot { display: inline-block; width: 10px; height: 10px; margin-right: 5px; border: 1.5px solid var(--line-strong); vertical-align: -1px; }
+
+  #w-pathogenesis-circuit .pc-seesaw { display: grid; gap: 10px; min-width: 0; }
+  #w-pathogenesis-circuit .pc-bar-wrap { display: grid; gap: 6px; }
+  #w-pathogenesis-circuit .pc-bar-lbl { display: flex; justify-content: space-between; gap: 8px; font-family: var(--font-mono); font-size: 11.5px; color: var(--ink-soft); }
+  #w-pathogenesis-circuit .pc-track { height: 12px; background: var(--surface-2); border: 1px solid var(--line-strong); overflow: hidden; }
+  #w-pathogenesis-circuit .pc-fill { display: block; height: 100%; transition: width 0.25s ease; }
+  #w-pathogenesis-circuit .pc-fill.resorb { background: var(--bad); }
+  #w-pathogenesis-circuit .pc-fill.form { background: var(--good); }
+  #w-pathogenesis-circuit .pc-fill.brake { background: var(--info); }
+  #w-pathogenesis-circuit .pc-steps { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 170px), 1fr)); gap: 6px; margin-top: 8px; }
+  #w-pathogenesis-circuit .pc-node { border: 1px solid var(--line); background: var(--bg); padding: 8px 10px; font-size: 13.5px; line-height: 1.38; min-width: 0; }
+  #w-pathogenesis-circuit .pc-node.active-bad { border-color: var(--bad); background: var(--bad-soft); }
+  #w-pathogenesis-circuit .pc-node.active-good { border-color: var(--good); background: var(--good-soft); }
+  #w-pathogenesis-circuit .pc-node.active-info { border-color: var(--info); background: var(--info-soft); }
+  #w-pathogenesis-circuit .pc-node b { display: block; font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 2px; }
+
+  #w-acr-calculator .acr-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 16px; }
+  #w-acr-calculator .acr-group { display: grid; gap: 6px; margin-bottom: 12px; min-width: 0; }
+  #w-acr-calculator .acr-label { font-family: var(--font-mono); font-size: 11px; font-weight: 600; letter-spacing: 0.07em; text-transform: uppercase; color: var(--muted); }
+  #w-acr-calculator .acr-breakdown { display: grid; gap: 4px; margin: 10px 0; font-family: var(--font-mono); font-size: 12px; color: var(--ink-soft); }
+  #w-acr-calculator .acr-breakdown div { display: flex; justify-content: space-between; gap: 8px; border-bottom: 1px dashed var(--line); padding-bottom: 2px; }
+  #w-acr-calculator .acr-presets { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  #w-acr-calculator .acr-gate { margin-bottom: 12px; border: 1px solid var(--info); background: var(--info-soft); }
+  #w-acr-calculator .acr-gate .w-check { border: 0; background: transparent; margin: 0; }
+  #w-acr-calculator .meter > i.met { background: var(--good); }
+  #w-acr-calculator .meter > i.unmet { background: var(--warn); }
+
+  #w-ddx-case .ddx-stem { padding: 12px 14px; background: var(--info-soft); border-left: 3px solid var(--info); margin-bottom: 12px; font-size: 15px; line-height: 1.5; }
+  #w-ddx-case .ddx-nav { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+
+  #w-sf-imaging .sf-mode { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 14px; }
+  #w-sf-imaging .sf-panel[hidden] { display: none; }
+  #w-sf-imaging .sf-scale { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 10px; font-family: var(--font-mono); font-size: 11px; color: var(--muted); margin-top: 4px; }
+  #w-sf-imaging .img-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); gap: 10px; margin-top: 10px; }
+  #w-sf-imaging .img-card { border: 1px solid var(--line-strong); background: var(--bg); padding: 12px; min-width: 0; }
+  #w-sf-imaging .img-card.picked { border-color: var(--accent); border-width: 2px; background: var(--accent-soft); }
+  #w-sf-imaging .img-card h5 { font-family: var(--font-display); font-size: 1rem; margin: 0 0 6px; color: var(--ink); }
+  #w-sf-imaging .img-card p { font-size: 13.5px; line-height: 1.45; margin: 0 0 6px; color: var(--ink-soft); }
+  #w-sf-imaging .img-card .ic-tag { display: inline-block; font-family: var(--font-mono); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--accent); margin-bottom: 4px; }
+  @media (prefers-reduced-motion: reduce) {
+    #w-synovial-atlas .sa-layer,
+    #w-pathogenesis-circuit .pc-fill { transition: none; }
+  }
+</style>
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch370-s2.js"></script>
+</head>
+<body data-root=".." data-ch="370" data-section="ch370-s2">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 370</span>
+      <span class="sep">/</span>
+      <span>Page 2 of 3</span>
+    </p>
+    <h1>Pathology</h1>
+    <div class="folio-meta">
+      <span>Rheumatoid Arthritis</span>
+      <span>Ankoor Shah, E. William St. Clair</span>
+      <span>35 min read</span>
+      <span>1 figure</span>
+      <span>1 table</span>
+    </div>
+    <p class="folio-lede">Understanding how rheumatoid arthritis turns a thin synovial lining into an invasive, bone-eroding pannus explains why early recognition—before radiographic erosions appear—changes patient outcomes. This page carries you from cellular pathology and molecular pathogenesis through the 2010 ACR-EULAR classification criteria, key clinical mimics, autoantibodies, synovial fluid interpretation, and joint imaging.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Distinguish normal synovial architecture from RA pannus, its inflammatory infiltrate, and the three patterns of RA bone loss.</li>
+        <li>Trace the molecular loop linking genetic risk, environmental citrullination, CD4<sup>+</sup> T-cell subsets, macrophages, synovial fibroblasts, RANKL/OPG, and DKK-1/Wnt signaling.</li>
+        <li>Apply the 2010 ACR-EULAR classification criteria (Table 370-1) to newly presenting synovitis while separating classification from diagnosis.</li>
+        <li>Differentiate RA from key mimics including primary Sjögren’s syndrome, spondyloarthropathies, PMR, RS3PE, chronic tophaceous gout, and hepatitis C–related arthropathy.</li>
+        <li>Interpret ESR/CRP, RF, anti-CCP, ANA/ANCA, synovial fluid WBC counts, plain radiographs, MRI, and power Doppler ultrasound in early and established RA.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>Three hallmarks define RA pathology: synovial inflammation and proliferation (pannus), focal osteoclast-mediated bone erosions, and articular cartilage thinning across four zones.</li>
+        <li>Preclinical autoantibodies (RF, ACPA) appear years before clinical disease, reflecting breakdown in self-tolerance; TNF-α sits at the center by driving inflammation, increasing RANKL osteoclastogenesis, and suppressing bone formation via DKK-1 inhibition of Wnt.</li>
+        <li>The 2010 ACR-EULAR criteria score 0–10 (≥6 = definite RA) for newly presenting definite synovitis without mandating &gt;6 weeks of symptoms (see Correction below on 1987 criteria), adding ACPA while omitting late nodules and erosions.</li>
+        <li>Anti-CCP carries specificity approaching 95% (similar sensitivity to RF, which occurs in 75% of RA and 1–5% of the healthy population) and best predicts worse outcomes; testing both adds incremental value.</li>
+        <li>Synovial tissue is T-cell–rich (30–50%), whereas synovial fluid is overwhelmingly neutrophil-predominant (5000–50,000 WBC/μL) and helps exclude infection or crystals; MRI and power Doppler ultrasound detect synovitis and marrow edema before plain x-rays show erosions.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="pathology" data-toc="Pathology">
+    <h2>Pathology</h2>
+    <p><strong>Main idea:</strong> Rheumatoid arthritis (RA) targets the synovial lining of diarthrodial joints, converting a delicate, low-cell membrane into invasive pannus that drives three distinct patterns of bone loss alongside progressive articular cartilage degradation.</p>
+
+    <p>The synovial membrane covers most articular surfaces, tendon sheaths, and bursae. Normally a thin layer of connective tissue, it faces the bone and cartilage inside joints, bridging opposing bony surfaces and inserting at periosteal regions close to the articular cartilage. It consists primarily of two synoviocyte types, resting over a sublining layer of blood vessels and a sparse population of mononuclear cells within a loose network of connective tissue.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Type A Synoviocytes</h4>
+        <ul>
+          <li>Macrophage-derived lining cells</li>
+          <li>Normal component of the thin synovial membrane</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Type B Synoviocytes</h4>
+        <ul>
+          <li>Fibroblast-derived lining cells (the most abundant)</li>
+          <li>Produce structural components of joints: collagen, fibronectin, and laminin, plus other extracellular constituents of the synovial matrix</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="callout def">
+      <p class="callout-title">Definition · Synovial Fluid Composition</p>
+      <p><strong>Synovial fluid</strong> is an ultrafiltrate of blood that diffuses through the subsynovial lining tissue across the synovial membrane into the joint cavity. Its main constituents are <dfn data-tip="A glycosaminoglycan that gives synovial fluid its viscosity.">hyaluronan</dfn> (a glycosaminoglycan responsible for viscosity) and <strong>lubricin</strong>; together they lubricate the surface of the articular cartilage.</p>
+    </aside>
+
+    <div class="stats" aria-label="Key RA pathology figures">
+      <div class="stat"><span class="n">30–50%</span><span class="l">T cells in the synovial inflammatory infiltrate</span></div>
+      <div class="stat"><span class="n">≥6</span><span class="l">Inflammatory infiltrate cell types in RA synovium</span></div>
+      <div class="stat"><span class="n">3</span><span class="l">Forms of bone loss in RA</span></div>
+      <div class="stat"><span class="n">4</span><span class="l">Distinct zones of articular cartilage</span></div>
+    </div>
+
+    <p>The biologic shift in RA produces three <strong>pathologic hallmarks</strong>: synovial inflammation and proliferation, focal bone erosions, and thinning of articular cartilage. Chronic inflammation causes synovial lining hyperplasia and forms <dfn data-tip="Thickened, hyperplastic synovial membrane of fibroblast-like synoviocytes and fibrovascular granulation tissue that invades cartilage and bone.">pannus</dfn>—a thickened cellular membrane of multiple layers of fibroblast-like synoviocytes and granulation-reactive fibrovascular tissue with a propensity for invading underlying cartilage and bone. Growth factors secreted by synovial fibroblasts and macrophages drive new blood vessel formation (angiogenesis) in the synovial sublining to supply the rising oxygenation and nutrition demands of infiltrating leukocytes and expanding synovial tissue.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Infiltrate Composition (≥6 Cell Types)</h4>
+        <ul>
+          <li>T cells (30–50% of the infiltrate; other cells make up the remainder)</li>
+          <li>B cells</li>
+          <li>Plasma cells</li>
+          <li>Dendritic cells</li>
+          <li>Mast cells</li>
+          <li>Granulocytes (to a lesser extent)</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Topographical Organization</h4>
+        <ul>
+          <li>Complex and may vary among individuals with RA</li>
+          <li><strong>Most often:</strong> lymphocytes are diffusely organized among tissue-resident cells</li>
+          <li><strong>In some cases:</strong> B cells, T cells, and dendritic cells assemble into higher-order lymphoid follicles and germinal center–like structures</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Contrast diffuse versus organized lymphocyte patterns in RA synovium, and explain how the expanding pannus meets its metabolic demand.">
+      <p><strong>Most often</strong>, lymphocytes are diffusely distributed among tissue-resident cells; in <strong>some cases</strong>, B cells, T cells, and dendritic cells organize into lymphoid follicles and germinal center–like structures. Growth factors secreted by synovial fibroblasts and macrophages drive new blood vessel formation (angiogenesis) in the synovial sublining to supply oxygen and nutrition to the infiltrating leukocytes and expanding synovial tissue.</p>
+    </div>
+
+    <h3>Three Forms of Bone Loss in RA</h3>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Form 1 · Focal</span>
+        <h4>Focal Bone Erosions</h4>
+        <p>Structural damage to mineralized cartilage and subchondral bone is mediated by the <strong>osteoclast</strong>—multinucleated giant cells at the pannus-bone interface that form resorption lacunae. They localize where the synovial membrane inserts into periosteum at bone edges near the articular cartilage rim and at ligament/tendon sheath attachments, most likely explaining why erosions usually develop at the <strong>radial sites of MCP joints</strong> juxtaposed to tendon, collateral ligament, and synovial insertions.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Form 2 · Periarticular</span>
+        <h4>Periarticular Osteopenia &amp; Marrow Lesions</h4>
+        <p>Occurs in joints with active inflammation, showing substantial thinning of bony trabeculae along metaphyses from bone marrow cavity inflammation. On MRI scans, these appear as adjacent bone marrow signal alterations that are <strong>water-rich with a low-fat content</strong> (consistent with highly vascularized inflammatory tissue). Often the <strong>forerunner of bone erosions</strong>, they sit behind a relatively thin cortical layer vulnerable to pannus penetration and trigger an endosteal bone response (osteoblast accumulation and osteoid deposition).</p>
+      </div>
+      <div class="card">
+        <span class="tag">Form 3 · Systemic</span>
+        <h4>Generalized Osteoporosis</h4>
+        <p>Thinning of trabecular bone throughout the entire body is the third form of bone loss in patients with RA and can lead to <strong>fragility fractures</strong>.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="On MRI of an inflamed RA joint, you spot a water-rich, low-fat bone marrow signal alteration beneath thin cortical bone. What does it represent, and why does it matter clinically?">
+      <p>It represents periarticular bone marrow inflammation (consistent with highly vascularized inflammatory tissue) tied to periarticular osteopenia and metaphyseal trabecular thinning. These marrow lesions are often the <strong>forerunner of focal bone erosions</strong>—the thin cortical bone separating marrow from invading pannus is susceptible to penetration—and are accompanied by an endosteal bone response (osteoblast accumulation and osteoid deposition).</p>
+    </div>
+
+    <h3>Articular Cartilage Architecture &amp; Degradation</h3>
+    <p>Articular cartilage is an <strong>avascular</strong> tissue built from a specialized matrix of collagens, proteoglycans, and other proteins, with <strong>chondrocytes</strong> as the unique cellular component across its four regions. Once considered inert, cartilage is now known to be highly responsive to inflammatory mediators and mechanical factors that shift the balance between anabolism and catabolism. Initial degradation in RA sits juxtaposed to the synovial pannus, featuring generalized loss of proteoglycan most evident in the superficial zone next to synovial fluid, with degradation also occurring in the perichondrocytic zone and regions adjacent to subchondral bone.</p>
+
+    <ol class="steps">
+      <li><b>Superficial zone</b>Adjacent to the synovial fluid; shows the most evident generalized proteoglycan loss in RA.</li>
+      <li><b>Middle zone</b>Intermediate region of the avascular matrix; chondrocytes constitute its unique cellular component.</li>
+      <li><b>Deep zone</b>Deeper matrix region above the calcified layer; chondrocytes remain the unique cellular component.</li>
+      <li><b>Calcified cartilage zone</b>Deepest zone adjacent to subchondral bone, another site where RA cartilage degradation can occur.</li>
+    </ol>
+
+    <div class="widget" id="w-synovial-atlas">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Diarthrodial Joint &amp; Pannus Architecture Explorer</h4>
+      </div>
+      <div class="w-body">
+        <div class="w-grid">
+          <div class="sa-stage">
+            <div class="w-choices" role="group" aria-label="Joint compartment view">
+              <button type="button" data-part="lining" aria-pressed="true">Normal Lining</button>
+              <button type="button" data-part="pannus" aria-pressed="false">RA Pannus</button>
+              <button type="button" data-part="erosion" aria-pressed="false">Focal Erosion</button>
+              <button type="button" data-part="marrow" aria-pressed="false">Marrow Lesion</button>
+              <button type="button" data-part="cartilage" aria-pressed="false">4-Zone Cartilage</button>
+            </div>
+            <svg class="w-svg" viewBox="0 0 380 250" role="img" aria-label="Cross-section of an RA diarthrodial joint showing synovial lining, pannus, four cartilage zones, osteoclast bone erosion pit, and metaphyseal bone marrow lesion">
+              <rect x="0" y="0" width="380" height="250" fill="var(--bg)"/>
+              <text x="190" y="20" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--muted)">Joint Cavity · Synovial Fluid (hyaluronan + lubricin)</text>
+
+              <!-- Bone base -->
+              <rect x="52" y="148" width="276" height="86" rx="3" fill="var(--surface-2)" stroke="var(--line-strong)" stroke-width="1.5"/>
+              <text x="190" y="224" text-anchor="middle" font-size="10.5" fill="var(--muted)">Subchondral Bone &amp; Metaphyseal Trabeculae</text>
+
+              <!-- Layer: Marrow lesion (MRI water-rich) -->
+              <g class="sa-layer" data-svg-part="marrow">
+                <ellipse cx="132" cy="184" rx="44" ry="22" fill="var(--info-soft)" stroke="var(--info)" stroke-width="1.8" stroke-dasharray="4 3"/>
+                <text x="132" y="181" text-anchor="middle" font-size="10" font-weight="600" fill="var(--ink)">Marrow Lesion</text>
+                <text x="132" y="194" text-anchor="middle" font-size="9" fill="var(--muted)">Water-rich · low fat</text>
+              </g>
+
+              <!-- Layer: 4-zone articular cartilage -->
+              <g class="sa-layer" data-svg-part="cartilage">
+                <rect x="78" y="106" width="224" height="10" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1"/>
+                <rect x="78" y="116" width="224" height="10" fill="var(--accent-soft)" stroke="var(--line-strong)" stroke-width="1"/>
+                <rect x="78" y="126" width="224" height="11" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1"/>
+                <rect x="78" y="137" width="224" height="11" fill="var(--warn-soft)" stroke="var(--line-strong)" stroke-width="1"/>
+                <text x="176" y="114" text-anchor="middle" font-size="9.2" fill="var(--ink)">1. Superficial (proteoglycan loss)</text>
+                <text x="176" y="124" text-anchor="middle" font-size="9.2" fill="var(--ink)">2. Middle zone</text>
+                <text x="176" y="135" text-anchor="middle" font-size="9.2" fill="var(--ink)">3. Deep zone</text>
+                <text x="176" y="146" text-anchor="middle" font-size="9.2" fill="var(--ink)">4. Calcified cartilage</text>
+              </g>
+
+              <!-- Layer: Normal thin synovial lining (left) -->
+              <g class="sa-layer hi" data-svg-part="lining">
+                <path d="M24 38 L66 146 L52 148 L12 42 Z" fill="var(--good-soft)" stroke="var(--good)" stroke-width="1.8"/>
+                <text x="34" y="96" text-anchor="middle" font-size="9.5" font-weight="600" fill="var(--ink)" transform="rotate(-70 34 96)">Thin Lining</text>
+              </g>
+
+              <!-- Layer: Invasive RA pannus (right) -->
+              <g class="sa-layer" data-svg-part="pannus">
+                <path d="M352 38 L314 146 L284 134 L268 116 L294 104 L320 40 Z" fill="var(--bad-soft)" stroke="var(--bad)" stroke-width="1.8"/>
+                <text x="320" y="88" text-anchor="middle" font-size="10" font-weight="600" fill="var(--ink)">Pannus</text>
+                <text x="322" y="102" text-anchor="middle" font-size="9" fill="var(--muted)">30–50% T cells</text>
+              </g>
+
+              <!-- Layer: Osteoclast focal erosion pit at bare area margin -->
+              <g class="sa-layer" data-svg-part="erosion">
+                <path d="M276 148 Q292 178 312 148 Z" fill="var(--warn-soft)" stroke="var(--warn)" stroke-width="2"/>
+                <circle cx="294" cy="156" r="6" fill="var(--bad)" stroke="var(--ink)" stroke-width="1"/>
+                <text x="278" y="183" text-anchor="middle" font-size="9.8" font-weight="600" fill="var(--ink)">Resorption Pit</text>
+                <text x="278" y="196" text-anchor="middle" font-size="9" fill="var(--muted)">Osteoclast lacuna</text>
+              </g>
+            </svg>
+            <div class="sa-legend">
+              <span><i class="sa-dot" style="background:var(--good-soft);border-color:var(--good);"></i>Normal synovium</span>
+              <span><i class="sa-dot" style="background:var(--bad-soft);border-color:var(--bad);"></i>Invasive pannus</span>
+              <span><i class="sa-dot" style="background:var(--warn-soft);border-color:var(--warn);"></i>Osteoclast erosion</span>
+              <span><i class="sa-dot" style="background:var(--info-soft);border-color:var(--info);"></i>MRI marrow lesion</span>
+            </div>
+          </div>
+          <div class="w-out" aria-live="polite">
+            <div class="w-big" id="sa-title">Normal Synovial Lining</div>
+            <p id="sa-desc">Thin connective tissue layer inserting at periosteum near articular cartilage, composed of type A (macrophage-derived) and more abundant type B (fibroblast-derived) synoviocytes over a vascular sublining with sparse mononuclear cells.</p>
+            <p class="w-note" id="sa-clinical"><strong>Clinical anchor:</strong> Fluid diffuses across this membrane as an ultrafiltrate of blood rich in hyaluronan and lubricin.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Why do focal bone erosions in RA characteristically appear first at the radial margins of the MCP joints rather than across the center of the articular cartilage?">
+      <p>Osteoclasts form resorption lacunae specifically at the <strong>pannus-bone interface</strong> where the synovial membrane inserts into periosteum at bone edges close to the cartilage rim and adjacent to tendon sheaths and collateral ligaments. The radial sides of MCP joints sit right next to those tendon, collateral ligament, and synovial insertion sites.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pathogenesis" data-toc="Pathogenesis">
+    <h2>Pathogenesis</h2>
+    <p><strong>Main idea:</strong> Synovial inflammation in RA is likely the result of a complex interplay of genetic, environmental, and immunologic factors that break self-tolerance and sustain a cytokine-driven destructive loop (Fig. 370-4). Precisely what triggers these initiating events remains a mystery, though a detailed molecular picture is emerging of the chronic inflammatory response and destruction of articular cartilage and bone.</p>
+
+    <h3>Preclinical Breakdown in Self-Tolerance &amp; Environmental Triggers</h3>
+    <p>In RA, the preclinical stage appears to be characterized by a breakdown in self-tolerance: autoantibodies such as RF and ACPA may be found in sera from patients many years before onset of clinical disease, yet their antigenic targets are not restricted to the joint.</p>
+
+    <aside class="callout def">
+      <p class="callout-title">Definition · ACPA Targets &amp; PADI4 Modification</p>
+      <p><strong>ACPAs</strong> are directed against deaminated peptides resulting from posttranslational modification by the enzyme <strong>PADI4</strong>. They recognize citrulline-containing regions of several matrix proteins—<strong>filaggrin, keratin, fibrinogen, and vimentin</strong>—and are present at higher levels in joint fluid than in serum. Antibodies binding carbamylated peptides, mutant citrullinated vimentin, and the <strong>14-3-3 family of proteins</strong> have also been detected in a minority of RA patients.</p>
+    </aside>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">deaminated peptides</span>; the reaction catalyzed by peptidylarginine deiminase 4 (PADI4) is <strong>deimination</strong> (citrullination), converting protein arginine residues to citrulline residues (L-arginyl-[protein] + H<sub>2</sub>O → L-citrullyl-[protein] + NH<sub>4</sub><sup>+</sup>), rather than deamination.</p>
+      <a class="source" href="https://www.uniprot.org/uniprotkb/Q9UM07/entry">UniProtKB Q9UM07 (PADI4, Protein-arginine deiminase type-4)</a>
+    </aside>
+
+    <p>In theory, environmental triggers may synergize with other factors to initiate inflammation in RA. People who smoke display higher citrullination of proteins in bronchoalveolar fluid than those who do not smoke; thus, it has been speculated that long-term exposure to tobacco smoke might induce citrullination of cellular proteins via increased PADI expression in the lung, generating a neoepitope capable of inducing self-reactivity that in turn leads to immune complexes triggering joint inflammation and damage.</p>
+
+    <p>Microbiota may also be involved in initiating events. Pathogen-associated molecular patterns (PAMPs) on microbes alert the immune system by binding <strong>Toll-like receptors (TLRs)</strong> on host cells. Humans possess <strong>10 TLRs</strong> recognizing diverse microbial products; although TLR ligands may theoretically amplify inflammatory pathways in RA, their specific role in disease pathogenesis remains uncertain.</p>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">TLR2 · Early RA Synovium</span>
+        <h4>Bacterial Lipoproteins</h4>
+        <p>Abundantly expressed by synovial fibroblasts in early RA; ligand binding upregulates proinflammatory cytokines.</p>
+      </div>
+      <div class="card">
+        <span class="tag">TLR3 · Early RA Synovium</span>
+        <h4>Double-Strand RNA Viruses</h4>
+        <p>Abundantly expressed by synovial fibroblasts in early RA; amplifies fibroblast cytokine output when engaged.</p>
+      </div>
+      <div class="card">
+        <span class="tag">TLR4 · Early RA Synovium</span>
+        <h4>LPS &amp; Heat-Shock Proteins</h4>
+        <p>Recognizes bacterial cell-surface lipopolysaccharides and heat-shock proteins; abundantly expressed by synovial fibroblasts in early RA, upregulating proinflammatory cytokines when bound.</p>
+      </div>
+      <div class="card">
+        <span class="tag">TLR9 · Microbial DNA</span>
+        <h4>Unmethylated CpG DNA</h4>
+        <p>Recognizes unmethylated CpG DNA from bacteria (one of the 10 human TLRs).</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A smoker asks why RA autoantibodies can appear years before any joint swells, and whether the lung initiates every case. How do you explain the hypothesis accurately without overstating proof?">
+      <p>Smoking increases protein citrullination in bronchoalveolar fluid, so it is <strong>speculated</strong> that chronic tobacco exposure raises lung PADI expression and creates neoepitopes driving self-reactivity and immune complexes years before clinical synovitis. However, this remains a theoretical model—precisely what triggers the initiating events and the specific role of TLR ligands remain uncertain, and abnormal thymic selection or apoptotic defects have <strong>not</strong> been proven in human RA.</p>
+    </div>
+
+    <h3>Self-Reactive CD4<sup>+</sup> T Cells &amp; Helper Subsets</h3>
+    <p>RA pathogenesis rests on the concept that self-reactive T cells drive the chronic inflammatory response—theoretically arising from abnormal central (thymic) selection or intrinsic defects lowering the peripheral activation threshold; either mechanism might result in abnormal expansion of a self-reactive T-cell repertoire and a breakdown in T-cell tolerance. Evidence for these ideas comes mainly from mouse arthritis models; patients with RA have <strong>not</strong> been shown to have abnormal thymic selection or defective apoptotic pathways regulating cell death. Still, at least some antigen stimulation inside the joint seems likely because synovial T cells express a surface phenotype indicating prior antigen exposure and show evidence of clonal expansion.</p>
+
+    <p><strong>Four lines of evidence implicate CD4<sup>+</sup> T cells</strong> (though CD8<sup>+</sup> T cells, natural killer [NK] cells, and B cells are also present in synovial tissue and may influence pathogenic responses):</p>
+    <ol class="steps">
+      <li><b>Shared epitope &amp; MHC class II link</b>The CD4 co-receptor binds invariant sites on MHC class II molecules, stabilizing the MHC-peptide–T-cell receptor complex. Because the shared epitope (SE) on MHC class II is an RA risk factor, CD4<sup>+</sup> T-cell activation follows logically.</li>
+      <li><b>Synovial tissue enrichment</b>CD4<sup>+</sup> memory T cells are enriched in RA synovial tissue (“guilt by association”).</li>
+      <li><b>Animal model requirement</b>CD4<sup>+</sup> T cells are important in initiating arthritis in animal models.</li>
+      <li><b>Clinical therapy signal</b>Some, but not all, T cell–directed therapies have shown clinical efficacy in RA.</li>
+    </ol>
+
+    <p>Activated T cells stimulate macrophages and fibroblast-like synoviocytes via cell-cell contact and soluble mediators to generate proinflammatory mediators and proteases that destroy cartilage and bone. CD4<sup>+</sup> T-cell activation depends on <strong>two signals</strong>: (1) T-cell receptor (TCR) binding to peptide-MHC on antigen-presenting cells, and (2) CD28 binding to CD80/86 on antigen-presenting cells. Downstream signaling differentiates CD4<sup>+</sup> T cells into effector and memory populations, activates CD8<sup>+</sup> T cells, and allows T helper (T<sub>H</sub>) cells to help B cells differentiate into antibody-secreting cells.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="TH1 Subset">
+        <p>Part of the earlier T cell–centric T<sub>H</sub>1-driven paradigm. Mainly produces <strong>interferon γ (IFN-γ)</strong>, <strong>lymphotoxin β</strong>, and <strong>tumor necrosis factor (TNF)-α</strong>.</p>
+      </div>
+      <div class="tab" data-label="TH2 Subset">
+        <p>Contrasts with T<sub>H</sub>1 in the classic dichotomy. Predominately secretes <strong>IL-4, IL-5, IL-6, IL-10, and IL-13</strong>.</p>
+      </div>
+      <div class="tab" data-label="TH17 Subset">
+        <p>In humans, naïve T cells differentiate into T<sub>H</sub>17 cells via <strong>TGF-β, IL-1, IL-6, and IL-23</strong>. Activated T<sub>H</sub>17 cells secrete <strong>IL-17, IL-21, IL-22, TNF-α, IL-26, IL-6, and GM-CSF</strong>. Animal and human evidence shows IL-17 promotes joint inflammation as well as cartilage and subchondral bone destruction.</p>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Bench Biology vs. Clinical Trial Reality (IL-17)</p>
+      <p>Despite substantial animal and human evidence linking IL-17 to joint inflammation, cartilage breakdown, and subchondral bone destruction, therapeutic antibodies interfering with the <strong>IL-17/IL-17 receptor pathway were not particularly effective</strong> in clinical trials for reducing joint inflammation in RA.</p>
+    </aside>
+
+    <figure class="fig" id="fig-370-4">
+      <img src="../assets/img/ch370/fig370-4.png" alt="Schematic pathway diagram starting at the top with two circles labeled &quot;Genetics&quot; (DNA helix) and &quot;Environment&quot; (green bacteria and a burning cigarette in an ashtray) with a large downward arrow toward an antigen-presenting cell (&quot;APC&quot;, bearing orange &quot;TLR&quot;, blue &quot;MHC II&quot;, and green &quot;CD80&quot;) contacting a T cell (&quot;T&quot;, bearing &quot;TCR&quot;, &quot;CD28&quot;, and an unlabeled orange surface receptor). Two arrows branch from &quot;T&quot; to &quot;TH1&quot; (arrow pointing to &quot;IFN-γ, TNF-α lymphotoxin-β&quot;) and &quot;TH17&quot; (arrow pointing to &quot;IL-17A, IL-17F, TNF-α, IL-6, GM-CSF&quot;). Below, over a pink synovial zone resting on a tan bone layer, &quot;TH&quot; (&quot;CD40L&quot;) contacts a B cell (&quot;B&quot;, &quot;CD40&quot;) with arrows down to &quot;RF, Anti-CCP Ab&quot;, three purple Y-shaped antibodies, and below them three Y-shaped antibodies bound to small blue spheres. A curved arrow labeled &quot;IL15, GM-CSF, TNF-α&quot; curves down toward three smaller cells beside a macrophage (&quot;M&quot;), while a &quot;Teff&quot; cell above sends an arrow labeled &quot;IFN-γ, IL17&quot; to &quot;M&quot;. Between &quot;M&quot; and pink spindle-shaped synovial fibroblasts (&quot;SF&quot;), an arrow labeled &quot;IL-6, IL-8&quot; points left to &quot;M&quot; and an arrow labeled &quot;IL-1, IL-6, IL-18&quot; points right to a cluster of three fibroblasts; another &quot;Teff&quot; sits above the single upper &quot;SF&quot;, with a curved arrow labeled &quot;FGF, TGF-β&quot; feeding into the three-cell cluster, which sends an arrow right to &quot;MMP&quot;. From &quot;M&quot;, an arrow leads to a yellow box labeled &quot;TNF-α&quot;; from that box, one arrow with a green &quot;+&quot; circle points down to &quot;Dkk-1&quot; (which has an inhibitory T-bar line pointing to &quot;Pre-OB&quot;) and a second arrow with a green &quot;+&quot; circle points down-right to &quot;Pre-OC&quot;. Separately, &quot;Wnt&quot; sends a short arrow with a green &quot;+&quot; circle left to &quot;Pre-OB&quot;, which has a downward arrow to a row of four brick-like pink osteoblasts (&quot;OB&quot;) lining the bone surface. On the right, an unlabeled spindle cell, a &quot;TH&quot; cell, and a stromal cell (&quot;St&quot;) each have arrows pointing to &quot;RANK-L&quot;, which is blocked by an inhibitory T-bar line from &quot;OPG&quot; and sends a thick blue arrow down to an orange &quot;RANK&quot; receptor on &quot;Pre-OC&quot;. An arrow leads left from &quot;Pre-OC&quot; to a light-blue osteoclast (&quot;OC&quot;) inside a scooped-out bone erosion pit, with a curved arrow below &quot;OC&quot; pointing right to &quot;Cathepsin K&quot;." width="909" height="1592">
+      <figcaption><b>Figure 370-4</b> Pathophysiologic mechanisms of inflammation and joint destruction. Genetic predisposition along with environmental factors may trigger the development of rheumatoid arthritis (RA), with subsequent synovial T-cell activation. CD4+ T cells become activated by antigen-presenting cells (APCs) through interactions between the T-cell receptor and class II MHC-peptide antigen (signal 1) with co-stimulation through the CD28-CD80/86 pathway, as well as other pathways (signal 2). In theory, ligands binding Toll-like receptors (TLRs) may further stimulate activation of APCs inside the joint. Synovial CD4+ T cells differentiate into T<sub>H</sub>1 and T<sub>H</sub>17 cells, each with their distinctive cytokine profile. CD4+ T<sub>H</sub> cells in turn activate B cells, some of which are destined to differentiate into autoantibody-producing plasma cells. Immune complexes, possibly comprised of rheumatoid factors (RFs) and anti–cyclic citrullinated peptides (CCP) antibodies, may form inside the joint, activating the complement pathway and amplifying inflammation. T effector cells stimulate synovial macrophages (M) and fibroblasts (SF) to secrete proinflammatory mediators, among which is tumor necrosis factor α (TNF-α). TNF-α upregulates adhesion molecules on endothelial cells, promoting leukocyte influx into the joint. It also stimulates the production of other inflammatory mediators, such as interleukin 1 (IL-1), IL-6, and granulocyte-macrophage colony-stimulating factor (GM-CSF). TNF-α has a critically important function in regulating the balance between bone destruction and formation. It upregulates the expression of dickkopf-1 (DKK-1), which can then internalize Wnt receptors on osteoblast precursors. Wnt is a soluble mediator that promotes osteoblastogenesis and bone formation. In RA, bone formation is inhibited through the Wnt pathway, presumably due to the action of elevated levels of DKK-1. In addition to inhibiting bone formation, TNF-α stimulates osteoclastogenesis. However, it is not sufficient by itself to induce the differentiation of osteoclast precursors (Pre-OC) into activated osteoclasts capable of eroding bone. Osteoclast differentiation requires the presence of macrophage colony-stimulating factor (M-CSF) and receptor activator of nuclear factor-κB (RANK) ligand (RANKL), which binds to RANK on the surface of Pre-OC. Inside the joint, RANKL is mainly derived from stromal cells, synovial fibroblasts, and T cells. Osteoprotegerin (OPG) acts as a decoy receptor for RANKL, thereby inhibiting osteoclastogenesis and bone loss. FGF, fibroblast growth factor; IFN, interferon; MMP, matrix metalloproteinase; TGF, transforming growth factor.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Read top to bottom across three tiers: (1) <strong>Trigger &amp; priming</strong>—genetics + environment engage APCs (TLR, MHC II, CD80) to deliver Signal 1 and Signal 2 to CD4<sup>+</sup> T cells, branching into T<sub>H</sub>1 and T<sub>H</sub>17; (2) <strong>Synovial amplification</strong>—T<sub>H</sub>/CD40L drives B cells to release RF and anti-CCP immune complexes, while T<sub>eff</sub> cells cross-talk with macrophages (M) and synovial fibroblasts (SF) releasing IL-1, IL-6, IL-8, IL-18, MMPs, and TNF-α; (3) <strong>Bone remodeling fork (bottom)</strong>—TNF-α simultaneously pushes a <strong>+</strong> arrow to Dkk-1 (blocking Wnt-driven osteoblast formation, OB) and a <strong>+</strong> arrow toward Pre-OC, which needs RANKL (blocked by OPG) and M-CSF to become a bone-eroding osteoclast (OC) secreting cathepsin K.</p>
+      </aside>
+    </figure>
+
+    <h3>Counterbalance, Signaling Cascades &amp; Autoreactive B Cells</h3>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Negative Regulator</span>
+        <h4>Regulatory T (Treg) Cells</h4>
+        <p>Produced in the thymus and induced in the periphery; defined by surface <strong>CD25</strong> and transcription factor <strong>forkhead box P3 (FOXP3)</strong>. Orchestrate dominant tolerance via cell contact and inhibitory cytokines (<strong>TGF-β, IL-10, IL-35</strong>). Heterogeneous and able to suppress T<sub>H</sub>1, T<sub>H</sub>2, and T<sub>H</sub>17 responses—though data supporting their role in suppressing inflammation in RA are <strong>inconclusive</strong>.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Intracellular Relay</span>
+        <h4>Signaling Pathways with Crosstalk</h4>
+        <p>Cytokines, chemokines, antibodies, and endogenous danger signals activate intracellular cascades across many cell types: <strong>Janus kinase (JAK)/signal transducers and activators of transcription (STAT)</strong> (JAKs are expressed in hematopoietic cells and play an important role in RA inflammation), <strong>spleen tyrosine kinase (Syk)</strong>, <strong>mitogen-activated protein kinases (MAPKs)</strong>, and <strong>nuclear factor-κB (NF-κB)</strong>.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Humoral Amplification</span>
+        <h4>Autoreactive B Cells &amp; Immune Complexes</h4>
+        <p>B cells mature into plasma cells producing <strong>RF</strong> and <strong>ACPA</strong>. RFs may form large intra-articular immune complexes that fix complement and promote proinflammatory cytokine and chemokine release; in mouse arthritis models, RF- and ACPA-containing immune complexes <strong>synergize</strong> with other mechanisms to exacerbate synovitis.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="How are Treg cells identified, and how strong is the evidence that they suppress inflammation in RA? Separately, how can RF-containing immune complexes amplify synovitis?">
+      <p><strong>Tregs</strong> express surface <strong>CD25</strong> and transcription factor <strong>FOXP3</strong> and secrete <strong>TGF-β, IL-10, and IL-35</strong>; although they can suppress T<sub>H</sub>1, T<sub>H</sub>2, and T<sub>H</sub>17 responses, data supporting their role in suppressing inflammation in RA remain <strong>inconclusive</strong>. <strong>RFs</strong> may form large intra-articular immune complexes that fix complement and drive proinflammatory cytokine and chemokine release, synergizing with ACPA-containing immune complexes in mouse arthritis models.</p>
+    </div>
+
+    <h3>Macrophages, Synovial Fibroblasts &amp; Single-Cell Synovial Subsets</h3>
+    <p>RA is often viewed as a <strong>macrophage-driven disease</strong> because macrophages are the predominant source of proinflammatory cytokines inside the joint, acting alongside synovial fibroblasts—the other major cellular driver in this microenvironment.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Macrophage-Like Synoviocytes</h4>
+        <ul>
+          <li>Predominant intra-articular source of proinflammatory cytokines</li>
+          <li>Key mediators: <strong>TNF-α, IL-1, IL-6, IL-12, IL-15, IL-18, and IL-23</strong></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Fibroblast-Like Synoviocytes</h4>
+        <ul>
+          <li>Produce cytokines <strong>IL-1, IL-6, TNF-α, IL-18, and GM-CSF</strong>, plus chemokines and <strong>vascular endothelial growth factor</strong></li>
+          <li>Secrete <strong>matrix metalloproteinases (MMPs)</strong> and other proteases chiefly responsible for articular cartilage breakdown</li>
+          <li>Promote inflammation and synovial proliferation</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Five Actions of TNF-α in Synovial Inflammation</p>
+      <p>TNF-α is a pivotal cytokine that: (1) upregulates adhesion molecules on endothelial cells to promote leukocyte influx, (2) activates synovial fibroblasts, (3) stimulates angiogenesis, (4) promotes pain receptor sensitizing pathways, and (5) drives osteoclastogenesis.</p>
+    </aside>
+
+    <p>Recent synovial tissue studies combining histology and <strong>single-cell RNA expression</strong> show patients vary in their relative abundance of myeloid cells, T cells, B cells, synovial fibroblasts, and endothelial cells—most samples are populated by T cells, fibroblasts, and myeloid cells—pointing to distinct cellular phenotypes that may eventually help guide personalized treatment approaches (pending further research).</p>
+
+    <div class="compare">
+      <div>
+        <h4>Four Key Cell Populations Highlighted</h4>
+        <ul>
+          <li>IFN-γ–secreting <strong>granzyme K<sup>+</sup> CD8<sup>+</sup> T cells</strong></li>
+          <li><strong>Peripheral helper CD4<sup>+</sup> T cells</strong></li>
+          <li><strong>Activated sublining fibroblasts</strong></li>
+          <li><strong>Proinflammatory monocytes</strong></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Synovial Tissue Phenotypes</h4>
+        <ul>
+          <li>Predominately myeloid</li>
+          <li>T and B cell</li>
+          <li>T cell and myeloid</li>
+          <li>Paucity of immune cells (dominated by endothelial cells and fibroblasts)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Why is RA often described as a macrophage-driven disease, yet synovial fibroblasts are equally critical to joint destruction?">
+      <p><strong>Macrophage-like synoviocytes</strong> are the predominant intra-articular source of proinflammatory cytokines (TNF-α, IL-1, IL-6, IL-12, IL-15, IL-18, and IL-23), whereas <strong>synovial fibroblasts</strong> secrete matrix metalloproteinases (MMPs) and other proteases chiefly responsible for breaking down articular cartilage—while also producing IL-1, IL-6, TNF-α, IL-18, GM-CSF, chemokines, and VEGF.</p>
+    </div>
+
+    <h3>Bone Erosion vs. Impaired Bone Formation</h3>
+    <p>Focal bone erosion reflects two simultaneous defects at sites of inflammation: <strong>accelerated osteoclast-driven bone loss</strong> and <strong>actively suppressed osteoblast-driven bone formation</strong>.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Osteoclast Activation (Bone Resorption)</h4>
+        <ul>
+          <li><strong>RANKL</strong> (from stromal cells, synovial fibroblasts, and T cells) binds <strong>RANK</strong> on osteoclast progenitors to drive differentiation and resorption</li>
+          <li>Monocytic synovial precursors exposed to <strong>M-CSF and RANKL</strong> fuse into polykaryons termed <i>preosteoclasts</i>, then form osteoclasts with a ruffled membrane</li>
+          <li><strong>OPG</strong> acts as a decoy receptor for RANKL, blocking osteoclast formation</li>
+          <li><strong>TNF-α, IL-1, IL-6, and IL-17</strong> promote osteoclastogenesis by raising RANKL expression</li>
+          <li>Osteoclasts secrete <strong>cathepsin K</strong>, a cysteine protease cleaving collagen and contributing to generalized bone loss and osteoporosis</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Wnt / DKK-1 Axis (Suppressed Bone Formation)</h4>
+        <ul>
+          <li>Inflammation suppresses repair: <strong>TNF-α</strong> enhances expression of <strong>dickkopf-1 (DKK-1)</strong></li>
+          <li>DKK-1 inhibits the <strong>Wnt</strong> pathway—soluble glycoproteins that bind cell-surface <strong>frizzled (fz)</strong> and <strong>low-density lipoprotein (LDL) receptor–related proteins (LRPs)</strong> to promote cell growth, osteoblast differentiation, and bone formation</li>
+          <li>In animal models, higher DKK-1 aligns with decreased bone formation; DKK-1 inhibition protects against structural joint damage</li>
+          <li>Wnt proteins also induce <strong>OPG</strong> formation, shutting down bone resorption and tightly regulating the resorption/formation balance</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="widget" id="w-pathogenesis-circuit">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Bone-Remodeling Balance Simulator (RANKL/OPG vs. DKK-1/Wnt)</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Toggle the inflammatory microenvironment to trace the qualitative direction of every signal described in the text (no arbitrary numeric scores):</p>
+        <div class="w-choices" role="group" aria-label="Bone microenvironment state">
+          <button type="button" data-state="ra" aria-pressed="true">Active RA (TNF-α↑)</button>
+          <button type="button" data-state="opg" aria-pressed="false">OPG / Wnt Intact (Brake On)</button>
+          <button type="button" data-state="dkk-block" aria-pressed="false">DKK-1 Inhibition (Animal Model)</button>
+        </div>
+        <div class="pc-seesaw" aria-live="polite">
+          <div class="pc-bar-wrap">
+            <div class="pc-bar-lbl"><span>Osteoclastogenesis &amp; erosion drive</span><span id="pc-resorb-lbl">High</span></div>
+            <div class="pc-track"><i class="pc-fill resorb" id="pc-resorb-bar" style="width:88%"></i></div>
+          </div>
+          <div class="pc-bar-wrap">
+            <div class="pc-bar-lbl"><span>Wnt-driven osteoblastogenesis &amp; OPG induction</span><span id="pc-form-lbl">Suppressed</span></div>
+            <div class="pc-track"><i class="pc-fill form" id="pc-form-bar" style="width:18%"></i></div>
+          </div>
+          <div class="pc-steps" id="pc-nodes"></div>
+          <div class="w-feedback no" id="pc-summary">Loading pathway state…</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Why is TNF-α alone insufficient to produce bone-eroding osteoclasts, and how does TNF-α simultaneously impair bone repair?">
+      <p>Differentiating monocytic osteoclast precursors (preosteoclasts) into active osteoclasts requires <strong>M-CSF and RANKL</strong> binding RANK on preosteoclasts—TNF-α amplifies osteoclastogenesis by boosting RANKL expression, but cannot replace M-CSF/RANKL on its own (Fig. 370-4). Simultaneously, TNF-α increases <strong>DKK-1</strong>, which inhibits the <strong>Wnt</strong> pathway (reducing osteoblast differentiation and Wnt-mediated OPG induction), suppressing bone formation while resorption accelerates.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="diagnosis" data-toc="Diagnosis">
+    <h2>Diagnosis</h2>
+    <p><strong>Main idea:</strong> Diagnosing RA clinically rests on recognizing chronic inflammatory arthritis and its typical joint pattern, corroborated by lab and imaging studies; the <strong>2010 ACR-EULAR classification criteria</strong> (Table 370-1) target early disease so disease-modifying therapy can begin sooner.</p>
+
+    <p>In 2010, a collaborative effort between the American College of Rheumatology (ACR) and the European League Against Rheumatism (EULAR) revised the 1987 ACR classification criteria to improve early recognition and identify patients who would benefit from early introduction of disease-modifying therapy. Items sum to a score of <strong>0–10</strong>, with <strong>≥6</strong> fulfilling requirements for definite RA. About <strong>three-fourths</strong> of patients with the clinical and radiographic features of RA test positive for RF and/or ACPA (seropositive), while the remaining <strong>one-fourth</strong> test negative for RF and/or ACPA (seronegative).</p>
+
+    <div class="compare">
+      <div>
+        <h4>Earlier Classification Schemes (1987 ACR)</h4>
+        <ul>
+          <li>Required symptoms to be present for <strong>&gt;6 weeks</strong></li>
+          <li>Did not include serum ACPA testing</li>
+          <li>Features such as rheumatoid nodules or radiographic erosions rarely appear in early RA</li>
+        </ul>
+      </div>
+      <div>
+        <h4>2010 ACR-EULAR Criteria (Early Disease)</h4>
+        <ul>
+          <li>Does <strong>not</strong> mandate symptoms &gt;6 weeks (scores &lt;6 wk = 0, ≥6 wk = 1), noting virus-related polyarthritis mimicking RA with transient RF usually lasts only 2–3 weeks</li>
+          <li>Adds serum <strong>ACPA</strong>, carrying greater specificity for RA than RF</li>
+          <li>Omits rheumatoid nodules and radiographic joint damage (useful later in established disease)</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book states previous classification schemes required symptoms for <span class="book-as-printed">&gt;6 weeks</span>; the 1987 ARA/ACR revised classification criteria required criteria 1–4 to be present for <strong>at least 6 weeks (≥6 weeks)</strong>.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/3358796/">Arnett et al., Arthritis Rheum 1988;31(3):315–324 (PMID 3358796)</a>
+    </aside>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Classification Criteria ≠ Diagnostic Criteria</p>
+      <p>The 2010 ACR-EULAR criteria are <strong>classification criteria</strong>, not diagnostic criteria. They distinguish newly presenting patients with definite synovitis who have a high likelihood of evolving into chronic, persistent synovitis and joint damage. Radiographic joint erosions or subcutaneous nodules may still inform the diagnosis in later stages.</p>
+    </aside>
+
+    <div class="table-block" id="table-370-1">
+      <p class="table-cap"><span class="t-label">Table 370-1</span><span class="t-title">Classification Criteria for Rheumatoid Arthritis</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th scope="col"></th>
+      <th scope="col"></th>
+      <th scope="col">SCORE</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td rowspan="5">Joint involvement</td>
+      <td>1 large joint (shoulder, elbow, hip, knee, ankle)</td>
+      <td>0</td>
+      </tr>
+      <tr>
+      <td>2–10 large joints</td>
+      <td>1</td>
+      </tr>
+      <tr>
+      <td>1–3 small joints (MCP, PIP, thumb IP, MTP, wrists)</td>
+      <td>2</td>
+      </tr>
+      <tr>
+      <td>4–10 small joints</td>
+      <td>3</td>
+      </tr>
+      <tr>
+      <td>&gt;10 joints (at least 1 small joint)</td>
+      <td>5</td>
+      </tr>
+      <tr>
+      <td rowspan="3">Serology</td>
+      <td>Negative RF and negative ACPA</td>
+      <td>0</td>
+      </tr>
+      <tr>
+      <td>Low-positive RF or low-positive anti-CCP antibodies (≤3 times ULN)</td>
+      <td>2</td>
+      </tr>
+      <tr>
+      <td>High-positive RF or high-positive anti-CCP antibodies (&gt;3 times ULN)</td>
+      <td>3</td>
+      </tr>
+      <tr>
+      <td rowspan="2">Acute-phase reactants</td>
+      <td>Normal CRP and normal ESR</td>
+      <td>0</td>
+      </tr>
+      <tr>
+      <td>Abnormal CRP or abnormal ESR</td>
+      <td>1</td>
+      </tr>
+      <tr>
+      <td rowspan="2">Duration of symptoms</td>
+      <td>&lt;6 weeks</td>
+      <td>0</td>
+      </tr>
+      <tr>
+      <td>≥6 weeks</td>
+      <td>1</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Note: These criteria are aimed at classification of newly presenting patients who have at least one joint with definite clinical synovitis that is not better explained by another disease. A score of ≥6 fulfills requirements for definite RA. Abbreviations: ACPA, anti-citrullinated peptide antibodies; CCP, cyclic citrullinated peptides; CRP, C-reactive protein; ESR, erythrocyte sedimentation rate; IP, interphalangeal joint; MCP, metacarpophalangeal joint; MTP, metatarsophalangeal joint; PIP, proximal interphalangeal joint; RF, rheumatoid factor; ULN, upper limit of normal. Source: Reproduced with permission from D Aletaha et al: 2010 Rheumatoid arthritis classification criteria: An American College of Rheumatology/European League Against Rheumatism collaborative initiative. Arthritis Rheum 62:2569, 2010.</p>
+    </div>
+
+    <div class="widget" id="w-acr-calculator">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Calculator</span>
+        <h4>2010 ACR-EULAR RA Classification Score (Table 370-1)</h4>
+      </div>
+      <div class="w-body">
+        <div class="acr-presets" role="group" aria-label="Sample clinical presets">
+          <button type="button" class="btn" data-preset="early-ccp">Preset: Early CCP+ (3 wk)</button>
+          <button type="button" class="btn" data-preset="viral">Preset: Viral Mimic (2 wk)</button>
+          <button type="button" class="btn" data-preset="seroneg">Preset: Seronegative Chronic</button>
+        </div>
+        <div class="acr-gate">
+          <label class="w-check"><input type="checkbox" id="acr-synovitis" checked><span><strong>Prerequisite:</strong> ≥1 joint with definite clinical synovitis not better explained by another disease</span></label>
+        </div>
+        <div class="acr-grid">
+          <div>
+            <div class="acr-group">
+              <span class="acr-label">1. Joint Involvement (0–5)</span>
+              <div class="w-choices" data-domain="joint" role="group" aria-label="Joint involvement">
+                <button type="button" data-val="0" aria-pressed="false">1 large (0)</button>
+                <button type="button" data-val="1" aria-pressed="false">2–10 large (1)</button>
+                <button type="button" data-val="2" aria-pressed="false">1–3 small (2)</button>
+                <button type="button" data-val="3" aria-pressed="true">4–10 small (3)</button>
+                <button type="button" data-val="5" aria-pressed="false">&gt;10 incl. ≥1 small (5)</button>
+              </div>
+            </div>
+            <div class="acr-group">
+              <span class="acr-label">2. Serology (0–3)</span>
+              <div class="w-choices" data-domain="serology" role="group" aria-label="Serology">
+                <button type="button" data-val="0" aria-pressed="false">Neg RF &amp; ACPA (0)</button>
+                <button type="button" data-val="2" aria-pressed="false">Low+ ≤3× ULN (2)</button>
+                <button type="button" data-val="3" aria-pressed="true">High+ &gt;3× ULN (3)</button>
+              </div>
+            </div>
+            <div class="acr-group">
+              <span class="acr-label">3. Acute-Phase Reactants (0–1)</span>
+              <div class="w-choices" data-domain="apr" role="group" aria-label="Acute-phase reactants">
+                <button type="button" data-val="0" aria-pressed="false">Normal CRP &amp; ESR (0)</button>
+                <button type="button" data-val="1" aria-pressed="true">Abnormal CRP or ESR (1)</button>
+              </div>
+            </div>
+            <div class="acr-group">
+              <span class="acr-label">4. Symptom Duration (0–1)</span>
+              <div class="w-choices" data-domain="duration" role="group" aria-label="Symptom duration">
+                <button type="button" data-val="0" aria-pressed="true">&lt;6 weeks (0)</button>
+                <button type="button" data-val="1" aria-pressed="false">≥6 weeks (1)</button>
+              </div>
+            </div>
+          </div>
+          <div class="w-out" aria-live="polite">
+            <div class="w-big" id="acr-total">7 / 10</div>
+            <div class="meter"><i id="acr-bar" class="met" style="width:70%"></i></div>
+            <div class="acr-breakdown" id="acr-breakdown"></div>
+            <div class="w-feedback ok" id="acr-verdict">Meets definite RA threshold (score ≥6).</div>
+            <p class="w-note" style="margin-top:8px;">Reminder: Classification criteria apply only after excluding another disease that better explains the synovitis.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient has 3 weeks of definite synovitis in 6 small hand joints, high-positive anti-CCP (&gt;3× ULN), and elevated CRP—no alternative diagnosis fits. Do they fulfill the 2010 ACR-EULAR threshold for definite RA?">
+      <p><strong>Yes — score 7/10</strong> (4–10 small joints = 3, high-positive anti-CCP = 3, abnormal CRP = 1, duration &lt;6 weeks = 0). Unlike older criteria (printed as &gt;6 weeks in the book; see Correction above: ≥6 weeks in 1987 criteria), the 2010 criteria drop that mandatory duration gate so high-risk early synovitis can be classified promptly, while duration ≥6 weeks simply adds 1 point to help separate self-limited viral mimics (typically lasting 2–3 weeks).</p>
+    </div>
+
+    <h3>Differential Diagnosis of RA</h3>
+    <p>The differential diagnosis encompasses all types of acute and chronic inflammatory arthritides, differentiated by clinical course, pattern of joint involvement, extraarticular organ disease, and ancillary laboratory studies:</p>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">CTD Mimic · 50% RF+</span>
+        <h4>Primary Sjögren’s Syndrome</h4>
+        <p>Predominately causes dry eyes and dry mouth, often with polyarthralgia and mild RA-like inflammatory synovitis. <strong>50% test positive for RF</strong>, risking confusion with early RA; however, most are <strong>ANA-positive</strong> and roughly <strong>two-thirds</strong> have detectable <strong>anti-Ro/SSA</strong> antibodies.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Enthesopathic Mimic</span>
+        <h4>Spondyloarthropathies</h4>
+        <p>Psoriatic arthritis or enteropathy-associated arthritis can resemble RA. Distinguished by <strong>sacroiliitis</strong>, other <strong>enthesopathic features</strong>, and underlying <strong>psoriasis</strong> or <strong>inflammatory bowel disease</strong>, respectively.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Elderly Girdle Mimic</span>
+        <h4>Polymyalgia Rheumatica (PMR)</h4>
+        <p>In elderly patients, seronegative RA can be hard to separate from PMR—a chronic inflammatory disorder featuring <strong>neck/shoulder girdle and lower back/hip girdle pain and stiffness</strong> (<a href="ch375-s1.html">Chap. 375</a>). PMR occasionally involves distal limbs, whereas RA predominately targets wrists/hands and ankles/feet, especially at onset.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Elderly / Edema Mimic</span>
+        <h4>RS3PE &amp; Paraneoplastic Syndromes</h4>
+        <p><strong>Remitting seronegative symmetrical synovitis with pitting edema (RS3PE)</strong> is relatively rare and features prominent <strong>distal limb pitting edema</strong> (unusual in RA), responding promptly to <strong>low doses of prednisone</strong>. Paraneoplastic syndromes can also mimic early RA.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Crystal Mimic</span>
+        <h4>Chronic Tophaceous Gout</h4>
+        <p>In some cases, chronic tophaceous gout mimics severe RA, and <strong>tophi</strong> may be confused with <strong>rheumatoid nodules</strong>.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Viral Mimic · 50% RF+</span>
+        <h4>Hepatitis C–Related Arthropathy</h4>
+        <p>Often involves the <strong>small joints of the hands</strong> and is associated in <strong>half the cases</strong> with a positive <strong>RF</strong>, but generally <strong>not ACPA</strong>.</p>
+      </div>
+    </div>
+
+    <div class="widget" id="w-ddx-case">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Bedside Mimics</span>
+        <h4>Match the RA Mimic: 4 Differential Vignettes</h4>
+      </div>
+      <div class="w-body">
+        <div class="ddx-nav" role="group" aria-label="Select vignette">
+          <button type="button" class="btn" data-case="0" aria-pressed="true">Case 1</button>
+          <button type="button" class="btn" data-case="1" aria-pressed="false">Case 2</button>
+          <button type="button" class="btn" data-case="2" aria-pressed="false">Case 3</button>
+          <button type="button" class="btn" data-case="3" aria-pressed="false">Case 4</button>
+        </div>
+        <div class="ddx-stem" id="ddx-stem">Loading clinical vignette…</div>
+        <div class="w-choices" id="ddx-options" role="group" aria-label="Diagnosis choices"></div>
+        <div class="w-feedback" id="ddx-fb" hidden aria-live="polite"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="laboratory-features" data-toc="Labs, Fluid &amp; Imaging">
+    <h2>Laboratory Features</h2>
+    <p><strong>Main idea:</strong> Nonspecific inflammatory markers (ESR, CRP) often rise in RA, while pairing <strong>RF</strong> with <strong>anti-CCP</strong> sharpens diagnostic specificity and prognosis; arthrocentesis confirms inflammatory neutrophil-rich fluid while ruling out mimics, and ultrasound/MRI uncover synovitis and marrow edema before plain x-rays show erosions.</p>
+
+    <div class="stats" aria-label="Key RA serology figures">
+      <div class="stat"><span class="n">75%</span><span class="l">Serum IgM RF positivity in RA</span></div>
+      <div class="stat"><span class="n">~95%</span><span class="l">Anti-CCP diagnostic specificity</span></div>
+      <div class="stat"><span class="n">1–5%</span><span class="l">Low-level RF in healthy people</span></div>
+      <div class="stat"><span class="n">~30%</span><span class="l">ANA positivity in RA</span></div>
+    </div>
+
+    <p>Patients with systemic inflammatory diseases such as RA frequently present with elevated nonspecific inflammatory markers such as <strong>ESR</strong> or <strong>CRP</strong>. Testing for serum <strong>RF</strong> and <strong>anti-cyclic citrullinated peptide (CCP)</strong> antibodies helps differentiate RA from other polyarticular diseases, although RF lacks diagnostic specificity and appears in several other chronic inflammatory conditions featuring arthritis.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Rheumatoid Factor (RF)</h4>
+        <ul>
+          <li>Occurs as <strong>IgM, IgG, and IgA isotypes</strong>; commercial laboratories most frequently measure the <strong>IgM</strong> isotype</li>
+          <li>Detected in <strong>75%</strong> of patients with RA — a negative result does <strong>not</strong> exclude RA</li>
+          <li><strong>Connective tissue mimics:</strong> primary Sjögren’s syndrome, systemic lupus erythematosus, type II mixed essential cryoglobulinemia</li>
+          <li><strong>Chronic infections:</strong> subacute bacterial endocarditis, hepatitis B, and hepatitis C</li>
+          <li><strong>Healthy population:</strong> detected (mostly at low levels) in <strong>1–5%</strong></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Anti-CCP Antibodies</h4>
+        <ul>
+          <li>Roughly the <strong>same sensitivity</strong> as serum RF for diagnosing RA</li>
+          <li>Diagnostic specificity approaches <strong>95%</strong> — useful in early inflammatory arthritis for distinguishing RA from other arthritides</li>
+          <li><strong>Incremental value of dual testing:</strong> some RA patients are RF-positive/anti-CCP–negative and vice versa</li>
+          <li><strong>Prognostic value:</strong> both RF and anti-CCP carry prognostic significance, with <strong>anti-CCP antibodies showing the most value for predicting worse outcomes</strong></li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Other Autoantibodies in RA (ANA &amp; ANCA)</p>
+      <p>Approximately <strong>30%</strong> of patients with RA test positive for antinuclear antibodies (ANAs), and sera from some patients contain antineutrophil cytoplasmic antibodies (ANCAs; particularly <strong>p-ANCAs</strong>). However, patients with RA are <strong>not</strong> expected to test positive for <strong>anti-MPO</strong> or <strong>anti-PR3</strong> antibodies as seen in ANCA-associated vasculitis.</p>
+    </aside>
+
+    <h3>Synovial Fluid Analysis</h3>
+    <p>Synovial fluid in RA reflects an acute inflammatory state. White blood cell (WBC) counts vary widely but generally range between <strong>5000 and 50,000 WBC/μL</strong>, compared with <strong>&lt;2000 WBC/μL</strong> in a noninflammatory condition such as osteoarthritis. In sharp contrast to synovial tissue, the overwhelming cell type in RA synovial fluid is the <strong>neutrophil</strong>. Clinically, synovial fluid analysis is most useful for confirming an inflammatory arthritis (versus osteoarthritis) while excluding <strong>infection</strong> or a <strong>crystal-induced arthritis</strong> such as gout or pseudogout (<a href="ch384-s1.html">Chap. 384</a>).</p>
+
+    <h3>Joint Imaging</h3>
+    <p>Joint imaging both aids diagnosis and tracks progression of joint damage. <strong>Plain x-ray</strong> is the most common modality for diagnosis and routine monitoring, but it is limited to visualizing bony structures and inferring articular cartilage state from joint space narrowing. <strong>MRI</strong> and <strong>ultrasound</strong> (especially musculoskeletal ultrasound with power Doppler, increasingly used in rheumatology practice for detecting synovitis and bone erosion) add detection of soft tissue abnormalities—<strong>synovitis, tenosynovitis, and effusions</strong>—alongside greater sensitivity for bony abnormalities, guiding clinical decision-making in selected cases.</p>
+
+    <div class="widget" id="w-sf-imaging">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Diagnostics</span>
+        <h4>Synovial Fluid WBC Classifier &amp; Imaging Modality Picker</h4>
+      </div>
+      <div class="w-body">
+        <div class="sf-mode" role="group" aria-label="Diagnostic tool view">
+          <button type="button" class="btn" data-sf-tab="fluid" aria-pressed="true">Synovial Fluid WBC</button>
+          <button type="button" class="btn" data-sf-tab="imaging" aria-pressed="false">Imaging Modality Chooser</button>
+        </div>
+
+        <div class="sf-panel" data-sf-panel="fluid">
+          <div class="w-row">
+            <label for="sf-wbc">Synovial fluid WBC count</label>
+            <output id="sf-wbc-out" for="sf-wbc">18,000 WBC/μL</output>
+            <input id="sf-wbc" type="range" min="200" max="60000" step="200" value="18000">
+          </div>
+          <div class="sf-scale"><span>200</span><span>2,000 (OA cutoff)</span><span>5,000–50,000 (RA)</span><span>60,000</span></div>
+          <div class="w-out" aria-live="polite" style="margin-top:10px;">
+            <div class="w-big" id="sf-class">Inflammatory Range (RA-Compatible)</div>
+            <div class="meter"><i id="sf-bar" style="width:30%"></i></div>
+            <p class="w-note" id="sf-note">Loading synovial fluid interpretation…</p>
+          </div>
+        </div>
+
+        <div class="sf-panel" data-sf-panel="imaging" hidden>
+          <p class="w-note">Choose a bedside imaging question to highlight the modality best matched to that task:</p>
+          <div class="w-choices" role="group" aria-label="Imaging clinical scenario">
+            <button type="button" data-img-q="monitor" aria-pressed="true">Routine diagnosis &amp; tracking</button>
+            <button type="button" data-img-q="marrow" aria-pressed="false">Early marrow edema</button>
+            <button type="button" data-img-q="bedside" aria-pressed="false">Portable vascular synovitis</button>
+          </div>
+          <div class="img-cards">
+            <div class="img-card picked" data-img-card="xray">
+              <span class="ic-tag">Baseline Standard</span>
+              <h5>Plain Radiography</h5>
+              <p>Most common modality for diagnosis and monitoring. Shows bony structure; infers cartilage loss from symmetric joint space narrowing. Limited soft tissue detail.</p>
+            </div>
+            <div class="img-card" data-img-card="mri">
+              <span class="ic-tag">Highest Sensitivity</span>
+              <h5>MRI</h5>
+              <p>Best sensitivity for synovitis, effusions, early bone changes, and <strong>bone marrow edema</strong> (predicts future erosions). Limited by cost and availability.</p>
+            </div>
+            <div class="img-card" data-img-card="us">
+              <span class="ic-tag">Power Color Doppler</span>
+              <h5>Ultrasound</h5>
+              <p>Detects more erosions than plain x-ray in accessible joints plus synovitis and vascularity. Portable, no radiation, lower cost than MRI; operator-dependent.</p>
+            </div>
+          </div>
+          <div class="w-feedback ok" id="sf-img-fb" style="margin-top:10px;" aria-live="polite">Loading modality guidance…</div>
+        </div>
+      </div>
+    </div>
+
+    <h4>Plain Radiography</h4>
+    <p>Classically, the <strong>initial</strong> radiographic finding in RA is <strong>periarticular osteopenia</strong>, though practically speaking it is difficult to appreciate on plain films—particularly digitalized images. Other plain-film findings include:</p>
+    <ul>
+      <li><strong>Soft tissue swelling</strong></li>
+      <li><strong>Symmetric joint space loss</strong></li>
+      <li><strong>Juxtaarticular and subchondral erosions</strong>, most frequently in the wrists and hands (MCPs and PIPs) and feet (MTPs); in the feet, the <strong>lateral aspect of the fifth MTP</strong> is often targeted first, though other MTP joints may be involved simultaneously</li>
+      <li><strong>Advanced RA:</strong> severe destruction including <strong>joint subluxation and collapse</strong> (Fig. 370-5)</li>
+    </ul>
+
+    <h4>MRI</h4>
+    <p>MRI offers the <strong>greatest sensitivity</strong> for detecting synovitis, joint effusions, and early bone and bone marrow changes—soft tissue abnormalities that often occur before osseous changes appear on x-ray. <strong>Bone marrow edema</strong> is an early sign of inflammatory joint disease that can <strong>predict subsequent erosions</strong> on plain radiographs as well as MRI scans. Cost and availability remain the main factors limiting routine clinical use.</p>
+
+    <h4>Ultrasound</h4>
+    <p>Ultrasound, including <strong>power color Doppler</strong>, detects more erosions than plain radiography—especially in easily accessible joints—and reliably identifies synovitis, including increased joint vascularity indicative of inflammation. Its usefulness depends on the <strong>experience of the sonographer</strong>, but portability, lack of radiation, and lower expense relative to MRI make it an attractive clinical tool (Fig. 370-6). See Videos 370-1, 370-2, and 370-3.</p>
+
+    <h3>Quick Distinction Flip Cards</h3>
+    <div class="flip-grid">
+      <div class="flip"><div class="front">Synovial <em>Tissue</em> vs. Synovial <em>Fluid</em></div><div class="back"><strong>Tissue:</strong> T cells make up 30–50% of the infiltrate (diffuse or follicle-like). <strong>Fluid:</strong> overwhelmingly neutrophils (5000–50,000 WBC/μL).</div></div>
+      <div class="flip"><div class="front">RF vs. Anti-CCP</div><div class="back">Similar sensitivity (75% for IgM RF); anti-CCP specificity approaches <strong>95%</strong> and better predicts worse outcomes.</div></div>
+      <div class="flip"><div class="front">p-ANCA vs. Anti-MPO / Anti-PR3 in RA</div><div class="back">Some RA sera contain p-ANCA, but <strong>anti-MPO and anti-PR3</strong> are not expected in RA (unlike ANCA-associated vasculitis).</div></div>
+      <div class="flip"><div class="front">Lateral 5th MTP vs. Radial MCP</div><div class="back">Typical early erosion sites: <strong>radial MCP</strong> (next to tendon, collateral ligament, and synovial insertions) and <strong>lateral 5th MTP</strong> on foot x-rays.</div></div>
+    </div>
+
+    <div class="reveal" data-q="A 58-year-old woman with suspected RA undergoes knee aspiration showing 22,000 WBC/μL (88% neutrophils). Does this match RA, and what two diagnoses must still be excluded before attributing it solely to RA?">
+      <p><strong>Yes</strong> — 22,000 WBC/μL falls squarely within the typical RA range (<strong>5000–50,000 WBC/μL</strong>, versus &lt;2000 WBC/μL in osteoarthritis), and neutrophils overwhelmingly dominate RA synovial <em>fluid</em> (unlike T-cell–rich synovial <em>tissue</em>). Even so, arthrocentesis must always exclude <strong>infection</strong> and <strong>crystal-induced arthritis</strong> (gout or pseudogout; <a href="ch384-s1.html">Chap. 384</a>).</p>
+    </div>
+
+    <div class="reveal" data-q="A newly presenting patient with wrist and MCP synovitis has completely normal digital hand radiographs. Why does this not rule out early erosive disease, and how do MRI and power Doppler ultrasound differ as next steps?">
+      <p>Plain radiography cannot directly visualize synovitis, tenosynovitis, effusions, or marrow inflammation, and classic early <strong>periarticular osteopenia</strong> is hard to appreciate on digitalized images. <strong>MRI</strong> offers the highest sensitivity and detects <strong>bone marrow edema</strong> (which predicts later erosions), but is limited by cost and availability; <strong>power color Doppler ultrasound</strong> is portable, radiation-free, less expensive than MRI, and detects vascular synovitis and accessible erosions more sensitively than x-ray, though its yield depends on sonographer experience.</p>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 370 · Pathology">[
+        {"q": "Which two cell types form the normal synovial lining, and which is most abundant?", "a": "Type A synoviocytes (macrophage-derived) and type B synoviocytes (fibroblast-derived). Type B synovial fibroblasts are the most abundant and produce collagen, fibronectin, and laminin."},
+        {"q": "What are the two main constituents of normal synovial fluid, and what is its origin?", "a": "Hyaluronan (a glycosaminoglycan giving viscosity) and lubricin, which together lubricate articular cartilage. Synovial fluid is an ultrafiltrate of blood diffusing across the synovial membrane."},
+        {"q": "Name the three pathologic hallmarks of rheumatoid arthritis.", "a": "Synovial inflammation and proliferation (pannus), focal bone erosions, and thinning of articular cartilage."},
+        {"q": "What percentage of the RA synovial inflammatory infiltrate consists of T cells, and how many cell types are present?", "a": "T cells compose 30–50% of the infiltrate. At least six cell types are present: T cells, B cells, plasma cells, dendritic cells, mast cells, and (to a lesser extent) granulocytes."},
+        {"q": "What are the two topographical patterns of lymphocyte organization in RA synovium?", "a": "Most often lymphocytes are diffusely organized among resident cells; in some cases B cells, T cells, and dendritic cells form lymphoid follicles and germinal center–like structures."},
+        {"q": "List the three forms of bone loss seen in rheumatoid arthritis.", "a": "Focal bone erosions (osteoclast-mediated at the pannus-bone interface), periarticular osteopenia (metaphyseal trabecular thinning tied to MRI bone marrow lesions), and generalized osteoporosis (fragility fractures)."},
+        {"q": "Why do focal bone erosions typically appear at the radial aspect of MCP joints?", "a": "Osteoclasts create resorption lacunae where the synovial membrane inserts into periosteum near the cartilage rim and ligament/tendon sheath attachments—juxtaposed to the radial MCP sites."},
+        {"q": "Describe the MRI appearance and prognostic meaning of periarticular bone marrow lesions.", "a": "They are water-rich, low-fat signal alterations representing vascularized inflammatory tissue in bone marrow adjacent to inflamed joints. They are often the forerunner of bone erosions and show an endosteal osteoblast/osteoid response."},
+        {"q": "Name the four zones of articular cartilage and where RA proteoglycan loss is most evident.", "a": "Superficial, middle, deep, and calcified cartilage zones (housing chondrocytes). Generalized proteoglycan loss is most evident in the superficial zone adjacent to synovial fluid."},
+        {"q": "Which enzyme modifies peptides targeted by ACPAs, and which four matrix proteins carry citrullinated epitopes?", "a": "PADI4 modifies the peptides recognized by ACPAs, which bind citrulline-containing regions of filaggrin, keratin, fibrinogen, and vimentin (at higher levels in joint fluid than serum)."},
+        {"q": "Which TLRs are abundantly expressed by synovial fibroblasts in early RA, and what do TLRs 2, 3, 4, and 9 detect?", "a": "TLRs 2, 3, and 4 are abundant in early RA fibroblasts. TLR4 binds LPS/HSPs, TLR2 lipoproteins, TLR3 dsRNA viruses, and TLR9 unmethylated bacterial CpG DNA (4 of the 10 human TLRs)."},
+        {"q": "What two signals activate CD4<sup>+</sup> T cells inside the rheumatoid joint?", "a": "Signal 1: TCR binding peptide-MHC on an APC. Signal 2: CD28 binding CD80/86 on the APC."},
+        {"q": "Which cytokines induce human T<sub>H</sub>17 differentiation, and why was IL-17 blockade surprising in RA trials?", "a": "TGF-β, IL-1, IL-6, and IL-23 induce T<sub>H</sub>17 cells (secreting IL-17, IL-21, IL-22, TNF-α, IL-26, IL-6, GM-CSF). Although IL-17 promotes inflammation and bone destruction, anti–IL-17/IL-17R antibodies were not particularly effective in RA trials."},
+        {"q": "How are regulatory T (Treg) cells identified, and which inhibitory cytokines do they secrete?", "a": "They express surface CD25 and transcription factor FOXP3, secreting TGF-β, IL-10, and IL-35; however, data supporting their ability to suppress inflammation in RA remain inconclusive."},
+        {"q": "Name four intracellular signaling cascades activated in RA inflammation.", "a": "JAK/STAT (some transducers such as JAKs are expressed in hematopoietic cells), Syk, MAPKs, and NF-κB—all exhibiting substantial crosstalk across cell types."},
+        {"q": "What are the five major proinflammatory actions of TNF-α in RA synovium?", "a": "Upregulates endothelial adhesion molecules (leukocyte influx), activates synovial fibroblasts, stimulates angiogenesis, promotes pain receptor sensitizing pathways, and drives osteoclastogenesis."},
+        {"q": "Which four synovial cell populations were highlighted by single-cell RNA and histology studies?", "a": "IFN-γ–secreting granzyme K<sup>+</sup> CD8<sup>+</sup> T cells, peripheral helper CD4<sup>+</sup> T cells, activated sublining fibroblasts, and proinflammatory monocytes."},
+        {"q": "Contrast the roles of RANKL, M-CSF, OPG, and cathepsin K in bone erosion.", "a": "M-CSF and RANKL (from stromal cells, fibroblasts, T cells) drive monocytic precursors into preosteoclasts and osteoclasts via RANK. OPG is a decoy receptor blocking RANKL; osteoclasts secrete cathepsin K to cleave collagen."},
+        {"q": "How does TNF-α suppress bone formation, and how does Wnt affect bone resorption?", "a": "TNF-α upregulates DKK-1, which inhibits the Wnt pathway (frizzled/LRP receptors), suppressing osteoblast differentiation. Wnt also induces OPG to shut down bone resorption."},
+        {"q": "What score defines definite RA in the 2010 ACR-EULAR criteria, and what prerequisite must be met first?", "a": "A score of ≥6 out of 10 fulfills definite RA, but only in newly presenting patients with ≥1 joint showing definite clinical synovitis not better explained by another disease."},
+        {"q": "What proportion of RA patients are seropositive versus seronegative for RF and/or ACPA?", "a": "Roughly three-fourths are seropositive and one-fourth are seronegative for RF and/or ACPA."},
+        {"q": "How does primary Sjögren’s syndrome serology help distinguish it from early RA?", "a": "Although 50% of primary Sjögren’s patients are RF-positive, most test positive for ANA and approximately two-thirds have detectable anti-Ro/SSA antibodies."},
+        {"q": "What distinguishes RS3PE and hepatitis C–related arthropathy from RA?", "a": "RS3PE shows prominent distal limb pitting edema and responds promptly to low-dose prednisone. Hepatitis C–related arthropathy affects small hand joints and is RF-positive in half of cases, but generally ACPA-negative."},
+        {"q": "What is the typical synovial fluid WBC range in RA versus osteoarthritis, and what is the dominant cell?", "a": "RA fluid generally contains 5000–50,000 WBC/μL (vs. &lt;2000 WBC/μL in osteoarthritis), overwhelmingly dominated by neutrophils—the opposite of T-cell–rich synovial tissue."},
+        {"q": "What is the earliest classic foot erosion site on plain radiography in RA, and what limits digital films?", "a": "The lateral aspect of the fifth MTP is often targeted first (along with wrists, MCPs, PIPs, and other MTPs). Classic initial periarticular osteopenia is hard to appreciate on plain films, especially digitalized images."},
+        {"q": "Why are anti-MPO and anti-PR3 clinically useful when an RA patient tests ANCA-positive?", "a": "Some RA patients have p-ANCAs (and ~30% have ANA), but anti-MPO and anti-PR3 are not expected in RA—their presence points toward ANCA-associated vasculitis instead."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 370 · Pathology">[
+        {"q": "A 42-year-old woman presents with 4 weeks of definite synovitis in 5 small hand joints (MCPs/PIPs), no alternative diagnosis, normal ESR and CRP, negative RF, and anti-CCP at 4× ULN. What is her 2010 ACR-EULAR score and classification?", "options": ["5/10 — does not meet criteria because duration is &lt;6 weeks", "6/10 — fulfills requirements for definite RA", "7/10 — fulfills requirements for definite RA", "8/10 — fulfills requirements for definite RA"], "answer": 1, "explain": "She scores 3 (4–10 small joints) + 3 (high-positive anti-CCP &gt;3× ULN) + 0 (normal CRP/ESR) + 0 (&lt;6 weeks) = <strong>6/10</strong>, meeting the ≥6 threshold for definite RA. Unlike older criteria, the 2010 scheme does not mandate 6 weeks of symptom duration (scoring &lt;6 wk = 0, ≥6 wk = 1)."},
+        {"q": "A 68-year-old man develops acute symmetric hand and wrist synovitis with marked pitting edema of both dorsa of the hands. RF and anti-CCP are negative, and low-dose prednisone brings rapid relief. Which mimic fits best?", "options": ["Primary Sjögren’s syndrome", "RS3PE", "Chronic tophaceous gout", "Hepatitis C–related arthropathy"], "answer": 1, "explain": "Prominent distal limb pitting edema is unusual in RA and characterizes remitting seronegative symmetrical synovitis with pitting edema (RS3PE), which responds promptly to low doses of prednisone. Primary Sjögren’s features sicca symptoms and frequent RF/ANA/anti-Ro positivity."},
+        {"q": "Why does TNF-α act as a dual threat to bone mass at the pannus-bone interface?", "options": ["It drives RANKL-mediated osteoclastogenesis (requiring M-CSF/RANKL) and raises DKK-1 to inhibit Wnt-driven bone formation", "It blocks OPG gene transcription directly while activating Wnt receptors", "It directly converts chondrocytes into osteoclasts and dissolves calcium phosphate", "It induces cathepsin K secretion exclusively from type B synoviocytes"], "answer": 0, "explain": "TNF-α boosts osteoclastogenesis via increased RANKL (though M-CSF and RANKL are still required to form osteoclasts) and simultaneously upregulates DKK-1, which blocks Wnt-driven osteoblast differentiation and Wnt-induced OPG. Chondrocytes do not become osteoclasts."},
+        {"q": "Knee arthrocentesis in a patient with RA yields 28,000 WBC/μL with 85% neutrophils. Which statement accurately interprets this fluid compared with synovial tissue?", "options": ["Neutrophils dominate synovial fluid, whereas T cells compose 30–50% of the synovial tissue infiltrate", "Both synovial fluid and synovial tissue are overwhelmingly composed of B cells and plasma cells", "A count of 28,000 WBC/μL excludes RA and proves osteoarthritis", "A sterile neutrophil-rich fluid makes prior exclusion of crystals unnecessary"], "answer": 0, "explain": "RA synovial fluid typically holds 5000–50,000 WBC/μL dominated by neutrophils, in direct contrast to synovial tissue (30–50% T cells plus B/plasma/dendritic/mast cells and fewer granulocytes). Osteoarthritis shows &lt;2000 WBC/μL, and crystal/infection exclusion remains mandatory."},
+        {"q": "A 52-year-old man with chronic hepatitis C has symmetric PIP/MCP arthralgias. RF is positive at low titer. Which lab finding best distinguishes RA from HCV-related arthropathy?", "options": ["Elevated ESR", "Positive ANA", "Positive p-ANCA without anti-MPO", "Positive anti-CCP antibody"], "answer": 3, "explain": "Hepatitis C–related arthropathy involves small hand joints and tests RF-positive in half of cases, but is generally <strong>ACPA (anti-CCP) negative</strong>. Anti-CCP approaches 95% specificity for RA; ESR and ANA are nonspecific."},
+        {"q": "Which autoantibody profile would be UNEXPECTED in isolated rheumatoid arthritis and should prompt evaluation for a different disease?", "options": ["High-positive IgM RF with negative anti-CCP", "Positive ANA without anti-MPO or anti-PR3", "Positive anti-MPO or anti-PR3 antibody", "Negative RF and negative anti-CCP"], "answer": 2, "explain": "Although ~30% of RA patients test ANA-positive and some carry p-ANCAs, <strong>anti-MPO and anti-PR3</strong> are not expected in RA and suggest ANCA-associated vasculitis. Roughly 25% of RA patients are seronegative for RF/ACPA."},
+        {"q": "Why did the 2010 ACR-EULAR committee omit rheumatoid nodules and radiographic erosions from the classification scoring table?", "options": ["They occur only rarely in early RA, when the criteria aim to identify disease for early DMARD initiation", "Neither finding occurs in seropositive RA", "Plain radiographs cannot show erosions in late disease", "Nodules are exclusively pathognomonic for gout"], "answer": 0, "explain": "The 2010 criteria target newly presenting patients with definite synovitis to enable early disease-modifying therapy; nodules and radiographic erosions rarely appear early, though they still help diagnose later-stage disease. Chronic gout produces tophi that mimic nodules."},
+        {"q": "A 49-year-old woman with early RA has normal digital hand x-rays. Which imaging finding best predicts subsequent radiographic bone erosions?", "options": ["Isolated thickening of the superficial cartilage layer on plain film", "Bone marrow edema (water-rich, low-fat lesion) on MRI", "Absent power Doppler vascularity on ultrasound", "Loss of joint fluid hyaluronan on MRI"], "answer": 1, "explain": "Periarticular bone marrow edema on MRI represents vascularized inflammatory tissue (water-rich, low fat) that frequently precedes and predicts subsequent erosions on both MRI and plain radiographs. Absent Doppler signal argues against active vascular synovitis."},
+        {"q": "Which early joint site on foot radiography is classically noted as often targeted first in RA?", "options": ["Plantar calcaneal tuberosity", "Medial aspect of the first IP joint", "Naviculocuneiform joint", "Lateral aspect of the fifth MTP joint"], "answer": 3, "explain": "In the feet, plain radiographs classically show juxtaarticular/subchondral erosions targeting the <strong>lateral aspect of the fifth MTP</strong> first (though other MTPs may be involved simultaneously)."},
+        {"q": "A clinician proposes an anti–IL-17 monoclonal antibody as therapy for RA based purely on IL-17’s ability to destroy cartilage and bone in animal models and human studies. What caveat from human trials applies?", "options": ["IL-17 is absent from rheumatoid synovial tissue", "IL-17 is secreted solely by type A synoviocytes", "Anti–IL-17/IL-17R antibodies were not particularly effective in RA clinical trials for reducing joint inflammation", "IL-17 suppresses RANKL expression and protects bone"], "answer": 2, "explain": "Despite substantial evidence linking T<sub>H</sub>17-derived IL-17 to inflammation and cartilage/subchondral bone destruction, therapeutic antibodies blocking IL-17/IL-17R were <strong>not particularly effective</strong> in RA clinical trials. IL-17 increases rather than suppresses RANKL."},
+        {"q": "A 55-year-old woman has dry eyes, dry mouth, symmetric mild MCP synovitis, and a positive RF. What ancillary serologic pattern favors primary Sjögren’s syndrome over early RA?", "options": ["Positive anti-CCP &gt;3× ULN and negative ANA", "Positive anti-PR3 and negative RF", "Positive ANA and anti-Ro/SSA antibodies", "Positive RF and negative anti-Ro/SSA antibodies"], "answer": 2, "explain": "50% of patients with primary Sjögren’s test RF-positive, risking confusion with early RA; however, most are <strong>ANA-positive</strong> and roughly two-thirds have detectable <strong>anti-Ro/SSA</strong> antibodies. High-titer anti-CCP strongly favors RA."},
+        {"q": "Which statement about central tolerance and regulatory T cells in human RA accurately reflects the strength of evidence?", "options": ["Abnormal thymic deletion and defective apoptosis are firmly proven in most patients with RA, and Tregs clearly prevent flares", "Synovial T cells lack prior antigen exposure, making CD4<sup>+</sup> memory T-cell enrichment unlikely in RA synovitis", "Human Tregs lack surface CD25 and FOXP3 expression and act mainly by secreting TNF-α and IL-17 to limit joint damage", "Abnormal thymic selection and apoptotic defects are not shown in human RA, and Treg suppression data in RA remain inconclusive"], "answer": 3, "explain": "Keep hedges exact: abnormal central selection/apoptotic defects derive largely from mouse models and are not demonstrated in RA patients, and Treg (CD25<sup>+</sup> FOXP3<sup>+</sup>; TGF-β, IL-10, IL-35) evidence in suppressing RA inflammation is inconclusive."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

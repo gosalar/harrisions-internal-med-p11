@@ -1,0 +1,985 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 374 · TREATMENT — Part 11</title>
+<meta name="description" content="Axial spondyloarthritis treatment and complications, psoriatic arthritis (CASPAR, imaging, therapy), reactive arthritis, IBD-associated arthritis, undifferentiated pSpA, and SAPHO/hidradenitis suppurativa.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch374-s2.js"></script>
+<style>
+#w-axspa-step .w-controls,
+#w-caspar-calc .w-controls,
+#w-psa-selector .w-controls,
+#w-asas-pspa .w-controls { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
+#w-axspa-step .w-grp,
+#w-caspar-calc .w-grp,
+#w-psa-selector .w-grp,
+#w-asas-pspa .w-grp,
+#w-asas-pspa .w-sub-grp { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+#w-axspa-step .w-sub-label,
+#w-caspar-calc .w-sub-label,
+#w-psa-selector .w-sub-label,
+#w-asas-pspa .w-sub-label {
+  font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.06em;
+  text-transform: uppercase; color: var(--muted);
+}
+#w-axspa-step .w-out,
+#w-caspar-calc .w-out,
+#w-psa-selector .w-out,
+#w-asas-pspa .w-out { display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+#w-axspa-step .w-sec-block,
+#w-psa-selector .w-sec-block { border-top: 1px solid var(--line); padding-top: 8px; }
+#w-axspa-step .w-list,
+#w-psa-selector .w-list { margin: 4px 0 0; padding-left: 18px; display: flex; flex-direction: column; gap: 4px; font-size: 0.94rem; }
+#w-axspa-step .w-list-warn li { color: var(--bad); }
+#w-caspar-calc .w-gate { border: 1px solid var(--accent); background: var(--accent-soft); }
+#w-caspar-calc .w-pts { font-family: var(--font-mono); font-size: 0.85em; color: var(--accent); }
+#w-psa-selector .w-mini-row,
+#w-asas-pspa .w-mini-row { border-top: 1px dashed var(--line); padding-top: 6px; font-size: 0.92rem; }
+#w-psa-selector .w-tag,
+#w-asas-pspa .w-tag {
+  display: inline-block; font-family: var(--font-mono); font-size: 10.5px; font-weight: 600;
+  text-transform: uppercase; padding: 1px 6px; border: 1px solid var(--line-strong);
+  border-radius: var(--radius); margin-left: 4px;
+}
+#w-psa-selector .tag-good,
+#w-asas-pspa .tag-good { color: var(--good); background: var(--good-soft); border-color: var(--good); }
+#w-psa-selector .tag-warn,
+#w-asas-pspa .tag-warn { color: var(--warn); background: var(--warn-soft); border-color: var(--warn); }
+#w-asas-pspa .w-pane { margin-top: 12px; }
+#w-asas-pspa .w-check.is-disabled { opacity: 0.5; }
+#w-axspa-step .w-svg { width: 100%; height: auto; max-width: 340px; }
+#w-axspa-step .w-choices,
+#w-caspar-calc .w-choices,
+#w-psa-selector .w-choices,
+#w-asas-pspa .w-choices { display: flex; flex-wrap: wrap; gap: 6px; }
+#w-axspa-step .w-grid,
+#w-caspar-calc .w-grid,
+#w-psa-selector .w-grid,
+#w-asas-pspa .w-grid { align-items: start; }
+</style>
+</head>
+<body data-root=".." data-ch="374" data-section="ch374-s2">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 374</span>
+      <span class="sep">/</span>
+      <span>Page 2 of 2</span>
+    </p>
+    <h1>TREATMENT</h1>
+    <div class="folio-meta">
+      <span>Spondyloarthritis</span>
+      <span>Atul Deodhar, Dirk Elewaut</span>
+      <span>50 min read</span>
+      <span>2 figures</span>
+      <span>4 tables</span>
+    </div>
+    <p class="folio-lede">Choosing the right biologic, targeted synthetic drug, or supportive intervention in spondyloarthritis turns on which domains are active—spine, peripheral joints, entheses, skin, gut, or uvea—and which comorbidities turn a class advantage into a hazard. This folio walks you from axial spondyloarthritis escalation and complications through psoriatic arthritis, reactive arthritis, IBD-associated arthritis, undifferentiated peripheral SpA, and SAPHO syndrome.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Select and sequence NSAIDs, csDMARDs, TNFi (monoclonal antibody vs soluble receptor), IL-17i, and JAKi for axSpA using drug-specific safety risks, infection screening, and failure patterns.</li>
+        <li>Recognize major late complications of axSpA—especially lower cervical fractures, cauda equina syndrome, cardiac conduction or aortic valve disease, and secondary renal or pulmonary involvement.</li>
+        <li>Diagnose psoriatic arthritis using characteristic clinical phenotypes, nail matrix vs bed findings, radiographic features, and the CASPAR classification criteria (≥3 points).</li>
+        <li>Tailor PsA therapy across peripheral, axial, entheseal, dactylic, skin, nail, IBD, uveitis, and cardiovascular domains using Table 374-7 recommendations.</li>
+        <li>Distinguish <em>HLA-B27</em>–linked reactive arthritis from postinfectious arthritides, and manage both acute and chronic (>6 months) phases appropriately.</li>
+        <li>Apply ASAS peripheral SpA criteria and handle gut–joint disconnects in IBD-associated arthritis (including vedolizumab-triggered flares and IL-17i avoidance) plus SAPHO/hidradenitis suppurativa.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li><strong>Same axSpA axis, distinct drug rules:</strong> nr-axSpA and r-axSpA share one treatment algorithm—physical therapy plus full-dose NSAIDs first, then TNFi or IL-17i; csDMARDs do not treat axial disease, systemic glucocorticoids do not work, and JAKis sit behind TNFi failure.</li>
+        <li><strong>Antibody vs soluble receptor matters:</strong> Monoclonal TNFis treat concomitant uveitis and IBD, whereas the soluble receptor etanercept does not; IL-17is excel for skin and axial disease but must be avoided in active IBD and can provoke mucocutaneous <em>Candida</em>.</li>
+        <li><strong>Look beyond swollen joints in PsA:</strong> Check hidden skin sites, nails (~90% affected), toes for dactylitis, and entheses; pair “fluffy” new bone formation next to marginal erosions (and chunky nonmarginal syndesmophytes) with CASPAR scoring.</li>
+        <li><strong>Trigger + timing defines ReA:</strong> Classic <em>HLA-B27</em>–linked SpA appears 1 day to 4 weeks after enteric (<em>Yersinia</em>, <em>Campylobacter</em>, <em>Salmonella</em>, <em>Shigella</em>) or urogenital (<em>Chlamydia</em>) infection—other postinfectious arthritides stay outside ReA, and routine long-term antibiotics are not recommended.</li>
+        <li><strong>The gut and joint can diverge:</strong> Up to 50% of treatment-naïve SpA patients carry microscopic ileocolonic inflammation, and vedolizumab controls IBD while triggering new or flaring SpA in up to 15% of patients.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="treatment" data-toc="axSpA Treatment">
+    <h2>Treatment</h2>
+    <p><strong>Key principle:</strong> Manage nr-axSpA and r-axSpA as one continuum aiming for low disease activity or remission, built around exercise, NSAIDs, targeted biologics/tsDMARDs, and shared decision-making.</p>
+    <h3>Axial Spondyloarthritis</h3>
+    <p>Principles of treatment of nr-axSpA and r-axSpA are identical and are described as one disease. Some agents are approved to treat only AS (r-axSpA) and are mentioned below.</p>
+    <p>The targets for treatment include low disease activity or remission. Traditionally, the treatment of axSpA was limited to exercise, physical therapy, and nonsteroidal anti-inflammatory drugs (NSAIDs), but with the advent of biologics and targeted synthetic disease-modifying antirheumatic drugs (tsDMARDs), great strides have been made in the last two decades. Shared decision-making regarding all modes of therapy is the key to success.</p>
+    <p>Treatment of axSpA can be divided into nonpharmacologic, pharmacologic, and surgical.</p>
+
+    <div class="stats" aria-label="Key axial spondyloarthritis treatment and complication figures">
+      <div class="stat"><span class="n">4 wk</span><span class="l">Full-dose NSAID trial before biologic escalation</span></div>
+      <div class="stat"><span class="n">5</span><span class="l">TNFis approved for AS (selective for nr-axSpA)</span></div>
+      <div class="stat"><span class="n">~25%</span><span class="l">Osteoporosis prevalence after 10 years</span></div>
+      <div class="stat"><span class="n">~10%</span><span class="l">Vertebral fractures in AS (often lower C-spine)</span></div>
+    </div>
+
+    <div class="card">
+      <span class="tag">Nonpharmacologic</span>
+      <h4>NONPHARMACOLOGIC INTERVENTIONS</h4>
+      <p>Physical exercise in the form of active physical therapy (on land or aquatic) and self-directed physical exercise are strongly recommended by all international guidelines and should be promoted. Physical therapy improves fatigue, mobility, and posture. Smoking cessation is encouraged in all patients.</p>
+    </div>
+
+    <h4>PHARMACOLOGIC INTERVENTIONS</h4>
+    <p>The American College of Rheumatology (ACR), Spondylitis Association of America (SAA), Spondyloarthritis Research and Treatment Network (SPARTAN) treatment guidelines, and ASAS-EULAR (European Alliance of Associations for Rheumatology) treatment recommendations have many commonalities regarding the order of treatments, choices of agents, and precautions. Table 374-5 outlines pharmacologic interventions for the treatment of axSpA.</p>
+
+    <div class="table-block" id="table-374-5">
+      <p class="table-cap"><span class="t-label">Table 374-5</span><span class="t-title">Pharmacologic Management of Axial Spondyloarthritis (axSpA)</span></p>
+      <table class="data">
+      <thead>
+      <tr><th>Pharmacologic Management of Axial Spondyloarthritis (axSpA)</th></tr>
+      </thead>
+      <tbody>
+      <tr><td><ul><li>Nonsteroidal anti-inflammatory drugs (NSAIDs) should be used in highest tolerable doses continuously in active disease and on an as-needed basis if the disease is stable. No particular NSAID is preferred over any other. Side effects to monitor are gastric ulcer disease, hypertension, renal insufficiency, and cardiovascular disease.</li></ul></td></tr>
+      <tr><td><ul><li>Conventional synthetic DMARDs like sulfasalazine, up to 3 g/d, and methotrexate, up to 25 mg/wk, are useful for the treatment of peripheral joint and entheses involvement, but not for axial disease in axSpA.</li></ul></td></tr>
+      <tr><td><ul><li>If the disease remains active despite a 4-week trial of full-dose NSAIDs, treatment should be escalated to start a biologic from either the TNFi or IL-17i class.</li></ul></td></tr>
+      <tr><td><ul><li>Before initiating therapy with biologics or JAKi, screening for latent tuberculosis, hepatitis B, and hepatitis C should be performed.</li></ul></td></tr>
+      <tr><td><ul><li>All five TNFi agents are approved for the treatment of AS, while selective TNFis are approved for nr-axSpA in various countries.<ul><li>Soluble receptor of TNF–etanercept 50 mg subcutaneous (SC) injection once weekly.</li><li>TNFi monoclonal antibodies:<ul><li>Adalimumab 40 mg SC every 2 weeks.</li><li>Certolizumab pegol 200 mg SC twice a month or 400 mg SC once a month.</li><li>Golimumab 50 mg SC once a month or golimumab 2 mg/kg intravenous (IV) at weeks 0, 4, and then every 8 weeks thereafter.</li><li>Infliximab 5 mg/kg IV infusion at weeks 0, 2, 6, and then every 6 weeks.</li></ul></li><li>No TNFi is preferred, except in patients with concomitant uveitis or IBD in whom TNF monoclonal antibodies are preferred over soluble receptor TNFi therapy.</li><li>In the case of primary failure of TNFi, treatment can be switched to IL-17i or JAKi. In the case of secondary failure of TNFi therapy (failing after initial benefit), an alternative TNFi can be used.</li></ul></li></ul></td></tr>
+      <tr><td><ul><li>Two IL-17Ais are approved for the treatment of nr-axSpA and AS.<ul><li>Secukinumab 150 mg SC at weeks 0, 1, 2, 3, and 4, followed by 150 or 300 mg every 4 weeks.</li><li>Ixekizumab 160 mg SC once, followed by 80 mg every 4 weeks.</li><li>In case of primary failure of IL-17Ai, treatment can be switched to TNFi or JAKi. In the case of secondary failure of IL-17Ai therapy, an alternative IL-17i can be used.</li></ul></li></ul></td></tr>
+      <tr><td><ul><li>Two JAKis are approved for the treatment of AS, while only one is approved for nr-axSpA. JAKi should be used in patients who have failed TNFi.<ul><li>Tofacitinib 5 mg orally two times a day is approved for the treatment of AS only.</li><li>Upadacitinib 15 mg once a day is approved for the treatment of AS and nr-axSpA.</li></ul></li></ul></td></tr>
+      <tr><td><ul><li>One IL-17A and IL-17F inhibitor is approved in certain parts of the world to treat both nr-axSpA and radiographic axSpA.<ul><li>Bimekizumab 160 mg SC every 4 weeks.</li></ul></li></ul></td></tr>
+      <tr><td><ul><li>Local glucocorticoid injections for upper extremity enthesitis or intraarticular injections for peripheral arthritis are indicated. Injections around lower limb weight-bearing entheses are not recommended because of the risk of rupture.</li></ul></td></tr>
+      <tr><td><ul><li>Systemic glucocorticoids do not have any efficacy in axSpA and should be avoided.</li></ul></td></tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: AS, ankylosing spondylitis; DMARDs, disease-modifying antirheumatic drugs; IBD, inflammatory bowel disease; IL-17i, interleukin 17 inhibitor; JAKi, Janus kinase inhibitor; nr-axSpA, nonradiographic axial spondyloarthritis; TNFi, tumor necrosis factor inhibitor.</p>
+    </div>
+
+    <div class="widget" id="w-axspa-step">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>axSpA Treatment Escalation &amp; Biologic Selector</h4>
+      </div>
+      <div class="w-body"><p class="w-note">Interactive escalation tool grounded in Table 374-5 and FDA safety cautions. Enable JavaScript to run this Slide Lab.</p></div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Glucocorticoids &amp; csDMARDs in axSpA</p>
+      <p>Do <strong>not</strong> inject glucocorticoids around lower limb weight-bearing entheses (risk of tendon rupture), and avoid systemic glucocorticoids—they have no efficacy in axSpA. Conventional synthetic DMARDs (sulfasalazine, methotrexate) help peripheral joints and entheses only, not the spine.</p>
+    </aside>
+
+    <div class="reveal" data-q="A 34-year-old man with AS responded well to adalimumab for 18 months, then lost efficacy over the past 3 months. Compare that with a patient who never responded to adalimumab at all—how does the next-step switch differ?">
+      <p><strong>Secondary failure</strong> (losing response after initial benefit) can be managed with an <strong>alternative TNFi</strong>. <strong>Primary failure</strong> (no initial response) should prompt switching mechanism to an <strong>IL-17i or a JAKi</strong>. The same logic mirrors IL-17Ai failure: switch to TNFi or JAKi for primary failure, or try an alternative IL-17i for secondary failure.</p>
+    </div>
+
+    <div class="cards" aria-label="Class-specific infection and adverse event risks">
+      <div class="card">
+        <span class="tag">TNFi</span>
+        <h4>Tumor Necrosis Factor Inhibitors</h4>
+        <ul>
+          <li><strong>Signature infection:</strong> Reactivation of latent tuberculosis (plus bacterial infections)</li>
+          <li><strong>Other adverse effects:</strong> Development of demyelinating disease, worsening of congestive heart failure, paradoxical development of psoriasis-like skin lesions, injection-site or IV infusion reactions</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag">IL-17i</span>
+        <h4>Interleukin-17 Inhibitors</h4>
+        <ul>
+          <li><strong>Signature infection:</strong> Mucosal and skin <i>Candida</i> infections (plus bacterial infections)</li>
+          <li><strong>Other adverse effects:</strong> Leukopenia, development or worsening of IBD, injection-site reactions</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag">JAKi</span>
+        <h4>Janus Kinase Inhibitors</h4>
+        <ul>
+          <li><strong>Signature infection:</strong> Herpes zoster (plus bacterial infections)</li>
+          <li><strong>Other adverse effects:</strong> Higher risk of major cardiovascular adverse events and cancers (lymphoma and lung cancers), especially in age ≥65 years, current/past smoking, cardiovascular disease, or malignancy</li>
+        </ul>
+      </div>
+    </div>
+
+    <details class="more">
+      <summary>Exact book summary of biologic &amp; tsDMARD safety warnings <span class="hint">infections, class risks &amp; FDA caveat</span></summary>
+      <div class="body">
+        <p>The use of immunosuppressive biologics and tsDMARDs has been associated with an increased risk of serious infections. While bacterial infections are seen in both classes, herpes zoster is mostly seen with JAK inhibitors (JAKis), and reactivation of latent tuberculosis is mostly seen with TNF inhibitors (TNFis). Mucosal and skin <i>Candida</i> infections are associated with IL-17 inhibitor (IL-17i) use.</p>
+        <p>Other side effects of biologic therapy include injection-site reactions with subcutaneous injections or infusion reactions with intravenous (IV) medication. TNFi adverse effects include development of demyelinating disease, worsening of congestive heart failure, and paradoxical development of psoriasis-like skin lesions. Adverse events associated with IL-17i therapy include leukopenia and development or worsening of IBD. JAKis have a higher risk of major cardiovascular adverse events and cancers (lymphoma and lung cancers), especially in patients aged 65 years or older and in those with current or past history of smoking, with history of cardiovascular disease, or with malignancy. As a result, the U.S. Food and Drug Administration (FDA) suggests reserving these medicines for patients who have had an inadequate response or intolerance to one or more TNFi.</p>
+      </div>
+    </details>
+
+    <div class="card">
+      <span class="tag">Surgical</span>
+      <h4>SURGICAL INTERVENTIONS</h4>
+      <p>Hip involvement in axSpA leads to significant functional impairment, and total hip arthroplasty should be considered in patients with refractory hip pain or functional decline in the presence of radiographic evidence of structural damage. Spinal osteotomies should be reserved for severe fixed kyphotic deformities in advanced AS that affect horizontal vision and should be performed in centers of expertise.</p>
+    </div>
+
+    <h3>COMPLICATIONS</h3>
+    <p><strong>Key alert:</strong> Long-standing axSpA weakens rigid bone while inflaming extra-articular tissues—watch for sudden changes in neck or back pain character.</p>
+
+    <aside class="callout case">
+      <p class="callout-title">Bedside Alert · Changing Pain in Long-Standing AS</p>
+      <p>A 58-year-old man with 20 years of AS presents after a minor fall with new sharp lower neck pain that feels different in intensity and character from his usual chronic stiffness. <strong>Always suspect a vertebral fracture</strong>—the lower cervical spine is the most commonly involved site, and neurologic compromise is frequent.</p>
+    </aside>
+
+    <div class="flip-grid" aria-label="Complications of axial spondyloarthritis quick flip review">
+      <div class="flip">
+        <div class="front">Bone &amp; Fractures</div>
+        <div class="back">Osteoporosis affects ~25% after 10 years of axSpA; vertebral fractures occur in ~10% of AS patients, most often in the lower cervical spine with frequent neurologic compromise.</div>
+      </div>
+      <div class="flip">
+        <div class="front">Neurologic</div>
+        <div class="back">Rare cauda equina syndrome in long-standing AS caused by inflammation of lumbosacral nerve roots due to arachnoiditis.</div>
+      </div>
+      <div class="flip">
+        <div class="front">Cardiac &amp; CV Risk</div>
+        <div class="back">Aortic valve insufficiency, conduction abnormalities, and common chronic-inflammation-linked cardiovascular disease (counsel and treat traditional CV risk factors).</div>
+      </div>
+      <div class="flip">
+        <div class="front">Pulmonary &amp; Renal</div>
+        <div class="back">Rare chest expansion restriction (costovertebral ossification) and upper lobe–predominant interstitial lung disease; IgA nephropathy or late-stage renal amyloidosis if untreated.</div>
+      </div>
+    </div>
+
+    <details class="more">
+      <summary>Read full Complications paragraph verbatim <span class="hint">exact wording from the book</span></summary>
+      <div class="body">
+        <p>The prevalence of osteoporosis is ~25% after 10 years of axSpA. Vertebral fractures are seen in ~10% of patients with AS. The lower cervical spine is the most commonly involved area, where there is often also neurologic compromise. One should consider vertebral fractures in patients with neck and back pain that has changed in intensity or character from baseline. Another rare complication is the cauda equina syndrome from long-standing AS resulting from inflammation of the lumbosacral nerve roots caused by arachnoiditis. Cardiac manifestations include aortic valve insufficiency and conduction abnormalities. Pulmonary manifestations are rare and include chest expansion restriction from ossification of costovertebral joints and upper lobe–predominant interstitial lung disease. Patients with AS can have IgA nephropathy or, in late stages, renal amyloidosis if the disease is left untreated. Cardiovascular disease is being recognized as a common comorbidity in patients with AS and is linked to chronic inflammation. All patients with AS should be counseled about the traditional risk factors for cardiovascular disease, and appropriate treatment should be instituted if necessary.</p>
+      </div>
+    </details>
+
+    <div class="reveal" data-q="Which pre-treatment laboratory/infection tests must be ordered before starting any biologic or JAKi in axSpA, and which signature opportunistic infection maps to each drug class?">
+      <p>Screen every patient for <strong>latent tuberculosis, hepatitis B, and hepatitis C</strong> before starting biologics or JAKis. During therapy, watch especially for <strong>latent TB reactivation</strong> with TNFis, <strong>mucosal/skin <em>Candida</em></strong> with IL-17is, and <strong>herpes zoster</strong> with JAKis (bacterial infections occur across classes).</p>
+    </div>
+  </section>
+
+  <section class="sec" id="psoriatic-arthritis" data-toc="Psoriatic Arthritis">
+    <h2>Psoriatic Arthritis</h2>
+    <p><strong>Key frame:</strong> Think of “psoriatic disease” as a multidomain inflammatory disorder—joints, spine, entheses, tendon sheaths, skin, nails, eyes, gut, and cardiometabolic health all travel together.</p>
+    <p>PsA is a relatively common immune-mediated inflammatory condition that may lead to progressive joint damage. If left untreated, it is associated with poor quality of life, loss of function, and increased morbidity and mortality. PsA, associated with cutaneous and nail psoriasis, involves peripheral joints, axial skeleton (sacroiliac joints and spine), entheses, and tendon sheaths. In addition, uveitis and inflammatory bowel disease may coexist with PsA. Common comorbidities of PsA include depression, metabolic syndrome, diabetes mellitus, and cardiovascular disease. Sometimes the term “psoriatic disease” is used to emphasize these varied manifestations.</p>
+
+    <aside class="callout def">
+      <p class="callout-title">Classic Framework · Moll &amp; Wright (1973)</p>
+      <p>In 1973 Moll and Wright defined PsA as an inflammatory arthritis (peripheral arthritis and/or sacroiliitis or spondylitis), with presence of cutaneous psoriasis and absence of RF. They demonstrated the association between PsA and the gene <em>HLA-B*27</em> and described five phenotypes of PsA, namely asymmetric oligoarticular inflammatory arthritis, symmetric polyarticular arthritis, distal interphalangeal joint arthritis, spondylitis, and arthritis mutilans. Over the years, enthesitis and dactylitis have been added to these musculoskeletal manifestations. It is important to remember that these clinical phenotypes are not exclusive and frequently coexist.</p>
+    </aside>
+
+    <h3>EPIDEMIOLOGY</h3>
+    <div class="stats" aria-label="Psoriasis and psoriatic arthritis epidemiology">
+      <div class="stat"><span class="n">2–3%</span><span class="l">Prevalence of skin psoriasis</span></div>
+      <div class="stat"><span class="n">30%</span><span class="l">PsA prevalence in psoriasis (range, 6–42%)</span></div>
+      <div class="stat"><span class="n">3 / 100 PY</span><span class="l">PsA incidence in psoriasis (range 2–10)</span></div>
+      <div class="stat"><span class="n">Constant</span><span class="l">Likelihood over time in psoriasis patients</span></div>
+    </div>
+    <p>With a prevalence of 2–3%, skin psoriasis is one of the most common immune-mediated diseases. The prevalence of PsA in patients with psoriasis is 30% (range, 6–42%). The incidence of PsA in patients with psoriasis is 3 per 100 patient-years (range 2–10) and depends on the severity of skin psoriasis. The likelihood of developing PsA in psoriasis patients does not change over time.</p>
+
+    <h3>CLINICAL FEATURES</h3>
+    <p>Explore the clinical domains of PsA using the tabs below—peripheral and axial arthritis, digit/entheseal disease, cutaneous timing with nail anatomy, and systemic comorbidities.</p>
+    <div class="tabs">
+      <div class="tab" data-label="Peripheral &amp; Axial">
+        <p>Clinical features of PsA include peripheral arthritis, axial arthritis (spondylitis), enthesitis, dactylitis, and tenosynovitis. Inflammatory arthritis presents with joint pain, swelling, prolonged stiffness, and reduced mobility. Typically, early PsA is oligoarticular (&lt;4 joints) and often asymmetric, and as the number of affected joints increases, the disease becomes polyarticular and the distribution becomes more symmetric. Distal interphalangeal joint involvement is typical of PsA and is associated with psoriatic nail changes since the nail bed is closely linked to the distal interphalangeal (DIP) joints.</p>
+        <p>Inflammatory arthritis of the axial skeleton occurs in 5% of PsA patients in early stage and can be seen in 50% of patients after 20 years of disease. Axial inflammatory arthritis presents with inflammatory back and/or neck pain and stiffness, which is typically worse after periods of prolonged inactivity and improves with activity. However, axial arthritis can be asymptomatic or overshadowed by patients’ peripheral arthritis symptoms. Most patients with axial involvement have sacroiliitis, although axial involvement without sacroiliitis may distinguish axial PsA from axial SpA. While many of the radiographic features may resemble AS, presence of asymmetric sacroiliitis, nonmarginal and asymmetric bulky syndesmophytes, and frequent involvement of cervical spine have been more often assigned to axial PsA then AS. These phenotypic differences have led to the suggestion that this may reflect potential pathogenic distinctions. Whether axial PsA pathogenesis differs substantially from axSpA and especially whether this has therapeutic consequences are the subjects of investigations by several international consortia.</p>
+      </div>
+      <div class="tab" data-label="Dactylitis &amp; Enthesitis">
+        <p>Other important musculoskeletal manifestations of PsA include dactylitis, enthesitis, and tenosynovitis. Dactylitis is defined as inflammatory swelling of an entire finger or toe. Dactylitis is due to inflammation of the joints, tendons, bones, and soft tissues within the digit. Dactylitis is a marker of severity of PsA, and persistent dactylitis leads to structural damage to the joints within that digit. Arthritis mutilans is an end manifestation of a severe arthritis process.</p>
+        <p>Enthesitis is another important manifestation of PsA. The most common sites affected by enthesitis are the plantar fascia and Achilles tendon insertion on the calcaneum (plantar fasciitis and Achilles enthesitis). Other common sites for enthesitis include quadriceps tendon insertion on the patella, patellar tendon insertion on tibia, medial and lateral epicondyle, pelvic rim, spinous processes, and intercostal muscle insertion on ribs. Tenosynovitis, or inflammation of the tendon sheath, may affect tendons in the hands, wrists, and around the ankles.</p>
+      </div>
+      <div class="tab" data-label="Skin &amp; Nails">
+        <p>Most patients with PsA have psoriasis vulgaris. In ~80% of people with PsA, psoriasis develops first, and the musculoskeletal manifestations develop after a variable duration. In ~10%, both arthritis and psoriasis develop simultaneously. While patients with PsA have psoriasis by definition, in 10% of patients, the arthritis develops first and cutaneous psoriasis manifests a few years later. Diagnosis of PsA is challenging in such patients, and family history of psoriasis, with typical musculoskeletal involvement, can help make the diagnosis. Although 40% of patients with psoriasis without PsA have nail lesions, nail involvement is much more frequent in patients with PsA, affecting close to 90% of patients. Psoriatic nail manifestations may be classified into nail matrix disease and nail bed disease. Nail pitting, leukonychia, crumbling, and red spots in the lunula are manifestations of nail matrix disease, whereas onycholysis, subungual hyperkeratosis, oil drop change, and splinter hemorrhages are manifestations of nail bed disease.</p>
+        <div class="compare">
+          <div>
+            <h4>Nail Matrix Disease</h4>
+            <ul>
+              <li>Nail pitting</li>
+              <li>Leukonychia</li>
+              <li>Crumbling</li>
+              <li>Red spots in the lunula</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Nail Bed Disease</h4>
+            <ul>
+              <li>Onycholysis</li>
+              <li>Subungual hyperkeratosis</li>
+              <li>Oil drop change</li>
+              <li>Splinter hemorrhages</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="tab" data-label="Extra-articular &amp; Course">
+        <p>Patients with PsA may also have involvement of the eye and gastrointestinal tract. Uveitis may occur in 5% of patients, and conjunctivitis is rarely seen. While unilateral acute anterior uveitis is the commonest form, posterior uveitis and bilateral eye involvement are also reported. IBD (Crohn’s disease or rarely ulcerative colitis) may coexist in patients with PsA. Mucous membrane inflammation presents with painful mouth ulcers and rarely urethritis.</p>
+        <p>The disease course of PsA is variable. Whereas some patients do well with few joints involved and no significant damage, others progress very quickly to develop marked joint damage within a few months. Patients with PsA have a worse quality of life and function compared with the general population as well as to patients with psoriasis without PsA.</p>
+        <p>Patients with psoriasis and PsA have an increased risk of cardiovascular disease, as high as the risk in people with diabetes mellitus. The increased risk is independent of cardiovascular risk factors and correlates with more severe skin disease, disease duration, and increased inflammatory markers. Patients with PsA have more severe subclinical atherosclerosis compared with psoriasis patients without PsA. The prevalence of hypertension, type 2 diabetes, obesity, metabolic syndrome, fatty liver disease, angina, and myocardial infarction is higher among patients with PsA compared with the general population. Obesity has an additional adverse impact on PsA disease activity and treatment response. Patients with psoriasis and PsA have increased rates of depression and suicidality compared to the general population. The prevalence of malignancy in PsA is not increased, and mortality studies have shown conflicting results.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="In what proportion of PsA patients does arthritis precede skin psoriasis, and which anatomic link explains why DIP joint arthritis tracks closely with nail disease?">
+      <p>In <strong>10% of patients</strong>, arthritis develops first and cutaneous psoriasis appears a few years later (vs ~80% skin first and ~10% simultaneous). <strong>DIP joint arthritis</strong> tracks closely with psoriatic nail lesions (~90% in PsA vs 40% in skin-only psoriasis) because the <strong>nail bed is closely linked to the DIP joints</strong>.</p>
+    </div>
+
+    <h3>DIAGNOSIS</h3>
+    <aside class="callout pearl">
+      <p class="callout-title">Bedside Exam · Where to Hunt for Hidden Clues</p>
+      <p>Always inspect the feet for single-toe dactylitis or heel enthesitis, and check <strong>hidden psoriasis sites</strong>: scalp, umbilicus, below breasts, natal cleft, and nails alone.</p>
+    </aside>
+    <p>The diagnosis of PsA is based on clinical features of cutaneous psoriasis with inflammatory musculoskeletal disease such as arthritis, dactylitis, enthesitis, or spondylitis. Presence of dactylitis is an important sign, and careful examination of feet is important since dactylitis of a single toe or enthesitis around the heel may be the only musculoskeletal manifestation of PsA in a patient with psoriasis. Psoriasis may be hidden in areas such as the scalp, umbilicus, below breasts, or in the natal cleft, or it may be present in the nail only and should be looked for carefully. Typical involvement of the joints of the fingers or toes is in a “ray” distribution (involvement of all joints in a finger or toe), with one finger showing dactylitis, another with bony ankylosis, and the neighboring finger showing arthritis mutilans. The pattern of involvement in PsA is often asymmetric compared with RA, in which the pattern tends to be symmetric. The presence of spondylitis with asymmetric oligoarticular peripheral arthritis would virtually rule out RA and would make the diagnosis of PsA more likely. The diagnosis of PsA may sometimes be made even in the absence of psoriasis if the above characteristic features are present and if there is a family history of psoriasis or PsA.</p>
+
+    <div class="stats" aria-label="Laboratory marker frequencies in psoriatic arthritis">
+      <div class="stat"><span class="n">~50%</span><span class="l">Abnormal ESR or CRP in active PsA</span></div>
+      <div class="stat"><span class="n">&lt;10%</span><span class="l">Low-titer RF or anti-CCP positivity</span></div>
+      <div class="stat"><span class="n">20%</span><span class="l"><em>HLA-B27</em> positive (all PsA)</span></div>
+      <div class="stat"><span class="n">50%</span><span class="l"><em>HLA-B27</em> positive (axial PsA)</span></div>
+    </div>
+
+    <p>Laboratory tests only play a minor role in the diagnosis of PsA. Tests for acute-phase reactants such as ESR or CRP are abnormal in ~50% of patients despite clinically active disease. High levels of ESR or CRP are markers of severe disease and are predictors of radiographic damage and mortality. RF is typically negative, but low titer RF or low titer anticyclic citrullinated peptide antibody may be positive in &lt;10% of patients. <em>HLA-B27</em> is positive in 20% of all patients with PsA and 50% of patients with axial PsA. A patient with PsA may present with monoarticular arthritis of knee or ankle, and in this situation, synovial fluid analysis will differentiate between infection (“septic arthritis”), crystal-induced arthritis, OA, or immune-mediated inflammatory arthritis such as PsA. White blood cell counts of &gt;2000/mL of synovial fluid with no crystals and negative Gram stain and culture are diagnostic of inflammatory arthritis and, in this clinical scenario, should raise the suspicion of SpA such as PsA, reactive arthritis, or IBD-associated arthritis. Routine laboratory tests such as complete blood counts or kidney or liver function tests do not help in making the diagnosis of PsA but can be useful for monitoring treatment or assessing comorbidities.</p>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">&gt;2000/mL</span> for the inflammatory synovial fluid WBC threshold; it should read <strong>&gt;2000/mm³</strong> (equivalently <strong>&gt;2000/μL</strong>). A count of 2000/mL equals only 2 cells/μL, which falls within normal synovial fluid (&lt;200 WBC/mm³).</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/31777778/">ACR Open Rheumatology, 2019 (PMID 31777778)</a>
+    </aside>
+
+    <div class="reveal" data-q="A patient with skin psoriasis presents with acute knee monoarthritis and a normal ESR and CRP. Does a normal ESR/CRP exclude active PsA, and what synovial fluid WBC threshold distinguishes inflammatory from noninflammatory effusion?">
+      <p>No—acute-phase reactants (ESR/CRP) are abnormal in only <strong>~50% of patients</strong> despite clinically active PsA (high levels predict severe disease, radiographic damage, and mortality). Aspirate the knee to rule out crystals and infection; an inflammatory effusion shows <strong>WBC &gt;2000/mm³ (μL)</strong> (printed as &ldquo;&gt;2000/mL&rdquo; in the book) with negative crystals, Gram stain, and culture.</p>
+    </div>
+
+    <h3>IMAGING FEATURES</h3>
+    <p>Radiographs look for coexisting bone destruction and new bone formation, while ultrasound and MRI capture early active inflammation before x-ray changes appear.</p>
+    <div class="tabs">
+      <div class="tab" data-label="Plain Radiographs">
+        <p>Imaging is an important modality in the assessment of PsA and may help in confirming the diagnosis and determining disease severity. Radiographs of the hands, feet, pelvis, spine, and other affected joints should be performed to look for changes suggestive of PsA. In early disease, x-rays of the hands and feet show soft tissue swelling around the involved joints. Periarticular osteopenia is generally absent. Marginal erosions are markers of disease severity and predict further radiographic progression, deformity, and disability. In PsA, erosions are often accompanied by “fluffy” new bone formation. The combination of erosions at joint margins with new bone formation is characteristic of PsA (Fig. 374-6). New bone formation may also cause ankylosis of the joints. There also may be joint space narrowing, “pencil-in-cup” deformity, and in late stages, such as arthritis mutilans, total joint destruction or joint lysis and acro-osteolysis (resorption of the terminal phalanx) are seen. Certain characteristic radiographic features such as “pencil-in-cup” deformity, bony ankylosis in a ray distribution, or “fluffy” new bone formation close to sites of erosions can be pathognomonic of PsA. X-ray of the pelvis (anteroposterior view) may show changes of sacroiliitis. Sacroiliitis in PsA is more likely to be unilateral compared to axSpA, where it is usually bilateral. Axial involvement in PsA may show changes of shiny vertebral corners, erosions, squaring of vertebrae, and syndesmophyte formation on the lateral view of the spine. While this may mimic radiographic axSpA, often in PsA, the syndesmophytes are chunky and “nonmarginal” and develop from sites away from the vertebral corners (Fig. 374-7). The presence of such syndesmophytes is characteristic of PsA. Cervical and lumbar vertebrae are frequently involved. Rarely, atlantoaxial subluxation develops with potentially serious consequences.</p>
+      </div>
+      <div class="tab" data-label="Ultrasound + Doppler">
+        <p>Ultrasound combined with Doppler evaluation can help in differentiating enthesitis from fibromyalgia tender points or in differentiating mechanical versus inflammatory etiology. Ultrasound can also detect erosions before they appear on x-rays, especially in the hand joints. Some of the findings in inflammatory enthesitis in PsA include thickening of the tendon with loss of the regular fibrillar architecture, hypoechoic lesion, and neovascularization around insertions of tendons, ligaments, and joint capsules at the bone. Bony irregularities and erosions would distinguish inflammatory from mechanical enthesitis. Ultrasound, however, is highly operator dependent and is useful in expert hands only, which remains a limitation.</p>
+      </div>
+      <div class="tab" data-label="MRI, CT &amp; Nuclear">
+        <p>MRI with IV contrast of the peripheral joints can detect synovitis, and MRI without contrast in axial joints may show bone marrow edema (on the short tau inversion recovery [STIR] image) suggestive of active inflammation before any abnormality is visualized on x-rays. MRI can also show erosions in the joints even before they are seen on plain x-rays. MRI is also very useful in visualizing enthesitis. CT scans are useful when an MRI is unavailable or contraindicated, although the risk of considerable radiation exposure needs to be balanced with the benefits. Nuclear medicine bone scans are neither specific nor sensitive to diagnose PsA. Use of fluorodeoxyglucose positron emission tomography scans to assess inflammatory burden in PsA is experimental.</p>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-374-6">
+      <img src="../assets/img/ch374/fig374-6.png" alt="Two-panel radiograph figure labeled A and B below the lower left corner of each panel. Panel A shows an anteroposterior view of both feet with joint-space narrowing, erosions, sclerosis, and osteophytes most prominent at both first metatarsophalangeal and great-toe interphalangeal joints, along with narrowing and bony deformity at both fifth metatarsophalangeal joints. Panel B shows both hands with thumbs positioned outward: two white stars sit just left of the interphalangeal joint of the thumb on the left side of the panel, and on the middle finger of the hand on the right side of the panel a white arrow points horizontally right to the proximal phalanx shaft alongside single white stars just to the right of the proximal and distal interphalangeal joints." width="1440" height="556">
+      <figcaption><b>Figure 374-6</b> A. X-ray of the feet in psoriatic arthritis. These images show erosions, loss of cartilage in bilateral first metatarsophalangeal (MTP) joints, bilateral interphalangeal joint of great toes, and right fifth MTP joint. There are changes of secondary osteoarthritis with sclerosis and osteophyte formation in these joints and early pencil-in-cup deformity in the left fifth MTP joint. B. X-ray of the hands in psoriatic arthritis. Left thumb interphalangeal joint showing early pencil-in-cup deformity (marked with **). Right third finger has dactylitis and shows periosteal new bone formation in the third proximal phalanx (white arrow), along with erosions in the proximal (marked with *) and distal interphalangeal joints (marked with *). This combination of periosteal new bone formation and erosions in “ray” distribution is typical of psoriatic arthritis.</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Scan for the PsA signature—<strong>bone erosion next to new bone</strong>—rather than periarticular osteopenia. In Panel A, compare both first MTP/great-toe IP joints and the left fifth MTP joint (early pencil-in-cup). In Panel B, follow one digit (right middle finger, “ray” distribution): shaft periosteal new bone (arrow) plus PIP and DIP erosions (*), contrasting with thumb IP early pencil-in-cup (**).</p></aside>
+    </figure>
+
+    <figure class="fig" id="fig-374-7">
+      <img src="../assets/img/ch374/fig374-7.png" alt="Single anteroposterior radiograph of the lumbar spine with two white left-pointing arrows along the right margin of the image indicating bulky lateral bony outgrowths: the upper arrow points to a thick curved vertical bridge spanning the lateral disc space between two adjacent vertebral margins, and the lower arrow points to a broad lateral bony protrusion along a lower vertebral margin." width="522" height="668">
+      <figcaption><b>Figure 374-7</b> X-ray of the lumbar spine anteroposterior view in psoriatic arthritis. The images show nonmarginal “chunky” syndesmophytes (marked with white arrows).</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>Unlike the thin, vertical, symmetric marginal syndesmophytes typical of AS, these lateral bridges (white arrows) are thick, asymmetric, and arise slightly away from the vertebral corners—classic nonmarginal “chunky” syndesmophytes of axial PsA.</p></aside>
+    </figure>
+
+    <h3>CLASSIFICATION CRITERIA</h3>
+    <p>The Classification of Psoriatic Arthritis (CASPAR) criteria (Table 374-6) have a specificity of 98.7% and sensitivity of 91.4%. To meet the CASPAR criteria for PsA, individuals must first have inflammatory articular disease (joint, spine, or entheseal) and must have at least three points from the five categories described in Table 374-6.</p>
+
+    <div class="table-block" id="table-374-6">
+      <p class="table-cap"><span class="t-label">Table 374-6</span><span class="t-title">Classification Criteria for Psoriatic Arthritis (CASPAR)</span></p>
+      <table class="data">
+      <thead>
+      <tr><th colspan="3">Patients with Inflammatory Articular Disease (Joint, Spine, or Entheseal) Plus ≥3 Points Meet CASPAR Criteria for Psoriatic Arthritis</th></tr>
+      <tr><th>CATEGORY</th><th>DESCRIPTION</th><th>POINT VALUE</th></tr>
+      </thead>
+      <tbody>
+      <tr><td rowspan="3">Psoriasis<sup>a</sup></td><td>Current psoriasis as determined by a rheumatologist or dermatologist</td><td>2</td></tr>
+      <tr><td>Personal history of psoriasis obtained from patient or qualified health care provider</td><td>1</td></tr>
+      <tr><td>A family history of psoriasis as reported by patient in a first- or second-degree relative</td><td>1</td></tr>
+      <tr><td>Nail changes</td><td>Typical psoriatic nail dystrophy (onycholysis, pitting, and hyperkeratosis) present at assessment</td><td>1</td></tr>
+      <tr><td>Rheumatoid factor</td><td>Rheumatoid factor negative</td><td>1</td></tr>
+      <tr><td>Dactylitis (swelling of entire digit)</td><td>Current dactylitis or history of dactylitis recorded by a rheumatologist</td><td>1</td></tr>
+      <tr><td>Radiographic evidence</td><td>Juxtaarticular new bone formation (excluding osteophyte formation) on plain radiograph of hand or foot; appears as ill-defined ossification near joint margins</td><td>1</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note"><sup>a</sup>Psoriasis should account for only one of the three descriptors. Source: Adapted from WJ Taylor et al: Arthritis Rheum 54: 2665, 2006.</p>
+    </div>
+
+    <div class="widget" id="w-caspar-calc">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>CASPAR Criteria Calculator (Table 374-6)</h4>
+      </div>
+      <div class="w-body"><p class="w-note">Interactive CASPAR point calculator (mutual exclusivity enforced for psoriasis). Enable JavaScript to use this Slide Lab.</p></div>
+    </div>
+
+    <h3>DIFFERENTIAL DIAGNOSIS</h3>
+    <p>Key mimics frequently coexist with skin psoriasis—separate PsA by nail findings, hidden plaques, synovial fluid, and radiographic pattern.</p>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">DIP Mimic</span>
+        <h4>Osteoarthritis (Heberden Nodes)</h4>
+        <p>OA, the most common form of arthritis, occurs in ~5% of the population, and it may coexist with psoriasis especially in the DIP joints. Thus, the presence of Heberden nodules in the context of patients with hand OA with concomitant psoriasis is an important differential diagnosis to be made. Psoriatic nail involvement would differentiate PsA from inflammatory OA of the DIP joints, along with imaging abnormalities such as on ultrasonography.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Polyarthritis Mimic</span>
+        <h4>“Seronegative RA”</h4>
+        <p>Patients with “seronegative RA” should be carefully examined for presence of psoriasis in hidden areas (scalp, umbilicus, gluteal cleft, genitals, below breasts, and nails) and questioned about family history of psoriasis. Many patients with seronegative RA may have pSpA such as PsA, ReA, or IBD-associated arthritis.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Monoarthritis Mimics</span>
+        <h4>Gout &amp; Septic Arthritis</h4>
+        <p>The high skin turnover in psoriasis can lead to hyperuricemia, and gout can coexist with PsA. Flare of monoarticular PsA should be assessed with synovial fluid analysis to rule out gout or septic arthritis. PsA shares several clinical, laboratory, and imaging features with other SpA conditions such as ReA, IBD-associated arthritis, and axSpA, and patients may fulfill classification criteria of multiple SpAs simultaneously.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Elderly / Pustular Mimics</span>
+        <h4>CPPD, SAPHO &amp; Hidradenitis</h4>
+        <p>Calcium pyrophosphate deposition disease (CPPD) arthritis affecting the MCP joints may coexist in the elderly with skin psoriasis. Chondrocalcinosis of the triangular fibrocartilage in the wrist, “hook-like” osteophytes in the MCP joints, and absence of erosions or fluffy new bone formation should rule out PsA. Synovitis, acne, pustulosis, SAPHO, and rarely hidradenitis suppurativa may mimic palmer plantar psoriasis and PsA.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A 67-year-old man with chronic plaque psoriasis presents with an acutely swollen right knee and, separately, MCP arthritis showing triangular fibrocartilage chondrocalcinosis and hook-like osteophytes without erosions. What two diagnoses must you evaluate instead of assuming a PsA flare?">
+      <p>For the acutely swollen knee, perform <strong>synovial fluid analysis</strong> to rule out <strong>gout</strong> (hyperuricemia occurs from high skin turnover) or <strong>septic arthritis</strong>. The MCP radiograph pattern—wrist TFCC chondrocalcinosis, “hook-like” osteophytes, and absence of erosions or fluffy new bone—points to <strong>CPPD arthritis</strong>, not PsA.</p>
+    </div>
+
+    <h3>ASSESSING DISEASE ACTIVITY IN PSORIATIC ARTHRITIS</h3>
+    <p>Disease Activity in Psoriatic Arthritis (DAPSA) and Minimal Disease Activity (MDA) are the most common instruments used to assess disease activity in clinical practice. A simple scale used to assess plaque psoriasis is to ask the patient, “How many palms will be covered by the current psoriasis on your body?” With one palm of the patient counted as 1% body surface area (BSA), the total BSA involved by active psoriasis can be assessed. Nail psoriasis and dactylitis can be assessed by simply counting the digits with affected fingernails or with dactylitis. A number of enthesitis indices have been developed, such as the Spondyloarthritis Research Consortium of Canada Index and the Leeds Enthesitis Index. Axial arthritis is assessed using tools borrowed from axSpA assessment.</p>
+  </section>
+
+  <section class="sec" id="treatment-2" data-toc="PsA Treatment">
+    <h2>Treatment</h2>
+    <p><strong>Key strategy:</strong> Match therapy across six PsA domains—peripheral joints, axial skeleton, entheses, dactylitis, skin, and nails—while weighing comorbidities and radiographic protection.</p>
+    <h3>Psoriatic Arthritis</h3>
+    <p>The treatment target is remission or low disease activity. This is achieved by nonpharmacologic and pharmacologic interventions including novel advanced therapies. A multidisciplinary team consisting of rheumatologists, physical and occupational therapists, dermatologists, and depending upon the domains involved, gastroenterologists, ophthalmologists, psychologists/psychiatrists, dieticians, endocrinologists, and cardiologists may be needed to manage common comorbidities. All pharmacologic interventions need to be based on shared decision-making between the patient and their provider.</p>
+
+    <div class="cards two" aria-label="Four main classes of PsA pharmacotherapy">
+      <div class="card">
+        <span class="tag">Class 1 · Symptom Relief</span>
+        <h4>NSAIDs</h4>
+        <p>Initial short-term symptom relief for peripheral arthritis, enthesitis, dactylitis, and axial disease; rarely sufficient alone, combinable with cs-, b-, or tsDMARDs.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Class 2 · csDMARDs</span>
+        <h4>Conventional Synthetic DMARDs</h4>
+        <p>Methotrexate (preferred if clinically relevant psoriasis), sulfasalazine, or leflunomide for peripheral disease, enthesitis, and dactylitis—avoid for predominant axial disease; not shown to halt radiographic progression.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Class 3 · bDMARDs</span>
+        <h4>Biologic DMARDs</h4>
+        <p>TNFi (etanercept, adalimumab, infliximab, certolizumab, golimumab), IL-12/23i (ustekinumab), IL-17Ai (secukinumab, ixekizumab), IL-17A/Fi (bimekizumab), IL-23i (guselkumab, risankizumab), and costimulatory blockade (abatacept). All except abatacept reduce radiographic progression.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Class 4 · tsDMARDs</span>
+        <h4>Targeted Synthetic DMARDs</h4>
+        <p>PDE4 inhibitor (apremilast), JAKis (tofacitinib, baricitinib, upadacitinib), and TYK2 inhibitor (deucravacitinib). JAKis reduce radiographic progression; PDE4i and TYK2i have not shown this.</p>
+      </div>
+    </div>
+
+    <details class="more">
+      <summary>Full wording of the four drug classes &amp; pipeline nanobodies <span class="hint">includes izokibep &amp; sonelokimab</span></summary>
+      <div class="body">
+        <p>The four main classes of pharmacotherapy used in the management of PsA include NSAIDs, conventional synthetic disease-modifying antirheumatic drugs (csDMARDs), biologic DMARDs, and tsDMARDs. Biologic and tsDMARDs have revolutionized the management of PsA by effectively controlling signs and symptoms, decreasing joint damage progression, and improving health-related quality of life. Biologic DMARDs used in the management of PsA include TNFi (etanercept, adalimumab, infliximab, certolizumab, or golimumab), antibodies against IL-12/23 (ustekinumab), IL-17A (secukinumab, ixekizumab), IL-17A and IL-17F (bimekizumab), IL-23 (guselkumab, risankizumab), and costimulatory blockade agent (abatacept). tsDMARDs include the phosphodiesterase-4 (PDE4) inhibitor apremilast; JAKis such as tofacitinib, baricitinib, and upadacitinib; and the tyrosine kinase 2 (TYK2) inhibitor deucravacitinib. The IL-17A and IL-17A+F inhibitor nanobodies izokibep and sonelokimab are currently undergoing clinical trials.</p>
+      </div>
+    </details>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book lists <span class="book-as-printed">baricitinib</span> among JAKis for PsA; however, baricitinib is not FDA-approved for psoriatic arthritis (its U.S.-approved indications are moderately to severely active rheumatoid arthritis after ≥1 TNF blocker, hospitalized adult COVID-19, and severe alopecia areata).</p>
+      <a class="source" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/207924s011lbl.pdf">Olumiant (baricitinib) Prescribing Information, FDA, 2026</a>
+    </aside>
+
+    <h4>TREATMENT RECOMMENDATIONS</h4>
+    <p>The ACR along with National Psoriasis Foundation (ACR-NPF), EULAR, and Group for the Research and Assessment of Psoriasis and Psoriatic Arthritis (GRAPPA) have published separate recommendations for the pharmacologic management of PsA, though there are many similarities. They all recommend that the treatment should be tailored according to the disease activity assessed by level of symptoms and clinical findings in peripheral joints, skin, nails, axial skeleton, entheses, and presence of dactylitis. Individual clinical features (age, gender, concomitant medications, and psychosocial factors), comorbidities (especially IBD, uveitis, metabolic syndrome, and heart disease), prognostic indicators, and patient preferences, values, and cultural background need to be considered in this shared decision-making process. Patients should be monitored at regular intervals and treatment adjusted as appropriate. Treatment is generally continued indefinitely for this lifelong disease since there is high risk of flare once treatment is discontinued.</p>
+    <p>Principles and recommendations for PsA management from these recommendations are summarized in Table 374-7.</p>
+
+    <div class="widget" id="w-psa-selector">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>PsA Domain &amp; Comorbidity Therapy Matcher</h4>
+      </div>
+      <div class="w-body"><p class="w-note">Interactive Table 374-7 matcher covering domains, comorbidities, radiographic protection, and safety notes. Enable JavaScript to run this Slide Lab.</p></div>
+    </div>
+
+    <div class="table-block" id="table-374-7">
+      <p class="table-cap"><span class="t-label">Table 374-7</span><span class="t-title">Pharmacologic Management of Psoriatic Arthritis (PsA)</span></p>
+      <table class="data">
+      <thead>
+      <tr><th>PRINCIPLES AND RECOMMENDATIONS</th></tr>
+      </thead>
+      <tbody>
+      <tr><td>1. The primary goal of treating patients with PsA is to maximize long-term health-related quality of life through control of symptoms, abrogation of inflammation, prevention of structural damage, normalization of function, and social participation.</td></tr>
+      <tr><td>2. PsA requires multidisciplinary treatment (rheumatologist, dermatologist, psychiatrist, gastroenterologist, ophthalmologist, dietician, endocrinologist, cardiologist, and physical/occupational therapists), and it should be based on a shared decision-making between the patient and the rheumatologist.</td></tr>
+      <tr><td>3. “Treat to target” is recommended, with the target being minimal disease activity or remission. Patients should be regularly monitored, and treatment should be adjusted appropriately to reach the target.</td></tr>
+      <tr><td>4. NSAIDs may be used as an initial short-term treatment to relieve symptoms related to peripheral arthritis, enthesitis, dactylitis, and axial disease. NSAIDs alone are very rarely sufficient to treat PsA but can be combined with cs-, b-, or tsDMARDs.</td></tr>
+      <tr><td>5. Local injections of glucocorticoids should be considered for active arthritis, enthesitis, and/or dactylitis. Glucocorticoid injections around lower extremity weight-bearing entheses should be avoided due to the risk of tendon rupture.</td></tr>
+      <tr><td>6. Systemic glucocorticoids should be avoided. In rare circumstances such as acute flares of arthritis, they may be used with caution at the lowest effective dose for the shortest period.</td></tr>
+      <tr><td>7. In patients with active disease with peripheral arthritis, enthesitis, and/or dactylitis, treatment with csDMARDs, such as methotrexate, sulfasalazine, or leflunomide, should be considered at an early stage. Methotrexate is preferred if clinically relevant psoriasis is present.</td></tr>
+      <tr><td>8. PDE-4 inhibitor or TYK-2 inhibitor may be considered as the initial treatment instead of csDMARD for active musculoskeletal disease (except axial disease) or active skin disease.</td></tr>
+      <tr><td>9. In patients with predominant axial disease, csDMARDs should be avoided, and either bDMARDs or JAKi should be considered after inadequate response to NSAIDs.</td></tr>
+      <tr><td>10. In rare circumstances, in patients with very active musculoskeletal disease (multiple swollen joints, structural damage in the presence of active inflammation, and/or clinically relevant extraarticular manifestations such as IBD or uveitis) or extensive skin involvement, treatment with bDMARDs can be started before csDMARDs at the discretion of the treating provider.</td></tr>
+      <tr><td>11. The choice of initial biologic for active musculoskeletal disease (TNF, IL-12/23, IL-17, or IL-23 inhibitors) should be based on pros and cons of each therapy class, patients’ comorbidities, and their comfort with risks/benefit.</td></tr>
+      <tr><td>12. For patients with predominant skin disease along with musculoskeletal disease, IL-12/23, IL-17, or IL-23 inhibitors are preferred over TNF inhibitors.</td></tr>
+      <tr><td>13. For PsA patients with comorbid IBD, monoclonal antibodies against TNF, IL-12/23 inhibitors, IL-23 inhibitors, or JAKi therapy is preferred. IL-17 inhibitors should be avoided in patients with active IBD but can be used in patients with history of IBD.</td></tr>
+      <tr><td>14. For PsA patients with comorbid uveitis, therapy with monoclonal antibodies against TNF is preferred.</td></tr>
+      <tr><td>15. JAKi should be used after failure of TNF inhibitors according to the black-box warning issued by regulatory authorities based on their CV risk. Comorbidities of metabolic syndrome and CV disease should be considered before JAKi treatment.</td></tr>
+      <tr><td>16. Combination of methotrexate with bDMARDs such as TNF inhibitors has not been shown to improve efficacy compared to bDMARDs alone.</td></tr>
+      <tr><td>17. Abatacept has no efficacy against the disease domains of skin, nail, and the axial skeleton. Its efficacy against peripheral arthritis is modest.</td></tr>
+      <tr><td>18. Agents that effectively treat skin and nail involvement (but with minimal efficacy on the musculoskeletal domains) include topical glucocorticoids such as clobetasol, retinoic acid derivatives, PUVA, and cyclosporin.</td></tr>
+      <tr><td>19. Biosimilars may be used in place of the original biologics.</td></tr>
+      <tr><td>20. Tapering of DMARDs in a PsA patient with long-term minimal disease activity or remission should be a shared decision. Stopping DMARD therapy is not recommended.</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: bDMARDs, biologic disease-modifying antirheumatic drugs; csDMARDs, conventional synthetic disease-modifying antirheumatic drugs; CV, cardiovascular; IBD, inflammatory bowel disease; IL, interleukin; JAKi, Janus kinase inhibitor; NSAIDs, nonsteroidal anti-inflammatory drugs; PUVA, psoralene plus ultraviolet light A; TNF, tumor necrosis factor; tsDMARDs, targeted synthetic disease-modifying antirheumatic drugs.</p>
+    </div>
+
+    <aside class="callout evidence">
+      <p class="callout-title">Head-to-Head Efficacy &amp; Radiographic Protection</p>
+      <p>For musculoskeletal manifestations of PsA, TNFi and IL-17i have demonstrated comparable efficacy, whereas IL-17i, IL-12/23i, and IL-23i have shown superior efficacy in clearing skin psoriasis compared to TNFi in head-to-head studies. JAKis have comparable efficacy to TNFis for musculoskeletal manifestations of PsA. All biologics except abatacept, and JAKis have shown efficacy in reducing radiographic progression in PsA, but none of the csDMARDs, PDE-4 inhibitors, or TYK2 inhibitors have shown this. While there are no comparative studies on safety, IL-17i, IL-12/23i, IL-23i, PDE-4 inhibitors, and TYK2 inhibitors are perceived to be safer than TNFis in clinical practice.</p>
+    </aside>
+
+    <div class="reveal" data-q="A patient with PsA achieves sustained remission for 2 years on adalimumab plus methotrexate. Should you add or maintain MTX for synergistic efficacy with TNFi, and can all DMARD therapy be stopped?">
+      <p>No to both. Per Table 374-7, <strong>combining MTX with bDMARDs such as TNFis has not been shown to improve efficacy</strong> compared with bDMARDs alone (Item 16). In long-term remission/MDA, <strong>tapering</strong> may be considered through shared decision-making, but <strong>stopping DMARD therapy is not recommended</strong> (Item 20) due to high flare risk.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="reactive-arthritis" data-toc="Reactive Arthritis">
+    <h2>Reactive Arthritis</h2>
+    <p><strong>Key boundary:</strong> Reserve “reactive arthritis” for <em>HLA-B27</em>–linked SpA triggered 1 day to 4 weeks after specific urogenital or enteric pathogens that cannot be cultured from the joint.</p>
+    <p>The interrelation between infection and arthritic disease has been established for many decades. ReA refers to the development of arthritis following urogenital or gastrointestinal infection involving well-defined triggering microorganisms that are normally not cultivable from the joints affected. Prototypical inducers of reactive arthritis include <i>Yersinia</i>, <i>Campylobacter</i>, <i>Salmonella</i>, <i>Shigella</i>, and <i>Chlamydia</i>.</p>
+
+    <div class="stats" aria-label="Reactive arthritis epidemiology">
+      <div class="stat"><span class="n">1 d–4 wk</span><span class="l">Interval from infection to arthritis onset</span></div>
+      <div class="stat"><span class="n">50–80%</span><span class="l">Patients carrying <em>HLA-B27</em></span></div>
+      <div class="stat"><span class="n">3.4</span><span class="l">Cases per 100,000 person-years</span></div>
+      <div class="stat"><span class="n">~2.6%</span><span class="l">Develop ReA after enteric trigger</span></div>
+    </div>
+
+    <h3>CLINICAL FEATURES</h3>
+    <p>A crucial factor in the diagnosis relates to recognition of the clinical picture and the identification of causative organisms. A hallmark feature is the time delay between initial infection and onset of arthritis: the interval ranges between 1 day and 4 weeks after infection. Inflammatory musculoskeletal disease (joint, spine, or entheseal) is essential for the diagnosis of ReA. The clinical spectrum may include a typical asymmetrical oligoarticular arthritis preferentially involving lower limbs, enthesitis, tendonitis, bursitis, dactylitis, inflammatory back pain, and sacroiliitis. Mucocutaneous lesions may also occur in addition to the musculoskeletal manifestations and include uveitis/conjunctivitis, erythema nodosum, oral ulcers, circinate balanitis, and keratoderma blenorrhagica.</p>
+    <p>ReA is strongly associated with the presence of <em>HLA-B27</em>, with up to 50–80% of all reactive arthritis patients carrying <em>HLA-B27</em>. Accordingly, prevalence of ReA matches the prevalence of <em>HLA-B27</em>, which has a clear North-South gradient; e.g., the highest prevalence of <em>HLA-B27</em> is observed in the Northern Hemisphere, which was reflected by historical large outbreaks of ReA in, for example, Scandinavian regions. However, over the past decades, there has been a steady decline in the number of such outbreaks with improved hygiene and changes in microbiota. Recent updates on incidence of reactive arthritis point to an overall incidence rate estimate of 3.4 cases per 100,000 person-years. Overall, the estimated percentage of cases to develop ReA following an enteric infection with <i>Campylobacter</i>, <i>Salmonella</i>, <i>Shigella</i>, or <i>Yersinia</i> is estimated around 2.6%.</p>
+
+    <div class="compare" aria-label="Reactive arthritis versus postinfectious arthritides">
+      <div>
+        <h4>True Reactive Arthritis (SpA)</h4>
+        <ul>
+          <li><strong>Link:</strong> Acute SpA + <em>HLA-B27</em> associated (50–80%)</li>
+          <li><strong>Triggers:</strong> Urogenital (<i>Chlamydia</i>) or GI (<i>Yersinia</i>, <i>Campylobacter</i>, <i>Salmonella</i>, <i>Shigella</i>)</li>
+          <li><strong>Features:</strong> Asymmetric lower-limb oligoarthritis, enthesitis, dactylitis, sacroiliitis, uveitis/conjunctivitis, erythema nodosum, oral ulcers, circinate balanitis, keratoderma blenorrhagica</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Postinfectious Arthritides (NOT ReA)</h4>
+        <ul>
+          <li><strong>Link:</strong> Outside SpA spectrum; unrelated to <em>HLA-B27</em></li>
+          <li><strong>Examples:</strong> Acute rheumatic fever, meningococcus, <i>Mycoplasma genitalium</i>, <i>Ureaplasma urealyticum</i>, <i>Chlamydia pneumoniae</i>, beta-hemolytic streptococci, some live vaccines, and COVID</li>
+          <li><strong>Terminology:</strong> Classify as “infection-related” / postinfectious arthritides, not ReA</li>
+        </ul>
+      </div>
+    </div>
+
+    <details class="more">
+      <summary>Exact book paragraph on consensus definition <span class="hint">ReA vs postinfectious arthritides</span></summary>
+      <div class="body">
+        <p>Expert consensus refers to ReA only if clinical picture and causative microbes are <em>HLA-B27</em> and SpA related. Hence many other infections that trigger onset of arthritis fall outside of the SpA construct. These “infection-related arthritides” constitute all forms of arthritis associated with infections except septic arthritis. They include, among others, acute rheumatic fever, meningococcus, <i>Mycoplasma genitalium</i>, <i>Ureaplasma urealyticum</i>, <i>Chlamydia pneumoniae</i>, beta-hemolytic streptococci, and some live vaccines and COVID. These should not be described as ReA since the clinical pattern does not fit the SpA spectrum and is unrelated to <em>HLA-B27</em>. Thus, the term ReA should be restricted to an acute SpA that is linked to an acute genitourinary or gastrointestinal infection. The other forms should be referred to as postinfectious arthritides and will not be discussed further in this chapter.</p>
+      </div>
+    </details>
+
+    <h3>DIAGNOSIS</h3>
+    <ol class="steps">
+      <li><b>Clinical Pattern &amp; History</b>ReA is diagnosed based on clinical features and identification of an antecedent infection from medical history and laboratory tests and exclusion of other different diagnosis.</li>
+      <li><b>Core Targeted Testing</b>While diagnostic procedures are focused around <em>HLA-B27</em> and molecular testing for <i>Chlamydia trachomatis</i> infection, additional individualized diagnostic tests must also be considered to rule out other causes (e.g., postinfectious arthritides). All patients should be offered screening for <i>Chlamydia</i>.</li>
+      <li><b>Stool Cultures (Time-Sensitive)</b>Laboratory tests such as stool cultures to test for <i>Salmonella</i>, <i>Shigella</i>, <i>Campylobacter</i>, and <i>Yersinia</i> can sometimes confirm a preceding or concomitant infection with a causative pathogen, but since gastrointestinal symptoms often have resolved when rheumatic features develop, pathogens may no longer be retrievable.</li>
+      <li><b>Enteric Serology (Limited Clinical Yield)</b>Serology for enteric pathogens is used primarily in epidemiologic studies to test for preceding infections, but there are some questions on its utility in daily clinical practice given the overall low yield of positive results.</li>
+    </ol>
+
+    <div class="reveal" data-q="A 24-year-old woman develops symmetric polyarthralgias 2 weeks after COVID-19 infection, and a 26-year-old man develops right knee and Achilles enthesitis 10 days after dysuria. Which case is true ReA, and what screening test is mandatory for all ReA patients?">
+      <p>The man with asymmetric lower-limb arthritis and enthesitis after urogenital symptoms fits <strong>reactive arthritis</strong>; the post-COVID presentation is a <strong>postinfectious arthritis</strong> (outside the SpA construct and unrelated to <em>HLA-B27</em>). Offer <strong>molecular screening for <em>Chlamydia trachomatis</em></strong> to all patients suspected of ReA.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="treatment-3" data-toc="ReA Treatment">
+    <h2>Treatment</h2>
+    <p><strong>Key rule:</strong> Manage acute ReA symptomatically while watching for <em>HLA-B27</em>–associated progression past 6 months, when peripheral SpA DMARDs take over.</p>
+    <h3>Reactive Arthritis</h3>
+    <p>Treatment of ReA is oriented to management of SpA features, but treatment guidelines for ReA do not exist currently. While antibiotics are not used in the routine care of ReA, one study demonstrated that a 6-month course of combination antibiotics (doxycycline or azithromycin, combined with rifampicin) yielded higher response rates then placebo in chronic <i>Chlamydia</i>-induced ReA. However, these results have not been replicated, and the routine use of longterm antibiotics to treat chronic ReA is not recommended.</p>
+
+    <div class="compare" aria-label="Acute versus chronic reactive arthritis management">
+      <div>
+        <h4>Acute ReA</h4>
+        <ul>
+          <li><strong>First-line symptoms:</strong> NSAIDs</li>
+          <li><strong>Monoarthritis / oligoarthritis:</strong> Intraarticular glucocorticoids</li>
+          <li><strong>Polyarticular involvement:</strong> Short-term low-dose systemic glucocorticoids</li>
+          <li><strong>Course:</strong> Often self-limiting, though chronicity can develop</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Chronic ReA (&gt;6 Months)</h4>
+        <ul>
+          <li><strong>Risk marker:</strong> <em>HLA-B27</em> (suggested to promote intracellular survival of causative microbes in infected macrophages)</li>
+          <li><strong>Options after inadequate acute Rx:</strong> DMARDs such as sulfasalazine and methotrexate, and even TNFis</li>
+          <li><strong>Framework:</strong> Follows treatment principles of peripheral SpA</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Exact Mechanism &amp; Antibiotic Caveat</p>
+      <p>In acute ReA, management of joint symptoms include NSAIDs, intraarticular glucocorticoids for monoarthritis or oligoarthritis, and short-term low-dose systemic glucocorticoids for polyarticular joint involvement. While ReA is thought to be self-limiting and resolving in a large proportion of patients, ReA may also evolve into a chronic phase. The presence of <em>HLA-B27</em> has been linked to the evolution into chronicity in part because <em>HLA-B27</em> has been suggested to promote intracellular survival of causative microorganisms in infected macrophages, providing a roadmap to chronicity. In chronic forms of ReA (e.g., lasting longer than 6 months and with inadequate response to management outline in acute ReA), DMARDs such as sulfasalazine and methotrexate and even TNFis can be considered. Overall, the management of chronic forms of ReA follows treatment principles of peripheral SpA.</p>
+    </aside>
+
+    <div class="reveal" data-q="Why are 6-month courses of doxycycline/azithromycin plus rifampicin not routinely prescribed for chronic Chlamydia-induced ReA despite one positive trial?">
+      <p>Because those findings <strong>have not been replicated</strong>, so routine use of long-term antibiotics to treat chronic ReA is <strong>not recommended</strong>. Treat refractory disease lasting &gt;6 months using peripheral SpA principles (sulfasalazine, methotrexate, or even TNFis).</p>
+    </div>
+  </section>
+
+  <section class="sec" id="ibd-associated-arthritis" data-toc="IBD-Assoc. Arthritis">
+    <h2>IBD-associated Arthritis</h2>
+    <p><strong>Key concept:</strong> Gut and joint inflammation run bidirectionally across shared barrier, innate, and type 3 immune genes—yet clinical flares of bowel and spine can separate in time.</p>
+
+    <div class="stats" aria-label="Reciprocal IBD and SpA epidemiology">
+      <div class="stat"><span class="n">≤50%</span><span class="l">New-onset naïve SpA with microscopic ileal lesions</span></div>
+      <div class="stat"><span class="n">10–30%</span><span class="l">pSpA prevalence in IBD patients</span></div>
+      <div class="stat"><span class="n">≤10%</span><span class="l">r-axSpA prevalence in IBD patients</span></div>
+      <div class="stat"><span class="n">5–10%</span><span class="l">IBD prevalence in axSpA (rises with duration)</span></div>
+    </div>
+
+    <p>An intriguing relationship between bowel and joint inflammation has emanated for &gt;50 years that points to a prominent role of barrier integrity loss and dysbiosis in SpA, initially recognized by uncovering the occurrence of arthritis in IBD patients. The link between gut and joint inflammation, however, is reciprocal. Hence, patients with a diagnosis of SpA but without associated gastrointestinal symptoms were also found to display histologic signs of inflammation in ileocolonoscopic studies, primarily in the terminal ileum. Here, two types of lesions were described: an acute type of inflammation resembling an infectious enterocolitis and a chronic type of inflammation with many features of Crohn’s disease. Overall, the frequency of microscopic inflammatory lesions mounts up to 50% of new-onset treatment-naïve SpA patients and is associated with higher degrees of bone marrow edema in MRI of sacroiliac joints. Furthermore, the presence of chronic lesions represents a risk factor for evolution into full-blown Crohn’s disease and progression to AS. These microscopic lesions are accompanied by elevated fecal calprotectin and CRP levels.</p>
+
+    <div class="compare" aria-label="Bidirectional overlap and shared genetics">
+      <div>
+        <h4>Overlap in IBD vs axSpA</h4>
+        <p>Both ulcerative colitis and Crohn’s disease are associated with SpA. AxSpA as well as pSpA commonly occur in both of them, with pSpA being the most prevalent form. R-axSpA develops in up to 10% of IBD patients, whereas prevalence of pSpA varies largely according to various studies, ranging from 10 to 30%.</p>
+      </div>
+      <div>
+        <h4>Shared Susceptibility Genes (Not <em>HLA-B27</em>)</h4>
+        <p>Conversely, patients with axSpA have a substantially higher risk of developing IBD, with a prevalence varying between 5 and 10% and with an observed increase with disease duration. This reciprocal relationship between IBD and AS is reflected by a considerable overlap in the genetic predisposition between these diseases, including polymorphisms in genes linked to type 3 immunity (e.g., IL-23R, IL-12p40, RORc), innate immunity (TNFAIP3, TLR4), and epithelial integrity (GPR35, PTGER4). However, <em>HLA-B27</em> is not a risk factor for IBD.</p>
+      </div>
+    </div>
+
+    <h3>CLINICAL FEATURES</h3>
+    <p>Axial skeletal involvement associated with IBD is clinically similar to idiopathic axSpA. There may be, however, a disconnect in time in the occurrence of both. Thus, axSpA may develop after diagnosis of IBD but, in other cases, precedes onset of IBD. Peripheral involvement in IBD resembles the clinical picture of peripheral SpA, which may include more acute forms of oligoarthritis that co-occur with relapses of IBD. More chronic forms of SpA may also occur that may cause substantial structural damage if not appropriately treated. A rare symmetric polyarticular arthritis that runs an independent course has also been described.</p>
+    <p>In addition to IBD patients with a firm diagnosis of SpA, a comparable fraction of IBD patients have arthralgias or fibromyalgia symptoms.</p>
+
+    <h3>DIAGNOSIS</h3>
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Masked Imaging in Treated IBD</p>
+      <p>IBD-related arthritis is diagnosed based on clinical and imaging features in patients with a history of IBD and follows the same diagnostic principles as other forms of SpA. It is important to note, however, that most patients with IBD-related arthritis are seen while being treated for IBD. Thus, special caution should be taken in interpretation of imaging in patients treated with biologics, immune suppressive drugs, and glucocorticoids.</p>
+    </aside>
+
+    <div class="reveal" data-q="Which two histologic types of asymptomatic terminal-ileum inflammation occur in treatment-naïve SpA, which one predicts progression to Crohn’s disease and AS, and is HLA-B27 a genetic risk factor for IBD?">
+      <p>Ileocolonoscopy reveals either <strong>acute lesions</strong> (resembling infectious enterocolitis) or <strong>chronic lesions</strong> (Crohn’s-like). <strong>Chronic microscopic lesions</strong> predict evolution to full-blown Crohn’s disease and progression to AS (accompanied by higher SIJ MRI bone marrow edema, fecal calprotectin, and CRP). Despite shared IL-23R/IL-12p40/RORc, TNFAIP3/TLR4, and GPR35/PTGER4 loci, <strong><em>HLA-B27</em> is NOT a risk factor for IBD</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="treatment-4" data-toc="IBD Arthritis Rx">
+    <h2>Treatment</h2>
+    <p><strong>Key match:</strong> Pick targeted agents that cover both the gut and the active joint compartment—watch out for etanercept, anti-IL-17, NSAIDs, and vedolizumab.</p>
+    <h3>IBD-Associated Arthritis</h3>
+    <p>Management of IBD-related arthritis follows the general principles of axSpA and pSpA treatment with some special considerations, given the observed disconnect that may occur between gut and joint symptoms with some targeted therapies.</p>
+
+    <div class="cards" aria-label="Therapy compatibility across gut, axial, and peripheral SpA">
+      <div class="card">
+        <span class="tag">Dual Efficacy</span>
+        <h4>TNFi Monoclonal Antibodies &amp; JAKis</h4>
+        <ul>
+          <li><strong>Anti-TNF mAbs</strong> (not soluble receptor etanercept): effective in IBD + axial + peripheral SpA</li>
+          <li><strong>Tofacitinib &amp; upadacitinib:</strong> approved in UC; <strong>upadacitinib</strong> also in Crohn’s disease; both effective in axSpA and pSpA</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag">Gut + pSpA</span>
+        <h4>IL-12/23 &amp; IL-23 Inhibitors</h4>
+        <ul>
+          <li><strong>Ustekinumab</strong> (anti-IL12/23p40), <strong>guselkumab</strong>, and <strong>risankizumab</strong> (anti-IL23p19): effective in IBD and may have proven efficacy in peripheral SpA</li>
+          <li><strong>Sulfasalazine, related drugs, systemic &amp; local glucocorticoids:</strong> other IBD treatments</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag">Caution / Avoid</span>
+        <h4>Contraindications &amp; Flare Triggers</h4>
+        <ul>
+          <li><strong>Anti-IL17 therapy:</strong> contraindicated in IBD-associated arthritis</li>
+          <li><strong>NSAIDs</strong> (especially COX2-selective): generally well tolerated, helpful for arthritis, but may induce IBD flares—temporary use only</li>
+          <li><strong>Vedolizumab</strong> (gut-selective integrin inhibitor): approved for CD/UC, yet <strong>up to 15%</strong> may develop new-onset or flaring axSpA/pSpA</li>
+        </ul>
+      </div>
+    </div>
+
+    <details class="more">
+      <summary>Read full IBD-Associated Arthritis Treatment paragraph verbatim <span class="hint">exact wording from the book</span></summary>
+      <div class="body">
+        <p>Management of IBD-related arthritis follows the general principles of axSpA and pSpA treatment with some special considerations, given the observed disconnect that may occur between gut and joint symptoms with some targeted therapies. Within the targeted therapies, the monoclonal antibodies, but not the soluble receptor, blocking TNF-α are effective in IBD as well as in both axial and peripheral SpA. Other biologics with efficacy in IBD that may have proven efficacy in peripheral SpA include ustekinumab (anti-IL12/23p40), guselkumab, and risankizumab (anti-IL23p19), but anti-IL17 therapy is contraindicated. The JAKi tofacitinib and upadacitinib are approved in ulcerative colitis and upadacitinib in Crohn’s disease and are also effective in axSpA and pSpA. Other treatments for IBD include sulfasalazine and related drugs as well as systemic and local glucocorticoids. NSAIDs, especially COX2-selective formulations, are helpful for arthritis and generally well tolerated but may induce IBD flares, so they should be considered only for temporary use. Vedolizumab is a gut-selective integrin inhibitor approved for both Crohn’s disease and ulcerative colitis. However, up to 15% of IBD patients treated with vedolizumab may develop new-onset disease or flare of axSpA or pSpA.</p>
+      </div>
+    </details>
+
+    <aside class="callout note">
+      <p class="callout-title">Note · Internal Wording Difference in the Chapter</p>
+      <p>Here the chapter states that “anti-IL17 therapy is contraindicated” in IBD-associated arthritis, whereas <a href="#table-374-7">Table 374-7</a> (item 13, PsA with comorbid IBD) states that IL-17 inhibitors “should be avoided in patients with active IBD but can be used in patients with history of IBD.” Both statements are retained verbatim.</p>
+    </aside>
+
+    <div class="reveal" data-q="A 38-year-old woman with Crohn’s disease achieves mucosal remission on vedolizumab, then develops new inflammatory back pain and asymmetric knee/ankle synovitis. What explains the timing, and which biologic class switches treat BOTH her Crohn’s disease and her axial + peripheral SpA?">
+      <p><strong>Vedolizumab</strong> is gut-selective (integrin inhibitor) and triggers new-onset or flaring axSpA/pSpA in <strong>up to 15% of IBD patients</strong>. A <strong>TNF-α monoclonal antibody</strong> (not etanercept) treats Crohn’s disease as well as both axial and peripheral SpA; <strong>upadacitinib</strong> is also approved in Crohn’s disease and effective in axSpA/pSpA. Avoid anti-IL-17 therapy.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="undifferentiated-peripheral" data-toc="Undiff. pSpA">
+    <h2>Undifferentiated Peripheral Spondyloarthritis</h2>
+    <p><strong>Key criteria:</strong> Use the 2011 ASAS pSpA criteria to capture patients with peripheral arthritis, enthesitis, or dactylitis who have not yet crystallized into PsA, ReA, IBD-associated SpA, or axSpA.</p>
+    <p>The term “undifferentiated pSpA” is used to describe patients who do not fit into any of the above well-defined conditions such as axSpA, PsA, ReA, or IBD-associated arthritis but have the typical SpA phenotype (oligoarticular inflammatory arthritis, usually involving lower limbs, asymmetric, or peripheral enthesitis or dactylitis). The ASAS group developed classification criteria for pSpA in 2011 (Table 374-8). These criteria allow the classification of a patient with peripheral enthesitis or dactylitis but without peripheral arthritis. The prevalence and incidence of undifferentiated pSpA are not known since there are no epidemiologic studies available. Some of these patients are likely to have ReA, where the inciting infection is silent, and in some patients, features of psoriasis and/or IBD may develop later. Treatment of pSpA should be individualized based on the predominant musculoskeletal manifestation.</p>
+
+    <div class="table-block" id="table-374-8">
+      <p class="table-cap"><span class="t-label">Table 374-8</span><span class="t-title">Assessment of Spondyloarthritis International Society (ASAS) Criteria for Peripheral Spondyloarthritis (SpA)</span></p>
+      <table class="data">
+      <thead>
+      <tr><th colspan="2"><strong>Arthritis</strong> or <strong>enthesitis</strong> or <strong>dactylitis</strong></th></tr>
+      </thead>
+      <tbody>
+      <tr><td><strong>Plus ≥1 of:</strong><ul><li>Psoriasis</li><li>Inflammatory bowel disease</li><li>Preceding infection</li><li><em>HLA-B27</em></li><li>Uveitis</li><li>Sacroiliitis on imaging (radiographs or MRI)</li></ul></td><td><strong>Plus ≥2 of the remaining:</strong><ul><li>Arthritis</li><li>Enthesitis</li><li>Dactylitis</li><li>IBP in the past</li><li>Positive family history for SpA</li></ul></td></tr>
+      </tbody>
+      </table>
+      <p class="table-note">Note: Peripheral arthritis: usually lower limb, asymmetric arthritis; enthesitis: clinically assessed; dactylitis: clinically assessed. Abbreviations: IBP, Inflammatory back pain; MRI, magnetic resonance imaging.</p>
+    </div>
+
+    <div class="widget" id="w-asas-pspa">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>ASAS pSpA Criteria Checker &amp; SpA Entity Sorter</h4>
+      </div>
+      <div class="w-body"><p class="w-note">Interactive Table 374-8 classifier and 5-case diagnostic sorter. Enable JavaScript to run this Slide Lab.</p></div>
+    </div>
+  </section>
+
+  <section class="sec" id="spondyloarthritis-associated-with-sapho" data-toc="SAPHO &amp; HS">
+    <h2>Spondyloarthritis Associated with SAPHO Syndrome and Hidradenitis Suppurativa</h2>
+    <p><strong>Key pattern:</strong> Recognize anterior chest wall arthritis plus pustular/acneiform skin disease as SAPHO—and asymmetric sacroiliitis in hidradenitis suppurativa—within the SpA family.</p>
+
+    <div class="cards two" aria-label="SAPHO syndrome and hidradenitis suppurativa features">
+      <div class="card">
+        <span class="tag">SAPHO</span>
+        <h4>Musculoskeletal, Skin &amp; Treatment</h4>
+        <p>SAPHO is a clinical entity that is sometimes associated with <i>Propionibacterium acne</i> infection on bone biopsies. It is included under SpA since some patients have asymmetric inflammatory arthritis (typically sternoclavicular joints and chest wall costochondral junctions), sacroiliitis, and spinal hyperostosis. The skin manifestations include acne conglobate and palmoplantar pustular lesions that are pathologically identical to psoriasis. Some consider SAPHO as the adult phenotype of juvenile chronic recurrent multifocal osteomyelitis (CRMO), where the osteomyelitis is sterile. Apart from TNFi, IL-17i, and JAKi, there are case reports of pamidronate, a bisphosphonate, being effective in treatment.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Hidradenitis Suppurativa</span>
+        <h4>SpA Overlap</h4>
+        <p>Hidradenitis suppurativa patients may develop a SpA phenotype of musculoskeletal involvement, including asymmetric sacroiliitis.</p>
+      </div>
+    </div>
+
+    <aside class="beyond" data-kind="correction" data-date="2016-11" data-label="Correction · 2016">
+      <p>The book prints <span class="book-as-printed"><i>Propionibacterium acne</i></span>; the species epithet is plural (<i>acnes</i>), and since 2016 the organism has been reclassified into the genus <i>Cutibacterium</i> as <strong><i>Cutibacterium acnes</i></strong>.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/27488827/">Scholz &amp; Kilian, Int J Syst Evol Microbiol 66:4422, 2016 (PMID 27488827)</a>
+    </aside>
+
+    <div class="reveal" data-q="Which two anterior chest-wall joints characterize SAPHO arthritis, what pediatric sterile-bone entity is considered its counterpart, and what non-biologic IV agent has case-report efficacy?">
+      <p>SAPHO classically involves the <strong>sternoclavicular joints</strong> and <strong>chest wall costochondral junctions</strong> (along with sacroiliitis and spinal hyperostosis), is considered by some the adult phenotype of juvenile <strong>chronic recurrent multifocal osteomyelitis (CRMO)</strong>, and has case reports supporting the bisphosphonate <strong>pamidronate</strong> alongside TNFi, IL-17i, and JAKi.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading" data-toc="Further Reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Coates L et al: Group for Research and Assessment of Psoriasis and Psoriatic Arthritis (GRAPPA): Updated treatment recommendations for psoriatic arthritis 2021. Nat Rev Rheumatol 18:465, 2022.</li>
+      <li>Danve A et al: Treatment of axial spondyloarthritis: An update. Nat Rev Rheumatol 18:205, 2022.</li>
+      <li>Gracey E et al. Revisiting the gut-joint axis: Links between gut inflammation and spondyloarthritis. Nat Rev Rheumatol 16:415, 2020.</li>
+      <li>Gracey E et al: Tendon and ligament mechanical loading in the pathogenesis of inflammatory arthritis. Nat Rev Rheumatol 16:193, 2020.</li>
+      <li>Maksymowych WP et al: Data-driven definitions for active and structural MRI lesions in the sacroiliac joint in spondyloarthritis and their predictive utility. Rheumatology (Oxford) 60:4778, 2021.</li>
+      <li>Moll JM et al: Psoriatic arthritis. Semin Arthritis Rheum 3:55, 1973.</li>
+      <li>Rudwaleit M et al: The development of assessment of SpondyloArthritis International Society classification criteria for axial spondyloarthritis (part II): Validation and final selection. Ann Rheum Dis 68:777, 2009.</li>
+      <li>Schett G et al: Reframing immune-mediated inflammatory diseases through signature cytokine hubs. N Engl J Med 385:628, 2021.</li>
+      <li>van der Linden S et al: Evaluation of diagnostic criteria for ankylosing spondylitis: A proposal for modification of the New York criteria. Arthritis Rheum 27:361, 1984.</li>
+      <li>Ward MM et al: 2019 update of the American College of Rheumatology/Spondylitis Association of America/Spondyloarthritis Research and Treatment Network recommendations for the treatment of ankylosing spondylitis and non-radiographic axial spondyloarthritis. Arthritis Rheumatol 71:1519, 2019.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 374 · TREATMENT">
+      [
+        {"q": "How do the treatment principles of nr-axSpA and r-axSpA differ?", "a": "They are identical and managed as one disease targeting low disease activity or remission, though specific agents (e.g., tofacitinib) are approved only for AS (r-axSpA)."},
+        {"q": "How long should a full-dose NSAID trial last in active axSpA before escalating to a biologic?", "a": "4 weeks. NSAIDs are taken continuously at the highest tolerable dose in active disease and as needed when stable, with no single NSAID preferred over another."},
+        {"q": "What is the role of sulfasalazine and methotrexate in axSpA?", "a": "Sulfasalazine (up to 3 g/d) and methotrexate (up to 25 mg/wk) are useful for peripheral joint and enthesis involvement, but NOT for axial disease in axSpA."},
+        {"q": "Compare the dosing of etanercept, adalimumab, and infliximab in axSpA (Table 374-5).", "a": "Etanercept: 50 mg SC weekly (soluble receptor). Adalimumab: 40 mg SC every 2 weeks. Infliximab: 5 mg/kg IV at weeks 0, 2, 6, then every 6 weeks."},
+        {"q": "Which TNFi subtype is preferred when axSpA coexists with uveitis or IBD?", "a": "TNF monoclonal antibodies (adalimumab, certolizumab pegol, golimumab, infliximab) are preferred over the soluble TNF receptor etanercept."},
+        {"q": "How does switching differ between primary failure and secondary failure of a TNFi in axSpA?", "a": "Primary failure (no initial response): switch to an IL-17i or JAKi. Secondary failure (loss of response after initial benefit): an alternative TNFi can be used."},
+        {"q": "Compare tofacitinib and upadacitinib approvals and dosing in axSpA (Table 374-5).", "a": "Tofacitinib 5 mg orally twice daily is approved for AS only; upadacitinib 15 mg once daily is approved for both AS and nr-axSpA. Both are reserved after TNFi failure."},
+        {"q": "Name the dual IL-17A and IL-17F inhibitor and its dose listed in Table 374-5.", "a": "Bimekizumab 160 mg SC every 4 weeks, approved in certain parts of the world for both nr-axSpA and radiographic axSpA."},
+        {"q": "Which glucocorticoid injections should be avoided in axSpA and PsA?", "a": "Injections around lower extremity weight-bearing entheses (risk of tendon rupture). Systemic glucocorticoids have no efficacy in axSpA and should be avoided."},
+        {"q": "Which three infections must be screened before initiating biologics or JAKis?", "a": "Latent tuberculosis, hepatitis B, and hepatitis C."},
+        {"q": "Match each class—TNFi, IL-17i, JAKi—to its signature opportunistic infection.", "a": "TNFi: reactivation of latent TB. IL-17i: mucosal and skin <em>Candida</em>. JAKi: herpes zoster. Bacterial infections occur across classes."},
+        {"q": "Why does the FDA suggest reserving JAKis for patients who failed or did not tolerate ≥1 TNFi?", "a": "Higher risk of major cardiovascular adverse events and cancers (lymphoma and lung cancers), especially in age ≥65, current/past smoking, cardiovascular disease, or malignancy."},
+        {"q": "What is the hallmark non-infection toxicity profile of TNFi vs IL-17i?", "a": "TNFi: demyelinating disease, worsening CHF, paradoxical psoriasis-like skin lesions. IL-17i: leukopenia and development or worsening of IBD."},
+        {"q": "What prevalence of osteoporosis and vertebral fractures occurs in axSpA/AS, and which spine segment fractures most often?", "a": "Osteoporosis: ~25% after 10 years. Vertebral fractures: ~10% of AS patients, most commonly in the lower cervical spine with frequent neurologic compromise."},
+        {"q": "List the major extra-articular late complications of AS beyond fractures.", "a": "Cauda equina syndrome (arachnoiditis), aortic valve insufficiency, conduction abnormalities, costovertebral restriction/upper lobe–predominant ILD, IgA nephropathy, late renal amyloidosis, and cardiovascular disease."},
+        {"q": "What are the five classic Moll and Wright (1973) phenotypes of PsA?", "a": "Asymmetric oligoarticular arthritis, symmetric polyarticular arthritis, DIP joint arthritis, spondylitis, and arthritis mutilans (enthesitis and dactylitis were added later)."},
+        {"q": "Give the key epidemiology figures for skin psoriasis and PsA.", "a": "Skin psoriasis affects 2–3%; PsA affects 30% of psoriasis patients (range 6–42%) with an incidence of 3 per 100 patient-years (range 2–10) that stays constant over time."},
+        {"q": "How often does axial involvement occur in PsA, and how does it differ radiographically from AS?", "a": "5% early, rising to 50% after 20 years. Features skew toward asymmetric/unilateral sacroiliitis, nonmarginal bulky “chunky” syndesmophytes, and frequent cervical involvement."},
+        {"q": "Distinguish timing of psoriasis vs arthritis in PsA and nail involvement prevalence.", "a": "Skin first ~80%, simultaneous ~10%, arthritis first 10%. Nail disease affects ~90% of PsA patients (vs 40% in psoriasis without PsA)."},
+        {"q": "Separate psoriatic nail matrix disease from nail bed disease.", "a": "Matrix: pitting, leukonychia, crumbling, red spots in the lunula. Bed: onycholysis, subungual hyperkeratosis, oil drop change, splinter hemorrhages."},
+        {"q": "What synovial fluid finding points to PsA/SpA in acute monoarthritis after ruling out crystals and infection?", "a": "WBC &gt;2000/mm³ (μL; printed as &ldquo;&gt;2000/mL&rdquo; in the book — see Correction) with no crystals and negative Gram stain and culture indicates inflammatory arthritis and raises suspicion for PsA, ReA, or IBD-associated arthritis."},
+        {"q": "What are the sensitivity, specificity, and core scoring rule of CASPAR (Table 374-6)?", "a": "Sensitivity 91.4%, specificity 98.7%. Requires inflammatory articular disease (joint, spine, or entheseal) plus ≥3 points; only ONE psoriasis descriptor may be counted (current = 2, personal hx = 1, family hx = 1)."},
+        {"q": "Which radiographic features distinguish PsA from RA and from CPPD?", "a": "PsA: absent periarticular osteopenia, marginal erosions plus “fluffy” new bone formation, “pencil-in-cup” deformity, ray ankylosis, acro-osteolysis. CPPD: wrist TFCC chondrocalcinosis, MCP “hook-like” osteophytes, no erosions/fluffy bone."},
+        {"q": "In PsA, which drug classes reduce radiographic progression and which do not?", "a": "All biologics EXCEPT abatacept, plus JAKis, reduce radiographic progression. csDMARDs, PDE4 inhibitors, and TYK2 inhibitors have NOT shown this."},
+        {"q": "How does Table 374-7 treat predominant skin disease, active IBD, uveitis, and MTX + bDMARD combination?", "a": "Skin-predominant: IL-12/23i, IL-17i, or IL-23i over TNFi. Active IBD: TNF mAb, IL-12/23i, IL-23i, or JAKi (avoid IL-17i). Uveitis: TNF mAb. MTX + bDMARD does not improve efficacy over bDMARD alone."},
+        {"q": "What defines the trigger window, classic pathogens, and <em>HLA-B27</em> link of reactive arthritis?", "a": "1 day to 4 weeks after GI (<em>Yersinia</em>, <em>Campylobacter</em>, <em>Salmonella</em>, <em>Shigella</em>) or urogenital (<em>Chlamydia</em>) infection; 50–80% carry <em>HLA-B27</em> (~2.6% after enteric infection; 3.4/100,000 person-years)."},
+        {"q": "What is the gut–joint reciprocity between IBD and SpA, and what happens with vedolizumab?", "a": "Up to 50% of new-onset naïve SpA has microscopic ileal lesions; pSpA occurs in 10–30% and r-axSpA in ≤10% of IBD; IBD occurs in 5–10% of axSpA (not driven by <em>HLA-B27</em>). Vedolizumab causes new or flaring SpA in up to 15% of IBD patients."},
+        {"q": "What are the signature features of SAPHO syndrome?", "a": "Asymmetric sternoclavicular/costochondral arthritis, sacroiliitis, spinal hyperostosis, acne conglobate, palmoplantar pustulosis (pathologically identical to psoriasis); sometimes <em>Propionibacterium acne</em> (reclassified as <em>Cutibacterium acnes</em>) on bone biopsy; adult counterpart of juvenile CRMO; pamidronate case reports."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 374 · TREATMENT">
+      [
+        {
+          "q": "A 32-year-old man with active radiographic axSpA (AS) fails a 4-week trial of continuous full-dose naproxen and starts adalimumab. He shows zero improvement in back pain, stiffness, or CRP after an adequate induction period. What is the best next step?",
+          "options": [
+            "Add oral methotrexate 25 mg/wk to adalimumab",
+            "Start low-dose oral prednisone 10 mg/d as bridge therapy",
+            "Switch to an IL-17 inhibitor or a JAK inhibitor",
+            "Switch to etanercept 50 mg SC weekly"
+          ],
+          "answer": 2,
+          "explain": "This patient has <strong>primary failure</strong> of a TNFi (no initial benefit), so switching mechanism to an <strong>IL-17i or JAKi</strong> is appropriate (Table 374-5). Switching to an alternative TNFi like etanercept is reserved for <em>secondary</em> failure (loss of response after initial benefit). Methotrexate does not treat axial disease, and systemic glucocorticoids have no efficacy in axSpA."
+        },
+        {
+          "q": "A 29-year-old woman with active nr-axSpA despite full-dose NSAIDs and physical therapy has had two episodes of acute anterior uveitis in the past year. Which therapy is preferred?",
+          "options": [
+            "Adalimumab (a TNF monoclonal antibody)",
+            "Etanercept (a soluble TNF receptor)",
+            "Tofacitinib 5 mg orally twice daily",
+            "Sulfasalazine titrated to 3 g/d"
+          ],
+          "answer": 0,
+          "explain": "In axSpA with concomitant uveitis (or IBD), <strong>TNF monoclonal antibodies</strong> (adalimumab, certolizumab pegol, golimumab, infliximab) are preferred over the soluble TNF receptor <strong>etanercept</strong>. Tofacitinib is approved only for AS (not nr-axSpA) and is reserved after TNFi failure. Sulfasalazine helps peripheral joints/entheses, not axial disease."
+        },
+        {
+          "q": "A 61-year-old man with a 25-year history of ankylosing spondylitis slips on wet tile and hits the back of his head. He reports new sharp lower neck pain that feels markedly different from his baseline stiffness. What must you evaluate immediately?",
+          "options": [
+            "Osteomalacia from chronic NSAID therapy",
+            "Atlantoaxial gouty tophus deposition",
+            "Cauda equina arachnoiditis from lumbosacral inflammation",
+            "Lower cervical vertebral fracture with possible neurologic compromise"
+          ],
+          "answer": 3,
+          "explain": "Vertebral fractures occur in ~10% of AS patients (osteoporosis prevalence ~25% at 10 years), and the <strong>lower cervical spine</strong> is the most commonly involved site with frequent neurologic compromise. Suspect fracture whenever neck or back pain changes in intensity or character from baseline. Cauda equina syndrome is a rare lumbosacral arachnoiditis complication, not an acute neck trauma presentation."
+        },
+        {
+          "q": "Before starting a targeted synthetic or biologic therapy in axSpA, latent TB, hepatitis B, and hepatitis C screening are negative. Which statement correctly matches each drug class with its characteristic infection or regulatory risk?",
+          "options": [
+            "TNFis carry the highest risk of herpes zoster reactivation",
+            "IL-17is are associated with mucosal/skin <em>Candida</em> infections and can worsen IBD",
+            "JAKis are preferred first-line before TNFis in smokers aged ≥65 years",
+            "TNFis are associated primarily with leukopenia and mucocutaneous candidiasis"
+          ],
+          "answer": 1,
+          "explain": "<strong>IL-17is</strong> are linked to mucosal and skin <em>Candida</em> infections, leukopenia, and development or worsening of IBD. <strong>Herpes zoster</strong> and elevated MACE/cancer risk (lymphoma, lung cancer—especially age ≥65, smoking, CVD, or malignancy) map to <strong>JAKis</strong>, which is why the FDA recommends reserving JAKis for patients with inadequate response or intolerance to ≥1 TNFi. Latent TB reactivation maps primarily to TNFis."
+        },
+        {
+          "q": "A 36-year-old man with axSpA reports severe Achilles tendon insertion pain and persistent axial stiffness. Which glucocorticoid strategy is appropriate?",
+          "options": [
+            "Avoid Achilles glucocorticoid injection because of rupture risk, and avoid systemic glucocorticoids",
+            "Inject methylprednisolone directly around the Achilles enthesis bilaterally",
+            "Start oral prednisone 15 mg/d tapered over 6 weeks for axial stiffness",
+            "Inject the Achilles enthesis only after stopping NSAIDs for 4 weeks"
+          ],
+          "answer": 0,
+          "explain": "Local glucocorticoid injections are indicated for <strong>upper extremity enthesitis</strong> or intraarticular peripheral arthritis, but injections around <strong>lower limb weight-bearing entheses</strong> (such as Achilles insertion) are not recommended due to rupture risk. Systemic glucocorticoids lack efficacy in axSpA and should be avoided."
+        },
+        {
+          "q": "A patient with psoriatic arthritis has nail pitting, red spots in the lunula, and leukonychia, with no onycholysis or subungual hyperkeratosis. Which compartment of the nail unit is affected, and how common is nail disease in PsA?", "options": [
+            "Nail bed disease; affects ~40% of PsA patients",
+            "Nail bed disease; affects ~90% of PsA patients",
+            "Nail matrix disease; affects ~40% of PsA patients",
+            "Nail matrix disease; affects ~90% of PsA patients"
+          ],
+          "answer": 3,
+          "explain": "Pitting, leukonychia, crumbling, and red spots in the lunula represent <strong>nail matrix disease</strong> (whereas onycholysis, subungual hyperkeratosis, oil drop change, and splinter hemorrhages are nail bed disease). Nail involvement affects <strong>close to 90%</strong> of PsA patients compared with 40% of patients with psoriasis without PsA."
+        },
+        {
+          "q": "Which combination of radiographic findings is most characteristic of psoriatic arthritis rather than rheumatoid arthritis or ankylosing spondylitis?",
+          "options": [
+            "Marked periarticular osteopenia with symmetric MCP erosions and no new bone",
+            "Bilateral symmetric sacroiliitis with thin vertical marginal syndesmophytes",
+            "Marginal erosions alongside “fluffy” new bone formation, ray ankylosis, and chunky nonmarginal syndesmophytes",
+            "Wrist TFCC chondrocalcinosis with MCP “hook-like” osteophytes"
+          ],
+          "answer": 2,
+          "explain": "PsA classically pairs bone destruction with new bone—marginal erosions plus “fluffy” periosteal new bone formation, pencil-in-cup deformity, ray ankylosis, absent periarticular osteopenia, more unilateral sacroiliitis, and <strong>chunky nonmarginal syndesmophytes</strong> (Figs. 374-6 and 374-7). Bilateral marginal syndesmophytes typify AS, periarticular osteopenia without new bone typifies RA, and TFCC chondrocalcinosis with hook-like osteophytes indicates CPPD."
+        },
+        {
+          "q": "A 42-year-old woman presents with 6 weeks of swollen left ankle and right Achilles enthesitis (inflammatory articular disease). She has NO personal psoriasis and NO current skin lesions, normal nails, positive RF at high titer, no dactylitis, and normal hand/foot x-rays, but her brother has psoriasis. What is her CASPAR score?",
+          "options": [
+            "2 points — does NOT meet CASPAR criteria",
+            "1 point — does NOT meet CASPAR criteria",
+            "3 points — meets CASPAR criteria",
+            "4 points — meets CASPAR criteria"
+          ],
+          "answer": 1,
+          "explain": "Per Table 374-6, she scores <strong>1 point only</strong> for a first-degree family history of psoriasis. Because RF is positive (0 pts), nails are normal (0), dactylitis is absent (0), and x-rays lack juxtaarticular new bone (0), she falls short of the <strong>≥3 points</strong> required to meet CASPAR criteria. Note: even if she had personal history as well, only ONE psoriasis descriptor can be counted."
+        },
+        {
+          "q": "A 66-year-old man with chronic plaque psoriasis presents with an acutely warm, swollen right knee and a history of elevated serum uric acid. What is the essential immediate diagnostic step?",
+          "options": [
+            "Synovial fluid analysis with crystal microscopy, Gram stain, and culture",
+            "Empirical intraarticular glucocorticoid injection without aspiration",
+            "Serum anti-CCP and <em>HLA-B27</em> testing alone",
+            "FDG-PET scan to quantify systemic inflammatory burden"
+          ],
+          "answer": 0,
+          "explain": "High skin turnover in psoriasis can cause hyperuricemia, so <strong>gout</strong> can coexist with PsA; an acute monoarticular flare must undergo <strong>synovial fluid analysis</strong> to exclude gout and septic arthritis. WBC &gt;2000/mm³ (μL; printed as &ldquo;&gt;2000/mL&rdquo; in the book — see Correction) with no crystals and negative Gram stain/culture confirms inflammatory arthritis such as PsA. FDG-PET is experimental, and empirical steroid injection risks worsening a septic joint."
+        },
+        {
+          "q": "A 45-year-old woman has active PsA with peripheral oligoarthritis, dactylitis, and extensive plaque psoriasis (18% BSA), without IBD or uveitis. According to Table 374-7, which initial biologic preference is accurate when escalating to bDMARD therapy?",
+          "options": [
+            "TNF inhibitor is preferred over IL-17i and IL-23i for clearing skin plaques",
+            "Add methotrexate to the TNFi specifically because combination therapy boosts efficacy over TNFi alone",
+            "IL-12/23, IL-17, or IL-23 inhibitors are preferred over TNF inhibitors for predominant skin disease",
+            "Abatacept is the preferred first-line option for combined skin, nail, and axial PsA"
+          ],
+          "answer": 2,
+          "explain": "Head-to-head studies and Table 374-7 Item 12 favor <strong>IL-12/23, IL-17, or IL-23 inhibitors</strong> over TNFis when skin psoriasis is predominant alongside musculoskeletal disease. Combining MTX with bDMARDs such as TNFis has NOT been shown to improve efficacy (Item 16). Abatacept has no efficacy in skin, nail, or axial domains (Item 17)."
+        },
+        {
+          "q": "Which of the following PsA therapies has NOT been shown to reduce radiographic progression?",
+          "options": [
+            "Adalimumab",
+            "Secukinumab",
+            "Upadacitinib",
+            "Methotrexate, apremilast, deucravacitinib, and abatacept"
+          ],
+          "answer": 3,
+          "explain": "Harrison’s states that <strong>all biologics except abatacept, plus JAKis</strong>, have demonstrated efficacy in reducing radiographic progression in PsA, whereas <strong>none of the csDMARDs (e.g., methotrexate), PDE4 inhibitors (apremilast), or TYK2 inhibitors (deucravacitinib)</strong> have shown this."
+        },
+        {
+          "q": "A 25-year-old man develops asymmetric left knee and right ankle swelling plus Achilles enthesitis 12 days after non-gonococcal urethritis. Which statement about diagnosis and management is correct?",
+          "options": [
+            "Treat immediately with a 6-month course of doxycycline plus rifampicin to prevent chronicity",
+            "Offer molecular screening for <em>Chlamydia trachomatis</em>; manage acute joints with NSAIDs and intraarticular glucocorticoids if needed",
+            "Wait for positive enteric serology before diagnosing reactive arthritis",
+            "Classify the case as postinfectious arthritis rather than ReA because it followed urogenital infection"
+          ],
+          "answer": 1,
+          "explain": "True ReA follows urogenital (<em>Chlamydia</em>) or GI (<em>Yersinia, Campylobacter, Salmonella, Shigella</em>) infection within 1 day to 4 weeks. All patients should be offered <strong><em>Chlamydia</em> screening</strong>; acute symptoms are managed with NSAIDs and intraarticular glucocorticoids (short-term low-dose systemic steroids for polyarticular disease). Although one unreplicated study tried 6 months of combination antibiotics in chronic <em>Chlamydia</em> ReA, routine long-term antibiotics are <strong>not</strong> recommended. Enteric serology has low daily clinical yield."
+        },
+        {
+          "q": "A 34-year-old man with Crohn’s disease achieves intestinal remission on vedolizumab, then develops new inflammatory back pain (sacroiliitis on MRI) and asymmetric ankle synovitis. Which statement best explains this and guides therapy?",
+          "options": [
+            "Vedolizumab can trigger new-onset or flaring SpA in up to 15% of IBD patients; switch to a TNF-α monoclonal antibody (or consider upadacitinib)",
+            "Start secukinumab because IL-17i treats axial disease safely in active Crohn’s disease",
+            "Switch vedolizumab to etanercept because soluble TNF receptor treats both Crohn’s and axSpA",
+            "Start long-term high-dose ibuprofen because NSAIDs do not trigger IBD flares"
+          ],
+          "answer": 0,
+          "explain": "Gut-selective integrin blockade with <strong>vedolizumab</strong> is associated with new-onset or flaring axSpA/pSpA in <strong>up to 15%</strong> of IBD patients. <strong>TNF-α monoclonal antibodies</strong> (not soluble receptor etanercept) treat IBD plus both axial and peripheral SpA; <strong>upadacitinib</strong> is also approved in Crohn’s disease and effective in axSpA/pSpA. Anti-IL-17 therapy is contraindicated in IBD-associated arthritis, and NSAIDs may induce IBD flares (temporary use only)."
+        },
+        {
+          "q": "A 39-year-old woman presents with painful swelling of the right sternoclavicular and costochondral joints, bilateral palmoplantar pustular lesions identical to psoriasis on biopsy, and severe cystic acne. Bone biopsy grows <em>Propionibacterium acne</em>. Which diagnosis and additional reported non-biologic therapy match this picture?",
+          "options": [
+            "Undifferentiated pSpA; oral sulfasalazine only",
+            "Reactive arthritis; 6-month azithromycin monotherapy",
+            "SAPHO syndrome (adult counterpart of juvenile CRMO); pamidronate",
+            "Psoriatic arthritis mutilans; cyclosporin for joint destruction"
+          ],
+          "answer": 2,
+          "explain": "Asymmetric <strong>sternoclavicular and costochondral arthritis</strong>, sacroiliitis/spinal hyperostosis, acne conglobate, and palmoplantar pustulosis define <strong>SAPHO syndrome</strong>, sometimes associated with <em>Propionibacterium acne</em> (reclassified as <em>Cutibacterium acnes</em> since 2016 — see Correction) on bone biopsy and viewed by some as the adult phenotype of sterile juvenile <strong>CRMO</strong>. Apart from TNFi, IL-17i, and JAKi, case reports describe efficacy with the bisphosphonate <strong>pamidronate</strong>."
+        }
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,822 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 363 · Urticaria, Angioedema, and Allergic Rhinitis — Part 11</title>
+<meta name="description" content="Mast cell biology, IgE signaling, lipid mediators, urticaria classification, inducible urticarias, hereditary and acquired angioedema, and diagnostic workup.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+  #w-fceri-cascade .fc-node rect { transition: opacity 0.15s ease; }
+  #w-fceri-cascade .fc-node:focus-visible rect { stroke: var(--accent); stroke-width: 3; }
+  #w-fceri-cascade .fc-node.is-active rect { fill: var(--accent-soft); stroke: var(--accent); stroke-width: 2.6; }
+  #w-fceri-cascade .fc-node.is-muted { opacity: 0.48; }
+
+  #w-lipid-router .lr-cards,
+  #w-urticaria-classifier .uc-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+    gap: 10px;
+    margin-top: 10px;
+  }
+  #w-lipid-router .lr-card,
+  #w-urticaria-classifier .uc-item {
+    border: 1px solid var(--line);
+    background: var(--surface);
+    padding: 10px 12px;
+    border-radius: var(--radius);
+    min-width: 0;
+  }
+  #w-lipid-router .lr-card h5,
+  #w-urticaria-classifier .uc-item h5 {
+    font-family: var(--font-display);
+    font-size: 0.98rem;
+    margin: 0 0 4px;
+    color: var(--ink);
+  }
+  #w-lipid-router .lr-tag,
+  #w-urticaria-classifier .uc-tag {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 1px 6px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface-2);
+    color: var(--ink-soft);
+    margin-bottom: 5px;
+  }
+  #w-urticaria-classifier .uc-tag.acute { border-color: var(--info); background: var(--info-soft); color: var(--info); }
+  #w-urticaria-classifier .uc-tag.inducible { border-color: var(--warn); background: var(--warn-soft); color: var(--warn); }
+  #w-urticaria-classifier .uc-tag.chronic { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); }
+  #w-urticaria-classifier .uc-tag.danger { border-color: var(--bad); background: var(--bad-soft); color: var(--bad); }
+
+  #w-urticaria-classifier .uc-timeline {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+  }
+  #w-urticaria-classifier .uc-trow {
+    display: grid;
+    grid-template-columns: minmax(90px, 145px) minmax(0, 1fr);
+    gap: 8px;
+    align-items: center;
+    padding: 4px 0;
+    font-size: 0.88rem;
+  }
+  #w-urticaria-classifier .uc-track {
+    height: 10px;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    position: relative;
+  }
+  #w-urticaria-classifier .uc-fill {
+    display: block;
+    height: 100%;
+    background: var(--accent);
+  }
+  #w-urticaria-classifier .uc-fill.ind { background: var(--warn); }
+  #w-urticaria-classifier .uc-fill.vasc { background: var(--bad); }
+
+  #w-angioedema-lab .ae-marker-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 118px), 1fr));
+    gap: 8px;
+    margin: 10px 0;
+  }
+  #w-angioedema-lab .ae-tile {
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    padding: 8px;
+    text-align: center;
+    border-radius: var(--radius);
+  }
+  #w-angioedema-lab .ae-tile.low {
+    border-color: var(--bad);
+    border-style: dashed;
+    background: var(--bad-soft);
+    color: var(--bad);
+  }
+  #w-angioedema-lab .ae-tile.norm {
+    border-color: var(--good);
+    background: var(--good-soft);
+    color: var(--good);
+  }
+  #w-angioedema-lab .ae-tile .ae-k {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ink-soft);
+  }
+  #w-angioedema-lab .ae-tile .ae-v {
+    display: block;
+    font-family: var(--font-mono);
+    font-weight: 600;
+    font-size: 0.85rem;
+    margin-top: 2px;
+  }
+  @media (max-width: 480px) {
+    #w-urticaria-classifier .uc-trow {
+      grid-template-columns: 1fr;
+      gap: 2px;
+    }
+  }
+</style>
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch363-s1.js"></script>
+</head>
+<body data-root=".." data-ch="363" data-section="ch363-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 363</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 2</span>
+    </p>
+    <h1>Urticaria, Angioedema, and Allergic Rhinitis</h1>
+    <div class="folio-meta">
+      <span>Urticaria Angioedema and Allergic Rhinitis</span>
+      <span>Dinah Foer, Joshua A. Boyce</span>
+      <span>35 min read</span>
+      <span>3 figures</span>
+      <span>1 table</span>
+    </div>
+    <p class="folio-lede">Urticaria and angioedema affect more than 20% of people at some point, yet separating benign histamine-driven hives from airway-threatening bradykinin angioedema, urticarial vasculitis, or mastocytosis requires precise pattern recognition. Understanding mast cell signaling and mediator pathways equips you to interpret complement assays, identify hidden physical or drug triggers, and avoid unnecessary testing or surgery.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Trace FcεRI sensitization, intracellular tyrosine kinase signaling (Lyn, Syk, Fyn, Btk), and calcium-dependent exocytosis versus de novo mediator synthesis.</li>
+        <li>Match mast cell lipid mediators (PGD<sub>2</sub>, TXA<sub>2</sub>, LTB<sub>4</sub>, LTC<sub>4</sub>/D<sub>4</sub>/E<sub>4</sub>, PAF) to their biosynthetic enzymes, receptors, and target-tissue actions.</li>
+        <li>Distinguish acute (&lt;6 weeks), chronic (&gt;6 weeks), and inducible urticarias using lesion duration, wheal morphology, and stimulus-specific triggers.</li>
+        <li>Differentiate histamine-mediated from bradykinin-mediated isolated angioedema by clinical presentation, medication history, and H<sub>1</sub>-antagonist responsiveness.</li>
+        <li>Interpret laboratory patterns (C1INH antigen/function, C4, C2, C1q, biopsy) to separate HAE types 1–3, acquired C1INH deficiency, and urticarial vasculitis.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li><strong>FcεRI links IgE levels to responsiveness:</strong> IgE binding stabilizes the receptor α chain at the cell surface, priming mast cells and basophils for rapid granule release plus lipid, chemokine, and cytokine synthesis.</li>
+        <li><strong>Two-phase inflammation:</strong> Preformed histamine and newly formed lipid mediators drive immediate wheal, flare, or bronchospasm; cytokines and T<sub>H</sub>2/eosinophil influx sustain the 6–8 h late phase.</li>
+        <li><strong>Depth and clock define hives vs swelling:</strong> Urticaria reflects superficial dermal edema (pruritic, &lt;24 h; &lt;2 h if inducible); angioedema involves deeper dermis/subcutis (more pain, hours to days).</li>
+        <li><strong>Inducible syndromes are stimulus-specific:</strong> Cold, cholinergic, dermatographism, pressure, solar, vibratory, and exercise-induced forms hinge on trigger history and provocation testing.</li>
+        <li><strong>No hives + no itch = think bradykinin:</strong> Isolated angioedema lasting &gt;24 h with abdominal colic and poor response to H<sub>1</sub> antagonists points to ACE inhibitors or C1INH deficiency (check C4, C1INH, and C1q).</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="introduction" data-toc="Mast Cells &amp; IgE">
+    <h2>Introduction</h2>
+    <p class="lead">Mast cells sit at cutaneous and mucosal entry points ready to fire within minutes—driving urticaria, anaphylaxis, and systemic mastocytosis, and playing a key role in allergic rhinitis and asthma.</p>
+
+    <aside class="callout def">
+      <p class="callout-title">Definition · Atopy vs Non-Atopic IgE Hypersensitivity</p>
+      <p>The term <i>atopy</i> implies a tendency to manifest asthma, rhinitis, urticaria, food allergy, and atopic dermatitis alone or in combination, in association with the presence of allergen-specific IgE. However, individuals without an atopic background may also develop hypersensitivity reactions, particularly urticaria and anaphylaxis, associated with the presence of allergen-specific IgE.</p>
+    </aside>
+
+    <p>Since mast cells are key effector cells in allergic rhinitis and asthma, and the dominant effector in urticaria, anaphylaxis, and systemic mastocytosis, mast cell development, activation, product profile, and target tissues will be considered in the introduction to these clinical disorders. Dysregulation of mast cell development seen in mastocytosis will be covered in a separate chapter.</p>
+
+    <h3>Sensitization and FcεRI Signal Transduction</h3>
+    <p>Explore the receptor assembly and intracellular signaling cascade below—tap any node in the diagram or step button to trace how serum IgE levels govern receptor density and activation.</p>
+
+    <div class="widget" id="w-fceri-cascade">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Pathway</span>
+        <h4>FcεRI Signaling &amp; Exocytosis Explorer</h4>
+      </div>
+      <div class="w-body">
+        <div class="w-choices" role="group" aria-label="Signaling stage selector">
+          <button type="button" data-stage="0" aria-pressed="true">1. Sensitization</button>
+          <button type="button" data-stage="1" aria-pressed="false">2. Lyn &amp; ITAMs</button>
+          <button type="button" data-stage="2" aria-pressed="false">3. Syk &amp; Fyn Arms</button>
+          <button type="button" data-stage="3" aria-pressed="false">4. Ca²⁺ &amp; PKC</button>
+          <button type="button" data-stage="4" aria-pressed="false">5. MAPK &amp; Output</button>
+        </div>
+        <div class="w-grid" style="margin-top:12px;">
+          <div>
+            <svg class="w-svg" viewBox="0 0 320 404" role="group" aria-label="Interactive FcεRI intracellular signaling cascade schematic">
+              <defs>
+                <marker id="fc-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M 0 1 L 10 5 L 0 9 z" fill="var(--line-strong)"/>
+                </marker>
+              </defs>
+              <line x1="8" y1="80" x2="312" y2="80" stroke="var(--line-strong)" stroke-width="2" stroke-dasharray="5 3"/>
+              <text x="10" y="13" font-size="10.5" fill="var(--muted)">Plasma membrane (7 TM crossings)</text>
+
+              <g class="fc-node" data-stage="0" role="button" tabindex="0" aria-label="Stage 1: IgE binds FcεRI alpha beta gamma 2" style="cursor:pointer;">
+                <rect x="64" y="20" width="192" height="62" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="2"/>
+                <text x="160" y="45" text-anchor="middle" font-size="12" font-weight="600">IgE + FcεRI (αβγ₂)</text>
+                <text x="160" y="64" text-anchor="middle" font-size="10.5">α stabilizes; polymeric Ag</text>
+              </g>
+
+              <path d="M160 82 V102" stroke="var(--line-strong)" stroke-width="1.6" marker-end="url(#fc-arrow)"/>
+
+              <g class="fc-node" data-stage="1" role="button" tabindex="0" aria-label="Stage 2: Lyn phosphorylates beta and gamma ITAMs" style="cursor:pointer;">
+                <rect x="44" y="104" width="232" height="62" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="2"/>
+                <text x="160" y="129" text-anchor="middle" font-size="12" font-weight="600">Lyn → β/γ ITAMs</text>
+                <text x="160" y="148" text-anchor="middle" font-size="10.5">Recruits Lyn &amp; SH2 Syk</text>
+              </g>
+
+              <path d="M120 166 V186 H81 V194 M200 166 V186 H239 V194" fill="none" stroke="var(--line-strong)" stroke-width="1.6"/>
+
+              <g class="fc-node" data-stage="2" role="button" tabindex="0" aria-label="Stage 3: Syk and Fyn-Gab2 dual signaling arms" style="cursor:pointer;">
+                <rect x="8" y="196" width="146" height="66" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="2"/>
+                <text x="81" y="220" text-anchor="middle" font-size="11.5" font-weight="600">Syk → PLCγ / LAT</text>
+                <text x="81" y="240" text-anchor="middle" font-size="10">PI3K → PIP₃ → Btk</text>
+                <rect x="166" y="196" width="146" height="66" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="2"/>
+                <text x="239" y="220" text-anchor="middle" font-size="11.5" font-weight="600">Fyn → Gab2</text>
+                <text x="239" y="240" text-anchor="middle" font-size="10">PI3K boost (Lyn brakes)</text>
+              </g>
+
+              <path d="M81 262 V288 M239 262 V276 H160 V288" fill="none" stroke="var(--line-strong)" stroke-width="1.6"/>
+
+              <g class="fc-node" data-stage="3" role="button" tabindex="0" aria-label="Stage 4: IP3 calcium surge and 1,2-DAG PKC" style="cursor:pointer;">
+                <rect x="8" y="290" width="144" height="66" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="2"/>
+                <text x="80" y="314" text-anchor="middle" font-size="11.5" font-weight="600">IP₃ → Ca²⁺ influx</text>
+                <text x="80" y="334" text-anchor="middle" font-size="10">1,2-DAG → PKC &amp; fusion</text>
+              </g>
+
+              <path d="M152 323 H166" stroke="var(--line-strong)" stroke-width="1.6" marker-end="url(#fc-arrow)"/>
+
+              <g class="fc-node" data-stage="4" role="button" tabindex="0" aria-label="Stage 5: MAP kinases and 4 bioactive outputs" style="cursor:pointer;">
+                <rect x="168" y="290" width="144" height="66" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="2"/>
+                <text x="240" y="314" text-anchor="middle" font-size="11.5" font-weight="600">ERK / JNK / p38</text>
+                <text x="240" y="334" text-anchor="middle" font-size="10">Granules · Lipids · Cytokines</text>
+              </g>
+
+              <text x="160" y="382" text-anchor="middle" font-size="10.5" fill="var(--muted)">Tap any node above to inspect the step</text>
+            </svg>
+          </div>
+          <div class="w-out" aria-live="polite">
+            <div class="w-big" id="fc-title">1. Sensitization (FcεRI αβγ₂)</div>
+            <p class="w-note" id="fc-detail"></p>
+            <div class="w-choices" role="group" aria-label="Lyn balance check" style="margin-top:10px;">
+              <button type="button" id="fc-lyn-toggle" aria-pressed="false">Simulate Lyn braking on Fyn</button>
+            </div>
+            <div class="w-feedback" id="fc-lyn-out" hidden></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <div class="tab" data-label="Receptor &amp; Kinases">
+        <p>The binding of IgE to human mast cells and basophils, a process termed <i>sensitization</i>, prepares these cells for subsequent antigen-specific activation. The high-affinity Fc receptor for IgE, designated FcεRI, is composed of one α, one β, and two disulfide-linked γ chains, which together cross the plasma membrane seven times. The α chain is responsible for IgE binding, and the β and γ chains provide for signal transduction that follows the aggregation of the sensitized tetrameric receptors by polymeric antigen. The binding of IgE stabilizes the α chain at the plasma membrane, thus increasing the density of FcεRI receptors at the cell surface while sensitizing the cell for effector responses. This accounts for the correlation between serum IgE levels and the numbers of FcεRI receptors detected on circulating basophils.</p>
+        <p>Signal transduction is initiated through the action of a Src family–related tyrosine kinase termed Lyn that is constitutively associated with the β chain. Lyn transphosphorylates the canonical immunoreceptor tyrosine-based activation motifs (ITAMs) of the β and γ chains of the receptor, resulting in recruitment of more active Lyn to the β chain and of Syk tyrosine kinase. The phosphorylated tyrosines in the ITAMs function as binding sites for the tandem <i>src</i> homology two (SH2) domains within Syk. Syk activates not only phospholipase Cγ, which associates with the linker of activated T cells at the plasma membrane, but also phosphatidylinositol 3-kinase to provide phosphatidylinositol-3,4,5-trisphosphate, which allows membrane targeting of the Tec family kinase Btk and its activation by Lyn. In addition, the Src family tyrosine kinase Fyn becomes activated after aggregation of IgE receptors and phosphorylates the adapter protein Gab2 that enhances activation of phosphatidylinositol 3-kinase. Indeed, this additional input is essential for mast cell activation, but it can be partially inhibited by Lyn, indicating that the extent of mast cell activation is in part regulated by the interplay between these Src family kinases.</p>
+      </div>
+      <div class="tab" data-label="Ca²⁺, MAPK &amp; Granule Fusion">
+        <p>Activated phospholipase Cγ cleaves phospholipid membrane substrates to provide inositol-1,4,5-trisphosphate (IP<sub>3</sub>) and 1,2-diacylglycerols (1,2-DAGs) to mobilize intracellular calcium and activate protein kinase C, respectively. The subsequent opening of calcium-regulated activated channels provides the sustained elevations of intracellular calcium required to recruit the mitogen-activated protein kinases ERK, JNK, and p38 (serine/threonine kinases), which phosphorylate substrates that permit arachidonic acid release and to mediate nuclear translocation of transcription factors for various cytokines. The calcium ion–dependent activation of phospholipases cleaves membrane phospholipids to generate lysophospholipids, which, like 1,2-DAG, may facilitate the fusion of the secretory granule perigranular membrane with the cell membrane, a step that releases the membrane-free granules containing the preformed mast cell mediators.</p>
+      </div>
+      <div class="tab" data-label="Crystalline Exocytosis">
+        <p>The secretory granule of the human mast cell has a crystalline structure. IgE-dependent cell activation follows a rapid sequence while preserving cell viability:</p>
+        <ol class="steps">
+          <li><b>Solubilization &amp; swelling</b>IgE-dependent cell activation results in solubilization and swelling of the granule contents within the first minute of receptor perturbation.</li>
+          <li><b>Filament ordering</b>This reaction is followed by the ordering of intermediate filaments about the swollen granule.</li>
+          <li><b>Cell-surface movement</b>Movement of the granule toward the cell surface.</li>
+          <li><b>Membrane fusion &amp; channels</b>Fusion of the perigranular membrane with that of other granules and with the plasmalemma to form extracellular channels for mediator release while maintaining cell viability.</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="cards" aria-label="Additional pathways following FcεRI aggregation">
+      <div class="card">
+        <span class="tag">De Novo Synthesis</span>
+        <h4>Lipid Mediators</h4>
+        <p>In addition to exocytosis, aggregation of FcεRI initiates three additional pathways for generation of bioactive products, namely, lipid mediators, chemokines, and cytokines—beginning with cytosolic phospholipase A<sub>2</sub> release of arachidonic acid.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Recruitment</span>
+        <h4>Cytokines</h4>
+        <p>Cytokines elaborated by mast cells include tumor necrosis factor α (TNF-α), interleukin (IL) 1, IL-6, IL-4, IL-5, IL-13, and granulocyte-macrophage colony-stimulating factor (GM-CSF).</p>
+      </div>
+      <div class="card">
+        <span class="tag">Chemotaxis</span>
+        <h4>Chemokines</h4>
+        <p>Chemokines include CCL3, CCL4, CCL8, and CXCL8. These products likely contribute to the recruitment of bloodborne leukocytes to the tissues following local activation of mast cells.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Why do circulating basophils from patients with higher serum IgE levels display a higher density of FcεRI receptors on their surface?">
+      <p>IgE binding stabilizes the <strong>α chain</strong> of FcεRI at the plasma membrane, slowing receptor turnover and increasing surface receptor density—which simultaneously sensitizes the cell for subsequent polymeric-antigen aggregation.</p>
+    </div>
+
+    <h3>Membrane-Derived Lipid Mediators &amp; Non-IgE Receptors</h3>
+    <p>Lipid mediator generation (Fig. 363-1) involves translocation of calcium ion–dependent cytosolic phospholipase A<sub>2</sub> to the outer nuclear membrane, with subsequent release of arachidonic acid for metabolic processing by the distinct prostanoid and leukotriene pathways.</p>
+
+    <figure class="fig" id="fig-363-1">
+      <img src="../assets/img/ch363/fig363-1.png" alt="Pathway diagram with blue chemical structures showing cell-membrane phospholipids converted by phospholipases to arachidonic acid, which branches left via cyclooxygenase to PGG2 → PGH2 → PGD2 (via PGD2 synthase) and down via binding protein (FLAP) and 5-lipoxygenase to 5-HPETE → LTA4. From LTA4, LTC4 synthase leads to LTC4 (bearing Cys-Gly and Glu groups), followed by an open arrow labeled Transport to LTD4 (Cys-Gly) and an arrow to LTE4 (Cys), with a bracket linking LTD4 and LTE4 labeled &quot;LTC4, LTD4 and LTE4 receptors&quot;; down from LTA4, LTA4 hydrolase leads to LTB4, followed by an open arrow labeled Transport to LTB4 receptors." width="729" height="698">
+      <figcaption><b>Figure 363-1</b> Pathways for biosynthesis and release of membrane-derived lipid mediators from mast cells. In the 5-lipoxygenase pathway, leukotriene A<sub>4</sub> (LTA<sub>4</sub>) is the intermediate from which the terminal-pathway enzymes generate the distinct final products, leukotriene C<sub>4</sub> (LTC<sub>4</sub>) and leukotriene B<sub>4</sub> (LTB<sub>4</sub>), which leave the cell by separate saturable transport systems. Gamma glutamyl transpeptidase and a dipeptidase then cleave glutamic acid and glycine from LTC<sub>4</sub> to form LTD<sub>4</sub> and LTE<sub>4</sub>, respectively. The major mast cell product of the cyclooxygenase system is PGD<sub>2</sub>.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Start at top center with <strong>Arachidonic acid</strong> and follow two branches: left through <strong>Cyclooxygenase</strong> to PGD<sub>2</sub>; downward through <strong>FLAP / 5-Lipoxygenase</strong> to the pivotal intermediate <strong>LTA<sub>4</sub></strong>, which splits again into cysteinyl leukotrienes (LTC<sub>4</sub> → LTD<sub>4</sub> → LTE<sub>4</sub> after open-arrow Transport) and LTB<sub>4</sub>.</p>
+      </aside>
+    </figure>
+
+    <div class="widget" id="w-lipid-router">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Assay Router</span>
+        <h4>Arachidonic Acid Lipid Mediator &amp; Receptor Router</h4>
+      </div>
+      <div class="w-body">
+        <div class="w-choices" role="group" aria-label="Router mode">
+          <button type="button" data-mode="explore" aria-pressed="true">Explore Mediators</button>
+          <button type="button" data-mode="quiz" aria-pressed="false">Predict the Receptor</button>
+        </div>
+        <div id="lr-panel" style="margin-top:12px;"></div>
+      </div>
+    </div>
+
+    <div class="compare">
+      <div>
+        <h4>Prostanoid Pathway (COX-1 / COX-2)</h4>
+        <p>The constitutive prostaglandin endoperoxide synthase-1 (PGHS-1/cyclooxygenase-1) and the de novo inducible PGHS-2 (cyclooxygenase-2) convert released arachidonic acid to the sequential intermediates, prostaglandins G<sub>2</sub> and H<sub>2</sub>. The glutathione-dependent hematopoietic prostaglandin D<sub>2</sub> (PGD<sub>2</sub>) synthase then converts PGH<sub>2</sub> to PGD<sub>2</sub>, the predominant mast cell prostanoid.</p>
+        <ul>
+          <li><strong>DP<sub>1</sub> receptor:</strong> expressed by platelets, natural killer cells, dendritic cells, and epithelial cells.</li>
+          <li><strong>DP<sub>2</sub> receptor:</strong> expressed by T<sub>H</sub>2 lymphocytes, innate lymphoid type 2 cells, eosinophils, and basophils. DP<sub>2</sub> signaling can promote tissue recruitment and activation of these effector cells.</li>
+          <li><strong>TXA<sub>2</sub> / TP receptor:</strong> Mast cells also generate thromboxane A<sub>2</sub> (TXA<sub>2</sub>), a short lived but powerful mediator that induces bronchoconstriction and platelet activation through the T prostanoid (TP) receptor.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Leukotriene &amp; PAF Pathways (5-LO / FLAP)</h4>
+        <p>For leukotriene biosynthesis, the released arachidonic acid is metabolized by 5-lipoxygenase (5-LO) in the presence of an integral nuclear membrane protein, 5-LO activating protein (FLAP). The calcium ion–dependent translocation of 5-LO to the nuclear membrane converts the arachidonic acid to the sequential intermediates, 5-hydroperoxyeicosatetraenoic acid (5-HPETE) and leukotriene (LT) A<sub>4</sub>.</p>
+        <ul>
+          <li><strong>LTC<sub>4</sub> / LTD<sub>4</sub> / LTE<sub>4</sub>:</strong> LTA<sub>4</sub> is conjugated with reduced glutathione by LTC<sub>4</sub> synthase, an integral nuclear membrane protein homologous to FLAP. Intracellular LTC<sub>4</sub> is released by a carrier-specific export step for extracellular metabolism to the additional cysteinyl leukotrienes, LTD<sub>4</sub> and LTE<sub>4</sub>, by the sequential removal of glutamic acid and glycine.</li>
+          <li><strong>LTB<sub>4</sub>:</strong> Alternatively, cytosolic LTA<sub>4</sub> hydrolase converts some LTA<sub>4</sub> to the dihydroxy leukotriene LTB<sub>4</sub>, which also undergoes specific export. Two receptors for LTB<sub>4</sub>, BLT<sub>1</sub> and BLT<sub>2</sub>, mediate chemotaxis of human neutrophils.</li>
+          <li><strong>PAF:</strong> The lysophospholipid formed during the release of arachidonic acid from 1-<i>O</i>-alkyl-2-acyl-<i>sn</i>-glyceryl-3-phosphorylcholine can be acetylated in the second position to form platelet-activating factor (PAF). Serum levels of PAF correlated positively with the severity of anaphylaxis to peanut in a recent study, whereas the levels of PAF acetyl hydrolase (a PAF-degrading enzyme) were inversely related to the same outcome.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Which enzyme downstream of LTA₄ is homologous to FLAP, and which enzyme converts LTA₄ into a neutrophil chemoattractant?">
+      <p><strong>LTC<sub>4</sub> synthase</strong> (an integral nuclear membrane protein homologous to FLAP) conjugates LTA<sub>4</sub> with reduced glutathione to form LTC<sub>4</sub>. Cytosolic <strong>LTA<sub>4</sub> hydrolase</strong> converts LTA<sub>4</sub> to LTB<sub>4</sub>, which binds BLT<sub>1</sub> and BLT<sub>2</sub> to mediate human neutrophil chemotaxis.</p>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · CysLT<sub>1</sub> vs CysLT<sub>2</sub> vs GPR99</p>
+      <p>Two receptors for the cysteinyl leukotrienes, CysLT<sub>1</sub> and CysLT<sub>2</sub>, are present on smooth muscle of the airways and the microvasculature and on hematopoietic cells such as macrophages, eosinophils, Th2 cells, group 2 innate lymphoid cells, and mast cells. Whereas the CysLT<sub>1</sub> receptor has a preference for LTD<sub>4</sub> and is blocked by the receptor antagonists in clinical use, the CysLT<sub>2</sub> receptor is equally responsive to LTD<sub>4</sub> and LTC<sub>4</sub>, is unaffected by these antagonists, and is a negative regulator of the function of the CysLT<sub>1</sub> receptor. LTD<sub>4</sub>, acting at CysLT<sub>1</sub> receptors, is the most potent known bronchoconstrictor, whereas LTE<sub>4</sub> induces a vascular leak and mediates the recruitment of eosinophils to the bronchial mucosa, as well as the expansion of mucosal tuft/brush cells. Additionally, GPR99, initially identified as a receptor for α-ketoglutarate, was identified as an LTE<sub>4</sub> receptor.</p>
+    </aside>
+
+    <aside class="callout note">
+      <p class="callout-title">Additional Mast Cell Receptors &amp; Drug Triggers</p>
+      <p>Human mast cells express receptors for anaphylatoxin, C5a and C3a, toll-like receptors, receptors for epithelial alarmins thymic stromal lymphopoietin (TSLP) and IL-33, and Mas-related G protein–coupled receptor (MRGPX2), all which activate mast cells in an IgE-dependent manner. MRGPX2 is a target of many small-molecule drugs with a central tetrahydroisoquinoline motif, such as ciprofloxacin and rocuronium, which may explain the observed episodes of anaphylaxis to these medications without evidence of IgE-mediated hypersensitivity. It is also activated by neuropeptides and may participate in neural circuits that activate mast cells.</p>
+    </aside>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">MRGPX2</span> (twice) and <span class="book-as-printed">all which activate mast cells in an IgE-dependent manner</span>; the receptor symbol is <strong>MRGPRX2</strong>, and complement anaphylatoxins (C5a, C3a), TLRs, TSLP/IL-33, and MRGPRX2 activate mast cells in an <strong>IgE-independent</strong> manner.</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10470157/">Mast cell-mediated immune regulation in health and disease, Frontiers in Medicine, 2023</a>
+    </aside>
+
+    <div class="reveal" data-q="A patient receives a leukotriene receptor antagonist targeting CysLT₁. Which cysteinyl leukotriene receptor remains unblocked, and what regulatory role does it play?">
+      <p><strong>CysLT<sub>2</sub></strong> is unaffected by clinical CysLT<sub>1</sub> receptor antagonists. Unlike CysLT<sub>1</sub> (which prefers LTD<sub>4</sub>), CysLT<sub>2</sub> responds equally to LTC<sub>4</sub> and LTD<sub>4</sub> and acts as a <strong>negative regulator</strong> of CysLT<sub>1</sub> function. (LTE<sub>4</sub> also signals through GPR99.)</p>
+    </div>
+
+    <h3>Mast Cell Development, Heterogeneity, and Tissue Effectors</h3>
+    <div class="tabs">
+      <div class="tab" data-label="Progenitors &amp; c-kit">
+        <p>Unlike most other cells of bone marrow origin, mast cells circulate as committed progenitors lacking their characteristic secretory granules. These committed progenitors lack lineage markers and express <i>c-kit</i>, the receptor for stem cell factor (SCF), as well as FcεRI and the β<sub>7</sub> integrin. Unlike most other lineages, they retain and increase <i>c-kit</i> expression with maturation. The SCF interaction with <i>c-kit</i> is an absolute requirement for the development of both constitutive connective tissue and skin mast cells and for the accumulation of mast cells at mucosal surfaces during T<sub>H</sub>2-type immune responses. Several T cell–derived cytokines (IL-3, IL-4, IL-5, and IL-9) can potentiate SCF-dependent mast cell proliferation and/or survival in vitro in mice and humans. Indeed, mast cells are absent from the intestinal mucosa in clinical T-cell deficiencies but are present in the submucosa.</p>
+      </div>
+      <div class="tab" data-label="Proteases &amp; Ultrastructure">
+        <p>Historical mast cell classification has been based on the immunodetection of secretory granule neutral proteases:</p>
+        <div class="compare">
+          <div>
+            <h4>Tryptase-Selective Mast Cells</h4>
+            <ul>
+              <li><strong>Sites:</strong> lung parenchyma and intestinal mucosa selectively express tryptase.</li>
+              <li><strong>Granule EM:</strong> closed scrolls with a periodicity suggestive of a crystalline structure by electron microscopy.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Multi-Protease Mast Cells</h4>
+            <ul>
+              <li><strong>Sites:</strong> intestinal and airway submucosa, perivascular spaces, skin, lymph nodes, and breast parenchyma express tryptase, chymase, and carboxypeptidase A (CPA).</li>
+              <li><strong>Granule EM:</strong> scroll-poor, with an amorphous or lattice-like appearance.</li>
+            </ul>
+          </div>
+        </div>
+        <p>Selective environmental cues, such as T<sub>H</sub>2 inflammation, can lead to different protease expression; in the mucosal epithelium of severe asthmatics and apical epithelium of nasal polyps, mast cells can express tryptase and CPA without chymase. In addition to immunodetection of proteases, expression profiling through single-cell RNA sequencing methods has further elucidated different mast cell populations, indicating that mast cells are far more functionally heterogeneous than previously thought.</p>
+      </div>
+      <div class="tab" data-label="Preformed &amp; Microvascular Actions">
+        <p>Mast cells are distributed at cutaneous and mucosal surfaces and in submucosal tissues about venules and could influence the entry of foreign substances by their rapid response capability (Fig. 363-2). Upon stimulus-specific activation and secretory granule exocytosis, histamine and acid hydrolases are solubilized, whereas the neutral proteases, which are cationic, remain largely bound to the anionic proteoglycans, heparin and chondroitin sulfate E, with which they function as a complex. Histamine and the various lipid mediators (PGD<sub>2</sub>, LTC<sub>4</sub>/D<sub>4</sub>/E<sub>4</sub>, PAF) alter venular permeability, thereby allowing influx of plasma proteins such as complement and immunoglobulins, whereas LTB<sub>4</sub> and PGD<sub>2</sub> mediate leukocyte–endothelial cell adhesion and subsequent directed migration (chemotaxis). The accumulation of leukocytes and plasma opsonins facilitates defense of the microenvironment. The inflammatory response can also be detrimental, as in asthma, where the smooth-muscle constrictor activity of the cysteinyl leukotrienes is evident and much more potent than that of histamine.</p>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-363-2">
+      <img src="../assets/img/ch363/fig363-2.png" alt="Diagram of an activated mast cell with three arrows pointing to three mediator classes—lipid mediators (LTB4, LTC4, PAF, PGD2), secretory granule preformed mediators (Histamine, Proteoglycans, Tryptase and chymase, Carboxypeptidase A), and cytokines (IL-3, IL-4, IL-5, IL-6, GM-CSF, IL-13, IL-1, IFN-γ, TNF-α, Chemokines)—facing a curly brace enclosing four lists of responses: leukocyte responses (Adherence, Chemotaxis, IgE production, Mast cell proliferation, Eosinophil activation), fibroblast responses (Proliferation, Vacuolation, Globopentaosylceramide production, Collagen production), substrate responses (Activation of matrix metalloproteases, Activation of coagulation cascade), and microvascular responses (Augmented venular permeability, Leukocyte adherence, Constriction, Dilation)." width="928" height="531">
+      <figcaption><b>Figure 363-2</b> Bioactive mediators of three categories generated by IgE-dependent activation of murine mast cells can elicit common but sequential target cell effects leading to acute and sustained inflammatory responses. GM-CSF, granulocyte-macrophage colony-stimulating factor; IL, interleukin; IFN, interferon; LT, leukotriene; PAF, platelet-activating factor; PGD<sub>2</sub>, prostaglandin D<sub>2</sub>; TNF, tumor necrosis factor.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Read left to right: a single activated mast cell releases <strong>three mediator waves</strong> (lipid mediators, preformed secretory granule mediators, and cytokines/chemokines) that converge behind the curly brace on <strong>four target compartments</strong>—leukocytes, fibroblasts, extracellular substrates, and the microvasculature.</p>
+      </aside>
+    </figure>
+
+    <p>The cellular component of the mast cell–mediated inflammatory response is augmented and sustained by cytokines and chemokines. IgE-dependent activation of human skin mast cells in situ elicits TNF-α production and release, which in turn induces endothelial cell responses favoring leukocyte adhesion. Similarly, activation of purified human lung mast cells or cord blood–derived cultured mast cells in vitro results in substantial production of proinflammatory (TNF-α) and immunomodulatory cytokines (IL-4, IL-5, IL-13) and chemokines. Bronchial biopsy specimens from patients with asthma reveal that mast cells are immunohistochemically positive for IL-4 and IL-5, but that the predominant localization of IL-4, IL-5, and GM-CSF is to T cells, defined as T<sub>H</sub>2 by this profile. IL-4 modulates the T-cell phenotype to the T<sub>H</sub>2 subtype, determines the isotype switch to IgE (as does IL-13), and upregulates FcεRI-mediated expression of cytokines by mast cells based on in vitro studies.</p>
+
+    <h3>Immediate vs Late-Phase Response, Genetics, and Sensitization</h3>
+    <p>An immediate and late cellular phase of allergic inflammation can be induced in the skin, nose, or lung of some allergic humans with local allergen challenge.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Immediate Phase</h4>
+        <ul>
+          <li><strong>Nose:</strong> pruritus and watery discharge.</li>
+          <li><strong>Lung:</strong> bronchospasm and mucus secretion.</li>
+          <li><strong>Skin:</strong> wheal-and-flare response with pruritus.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Late Phase (6–8 h)</h4>
+        <ul>
+          <li><strong>Nose:</strong> diminished nasal patency.</li>
+          <li><strong>Lung:</strong> reduced pulmonary function.</li>
+          <li><strong>Skin:</strong> erythema with swelling at the skin site.</li>
+          <li><strong>Biopsy findings:</strong> infiltrating and activated T<sub>H</sub>2 cells, eosinophils, basophils, and some neutrophils.</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Experimental Surrogate vs Spontaneous Asthma</p>
+      <p>The progression from early mast cell activation to late cellular infiltration has been used as an experimental surrogate of rhinitis or asthma in allergen-challenged subjects. However, in asthma, there is an intrinsic hyperreactivity of the airways independent of the associated inflammation. Moreover, early- and late-phase responses (at least in the lung) are far more sensitive to blockade of IgE-dependent mast cell activation (or actions of histamine and cysteinyl leukotrienes) than are spontaneous or virally induced asthma exacerbations.</p>
+    </aside>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Chromosome 5q23-31</span>
+        <h4>IgE &amp; Effector Cytokine Gene Cluster</h4>
+        <p>Consideration of the mechanism of immediate-type hypersensitivity diseases in the human has focused largely on the IgE-dependent recognition of otherwise innocuous substances. A region of chromosome 5 (5q23-31) contains genes implicated in the control of IgE levels including IL-4 and IL-13, as well as IL-3 and IL-9, which participate in mucosal mast cell hyperplasia, and IL-5 and GM-CSF, which are central to eosinophil development and their enhanced tissue viability.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Allergen Specificity</span>
+        <h4>MHC, TCR &amp; Complex Modulation</h4>
+        <p>Genes with linkage to the specific IgE response to particular allergens include those encoding the major histocompatibility complex (MHC) and certain chains of the T-cell receptor (TCR). The complexity of atopy and the associated diseases includes susceptibility, severity, and therapeutic responses, each of which is modulated by both innate and adaptive immune stimuli.</p>
+      </div>
+    </div>
+
+    <p>The induction of allergic disease requires sensitization of a predisposed individual to a specific allergen. The greatest propensity for the development of atopic allergy occurs in childhood and early adolescence.</p>
+    <ol class="steps">
+      <li><b>Epithelial antigen capture &amp; presentation</b>The allergen is processed by antigen-presenting cells of the monocytic lineage (particularly dendritic cells) located throughout the body at epithelial surfaces that contact the outside environment, such as the nose, lungs, eyes, skin, and intestine. These antigen-presenting cells present the epitope-bearing peptides via their MHC to T helper cells and their subsets.</li>
+      <li><b>Cytokine-directed T-cell polarization</b>The T-cell response depends both on cognate recognition and on the cytokine microenvironment provided by the antigen-presenting dendritic cells, with IL-4 directing a T<sub>H</sub>2 subset, interferon (IFN) γ a T<sub>H</sub>1 profile, and IL-6 with transforming growth factor β (TGF-β) a T<sub>H</sub>17 subset.</li>
+      <li><b>Alarmins &amp; innate amplification</b>Allergens can induce an epithelial alarmin response, with expression of IL-25, TSLP, and IL-33, which stimulate group 2 innate lymphoid cells, which can generate large quantities of IL-5 and IL-13. Allergens also contain pattern recognition ligands that facilitate the immune response by direct initiation of cytokine generation from innate cell types such as basophils, mast cells, eosinophils, and others.</li>
+      <li><b>IgE production &amp; receptor sensitization</b>The T<sub>H</sub>2 response is associated with activation of specific B cells that can also present allergens or that transform into plasma cells for antibody production. Synthesis and release into the plasma of allergen-specific IgE results in sensitization of FcεR1-bearing cells such as mast cells and basophils, which become activated on exposure to the specific allergen. In certain diseases, including those associated with atopy, the monocyte and eosinophil populations can express a trimeric FcεR1, which lacks the β chain, and yet respond to its aggregation.</li>
+    </ol>
+
+    <div class="flip-grid" aria-label="Quick distinction flip cards for mast cell biology">
+      <div class="flip"><div class="front"><em>c-kit</em> / SCF</div><div class="back">Retained and increased during mast cell maturation; absolute requirement for connective tissue, skin, and mucosal mast cell accumulation.</div></div>
+      <div class="flip"><div class="front">Trimeric FcεR1</div><div class="back">Lacks the β chain; expressed on monocytes and eosinophils in certain atopic diseases yet still responds to aggregation.</div></div>
+      <div class="flip"><div class="front">PAF Acetyl Hydrolase</div><div class="back">PAF-degrading enzyme whose serum levels were inversely related to peanut anaphylaxis severity (while PAF correlated positively).</div></div>
+    </div>
+
+    <div class="reveal" data-q="In a patient with severe clinical T-cell deficiency, would mast cells still be found in the intestinal mucosa versus the submucosa? Why?">
+      <p>Mast cells are <strong>absent from the intestinal mucosa</strong> in clinical T-cell deficiencies, yet <strong>present in the submucosa</strong>. Mucosal mast cell accumulation during T<sub>H</sub>2 responses is potentiated by T cell–derived cytokines (IL-3, IL-4, IL-5, IL-9) alongside SCF/<i>c-kit</i> signaling.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="urticaria-and-angioedema" data-toc="Urticaria &amp; Angioedema">
+    <h2>Urticaria and Angioedema</h2>
+
+    <h3>DEFINITION</h3>
+    <p class="lead">Urticaria and angioedema share the same pathophysiologic process at different depths of the skin—so roughly 40% of patients experience both, yet their itch, pain, and time course diverge sharply.</p>
+
+    <div class="stats" aria-label="Key epidemiologic and duration thresholds">
+      <div class="stat"><span class="n">&gt;20%</span><span class="l">Lifetime prevalence affected</span></div>
+      <div class="stat"><span class="n">~40%</span><span class="l">Report both urticaria &amp; angioedema</span></div>
+      <div class="stat"><span class="n">&lt;24 h</span><span class="l">Individual urticarial lesion</span></div>
+      <div class="stat"><span class="n">6 weeks</span><span class="l">Acute (&lt;) vs chronic (&gt;) cutoff</span></div>
+    </div>
+
+    <p>Urticaria and angioedema represent similar pathophysiologic processes occurring at different levels of the skin. Urticaria involves dilation of vascular structures in the superficial dermis, while angioedema originates from the deeper dermis and subcutaneous tissues. Not surprisingly, they often appear together, with roughly 40% of patients reporting both, and affect &gt;20% of the population at some time during their life span. Acute urticaria and/or angioedema are episodes that occur for &lt;6 weeks’ duration, whereas attacks persisting for &gt;6 weeks are designated chronic.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Urticaria (Superficial Dermis)</h4>
+        <ul>
+          <li>Well-circumscribed wheals with erythematous raised serpiginous borders and blanched centers that may coalesce to become giant wheals.</li>
+          <li>Urticarial lesions last for &lt;24 h, are intensely pruritic, frequently migrate around the body, and leave no bruising or scarring.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Angioedema (Deep Dermis / Subcutis)</h4>
+        <ul>
+          <li>Marked by dramatic swelling with more pain than pruritus and minimal erythema.</li>
+          <li>May develop with a pruritic prodrome and takes hours to days to resolve.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient has hives that recur daily for 8 weeks, though each individual wheal vanishes within 10 hours. Is this acute or chronic urticaria?">
+      <p>It is <strong>chronic urticaria</strong>. The 6-week cutoff classifies the <strong>episode duration</strong> (attacks persisting &gt;6 weeks = chronic), while individual wheals still last &lt;24 h (and &lt;2 h in most inducible forms).</p>
+    </div>
+
+    <h3>PREDISPOSING FACTORS AND ETIOLOGY</h3>
+    <p class="lead">More than two-thirds of new-onset urticaria turns out to be acute (commonly foods, drugs, environmental allergens, or viruses), whereas chronic urticaria peaks in the third to fifth decades and is often spontaneous.</p>
+    <p>Acute or chronic urticaria and/or angioedema can occur at any point in the life span, with the third to fifth decades the most common for chronic disease. Women are affected more often than men, with a slight predominance for those with a history of atopy. Acute urticaria is most often the result of exposure to a food, environmental, or drug allergen or viral infection, while chronic urticaria is often spontaneous, without an identifiable cause. More than two-thirds of new-onset urticaria cases are ultimately diagnosed as acute.</p>
+    <p>The classification of urticaria and angioedema, presented in Table 363-1, focuses on the different precipitating factors eliciting clinical disease and can be useful for differential diagnosis.</p>
+
+    <div class="table-block" id="table-363-1">
+      <p class="table-cap"><span class="t-label">Table 363-1</span><span class="t-title">Classification of Urticaria and/or Angioedema</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th scope="col">ACUTE</th>
+      <th scope="col">CHRONIC</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>
+      <ul>
+      <li>Drug reactions
+      <ul>
+      <li>Including (but not limited to): antimicrobials, nonsteroidal anti-inflammatory drugs (NSAIDs), radiocontrast media, opioids, angiotensin-converting enzyme (ACE) inhibitors, dipeptidyl peptidase-4 inhibitors</li>
+      </ul>
+      </li>
+      <li>Vaccine reactions</li>
+      <li>Food reactions</li>
+      <li>Inhalation or contact with environmental allergens</li>
+      <li>Transfusion reactions</li>
+      <li>Stinging and biting insects</li>
+      <li>Toxin (scombroid)</li>
+      <li>Infections—viral, bacterial, parasitic</li>
+      </ul>
+      </td>
+      <td>
+      <ul>
+      <li>Spontaneous/idiopathic—no identifiable trigger</li>
+      <li>Autoimmune—autoimmune component</li>
+      <li>Physical stimuli (inducible urticaria)
+      <ul>
+      <li>Dermatographism</li>
+      <li>Cholinergic urticaria</li>
+      <li>Vibration, cold, pressure, water (aquagenic)</li>
+      <li>Sun (solar)</li>
+      </ul>
+      </li>
+      <li>Vascular disease—urticarial vasculitis and small vessel vasculitis</li>
+      <li>Mastocytosis (cutaneous or systemic)</li>
+      <li>Hereditary
+      <ul>
+      <li>Hereditary angioedema (HAE)</li>
+      <li>C3b inhibitor deficiency</li>
+      <li>CIAS1-associated periodic fever syndromes (familial cold urticaria, Muckle-Wells syndrome)</li>
+      </ul>
+      </li>
+      <li>Hypereosinophilic syndrome</li>
+      <li>Schnitzler’s syndrome</li>
+      <li>Gleich’s syndrome</li>
+      </ul>
+      </td>
+      </tr>
+      </tbody>
+      </table>
+    </div>
+
+    <p>Additional urticaria syndromes include inducible urticarias from physical stimuli such as cold, heat, solar UV radiation, exercise, and mechanical irritation. These urticarias can be distinguished by the precipitating event and other aspects of the clinical presentation.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Mechanical &amp; Pressure">
+        <ul>
+          <li><strong><i>Dermatographism</i>:</strong> occurs in 2–5% of the population, is defined by the appearance of a linear wheal with surrounding erythema at the site of a brisk stroke with a firm object (Fig. 363-3). Dermatographism has a prevalence that peaks in the second to third decades, is not influenced by atopy, and has a duration generally of &lt;5 years.</li>
+          <li><strong><i>Pressure urticaria</i>:</strong> often accompanies chronic spontaneous urticaria, presents in response to a sustained stimulus such as a shoulder strap or belt, running (feet), or manual labor (hands).</li>
+          <li><strong><i>Vibratory urticaria and angioedema</i>:</strong> may occur after years of occupational exposure or can be idiopathic; it may be accompanied by cholinergic urticaria.</li>
+          <li><strong>Familial vibratory urticaria:</strong> mutations in the mast cell mechanoreceptor ADGRE2 associated with familial vibratory urticaria.</li>
+        </ul>
+      </div>
+      <div class="tab" data-label="Temperature &amp; Light">
+        <ul>
+          <li><strong><i>Cholinergic urticaria</i>:</strong> distinctive in that the pruritic wheals are small (1–2 mm) and surrounded by a large area of erythema; attacks are precipitated by fever, a hot bath or shower, or exercise and are presumptively attributed to a rise in core body temperature.</li>
+          <li><strong><i>Cold urticaria</i>:</strong> local at body areas exposed to low ambient temperature or cold objects but can progress to vascular collapse with immersion in cold water (swimming).</li>
+          <li><strong>Familial cold autoinflammatory syndrome:</strong> In rare cases, variants of cold and vibratory urticaria are inherited and syndromic conditions, with mutations in the NLRP3 component of inflammasome leading to familial cold autoinflammatory syndrome.</li>
+          <li><strong><i>Solar urticaria</i>:</strong> subdivided into six groups by the response to specific portions of the light spectrum.</li>
+          <li><strong><i>Local heat urticaria</i>:</strong> a rare form of physical allergy, always defined by stimulus-specific elicitation.</li>
+        </ul>
+      </div>
+      <div class="tab" data-label="Exercise, Water &amp; Contact">
+        <ul>
+          <li><strong><i>Exercise-induced anaphylaxis</i>:</strong> can be precipitated by exertion alone or can be dependent on food ingestion prior to exercise. Some cases are associated with the presence of IgE specific for α-5 gliadin, a component of wheat. The clinical presentation can be limited to flushing, erythema, and pruritic urticaria but may progress to angioedema of the face, oropharynx, larynx, or intestine and/or to vascular collapse; the wheals are of conventional size and are not induced with passive heating.</li>
+          <li><strong><i>Aquagenic urticaria</i>:</strong> Other rare forms of physical allergy, always defined by stimulus-specific elicitation, include <i>aquagenic urticaria</i> from contact with water of any temperature (sometimes associated with polycythemia vera).</li>
+          <li><strong><i>Contact urticaria</i>:</strong> from direct interaction with chemical or protein sensitizer (such as latex).</li>
+        </ul>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-363-3">
+      <img src="../assets/img/ch363/fig363-3.png" alt="Close-up clinical photograph of a forearm displaying raised, pale-to-pink linear wheals with surrounding erythematous flare intersecting in the shape of a hashtag." width="533" height="284">
+      <figcaption><b>Figure 363-3</b> Dermatographic urticarial lesion induced by stroking the forearm lightly with the edge of a tongue blade. The photograph, taken after 10 min, demonstrates a prominent wheal-and-flare reaction in the shape of a <i>hashtag</i>. <i>(Photograph provided by Katherine N. Cahill, MD, Harvard Medical School.)</i></figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Trace the pale, raised linear edema (wheal) bordered by pink surrounding erythema (flare) precisely matching the crossed strokes of the tongue blade—confirming mechanical elicitation rather than spontaneous random hives.</p>
+      </aside>
+    </figure>
+
+    <div class="widget" id="w-urticaria-classifier">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Classifier</span>
+        <h4>Urticaria Duration &amp; Trigger Triage Lab</h4>
+      </div>
+      <div class="w-body">
+        <div class="w-choices" role="group" aria-label="Classifier mode">
+          <button type="button" data-mode="filter" aria-pressed="true">Filter Table &amp; Syndromes</button>
+          <button type="button" data-mode="triage" aria-pressed="false">Bedside Trigger Quiz</button>
+        </div>
+        <div id="uc-panel" style="margin-top:12px;"></div>
+      </div>
+    </div>
+
+    <h4>Isolated Angioedema</h4>
+    <p>Angioedema without urticaria can be idiopathic or due to the generation of bradykinin in the setting of C1 inhibitor (C1INH) deficiency that may be inborn as an autosomal dominant mutation or acquired through the appearance of an autoantibody in the setting of malignancy or autoimmune disease.</p>
+    <aside class="callout pitfall">
+      <p class="callout-title">Drug Trigger · ACE Inhibitor–Related Angioedema</p>
+      <p>Angiotensin-converting enzyme (ACE) inhibitors can provoke a similar clinical presentation in 0.2–0.7% of exposed patients due to delayed degradation of bradykinin. <strong>Known risk factors:</strong> Black race, organ transplant, female gender, smoking, and increasing age are known risk factors for ACE inhibitor–related angioedema.</p>
+    </aside>
+
+    <div class="reveal" data-q="A runner develops hives during exercise. How do lesion size and response to a hot shower separate cholinergic urticaria from exercise-induced anaphylaxis?">
+      <p><strong>Cholinergic urticaria</strong> causes small (<strong>1–2 mm</strong>) pruritic wheals with a large surrounding flare, triggered by a rise in core body temperature (hot bath/shower, fever, exercise). <strong>Exercise-induced anaphylaxis</strong> produces wheals of <strong>conventional size</strong>, is <strong>not</strong> induced by passive heating, and may be wheat/α-5 gliadin–dependent.</p>
+    </div>
+
+    <h3>CLINICAL PRESENTATION AND PATHOPHYSIOLOGY</h3>
+    <p class="lead">Time course and distribution guide bedside localization: ordinary wheals come in 12–36 h crops, most inducible wheals fade within 2 h, and neither is symmetric or dependent.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Clinical Distribution &amp; Organ Risks</h4>
+        <ul>
+          <li>Urticarial eruptions are distinctly pruritic, may involve any area of the body from the scalp to the soles of the feet, and appear in crops of 12- to 36-h duration, with old lesions fading as new ones appear.</li>
+          <li>Most of the inducible urticarias (cold, cholinergic, dermatographism) are an exception, with individual lesions lasting &lt;2 h.</li>
+          <li>Neither urticaria nor angioedema lesions are symmetric or dependent in distribution. The most common sites for angioedema are often periorbital and perioral.</li>
+          <li><strong>Airway:</strong> Angioedema of the upper respiratory tract may be life-threatening due to transient laryngeal obstruction.</li>
+          <li><strong>GI tract:</strong> Gastrointestinal involvement may present with abdominal colic, with or without nausea and vomiting, and can result in unnecessary surgical intervention.</li>
+          <li><strong>Resolution:</strong> No residual scarring occurs with either urticaria or angioedema unless there is an underlying vasculitic process.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Histopathology</h4>
+        <p>The pathology is characterized by edema of the superficial dermis in urticaria and of the subcutaneous tissue and deep dermis in angioedema.</p>
+        <ul>
+          <li>Collagen bundles in affected areas are widely separated, and the venules are sometimes dilated.</li>
+          <li>Any perivenular infiltrate consists of lymphocytes, monocytes, eosinophils, and neutrophils that are present in varying combination and numbers.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <div class="tab" data-label="Cold &amp; Cholinergic">
+        <p>The best evidence for IgE and mast cell involvement in urticaria and angioedema is <i>cold urticaria</i>. Cryoglobulins or cold agglutinins are present in up to 5% of these patients. Ice cube placement on the volar forearm precipitates urticaria or angioedema within minutes of the challenge. Histologic studies reveal marked mast cell degranulation with associated edema of the dermis and subcutaneous tissues. Elevated levels of histamine have been found in the plasma of venous effluent and in the fluid of suction blisters at experimentally induced lesional sites in patients with cold urticaria, dermographism, pressure urticaria, vibratory angioedema, light urticaria, and heat urticaria. By ultrastructural analysis, the pattern of mast cell degranulation in cold urticaria resembles an IgE-mediated response with solubilization of granule contents, fusion of the perigranular and cell membranes, and discharge of granule contents, whereas in a dermatographic lesion, there is additional superimposed zonal (piecemeal) degranulation. Elevations of plasma histamine levels with biopsy-proven mast cell degranulation have also been demonstrated with generalized attacks of <i>cholinergic urticaria</i>.</p>
+      </div>
+      <div class="tab" data-label="Autoimmune Chronic (≤45%)">
+        <p>Up to 45% of patients with chronic urticaria have an autoimmune cause for their disease including autoantibodies to IgE or to the α chain of FcεRI. In some patients, autologous serum injected into their own skin can induce a wheal-and-flare reaction involving mast cell activation. The presence of these antibodies can also be recognized by their capacity to release histamine or induce activation markers such as CD63 or CD203 on basophils. An association with antibodies to microsomal peroxidase and/or thyroglobulin has been observed with both clinically significant Hashimoto’s thyroiditis as well as a euthyroid state.</p>
+      </div>
+      <div class="tab" data-label="Immune-Complex Diseases">
+        <p>The urticaria and angioedema associated with classic serum sickness or with hypocomplementemic cutaneous necrotizing angiitis (urticarial vasculitis) are believed to be immune-complex-mediated diseases.</p>
+      </div>
+    </div>
+
+    <h4>Isolated Angioedema</h4>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">HAE Types 1 &amp; 2 · SERPING1</span>
+        <h4>Autosomal Dominant C1INH Deficiency</h4>
+        <p>Hereditary angioedema (HAE) is a fully penetrant, autosomal dominant disease due to a mutation in the <i>SERPING1</i> gene leading to a deficiency of C1INH (type 1) in ~85% of patients or to a dysfunctional protein (type 2) in the remainder affecting 1:30,000–80,000 in the general population. Presentation in childhood or adolescence and a family history of angioedema are distinguishing features.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Acquired C1INH Deficiency</span>
+        <h4>Sporadic Consumption / Autoantibody</h4>
+        <p>C1INH deficiency can also develop in a sporadic acquired form as a result of excessive consumption of C1INH due either to formation of immune complexes or to the generation of an autoantibody directed to C1INH in the setting of lymphoproliferative or autoimmune disease.</p>
+      </div>
+      <div class="card">
+        <span class="tag">HAE Type 3 · Normal C1INH</span>
+        <h4>Factor XII &amp; Other Mutations</h4>
+        <p>A third, less common type of HAE has been described in which C1INH function is normal; a causal genetic lesion has been implicated in many of these cases, including a mutant form of factor XII, which leads to generation of excessive bradykinin.</p>
+      </div>
+    </div>
+
+    <p>C1INH blocks the catalytic function of activated factor XII (Hageman factor) and of kallikrein, as well as the C1r/C1s components of C1, with the common result of degrading bradykinin. During clinical attacks of angioedema, C1INH function or levels fall, patients develop elevated plasma levels of bradykinin leading to angioedema, and excessive activation of C1 lowers C4 and C2 levels.</p>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">with the common result of degrading bradykinin</span>; C1INH inhibits plasma kallikrein and activated factor XII to <strong>prevent the production of bradykinin</strong> rather than degrading bradykinin itself.</p>
+      <a class="source" href="https://medlineplus.gov/genetics/gene/serping1/">SERPING1 gene, MedlinePlus Genetics (NLM), 2024</a>
+    </aside>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Hallmarks of Bradykinin-Mediated Angioedema</p>
+      <p>Bradykinin-mediated angioedema, whether caused by ACE inhibitors or by C1INH deficiency, is noteworthy for the conspicuous absence of concomitant urticaria or pruritus, the frequent involvement of the gastrointestinal tract, and the duration of symptoms &gt;24 h.</p>
+    </aside>
+
+    <div class="reveal" data-q="How does the ultrastructural mast cell degranulation pattern differ between cold urticaria and dermatographism?">
+      <p>In <strong>cold urticaria</strong>, degranulation resembles a classic IgE-mediated response (solubilization of granule contents, fusion of perigranular and cell membranes, discharge of contents). In a <strong>dermatographic lesion</strong>, there is additional superimposed <strong>zonal (piecemeal) degranulation</strong>.</p>
+    </div>
+
+    <h3>DIAGNOSIS</h3>
+    <p class="lead">Let history, duration, and lesion quality drive testing: most chronic urticaria shows normal labs, whereas painful scarring wheals (&gt;36 h) demand biopsy and isolated angioedema requires complement screening.</p>
+
+    <ol class="steps">
+      <li><b>Classify duration using Table 363-1</b>The classification of urticaria and angioedema as presented in Table 363-1 in terms of duration can facilitate identification of possible precipitating factors.</li>
+      <li><b>Acute &amp; inducible evaluation</b>History alone of self-limited episodes can be sufficient to make a diagnosis in the setting of acute disease triggered by drug, environmental, or food allergen with history-directed confirmatory skin testing or assay for serum allergen-specific IgE. Provocation and threshold testing for inducible urticaria is particularly valuable because it so often establishes the cause of the lesion.</li>
+      <li><b>Chronic urticaria baseline labs</b>In chronic urticaria with or without angioedema, initial diagnostic testing should be guided by history and physical exam. Practice guidelines provide clinicians two options if history and physical exam are unrevealing: no laboratory testing or limited testing, which includes complete blood count with assessment for eosinophilia, erythrocyte sedimentation rate, or C-reactive protein. Extended testing, such as in thyroid-related tests, varies by guideline. The vast majority of chronic urticaria is associated with no laboratory abnormality. Symptom activity and burden can be assessed using validated scoring instruments.</li>
+      <li><b>Screen for vasculitis, mastocytosis &amp; parasites</b>Urticarial lesions that last longer than 36 h, result in scarring, and are reported as painful and not pruritic warrant biopsy to evaluate for cellular infiltration, nuclear debris, and fibrinoid necrosis of the venules consistent with urticarial vasculitis. Concomitant flushing and hyperpigmented papules that urticate with stroking in the absence of angioedema raise the question of mastocytosis. An appropriate travel history should trigger an evaluation for parasites.</li>
+      <li><b>Isolated angioedema workup</b>Isolated angioedema without urticaria additionally warrants assessment of basic chemistries with liver function tests and complement levels. Further testing, including for paraproteinemia, may be guided by patient presentation.</li>
+    </ol>
+
+    <aside class="callout def">
+      <p class="callout-title">Diagnostic Criteria · Hereditary vs Acquired C1INH Deficiency</p>
+      <p>The diagnosis of HAE is suggested not only by family history and age of onset but also by the lack of pruritus and of urticarial lesions, the prominence of recurrent gastrointestinal attacks of colic, episodes of laryngeal edema, and (in contrast to urticaria) a failure to respond to H<sub>1</sub> antagonists. Laboratory diagnosis depends on demonstrating a deficiency of C1INH antigen (type 1) or a nonfunctional protein (type 2) by a catalytic inhibition assay. C4 and C2 are chronically depleted and fall further during attacks due to the activation of additional C1. Patients with the acquired forms of C1INH deficiency have the same clinical manifestations but differ in the lack of a familial history. Furthermore, their sera exhibit a reduction of C1 function and C1q protein as well as C1INH, C4, and C2. Lastly, type 3 HAE is associated with normal levels of complement proteins and often an identifiable gene mutation.</p>
+    </aside>
+
+    <aside class="callout case">
+      <p class="callout-title">Decision Exercise · Isolated Angioedema at the Bedside</p>
+      <p>Use the complement lab simulator below to compare two classic consults: a 16-year-old with recurrent nonpruritic lip swelling, abdominal colic, and a parent with similar attacks versus a 64-year-old with new-onset nonpruritic swelling, no family history, and a lymphoproliferative disorder. Which complement protein (alongside reduced C1 function) separates acquired C1INH deficiency from HAE types 1 and 2?</p>
+    </aside>
+
+    <div class="widget" id="w-angioedema-lab">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Diagnostic Bench</span>
+        <h4>Isolated Angioedema &amp; Complement Assay Lab</h4>
+      </div>
+      <div class="w-body">
+        <div class="w-choices" role="group" aria-label="Load preset clinical phenotype" style="margin-bottom:10px;">
+          <button type="button" data-preset="hae1" aria-pressed="true">HAE Type 1</button>
+          <button type="button" data-preset="hae2" aria-pressed="false">HAE Type 2</button>
+          <button type="button" data-preset="acquired" aria-pressed="false">Acquired C1INH</button>
+          <button type="button" data-preset="hae3" aria-pressed="false">HAE Type 3</button>
+          <button type="button" data-preset="acei" aria-pressed="false">ACE Inhibitor</button>
+          <button type="button" data-preset="histamine" aria-pressed="false">Histaminergic</button>
+        </div>
+        <div class="w-grid">
+          <div id="ae-controls"></div>
+          <div class="w-out" aria-live="polite" id="ae-output"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Which histologic triad on skin biopsy separates urticarial vasculitis from ordinary chronic spontaneous urticaria, and which three clinical clues trigger the biopsy?">
+      <p><strong>Biopsy triggers:</strong> individual lesions lasting <strong>&gt;36 h</strong>, causing <strong>scarring</strong>, and reported as <strong>painful rather than pruritic</strong>. <strong>Histologic triad:</strong> cellular infiltration, nuclear debris, and fibrinoid necrosis of the venules.</p>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 363 · Urticaria, Angioedema, and Allergic Rhinitis">
+      [
+        {"q": "Which chains compose the tetrameric FcεRI receptor, and how many times do they cross the plasma membrane together?", "a": "One α chain (IgE binding), one β chain, and two disulfide-linked γ chains (signal transduction); together they cross the plasma membrane seven times."},
+        {"q": "Why do serum IgE levels correlate with the number of FcεRI receptors on circulating basophils?", "a": "IgE binding stabilizes the α chain of FcεRI at the plasma membrane, increasing cell-surface receptor density while sensitizing the cell."},
+        {"q": "Which Src family kinase initiates FcεRI signaling, and what competing role does it play?", "a": "Lyn is constitutively associated with the β chain, phosphorylates β/γ ITAMs to recruit Syk and more Lyn, and also partially inhibits the Fyn/Gab2 PI3K-enhancing input."},
+        {"q": "How do Lyn and Syk connect to phospholipase Cγ and Btk?", "a": "Tandem SH2 domains of Syk bind phosphorylated ITAMs; Syk activates PLCγ (with LAT) and PI3K (making PIP<sub>3</sub> to target Tec-family Btk to the membrane for activation by Lyn)."},
+        {"q": "What are the downstream roles of IP<sub>3</sub>, 1,2-DAG, and sustained Ca<sup>2+</sup> in mast cell activation?", "a": "IP<sub>3</sub> mobilizes intracellular Ca<sup>2+</sup> and 1,2-DAG activates PKC; sustained Ca<sup>2+</sup> recruits MAP kinases (ERK, JNK, p38) for arachidonic acid release and cytokine transcription, while lysophospholipids and 1,2-DAG aid granule fusion."},
+        {"q": "Which cytokines and chemokines are elaborated by mast cells beyond preformed granule exocytosis?", "a": "Cytokines include TNF-α, IL-1, IL-6, IL-4, IL-5, IL-13, and GM-CSF; chemokines include CCL3, CCL4, CCL8, and CXCL8."},
+        {"q": "Which enzymes convert arachidonic acid to PGD<sub>2</sub>, and how do DP<sub>1</sub> and DP<sub>2</sub> differ?", "a": "PGHS-1/COX-1 and PGHS-2/COX-2 form PGG<sub>2</sub>/PGH<sub>2</sub>, then glutathione-dependent hematopoietic PGD<sub>2</sub> synthase yields PGD<sub>2</sub>. DP<sub>1</sub> is on platelets, NK cells, DCs, and epithelium; DP<sub>2</sub> is on T<sub>H</sub>2 cells, ILC2s, eosinophils, and basophils."},
+        {"q": "Name the role of FLAP and the separate terminal enzymes downstream of LTA<sub>4</sub>.", "a": "FLAP assists 5-LO at the nuclear membrane to make 5-HPETE and LTA<sub>4</sub>. LTC<sub>4</sub> synthase (homologous to FLAP) conjugates glutathione to form LTC<sub>4</sub>; cytosolic LTA<sub>4</sub> hydrolase converts LTA<sub>4</sub> to LTB<sub>4</sub>."},
+        {"q": "How is LTC<sub>4</sub> converted to LTD<sub>4</sub> and LTE<sub>4</sub> after carrier-specific export?", "a": "Gamma glutamyl transpeptidase removes glutamic acid to form LTD<sub>4</sub>, and a dipeptidase removes glycine to form LTE<sub>4</sub>."},
+        {"q": "Contrast CysLT<sub>1</sub>, CysLT<sub>2</sub>, and GPR99.", "a": "CysLT<sub>1</sub> prefers LTD<sub>4</sub> (most potent bronchoconstrictor) and is blocked by clinical antagonists. CysLT<sub>2</sub> responds equally to LTD<sub>4</sub>/LTC<sub>4</sub>, is unaffected by those antagonists, and negatively regulates CysLT<sub>1</sub>. GPR99 is an LTE<sub>4</sub> receptor."},
+        {"q": "What did serum PAF and PAF acetyl hydrolase correlate with in peanut anaphylaxis?", "a": "PAF correlated positively with anaphylaxis severity, whereas PAF acetyl hydrolase (a PAF-degrading enzyme) correlated inversely."},
+        {"q": "Which growth-factor receptor pair is absolutely required for mast cell development, and how do mast cells differ from most marrow lineages?", "a": "Stem cell factor (SCF) binding <i>c-kit</i>. Unlike most lineages, mast cells circulate as granule-free committed progenitors (FcεRI, β<sub>7</sub> integrin) and retain/increase <i>c-kit</i> as they mature."},
+        {"q": "Distinguish tryptase-selective from multi-protease mast cells by tissue site and EM appearance.", "a": "Tryptase-selective mast cells (lung parenchyma, intestinal mucosa) show closed crystalline-like scrolls. Multi-protease mast cells (submucosa, skin, perivascular spaces, lymph nodes, breast) express tryptase, chymase, and CPA with scroll-poor, amorphous/lattice-like granules."},
+        {"q": "Which anionic proteoglycans bind cationic neutral proteases inside mast cell granules?", "a": "Heparin and chondroitin sulfate E; histamine and acid hydrolases are solubilized upon exocytosis, while neutral proteases remain largely complexed to these proteoglycans."},
+        {"q": "What distinguishes the immediate phase from the 6–8 h late-phase allergic response?", "a": "Immediate phase causes pruritus/watery discharge (nose), bronchospasm/mucus (lung), or wheal-and-flare (skin). Late phase (6–8 h) brings nasal congestion, reduced lung function, or erythema/swelling with infiltrating T<sub>H</sub>2 cells, eosinophils, basophils, and neutrophils."},
+        {"q": "Which chromosomal locus clusters key IgE and eosinophil/mast-cell cytokine genes?", "a": "Chromosome 5q23-31 (IL-4, IL-13, IL-3, IL-9, IL-5, and GM-CSF); allergen-specific IgE responses also link to MHC and TCR chains."},
+        {"q": "Which epithelial alarmins activate group 2 innate lymphoid cells (ILC2s), and which cytokines do ILC2s release?", "a": "IL-25, TSLP, and IL-33 stimulate ILC2s to generate large quantities of IL-5 and IL-13."},
+        {"q": "Compare skin depth, symptoms, and acute-versus-chronic cutoff for urticaria and angioedema.", "a": "Urticaria involves superficial dermis (pruritic wheals, &lt;24 h); angioedema involves deep dermis/subcutis (more pain than itch, hours to days). Acute lasts &lt;6 weeks; chronic persists &gt;6 weeks."},
+        {"q": "What is the prevalence, peak age, and typical duration of dermatographism?", "a": "Occurs in 2–5% of the population, peaks in the second to third decades, is not influenced by atopy, and generally lasts &lt;5 years."},
+        {"q": "Which genetic mutations underlie familial cold autoinflammatory syndrome and familial vibratory urticaria?", "a": "<i>NLRP3</i> (inflammasome component) causes familial cold autoinflammatory syndrome; <i>ADGRE2</i> (mast cell mechanoreceptor) causes familial vibratory urticaria."},
+        {"q": "State the incidence and five risk factors for ACE inhibitor–related angioedema.", "a": "Occurs in 0.2–0.7% of exposed patients. Risk factors: Black race, organ transplant, female gender, smoking, and increasing age."},
+        {"q": "What fraction of chronic urticaria is autoimmune, and what basophil markers detect those autoantibodies?", "a": "Up to 45% have autoantibodies to IgE or the FcεRI α chain, detectable by histamine release or basophil activation markers CD63 and CD203 (or autologous serum skin test)."},
+        {"q": "Compare HAE types 1, 2, and 3 regarding <i>SERPING1</i> and C1INH measurements.", "a": "Type 1 (~85%, <i>SERPING1</i>): low C1INH antigen and function. Type 2 (~15%, <i>SERPING1</i>): dysfunctional protein (low catalytic inhibition function). Type 3: normal C1INH/complement proteins, often factor XII or other mutation."},
+        {"q": "Which complement finding distinguishes acquired C1INH deficiency from HAE types 1 and 2?", "a": "Acquired C1INH deficiency lacks a family history and shows reduced C1 function and C1q protein in addition to low C1INH, C4, and C2."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 363 · Urticaria, Angioedema, and Allergic Rhinitis">
+      [
+        {"q": "A patient with severe atopic disease has markedly elevated serum IgE and increased FcεRI density on circulating basophils. Which molecular mechanism best explains this correlation?", "options": ["Elevated IL-5 stimulates basophil transcription of the γ chain alone", "Binding of IgE stabilizes the FcεRI α chain at the plasma membrane", "Lyn phosphorylation prevents endocytosis of unligated β chains", "Free α chains bind polymeric antigen without γ-chain expression"], "answer": 1, "explain": "Binding of IgE stabilizes the FcεRI α chain at the plasma membrane, directly raising surface FcεRI receptor density and sensitizing the cell. The γ chains transduce signals rather than binding IgE, and Lyn initiates signaling after aggregation."},
+        {"q": "An asthma patient takes a clinical leukotriene receptor antagonist. Why might cysteinyl leukotriene signaling persist in spite of complete CysLT<sub>1</sub> blockade?", "options": ["Clinical antagonists selectively block BLT<sub>1</sub> and BLT<sub>2</sub> rather than CysLT<sub>1</sub>", "TXA<sub>2</sub> activates CysLT<sub>1</sub> competitively at low concentrations", "CysLT<sub>2</sub> (and LTE<sub>4</sub> receptor GPR99) are unaffected by CysLT<sub>1</sub> antagonists", "PAF acetyl hydrolase cleaves LTD<sub>4</sub> into active LTB<sub>4</sub>"], "answer": 2, "explain": "Clinical antagonists block CysLT<sub>1</sub> (which prefers LTD<sub>4</sub>), whereas CysLT<sub>2</sub> (equally responsive to LTC<sub>4</sub> and LTD<sub>4</sub>, acting as a negative regulator of CysLT<sub>1</sub>) is unaffected, and GPR99 serves as an LTE<sub>4</sub> receptor. BLT<sub>1</sub>/BLT<sub>2</sub> bind LTB<sub>4</sub>."},
+        {"q": "Intestinal biopsies from a patient with severe T-cell deficiency are stained for mast cells. Which distribution pattern matches mast cell growth requirements?", "options": ["Absent from the intestinal mucosa, present in the submucosa", "Absent from both mucosa and submucosa due to absent SCF", "Present in mucosa with closed scrolls, absent from submucosa", "Increased in mucosa because T cells suppress <i>c-kit</i>"], "answer": 0, "explain": "T cell–derived cytokines (IL-3, IL-4, IL-5, IL-9) potentiate SCF-dependent mucosal mast cell accumulation; thus, in clinical T-cell deficiencies, mast cells are absent from the intestinal mucosa but remain present in the submucosa."},
+        {"q": "Which step converts intracellular LTA<sub>4</sub> into the cysteinyl leukotriene LTD<sub>4</sub>?", "options": ["Hydrolysis by cytosolic LTA<sub>4</sub> hydrolase followed by acetylation", "Oxidation by PGHS-2 followed by hematopoietic PGD<sub>2</sub> synthase", "Direct export of LTA<sub>4</sub> and cleavage by PAF acetyl hydrolase", "Conjugation with glutathione by LTC<sub>4</sub> synthase, carrier export, then cleavage of glutamic acid"], "answer": 3, "explain": "LTC<sub>4</sub> synthase conjugates LTA<sub>4</sub> with reduced glutathione; LTC<sub>4</sub> leaves via a saturable carrier and loses glutamic acid (via γ-glutamyl transpeptidase) to yield LTD<sub>4</sub>, and glycine (via dipeptidase) to yield LTE<sub>4</sub>. LTA<sub>4</sub> hydrolase makes LTB<sub>4</sub>."},
+        {"q": "A 22-year-old develops pruritic 1–2 mm wheals surrounded by wide flares after jogging and also after taking a hot shower. How does this condition differ from exercise-induced anaphylaxis?", "options": ["Wheals are larger and triggered only by eating wheat before exercise", "Small 1–2 mm wheals induced by passive heating point to cholinergic urticaria", "Passive heating triggers vascular collapse exclusively in exercise-induced anaphylaxis", "Cholinergic urticaria is caused by IgE against α-5 gliadin"], "answer": 1, "explain": "Cholinergic urticaria produces small (1–2 mm) wheals with large surrounding erythema triggered by rising core temperature (fever, hot shower, exercise). Exercise-induced anaphylaxis produces conventional-size wheals, is not induced by passive heating, and is sometimes linked to α-5 gliadin IgE."},
+        {"q": "A 25-year-old develops raised linear wheals along her forearm 10 min after a tongue blade is drawn lightly across the skin. Which epidemiologic statement is accurate?", "options": ["It requires an underlying atopic history to develop", "Individual wheals typically persist for more than 36 h", "It occurs in 2–5% of the population and generally lasts &lt;5 years", "It invariably progresses to cold-water immersion anaphylaxis"], "answer": 2, "explain": "Dermatographism occurs in 2–5% of the population, peaks in the second to third decades, is not influenced by atopy, and generally lasts &lt;5 years. Like other common inducible urticarias, individual lesions typically fade in &lt;2 h."},
+        {"q": "Which finding pair best characterizes cold urticaria compared with dermatographism?", "options": ["Positive anti-thyroglobulin in 45% and absence of histamine release", "C4/C2 depletion during attacks and poor response to H<sub>1</sub> antagonists", "<i>ADGRE2</i> mutation and absence of mast cell degranulation on biopsy", "Cryoglobulins/cold agglutinins in up to 5% and classic IgE-like degranulation without extra zonal piecemeal degranulation"], "answer": 3, "explain": "Cold urticaria features cryoglobulins or cold agglutinins in up to 5% of patients, rapid ice-cube provocation, and IgE-like granule fusion/discharge on EM; dermatographism adds superimposed zonal (piecemeal) degranulation. Both release histamine."},
+        {"q": "A 38-year-old woman has daily pruritic wheals for 5 months. Which laboratory mechanism accounts for up to 45% of chronic urticaria cases?", "options": ["Autoantibodies to IgE or the FcεRI α chain detectable by basophil CD63/CD203 activation", "Deficiency of C1INH caused by <i>SERPING1</i> deletion", "Excessive circulating C1q binding causing alternative-pathway depletion", "Elevated serum PAF acetyl hydrolase triggering basophil lysis"], "answer": 0, "explain": "Up to 45% of chronic urticaria patients have an autoimmune component with autoantibodies to IgE or the FcεRI α chain, detectable by autologous serum skin testing or basophil histamine release / CD63 or CD203 induction. C1INH deficiency presents as isolated angioedema without urticaria."},
+        {"q": "A patient on lisinopril presents with dramatic lip swelling lasting 36 h and crampy abdominal pain, with no rash or pruritus. Which clinical cluster points directly to bradykinin-mediated angioedema?", "options": ["Symmetric dependent lower-extremity hives with intense itching", "Small 1–2 mm wheals resolving within 2 hours of cooling", "Absence of urticaria/pruritus, GI involvement, and duration &gt;24 h", "Hyperkeratotic papules that urticate with stroking plus flushing"], "answer": 2, "explain": "Bradykinin-mediated angioedema (ACE inhibitors or C1INH deficiency) is marked by conspicuous absence of urticaria or pruritus, frequent GI colic, and symptoms lasting &gt;24 h. Flushing with hyperpigmented papules that urticate on stroking suggests mastocytosis."},
+        {"q": "A 66-year-old man with no family history has recurrent nonpruritic facial edema and abdominal colic unresponsive to H<sub>1</sub> antagonists. Which laboratory profile separates acquired C1INH deficiency from HAE types 1 and 2?", "options": ["Normal C4 and elevated C1INH antigen", "Reduced C1 function and C1q protein alongside low C1INH, C4, and C2", "Isolated deficiency of C3b inhibitor with normal C1q", "Presence of a mutant factor XII gene with normal complement levels"], "answer": 1, "explain": "Both HAE types 1/2 and acquired C1INH deficiency lower C1INH function, C4, and C2, but acquired deficiency lacks a family history and additionally lowers C1 function and C1q protein. Normal complement with a factor XII mutation points to type 3 HAE."},
+        {"q": "A patient presents with painful, nonpruritic wheal-like plaques persisting 48 h that leave hyperpigmented scars. What is the single best diagnostic next step and expected finding?", "options": ["Skin biopsy showing cellular infiltration, nuclear debris, and fibrinoid necrosis of venules", "Ice-cube provocation test on the volar forearm for 10 min", "Empirical reassurance and H<sub>1</sub>-antagonist trial without further testing", "Measurement of serum α-5 gliadin IgE alone"], "answer": 0, "explain": "Individual lesions lasting &gt;36 h that are painful (not pruritic) and leave scarring warrant skin biopsy for urticarial vasculitis (cellular infiltration, nuclear debris, fibrinoid necrosis of venules). Ice-cube testing targets cold urticaria."},
+        {"q": "A 34-year-old woman has 10 weeks of migratory, pruritic hives lasting &lt;12 h with no bruising, scarring, systemic symptoms, or physical triggers. History and physical exam are completely unrevealing. What do practice guidelines recommend for initial labs?", "options": ["Mandatory bone marrow biopsy and serum tryptase panel", "Immediate skin biopsy to rule out necrotizing angiitis", "Serum C1q, C1INH antigen, and <i>SERPING1</i> sequencing", "Either no laboratory testing or limited testing (CBC with eosinophils, ESR, or CRP)"], "answer": 3, "explain": "When history and physical exam are unrevealing in chronic urticaria, practice guidelines offer two options: no lab testing or limited testing (CBC with assessment for eosinophilia, ESR, or CRP). The vast majority show no lab abnormality. Biopsy or complement panels target atypical red flags or isolated angioedema."}
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,756 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 381 · Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases — Part 11</title>
+<meta name="description" content="Interactive MD study lesson on familial Mediterranean fever (FMF), Table 381-1 hereditary recurrent fever syndromes, AA amyloidosis, colchicine and IL-1 therapy, and monogenic autoinflammatory diseases.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+  #w-pyrin-axis .pa-svg-wrap,
+  #w-hrf-sorter .hrf-cards,
+  #w-autoinflam-classifier .ac-card { min-width: 0; }
+  #w-pyrin-axis .pa-svg-node { cursor: pointer; transition: opacity .15s ease; }
+  #w-pyrin-axis .pa-svg-node:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  #w-pyrin-axis .pa-kv { margin: 8px 0 0; padding: 0; list-style: none; font-size: 0.94rem; }
+  #w-pyrin-axis .pa-kv li { padding: 5px 0; border-top: 1px solid var(--line); }
+  #w-pyrin-axis .pa-kv li:first-child { border-top: 0; }
+  #w-pyrin-axis .pa-kv b { color: var(--ink); font-weight: 600; }
+  #w-hrf-sorter .hrf-controls { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 10px; margin-bottom: 12px; }
+  #w-hrf-sorter .hrf-field { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+  #w-hrf-sorter .hrf-field label { font-family: var(--font-mono); font-size: 0.74rem; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+  #w-hrf-sorter .hrf-presets { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  #w-hrf-sorter .hrf-cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 10px; margin-top: 12px; }
+  #w-hrf-sorter .hrf-item { border: 1px solid var(--line-strong); border-radius: var(--radius); padding: 10px 12px; background: var(--surface); min-width: 0; }
+  #w-hrf-sorter .hrf-item[data-match="true"] { border-color: var(--accent); border-width: 2px; background: var(--accent-soft); }
+  #w-hrf-sorter .hrf-item[data-match="false"] { opacity: 0.78; border-style: dashed; background: var(--surface-2); }
+  #w-hrf-sorter .hrf-item-top { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; margin-bottom: 4px; flex-wrap: wrap; }
+  #w-hrf-sorter .hrf-item h5 { font-family: var(--font-display); font-size: 1.05rem; margin: 0; color: var(--ink); }
+  #w-hrf-sorter .hrf-tag { font-family: var(--font-mono); font-size: 0.7rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; padding: 2px 6px; border: 1px solid var(--line-strong); border-radius: var(--radius); color: var(--ink-soft); background: var(--surface); }
+  #w-hrf-sorter .hrf-item[data-match="true"] .hrf-tag { border-color: var(--accent); color: var(--on-accent); background: var(--accent); }
+  #w-hrf-sorter .hrf-item p { margin: 4px 0; font-size: 0.88rem; line-height: 1.45; color: var(--ink-soft); }
+  #w-hrf-sorter .hrf-item p b { color: var(--ink); }
+  #w-amyloid-risk .ar-trigger { margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); }
+  #w-amyloid-risk .ar-trigger-label { display: block; font-weight: 600; margin-bottom: 6px; font-size: 0.94rem; color: var(--ink); }
+  #w-colchicine-lab .cl-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  #w-colchicine-lab .cl-stem { border-left: 3px solid var(--info); background: var(--info-soft); padding: 10px 12px; margin-bottom: 12px; font-size: 0.95rem; color: var(--ink); }
+  #w-colchicine-lab .cl-opts { display: flex; flex-direction: column; gap: 8px; }
+  #w-colchicine-lab .cl-opts button { text-align: left; justify-content: flex-start; width: 100%; }
+  #w-autoinflam-classifier .ac-head { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 10px; }
+  #w-autoinflam-classifier .ac-progress { font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); }
+  #w-autoinflam-classifier .ac-card { border: 1px solid var(--line-strong); border-radius: var(--radius); padding: 12px 14px; background: var(--surface); margin-bottom: 12px; }
+  #w-autoinflam-classifier .ac-card h5 { font-family: var(--font-display); font-size: 1.15rem; margin: 0 0 6px; color: var(--ink); }
+  #w-autoinflam-classifier .ac-card p { margin: 0; font-size: 0.95rem; color: var(--ink-soft); }
+  #w-autoinflam-classifier .ac-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; align-items: center; }
+  #w-autoinflam-classifier .ac-list { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 10px; }
+  #w-autoinflam-classifier .ac-pill { font-family: var(--font-mono); font-size: 0.72rem; padding: 3px 7px; border: 1px solid var(--line-strong); border-radius: var(--radius); background: var(--surface-2); color: var(--ink-soft); }
+  #w-autoinflam-classifier .ac-pill[data-state="ok"] { border-color: var(--good); background: var(--good-soft); color: var(--good); font-weight: 600; }
+  #w-autoinflam-classifier .ac-pill[data-state="active"] { border-color: var(--accent); background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+</style>
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch381-s1.js"></script>
+</head>
+<body data-root=".." data-ch="381" data-section="ch381-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 381</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 1</span>
+    </p>
+    <h1>Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases</h1>
+    <div class="folio-meta">
+      <span>Familial Mediterranean Fever and Other Hereditary Autoinflammatory Diseases</span>
+      <span>Daniel L. Kastner</span>
+      <span>30 min read</span>
+      <span>1 table</span>
+    </div>
+    <p class="folio-lede">Recurrent unexplained fever with serositis, arthritis, or rash frequently mimics surgical emergencies, infection, or classic autoimmunity, leading to missed diagnoses and preventable AA amyloidosis. Recognizing the innate-immune mechanisms, clinical signatures, and targeted therapies—from daily colchicine to IL-1 and TNF blockade—lets the practising internist intervene before irreversible organ damage accrues.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Distinguish innate-driven autoinflammatory diseases from autoantibody- and T-cell-mediated autoimmune disorders.</li>
+        <li>Differentiate FMF, TRAPS, HIDS/MKD, FCAS, MWS, NOMID, and PFAPA by inheritance, gene, attack duration, cutaneous/serosal clues, and amyloidosis risk.</li>
+        <li>Apply clinical evaluation and <em>MEFV</em> genotype interpretation (including M694V vs E148Q) to FMF diagnosis and AA amyloidosis surveillance.</li>
+        <li>Select and safely manage FMF therapy—balancing daily colchicine prophylaxis, gastrointestinal and drug-interaction risks, and IL-1 inhibitor options.</li>
+        <li>Classify monogenic autoinflammatory disorders into inflammasomopathies, type I interferonopathies, relopathies, DADA2, and VEXAS syndrome.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>Autoinflammatory syndromes arise primarily from dysregulated innate immunity (myeloid effectors and germline <dfn data-tip="Receptors for pathogen-associated molecular patterns (PAMPs) and endogenous danger signals.">pattern receptors</dfn>) without high-titer autoantibodies or antigen-specific T cells.</li>
+        <li>FMF (<em>MEFV</em> / pyrin) is the prototype: gain-of-function mutations lower the threshold for pyrin inflammasome assembly, driving caspase-1, IL-1β, IL-18, and gasdermin d-mediated pyroptosis.</li>
+        <li>Typical FMF episodes last 24–72 h with fever and sterile neutrophil-rich serositis, monoarthritis, or erysipelas-like erythema; persistent proteinuria between attacks flags systemic AA amyloidosis.</li>
+        <li>Daily oral colchicine (1.2–1.8 mg/d in adults) prevents both attacks and amyloidosis; avoid IV colchicine during oral therapy and watch for cyclosporine MDR1 interactions after renal transplant.</li>
+        <li>Beyond FMF, over 60 monogenic autoinflammatory diseases reveal how cellular homeostasis pathways—isoprenoid synthesis, STING transport, proteasomes, and NF-κB ubiquitylation—double as innate immune sensors.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="overview" data-toc="Overview">
+    <h2>Overview</h2>
+    <p>Familial Mediterranean fever (FMF) is the prototype of a group of inherited diseases (Table 381-1) that are characterized by recurrent episodes of fever with serosal, synovial, or cutaneous inflammation and, in some individuals, the eventual development of systemic AA amyloidosis (Chap. 117). Because of the relative infrequency of high-titer autoantibodies or antigen-specific T cells, the term <i>autoinflammatory</i> has been proposed to describe these disorders, rather than autoimmune. The innate immune system, with its myeloid effector cells and germline receptors for pathogen-associated molecular patterns and endogenous danger signals, plays a predominant role in the pathogenesis of the autoinflammatory diseases. Although the hereditary recurrent fevers comprise an important category of the autoinflammatory diseases, other inherited disorders of inflammation in which recurrent fever plays a less prominent role are now also considered to be autoinflammatory.</p>
+
+    <div class="stats" aria-label="Chapter 381 key figures">
+      <div class="stat"><span class="n">Up to 1:10</span><span class="l">FMF carrier rate in affected populations</span></div>
+      <div class="stat"><span class="n">24–72 h</span><span class="l">Typical FMF episode length</span></div>
+      <div class="stat"><span class="n">1.2–1.8 mg/d</span><span class="l">Usual adult colchicine dose</span></div>
+      <div class="stat"><span class="n">60+</span><span class="l">Monogenic autoinflammatory diseases</span></div>
+    </div>
+
+    <div class="compare">
+      <div>
+        <h4>Autoinflammatory</h4>
+        <ul>
+          <li>Predominantly innate immune system</li>
+          <li>Myeloid effector cells</li>
+          <li>Germline receptors for PAMPs and endogenous danger signals</li>
+          <li>Relative infrequency of high-titer autoantibodies or antigen-specific T cells</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Autoimmune</h4>
+        <ul>
+          <li>Adaptive immune effector predominance</li>
+          <li>High-titer autoantibodies</li>
+          <li>Antigen-specific T cells</li>
+          <li>Distinct from hereditary recurrent fevers (prototype: FMF)</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Prototype Concept</p>
+      <p>Think of <strong>FMF</strong> as the bedside anchor for this chapter: recurrent fever plus sterile serosal, synovial, or cutaneous inflammation—and, if uncontrolled, systemic AA amyloidosis. Not every autoinflammatory disorder causes prominent periodic fever.</p>
+    </aside>
+  </section>
+
+  <section class="sec" id="background-and-pathophysiology" data-toc="Pathophysiology">
+    <h2>Background and Pathophysiology</h2>
+    <p><strong>Core concept:</strong> Gain-of-function mutations in <em>pyrin</em> lower the activation threshold of the pyrin inflammasome, linking ancient Mediterranean ancestry and plague selection to episodic IL-1β–driven inflammation.</p>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Epidemiology &amp; Genetics</span>
+        <h4>Populations &amp; Inheritance</h4>
+        <p>FMF was first recognized among Armenians, Arabs, Turks, and non-Ashkenazi (primarily North African and Iraqi) Jews. With the advent of genetic testing, FMF has been documented with increasing frequency among Ashkenazi Jews, Italians, and other Mediterranean and Middle Eastern populations, and occasional cases have been confirmed even in the absence of known Mediterranean ancestry. FMF is generally regarded as recessively inherited, but there is an increasing awareness of clear-cut clinical cases with only a single demonstrable genetic mutation, and for certain relatively rare FMF mutations, there is strong evidence for dominant inheritance. Particularly in countries where families are small, a positive family history can only be elicited in ~50% of cases. DNA testing demonstrates carrier frequencies as high as 1:10 among affected populations, most likely due to some selective advantage.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Evolutionary Biology</span>
+        <h4>Selective Advantage Hypothesis</h4>
+        <p>Population genetic and immune functional studies support a role for bubonic plague pandemics in selecting for FMF founder mutations that had arisen in Biblical times in the Middle East.</p>
+        <p class="w-note">Carriers reach frequencies as high as <strong>1:10</strong> in affected populations, explaining why family history alone misses ~50% of cases in smaller families.</p>
+      </div>
+    </div>
+
+    <aside class="callout def">
+      <p class="callout-title">Definition · Pyrin &amp; the PYRIN Domain</p>
+      <p>The FMF gene encodes a 781-amino-acid, ~95-kDa protein denoted <i>pyrin</i> that is expressed in granulocytes, eosinophils, monocytes, dendritic cells, and synovial and peritoneal fibroblasts. The N-terminal 92 amino acids of pyrin define a motif, the PYRIN domain, that mediates homotypic protein-protein interactions and has been found in several other proteins, including cryopyrin (NLRP3), which is mutated in three other recurrent fever syndromes.</p>
+    </aside>
+
+    <p>Through the interaction of its PYRIN domain with an intermediary adaptor protein, pyrin nucleates the formation of a macromolecular pyrin inflammasome to activate caspase-1 (interleukin [IL] 1β–converting enzyme) and thereby IL-1β and IL-18 secretion and gasdermin d-mediated cell death (pyroptosis). Certain bacterial toxins that block leukocyte cytoskeletal assembly by inactivating RhoA GTPase trigger pyrin inflammasome activation as a part of the normal host defense. At a molecular level, FMF-associated mutations are considered gain-of-function, and in FMF patients, the threshold for pyrin inflammasome activation is thus reduced.</p>
+
+    <div class="widget" id="w-pyrin-axis">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Pathway Map</span>
+        <h4>Pyrin &amp; NLRP3 Inflammasome Convergence Explorer</h4>
+      </div>
+      <div class="w-body"><!-- filled by assets/js/chapters/ch381-s1.js --></div>
+    </div>
+
+    <div class="reveal" data-q="If FMF is generally regarded as recessively inherited, why do some patients with clear-cut clinical FMF carry only a single demonstrable MEFV mutation—and why is a positive family history found in only ~50% of cases?">
+      <p>At a molecular level, FMF mutations act as <strong>gain-of-function</strong> lesions that lower the threshold for pyrin inflammasome activation, producing a <strong>dosage effect</strong> (and rare mutations show clear dominant inheritance). Meanwhile, high carrier frequencies (up to 1:10) combined with small family sizes mean a positive family history is elicited in only ~50% of cases.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="acute-attacks" data-toc="Acute Attacks">
+    <h2>Acute Attacks</h2>
+    <p><strong>Clinical anchor:</strong> Episodes start before age 20 in 90% of patients, typically last 24–72 h, and feature near-universal fever paired with sterile neutrophil-rich inflammation of the peritoneum, pleura, joints, or skin.</p>
+    <p>Febrile episodes in FMF may begin even in early infancy; 90% of patients have had their first attack by age 20. Typical FMF episodes generally last 24–72 h, with arthritic attacks tending to last somewhat longer. In some patients, the episodes occur with great regularity, but more often, the frequency of attacks varies over time, ranging from as often as once every few days to remissions lasting several years. Attacks are often unpredictable, although some patients relate them to physical exertion, emotional stress, or menses; pregnancy may be associated with remission.</p>
+    <p>If measured, fever is nearly always present throughout FMF attacks. Severe hyperpyrexia and even febrile seizures may be seen in infants, and fever is sometimes the only manifestation of FMF in young children.</p>
+
+    <h3>Organ-System Manifestations (Tap a System)</h3>
+    <div class="tabs">
+      <div class="tab" data-label="Abdomen (&gt;90%)">
+        <p>Over 90% of FMF patients experience abdominal attacks at some time. Episodes range in severity from dull, aching pain and distention with mild tenderness on direct palpation to severe generalized pain with absent bowel sounds, rigidity, rebound tenderness, and air-fluid levels on upright radiographs. Computed tomography (CT) scanning may demonstrate a small amount of fluid in the abdominal cavity. If such patients undergo exploratory laparotomy, a sterile, neutrophil-rich peritoneal exudate is present, sometimes with adhesions from previous episodes. Ascites is rare.</p>
+        <aside class="callout pitfall">
+          <p class="callout-title">Pitfall · Pseudo-Surgical Abdomen</p>
+          <p>Rigidity, absent bowel sounds, rebound tenderness, and air-fluid levels can closely mimic an acute surgical emergency. Exploratory laparotomy reveals only a sterile, neutrophil-rich peritoneal exudate (and sometimes adhesions from prior episodes).</p>
+        </aside>
+      </div>
+      <div class="tab" data-label="Pleura">
+        <p>Pleural attacks are usually manifested by unilateral, sharp, stabbing chest pain. Radiographs may show atelectasis and sometimes an effusion. If performed, thoracentesis demonstrates an exudative fluid rich in neutrophils. After repeated attacks, pleural thickening may develop.</p>
+      </div>
+      <div class="tab" data-label="Joints">
+        <p>FMF arthritis is most frequent among individuals homozygous for the M694V mutation, which is especially common in the non-Ashkenazi Jewish population. Acute arthritis in FMF is usually monoarticular, affecting the knee, ankle, or hip, although other patterns can be seen. Large sterile effusions rich in neutrophils are frequent, without commensurate erythema or warmth. Even after repeated arthritic attacks, radiographic changes are rare. Before the advent of colchicine prophylaxis, chronic arthritis of the knee or hip was seen in ~5% of FMF patients with arthritis. Chronic sacroiliitis can occur in FMF irrespective of the HLA-B27 antigen, even in the face of colchicine therapy. In the United States, FMF patients are much more likely to have arthralgia than arthritis.</p>
+      </div>
+      <div class="tab" data-label="Skin">
+        <p>The most characteristic cutaneous manifestation of FMF is erysipelas-like erythema, a raised erythematous rash that most commonly occurs on the dorsum of the foot, ankle, or lower leg alone or in combination with abdominal pain, pleurisy, or arthritis. Biopsy demonstrates perivascular infiltrates of granulocytes and monocytes. This rash is seen most often in M694V homozygotes.</p>
+      </div>
+      <div class="tab" data-label="Muscle, Heart &amp; Other">
+        <p>Exercise-induced (nonfebrile) myalgia is common in FMF, and a small percentage of patients develop a protracted febrile myalgia that can last several weeks. Symptomatic pericardial disease is rare, although small pericardial effusions may be noted on echocardiography. Unilateral acute scrotal inflammation may occur in prepubertal boys. Aseptic meningitis has been reported in FMF, but the causal connection is controversial. Vasculitis, including IgA vasculitis (Henoch-Schönlein purpura) and polyarteritis nodosa (<a href="ch375-s1.html">Chap. 375</a>), may be seen at increased frequency in FMF. The M694V FMF mutation has been shown to be a risk factor for Behçet’s syndrome (<a href="ch376-s1.html">Chap. 376</a>) and ankylosing spondylitis (<a href="ch374-s1.html">Chap. 374</a>).</p>
+      </div>
+    </div>
+
+    <aside class="callout note">
+      <p class="callout-title">Acute-Attack Laboratory Profile</p>
+      <p>Laboratory features of FMF attacks are consistent with acute inflammation and include an elevated erythrocyte sedimentation rate, leukocytosis, thrombocytosis (in children), and elevations in C-reactive protein, fibrinogen, haptoglobin, and serum immunoglobulins. Transient albuminuria and hematuria may also be seen.</p>
+    </aside>
+
+    <div class="reveal" data-q="A patient with known FMF presents with recurrent sterile knee effusions and low back pain. What radiographic joint pattern do you expect, and does HLA-B27 negativity rule out FMF sacroiliitis?">
+      <p>Even after repeated acute FMF monoarthritic attacks, <strong>radiographic changes are rare</strong> (though chronic knee/hip arthritis occurred in ~5% before colchicine prophylaxis). Importantly, <strong>chronic sacroiliitis can occur irrespective of the HLA-B27 antigen</strong>, even while taking colchicine therapy.</p>
+    </div>
+
+    <div class="table-block" id="table-381-1" data-filter>
+      <p class="table-cap"><span class="t-label">Table 381-1</span><span class="t-title">The Hereditary Recurrent Fever Syndromes</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th scope="col"></th>
+      <th scope="col">FMF</th>
+      <th scope="col">TRAPS</th>
+      <th scope="col">HIDS/MKD</th>
+      <th scope="col">MWS</th>
+      <th scope="col">FCAS</th>
+      <th scope="col">NOMID</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <th scope="row">Ethnicity</th>
+      <td>Jewish, Arab, Turkish, Armenian, Italian</td>
+      <td>Any ethnic group</td>
+      <td>Predominantly Dutch, northern European</td>
+      <td>Any ethnic group</td>
+      <td>Any ethnic group</td>
+      <td>Any ethnic group</td>
+      </tr>
+      <tr>
+      <th scope="row">Inheritance</th>
+      <td>Recessive or dominant<sup>a</sup></td>
+      <td>Dominant</td>
+      <td>Recessive</td>
+      <td>Dominant</td>
+      <td>Dominant</td>
+      <td>Most commonly de novo mutations; somatic mosaicism in a significant minority</td>
+      </tr>
+      <tr>
+      <th scope="row">Gene/chromosome</th>
+      <td><i>MEFV</i>/16p13.3</td>
+      <td><i>TNFRSF1A</i>/12p13</td>
+      <td><i>MVK</i>/12q24</td>
+      <td><i>NLRP3</i>/1q44</td>
+      <td><i>NLRP3</i>/1q44</td>
+      <td><i>NLRP3</i>/1q44</td>
+      </tr>
+      <tr>
+      <th scope="row">Protein</th>
+      <td>Pyrin</td>
+      <td>p55 TNF receptor</td>
+      <td>Mevalonate kinase</td>
+      <td>NLRP3 (cryopyrin)</td>
+      <td>NLRP3 (cryopyrin)</td>
+      <td>NLRP3 (cryopyrin)</td>
+      </tr>
+      <tr>
+      <th scope="row">Attack length</th>
+      <td>1–3 days</td>
+      <td>Often &gt;7 days</td>
+      <td>3–7 days</td>
+      <td>1–2 days</td>
+      <td>Minutes–3 days</td>
+      <td>Continuous, with flares</td>
+      </tr>
+      <tr>
+      <th scope="row">Serosa</th>
+      <td>Pleurisy, peritonitis; asymptomatic pericardial effusions</td>
+      <td>Pleurisy, peritonitis, pericarditis</td>
+      <td>Abdominal pain, but seldom peritonitis; pleurisy, pericarditis uncommon</td>
+      <td>Abdominal pain; pleurisy, pericarditis rare</td>
+      <td>Rare</td>
+      <td>Rare</td>
+      </tr>
+      <tr>
+      <th scope="row">Skin</th>
+      <td>Erysipeloid erythema</td>
+      <td>Centrifugally migrating erythema</td>
+      <td>Diffuse maculopapular rash; oral ulcers</td>
+      <td>Diffuse urticaria-like rash</td>
+      <td>Cold-induced urticaria-like rash</td>
+      <td>Diffuse urticaria-like rash</td>
+      </tr>
+      <tr>
+      <th scope="row">Joints</th>
+      <td>Acute monoarthritis; chronic hip arthritis (rare)</td>
+      <td>Acute monoarthritis, arthralgia</td>
+      <td>Arthralgia, oligoarthritis</td>
+      <td>Arthralgia, large joint oligoarthritis</td>
+      <td>Polyarthralgia</td>
+      <td>Epiphyseal, patellar overgrowth, clubbing</td>
+      </tr>
+      <tr>
+      <th scope="row">Muscle</th>
+      <td>Exercise-induced myalgia common; protracted febrile myalgia rare</td>
+      <td>Migratory myalgia</td>
+      <td>Uncommon</td>
+      <td>Myalgia common</td>
+      <td>Sometimes myalgia</td>
+      <td>Sometimes myalgia</td>
+      </tr>
+      <tr>
+      <th scope="row">Eyes, ears</th>
+      <td>Uncommon</td>
+      <td>Periorbital edema, conjunctivitis</td>
+      <td>Uncommon</td>
+      <td>Conjunctivitis, episcleritis, optic disc edema; sensorineural hearing loss</td>
+      <td>Conjunctivitis</td>
+      <td>Conjunctivitis, uveitis, optic disc edema, blindness, sensorineural hearing loss</td>
+      </tr>
+      <tr>
+      <th scope="row">CNS</th>
+      <td>Aseptic meningitis rare</td>
+      <td>Headache</td>
+      <td>Headache</td>
+      <td>Headache</td>
+      <td>Headache</td>
+      <td>Aseptic meningitis, seizures</td>
+      </tr>
+      <tr>
+      <th scope="row">Amyloidosis</th>
+      <td>Most common in M694V homozygotes</td>
+      <td>~15% of cases, most often cysteine mutations, T50M</td>
+      <td>Sometimes associated with V377I/I268T <i>MVK</i> genotype</td>
+      <td>~25% of cases</td>
+      <td>Uncommon</td>
+      <td>Late complication</td>
+      </tr>
+      <tr>
+      <th scope="row">Treatment</th>
+      <td>Oral colchicine prophylaxis, IL-1 inhibitors for refractory cases</td>
+      <td>Glucocorticoids, IL-1 inhibitors, etanercept</td>
+      <td>NSAIDs for fever; IL-1 inhibitors</td>
+      <td>Canakinumab, rilonacept, anakinra</td>
+      <td>Canakinumab, rilonacept, anakinra</td>
+      <td>Anakinra</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note"><sup>a</sup>A substantial percentage of patients with clinical FMF have only a single demonstrable <i>MEFV</i> mutation on DNA sequencing. <i>Abbreviations:</i> CNS, central nervous system; FCAS, familial cold autoinflammatory syndrome; FMF, familial Mediterranean fever; HIDS/MKD, hyperimmunoglobulinemia D with periodic fever syndrome, also known as mevalonate kinase deficiency; IL, interleukin; MWS, Muckle-Wells syndrome; NOMID, neonatal-onset multisystem inflammatory disease; NSAIDs, nonsteroidal anti-inflammatory drugs; TNF, tumor necrosis factor; TRAPS, TNF receptor-associated periodic syndrome.</p>
+    </div>
+
+    <div class="widget" id="w-hrf-sorter">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Table 381-1 Matcher</span>
+        <h4>Hereditary Recurrent Fever Bedside Filter</h4>
+      </div>
+      <div class="w-body"><!-- filled by assets/js/chapters/ch381-s1.js --></div>
+    </div>
+  </section>
+
+  <section class="sec" id="amyloidosis" data-toc="Amyloidosis">
+    <h2>Amyloidosis</h2>
+    <p><strong>Key takeaway:</strong> Systemic AA amyloidosis is the major preventable threat of untreated FMF—watch for <strong>proteinuria between attacks</strong>, not just transient flare albuminuria.</p>
+    <p>Before the advent of colchicine prophylaxis, systemic amyloidosis was a common complication of FMF. It is caused by deposition of a fragment of serum amyloid A, an acute-phase reactant, in the kidneys, adrenals, intestine, spleen, lung, and testes (Chap. 117). Amyloidosis should be suspected in patients who have proteinuria between attacks; renal or rectal biopsy is used most often to establish the diagnosis. Risk factors include the M694V homozygous genotype, positive family history (independent of FMF mutational status), the <i>SAA1</i> genotype, male gender, noncompliance with colchicine or IL-1 inhibitory therapy, and national origin (with amyloid risk paralleling infant mortality rate).</p>
+
+    <div class="widget" id="w-amyloid-risk">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Risk Checklist</span>
+        <h4>AA Amyloidosis Risk Factor &amp; Surveillance Check</h4>
+      </div>
+      <div class="w-body"><!-- filled by assets/js/chapters/ch381-s1.js --></div>
+    </div>
+
+    <div class="reveal" data-q="Why should you check for proteinuria between FMF attacks rather than relying on a single urinalysis drawn during an acute febrile flare?">
+      <p><strong>Transient albuminuria and hematuria</strong> may occur during acute FMF attacks themselves without amyloidosis. Persistent <strong>proteinuria between attacks</strong> is the specific bedside trigger to suspect systemic AA amyloidosis and pursue renal or rectal biopsy.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="diagnosis" data-toc="Diagnosis">
+    <h2>Diagnosis</h2>
+    <p><strong>Core approach:</strong> Diagnose typical cases clinically in high-pretest-probability settings; use <em>MEFV</em> sequencing as an adjunct and prognostic tool, keeping in mind that ~30% of typical patients lack two identifiable <em>trans</em> mutations.</p>
+    <p>For typical cases, physicians experienced with FMF can often make the diagnosis on clinical grounds alone. Clinical criteria sets for FMF have been shown to have high sensitivity and specificity in parts of the world where the pretest probability of FMF is high. Genetic testing can provide a useful adjunct in ambiguous cases or for physicians not experienced in FMF. Most of the more severe disease-associated FMF mutations are in exon 10 of the gene. An updated, expert-curated list of mutations (as well as benign nonpathogenic polymorphisms) for FMF and other hereditary autoinflammatory diseases can be found online at http://fmf.igh.cnrs.fr/infevers/.</p>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">http://fmf.igh.cnrs.fr/infevers/</span>; that legacy host no longer resolves, and the active Infevers registry is now hosted at https://infevers.umai-montpellier.fr/web.</p>
+      <a class="source" href="https://infevers.umai-montpellier.fr/web">Infevers Registry, UMAI Montpellier</a>
+    </aside>
+
+    <div class="compare">
+      <div>
+        <h4>M694V (Exon 10)</h4>
+        <ul>
+          <li>Most severe disease-associated variants cluster in exon 10</li>
+          <li>Homozygotes: earlier age of onset</li>
+          <li>Higher frequency of arthritis, erysipelas-like erythema, and amyloidosis</li>
+          <li>Also linked to Behçet’s syndrome and ankylosing spondylitis risk</li>
+        </ul>
+      </div>
+      <div>
+        <h4>E148Q (Exon 2)</h4>
+        <ul>
+          <li>Common in certain Asian populations</li>
+          <li>More likely to affect overall levels of inflammation than cause clinical FMF</li>
+          <li>Sometimes found in <i>cis</i> with exon 10 mutations</li>
+          <li>May increase penetrance of the co-inherited exon 10 mutation</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>Genetic testing has permitted a broadening of the clinical spectrum and geographic distribution of FMF and may be of prognostic value. Most studies indicate that M694V homozygotes have an earlier age of onset and a higher frequency of arthritis, rash, and amyloidosis. In contrast, the E148Q variant in exon 2 is quite common in certain Asian populations and is more likely to affect overall levels of inflammation than to cause clinical FMF. E148Q is sometimes found in <i>cis</i> with exon 10 mutations, which may increase the penetrance of the exon 10 mutation. Only ~70% of patients with clinically typical FMF have two identifiable mutations in <i>trans</i>, consistent with the concept that FMF mutations are gain-of-function with regard to inflammasome activation, with a dosage effect. In those cases in which only a single mutation is identified, clinical judgment is very important, and sometimes a therapeutic trial of colchicine or an IL-1 inhibitor may help to confirm the diagnosis.</p>
+
+    <aside class="callout case">
+      <p class="callout-title">Case Scenario · Single-Mutation Dilemma</p>
+      <p>A 19-year-old Turkish man reports 5 years of self-limited 48-hour fevers with unilateral sharp chest pain and acute ankle monoarthritis separated by months of full health. DNA sequencing detects only <strong>one</strong> pathogenic exon 10 <em>MEFV</em> mutation.</p>
+    </aside>
+
+    <div class="reveal" data-q="Does finding only a single MEFV mutation exclude FMF in this patient—and what bedside strategy helps confirm the diagnosis?">
+      <p><strong>No.</strong> Only ~70% of patients with clinically typical FMF have two identifiable mutations in <em>trans</em>. Clinical judgment is paramount here; a <strong>therapeutic trial of colchicine or an IL-1 inhibitor</strong> may help confirm the diagnosis.</p>
+    </div>
+
+    <h3>Differential Diagnosis After First vs Multiple Attacks</h3>
+    <p>If a patient is seen during their first attack, the differential diagnosis may be broad, although delimited by the specific organ involvement. After several attacks, the differential diagnosis may include the other hereditary recurrent fever syndromes (Table 381-1); the syndrome of periodic fever with aphthous ulcers, pharyngitis, and cervical adenopathy (PFAPA); systemic-onset juvenile rheumatoid arthritis or adult Still’s disease; porphyria; hereditary angioedema; inflammatory bowel disease; and, in women, gynecologic disorders.</p>
+
+    <div class="flip-grid" aria-label="Differential diagnosis key reminders">
+      <div class="flip"><div class="front">Hereditary Recurrent Fevers</div><div class="back">TRAPS, HIDS/MKD, MWS, FCAS, and NOMID (compare via Table 381-1).</div></div>
+      <div class="flip"><div class="front">PFAPA</div><div class="back">Most common childhood periodic fever; clock-like regularity with aphthous ulcers, pharyngitis, and cervical adenopathy.</div></div>
+      <div class="flip"><div class="front">Systemic Inflammatory Mimics</div><div class="back">Systemic-onset juvenile rheumatoid arthritis or adult Still’s disease, and inflammatory bowel disease.</div></div>
+      <div class="flip"><div class="front">Other Organ Mimics</div><div class="back">Porphyria, hereditary angioedema, and, in women, gynecologic disorders.</div></div>
+    </div>
+  </section>
+
+  <section class="sec" id="treatment" data-toc="Treatment">
+    <h2>Treatment</h2>
+    <h3>Familial Mediterranean Fever</h3>
+    <p><strong>First-line rule:</strong> Prescribe <strong>daily</strong> oral colchicine—not attack-only dosing—to reduce attacks and prevent AA amyloidosis.</p>
+    <p>The initial treatment of choice for FMF is daily oral colchicine, which decreases the frequency and intensity of attacks and prevents the development of amyloidosis in compliant patients. Intermittent dosing at the onset of attacks is not as effective as daily prophylaxis and is of unproven value in preventing amyloidosis. The usual adult dose of colchicine is 1.2–1.8 mg/d, which causes substantial reduction in symptoms in two-thirds of patients and some improvement in &gt;90%. Children may require lower doses, although not proportionately to body weight.</p>
+
+    <ol class="steps" aria-label="Minimizing colchicine GI side effects">
+      <li><b>Start low and advance gradually</b>Common side effects of colchicine include bloating, abdominal cramps, lactose intolerance, and diarrhea. They can be minimized by starting at a low dose and gradually advancing as tolerated.</li>
+      <li><b>Split the daily dose</b>Dividing the total daily colchicine dose improves gastrointestinal tolerance.</li>
+      <li><b>Adjunctive symptom relief</b>Use of simethicone for flatulence and avoidance of dairy products help manage bloating and lactose intolerance.</li>
+    </ol>
+
+    <p>If taken by either parent at the time of conception, colchicine may cause a small increase in the risk of trisomy 21 (Down’s syndrome). Colchicine is usually continued during pregnancy, because the risk of miscarriage due to FMF attacks is thought to outweigh any effect of colchicine on fetal development.</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Three Major Colchicine Toxicity Risks</p>
+      <p>In elderly patients with renal insufficiency, colchicine can cause a myoneuropathy characterized by proximal muscle weakness and elevation of the creatine kinase. Cyclosporine inhibits hepatic excretion of colchicine by its effects on the multidrug resistance 1 (MDR1) transport system, sometimes leading to colchicine toxicity in patients who have undergone renal transplantation for amyloidosis. Intravenous colchicine should not be administered to patients already taking oral colchicine, because severe, sometimes fatal, toxicity has been observed in this setting.</p>
+    </aside>
+
+    <h3>Biologic Options for Refractory or Intolerant FMF</h3>
+    <p>For FMF patients who do not respond to colchicine or cannot tolerate therapeutic doses, injectable IL-1 inhibitors may be used. Bone marrow transplantation has been suggested for refractory FMF, but the risk-benefit ratio is usually regarded as unacceptable.</p>
+
+    <div class="cards" aria-label="Injectable IL-1 inhibitors for FMF">
+      <div class="card">
+        <span class="tag">FDA Approved · Monthly SC</span>
+        <h4>Canakinumab</h4>
+        <p>Based on a randomized placebo-controlled phase 3 trial, monthly subcutaneous administration of the monoclonal anti-IL-1β antibody canakinumab received U.S. Food and Drug Administration (FDA) approval for this indication.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Small RCT · Weekly SC</span>
+        <h4>Rilonacept</h4>
+        <p>In a small randomized placebo-controlled trial, weekly subcutaneous rilonacept, a recombinant IL-1 receptor fusion protein, significantly reduced the frequency of attacks.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Anecdotal · Daily SC</span>
+        <h4>Anakinra</h4>
+        <p>There is also substantial anecdotal experience with daily subcutaneous anakinra, a recombinant IL-1 receptor antagonist, in preventing the acute attacks of FMF and, in some cases, reducing established amyloid deposits.</p>
+      </div>
+    </div>
+
+    <div class="widget" id="w-colchicine-lab">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Case Decisions</span>
+        <h4>FMF Management &amp; Colchicine Safety Walkthrough</h4>
+      </div>
+      <div class="w-body"><!-- filled by assets/js/chapters/ch381-s1.js --></div>
+    </div>
+
+    <div class="reveal" data-q="A couple planning pregnancy asks whether colchicine should be stopped during pregnancy given the counseling point about trisomy 21. What is the book’s guidance?">
+      <p>Although colchicine taken by <strong>either parent at conception</strong> may cause a small increase in the risk of trisomy 21 (Down’s syndrome), colchicine is <strong>usually continued during pregnancy</strong> because the risk of miscarriage due to FMF attacks is thought to outweigh any effect of colchicine on fetal development.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="other-hereditary-recurrent-fevers" data-toc="Other Recurrent Fevers">
+    <h2>Other Hereditary Recurrent Fevers</h2>
+    <p><strong>Pattern recognition:</strong> Compare attack length, rash, serositis, ocular/auditory involvement, and inheritance to separate TRAPS, HIDS/MKD, the cryopyrinopathies (FCAS, MWS, NOMID), and PFAPA from FMF.</p>
+
+    <h3>TNF Receptor–Associated Periodic Syndrome</h3>
+    <p>Tumor necrosis factor (TNF) receptor–associated periodic syndrome (TRAPS) is caused by dominantly inherited mutations in the extracellular domains of the 55-kDa TNF receptor (TNFR1, p55). Although originally described in a large Irish family (and hence the name <i>familial Hibernian fever</i>), TRAPS has a broad ethnic distribution. TRAPS episodes often begin in childhood. The duration of attacks ranges from 1 to 2 days to as long as several weeks, and in severe cases, symptoms may be nearly continuous. In addition to peritoneal, pleural, and synovial attacks similar to FMF, TRAPS patients frequently have ocular inflammation (most often conjunctivitis and/or periorbital edema), and a distinctive migratory myalgia with overlying painful erythema may be present. TRAPS patients generally respond better to glucocorticoids than to prophylactic colchicine. Untreated, ~15% develop amyloidosis.</p>
+    <p>The diagnosis of TRAPS is based on the demonstration of a <i>TNFRSF1A</i> mutation in the presence of characteristic symptoms. Two particular variants, R92Q and P46L, are common in certain populations and may act more as functional polymorphisms than as disease-causing mutations. In contrast, pathogenic <i>TNFRSF1A</i> mutations, including a number of substitutions at highly conserved cysteine residues, are associated with intracellular TNFR1 misfolding, aggregation, and retention, with consequent ligand-independent kinase activation, mitochondrial reactive oxygen species production, and proinflammatory cytokine release.</p>
+    <div class="compare" aria-label="TRAPS variant types">
+      <div>
+        <h4>R92Q &amp; P46L Variants</h4>
+        <ul>
+          <li>Common in certain populations</li>
+          <li>May act more as functional polymorphisms than disease-causing mutations</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Pathogenic Cysteine Mutations</h4>
+        <ul>
+          <li>Substitutions at highly conserved cysteine residues</li>
+          <li>Intracellular TNFR1 misfolding, aggregation, and retention</li>
+          <li>Ligand-independent kinase activation, mitochondrial ROS, and proinflammatory cytokines</li>
+        </ul>
+      </div>
+    </div>
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · TRAPS Biologic Choice</p>
+      <p>Etanercept, a TNF inhibitor, ameliorates TRAPS attacks, but the long-term experience with this agent has been less favorable. IL-1 inhibition has been beneficial in a large percentage of the patients in whom it has been used, and monthly, subcutaneous canakinumab has received FDA approval for the treatment of TRAPS. <strong>Monoclonal anti-TNF antibodies should be avoided</strong>, because they may exacerbate TRAPS attacks.</p>
+    </aside>
+    <div class="reveal" data-q="A child with recurrent 10-day fevers, periorbital edema, and migratory myalgia has a conserved cysteine substitution in TNFRSF1A. How do R92Q/P46L differ from this mutation—and which TNF-targeted drug class must be avoided?">
+      <p><strong>R92Q and P46L</strong> are common in certain populations and may act more as functional polymorphisms than disease-causing mutations. By contrast, pathogenic <strong>cysteine mutations</strong> cause intracellular TNFR1 misfolding, aggregation, and retention. Avoid <strong>monoclonal anti-TNF antibodies</strong> because they may exacerbate TRAPS attacks (etanercept, glucocorticoids, and FDA-approved monthly SC canakinumab are used instead).</p>
+    </div>
+
+    <h3>Hyperimmunoglobulinemia D with Periodic Fever Syndrome (Also Known as Mevalonate Kinase Deficiency)</h3>
+    <p>Hyperimmunoglobulinemia D with periodic fever syndrome (HIDS) is a recessively inherited recurrent fever syndrome found primarily in individuals of northern European ancestry. It is caused by mutations in mevalonate kinase (<i>MVK</i>), encoding an enzyme involved in the synthesis of cholesterol and nonsterol isoprenoids, including geranylgeranyl pyrophosphate. The latter compound is essential for proper localization of RhoA GTPase to the cell membrane, and the mislocalization of RhoA leads to its inactivation and the consequent activation of the pyrin inflammasome.</p>
+    <ol class="steps" aria-label="HIDS/MKD metabolic-to-inflammasome link">
+      <li><b>Mevalonate kinase (<i>MVK</i>) mutations</b>Impair synthesis of cholesterol and nonsterol isoprenoids, including geranylgeranyl pyrophosphate.</li>
+      <li><b>RhoA GTPase mislocalization</b>Without geranylgeranyl pyrophosphate, RhoA GTPase fails to localize properly to the cell membrane and becomes inactivated.</li>
+      <li><b>Pyrin inflammasome firing</b>RhoA inactivation activates the pyrin inflammasome—converging on the same effector complex altered in FMF.</li>
+    </ol>
+    <p>HIDS attacks usually begin in infancy and last 3–5 days. Clinically distinctive features include painful cervical adenopathy, a diffuse maculopapular rash sometimes affecting the palms and soles, and aphthous ulcers; pleurisy is rare. Amyloidosis has been observed associated with the V377I/I268T <i>MVK</i> genotype. Although originally defined by the persistent elevation of serum IgD, disease activity is not related to IgD levels, and some patients with FMF or TRAPS may have modestly increased serum IgD. Moreover, occasional patients with <i>MVK</i> mutations and recurrent fever have normal IgD levels, while all patients with mutations have markedly elevated urinary mevalonate levels during their attacks. For these reasons, some have proposed renaming this disorder <i>mevalonate kinase deficiency</i> (MKD). Monthly, subcutaneous canakinumab has been approved by the FDA for the treatment of HIDS/MKD.</p>
+    <aside class="callout note">
+      <p class="callout-title">Note · Reading Table 381-1 Alongside the Text</p>
+      <p>Table 381-1 summarizes HIDS/MKD attack length as 3–7 days, while the prose text notes that attacks usually begin in infancy and last 3–5 days; both reflect the source edition.</p>
+    </aside>
+    <div class="reveal" data-q="Why is serum IgD neither sensitive nor specific for diagnosing HIDS/MKD—and what single biochemical test is markedly elevated during attacks in all patients with MVK mutations?">
+      <p>Disease activity does <strong>not</strong> correlate with serum IgD, some patients with FMF or TRAPS show modestly elevated IgD, and occasional patients with <em>MVK</em> mutations have normal IgD. By contrast, <strong>all patients with mutations have markedly elevated urinary mevalonate levels during their attacks</strong>.</p>
+    </div>
+
+    <h3>NLRP3-Associated Autoinflammatory Disease (Also Known as the Cryopyrinopathies or Cryopyrin-Associated Periodic Syndromes)</h3>
+    <p>Three hereditary febrile syndromes, familial cold autoinflammatory syndrome (FCAS), Muckle-Wells syndrome (MWS), and neonatal-onset multisystem inflammatory disease (NOMID), are all caused by mutations in <i>NLRP3</i> (formerly known as <i>CIAS1</i>), the gene encoding cryopyrin (or NLRP3), and represent a clinical spectrum of disease.</p>
+    <div class="cards" aria-label="CAPS clinical severity spectrum">
+      <div class="card">
+        <span class="tag">Mildest · Cold-Triggered</span>
+        <h4>FCAS</h4>
+        <p>FCAS patients develop chills, fever, headache, arthralgia, conjunctivitis, and an urticaria-like rash in response to generalized cold exposure.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Intermediate · Hearing Loss</span>
+        <h4>MWS</h4>
+        <p>In MWS, an urticarial rash is noted, but it is not usually induced by cold; MWS patients also develop fevers, abdominal pain, limb pain, arthritis, conjunctivitis, and, over time, sensorineural hearing loss.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Most Severe · Neonatal Onset</span>
+        <h4>NOMID</h4>
+        <p>NOMID is the most severe of the three disorders, with chronic aseptic meningitis, a characteristic arthropathy, and rash. Approximately one-third of patients with clinical manifestations of NOMID do not have germline mutations in <i>NLRP3</i>, but they have been found to be mosaic for somatic <i>NLRP3</i> mutations. Such patients also respond dramatically to IL-1 inhibition.</p>
+      </div>
+    </div>
+    <p>Like the FMF protein pyrin, cryopyrin has an N-terminal PYRIN domain, allowing the formation of an NLRP3 inflammasome that mediates caspase-1 activation, IL-1β and IL-18 release, and pyroptosis. Peripheral blood leukocytes from patients with FCAS, MWS, and NOMID release increased amounts of IL-1β upon <i>in vitro</i> stimulation, relative to healthy controls. Macrophages from cryopyrin-deficient mice exhibit decreased IL-1β production in response to certain gram-positive bacteria, bacterial RNA, and monosodium urate crystals. Patients with all three cryopyrinopathies or cryopyrin-associated periodic syndromes (CAPS) show a dramatic response to injections of IL-1 inhibitors. Bimonthly canakinumab and weekly rilonacept are approved by the FDA for the treatment of FCAS and MWS, whereas daily anakinra is approved for the treatment of NOMID.</p>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">Bimonthly canakinumab</span>; under FDA prescribing information for CAPS (FCAS and MWS), canakinumab is dosed subcutaneously every 8 weeks (150 mg for patients &gt;40 kg; 2 mg/kg for 15–40 kg), not twice monthly.</p>
+      <a class="source" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/125319s110lbl.pdf">ILARIS (canakinumab) Prescribing Information, Section 2.2, U.S. FDA, 2024</a>
+    </aside>
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Adult-Onset Mimic: Schnitzler’s Syndrome</p>
+      <p>Somatic mosaicism in <i>NLRP3</i> has been reported rarely in Schnitzler’s syndrome, which presents in middle age with recurrent fever, urticarial rash, elevated acute-phase reactants, monoclonal IgM gammopathy, and abnormal bone remodeling. IL-1 inhibition is the treatment of choice for Schnitzler’s syndrome.</p>
+    </aside>
+    <div class="reveal" data-q="If standard germline NLRP3 sequencing is negative in an infant with chronic aseptic meningitis, arthropathy, and urticaria-like rash, why does that not exclude NOMID—and which middle-age syndrome shares this rare genetic finding?">
+      <p>Approximately <strong>one-third of clinical NOMID patients</strong> lack germline <em>NLRP3</em> mutations because they are mosaic for <strong>somatic <em>NLRP3</em> mutations</strong>, yet they still respond dramatically to IL-1 inhibition. Rare somatic <em>NLRP3</em> mosaicism also occurs in <strong>Schnitzler’s syndrome</strong> (fever, urticarial rash, elevated acute-phase reactants, monoclonal IgM gammopathy, abnormal bone remodeling).</p>
+    </div>
+
+    <h3>Periodic Fever with Aphthous Stomatitis, Pharyngitis, and Cervical Adenitis</h3>
+    <p>Periodic fever with aphthous stomatitis, pharyngitis, and cervical adenitis (PFAPA) is the most common periodic fever syndrome in children, notable for the almost clock-like regularity of episodes and the tendency for resolution of attacks by early adulthood. PFAPA tends to run in families, but not in a Mendelian fashion. Common shared variants in the <i>IL12A</i>, <i>IL10</i>, <i>STAT4</i>, and <i>CCR1-CCR3</i> loci confer susceptibility for a spectrum of phenotypes ranging from common aphthous ulcers to PFAPA to Behçet’s syndrome. Therapeutic options for PFAPA include intermittent glucocorticoids; daily oral colchicine, cimetidine, or apremilast; or tonsillectomy/adenoidectomy.</p>
+    <div class="reveal" data-q="Why isn’t PFAPA classified as a Mendelian recurrent fever despite running in families—and which two disorders sit alongside it on the same shared-locus spectrum?">
+      <p>PFAPA susceptibility involves <strong>common shared variants</strong> in <em>IL12A</em>, <em>IL10</em>, <em>STAT4</em>, and <em>CCR1-CCR3</em> rather than Mendelian inheritance. That same locus spectrum spans <strong>common aphthous ulcers</strong>, <strong>PFAPA</strong>, and <strong>Behçet’s syndrome</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="other-inherited-autoinflammatory" data-toc="Other Autoinflammatory">
+    <h2>Other Inherited Autoinflammatory Diseases</h2>
+    <p>In the quarter century since the concept of autoinflammation was first proposed, over 60 monogenic autoinflammatory diseases have been described. These discoveries have enabled the understanding of the innate immune system through the lens of human disease and highlight the fact that many cellular homeostatic pathways have evolved to double as direct or indirect innate sensing mechanisms for microbial infection.</p>
+
+    <div class="tabs" aria-label="Autoinflammatory disease mechanisms">
+      <div class="tab" data-label="Inflammasomopathies">
+        <p>The <i>inflammasomopathies</i> are caused by germline or somatic mutations in genes encoding structural components of one of the inflammasomes or of proteins that regulate inflammasome activity, and include FMF, HIDS, and CAPS.</p>
+        <div class="cards two">
+          <div class="card">
+            <span class="tag"><i>PSTPIP1</i> · Dominant</span>
+            <h4>PAPA Syndrome</h4>
+            <p>Dominantly inherited mutations in the <i>PSTPIP1</i> gene lead to noncanonical activation of the pyrin inflammasome and the syndrome of pyogenic arthritis with pyoderma gangrenosum and acne (PAPA). Patients present with episodes of sterile pyogenic arthritis often induced by trauma, severe pyoderma gangrenosum, and severe cystic acne usually beginning in puberty. Arthritic manifestations often respond to IL-1 inhibition.</p>
+          </div>
+          <div class="card">
+            <span class="tag"><i>NLRC4</i> · Dominant</span>
+            <h4>NLRC4 Inflammasomopathy</h4>
+            <p>Dominantly inherited mutations in <i>NLRC4</i> activate the NLRC4 inflammasome, causing increased IL-1 and IL-18 production. Patients may present with infantile enterocolitis or life-threatening recurrent macrophage activation syndrome later in life. Milder mutations are associated with a cold urticaria syndrome. Inflammasomopathies caused by mutations in <i>NLRP1</i> and in the IL-1 receptor antagonist gene (<i>IL1RN</i>) have also been described.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="tab" data-label="Interferonopathies">
+        <p>Another subset of autoinflammatory diseases is characterized by excessive production of type I interferons. These <i>interferonopathies</i> may be caused by mutations in sensors of intracellular nucleic acids that, under physiologic conditions, would trigger a response to viral infection.</p>
+        <div class="cards two">
+          <div class="card">
+            <span class="tag"><i>TMEM173</i> · De Novo Gain-of-Function</span>
+            <h4>STING Activation</h4>
+            <p>For example, de novo germline gain-of-function mutations in <i>TMEM173</i> cause constitutive activation of STING, a sensor for intracellular double-stranded DNA, causing severe vasculopathy and pulmonary fibrosis.</p>
+          </div>
+          <div class="card">
+            <span class="tag"><i>COPA</i> · Loss-of-Function</span>
+            <h4>COPA Syndrome</h4>
+            <p>Retrograde transport of STING from the Golgi apparatus to the endoplasmic reticulum is important for STING inactivation. Loss-of-function mutations in <i>COPA</i>, which encodes a chaperone protein involved in retrograde STING transport, cause an autoinflammatory disease characterized by diffuse alveolar hemorrhage or interstitial lung disease, arthritis, and glomerulopathy (COPA syndrome).</p>
+          </div>
+        </div>
+        <p>Mutations in several other genes involved in nucleic acid sensing and/or metabolism cause type I interferonopathies collectively denoted Aicardi-Gutières syndrome. Yet another class of type I interferonopathy is caused by Mendelian or digenic mutations in various components of the proteasome and is sometimes denoted chronic atypical neutrophilic dermatosis with lipodystrophy and elevated temperature (CANDLE) syndrome.</p>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>The book prints <span class="book-as-printed">Aicardi-Gutières syndrome</span>; the correct spelling is Aicardi-Goutières syndrome.</p>
+          <a class="source" href="https://medlineplus.gov/genetics/condition/aicardi-goutieres-syndrome/">Aicardi-Goutières syndrome, MedlinePlus Genetics (U.S. National Library of Medicine)</a>
+        </aside>
+      </div>
+
+      <div class="tab" data-label="Relopathies (NF-κB)">
+        <p>A third subset of autoinflammatory diseases, the <i>relopathies</i>, involves mutations in genes encoding proteins that mediate or regulate NF-κB activation or TNF-induced cell death. These include the genes encoding several ubiquitin ligases and deubiquitinases that, when mutated, may cause clinical syndromes of panniculitis (<i>OTULIN</i>), Behçet’s-like mucosal ulcerations (<i>TNFAIP3</i>, <i>RELA</i>), arthritis (<i>SHARPIN</i>), or lymphadenopathy/organomegaly (<i>RIPK1</i>).</p>
+        <p>Blau’s syndrome is caused by mutations in <i>NOD2</i> (also known as <i>CARD15</i>), which senses certain bacterial products and induces NF-κB activation. Blau’s syndrome is caused by gain-of-function mutations in <i>NOD2/CARD15</i> and is characterized by granulomatous dermatitis, uveitis, and arthritis; distinct <i>NOD2/CARD15</i> variants predispose to Crohn’s disease in a non-Mendelian fashion. Autoinflammatory disease associated with certain common variants of <i>NOD2/CARD15</i> has been denoted Yao’s syndrome, but the causal relationship, if any, between these variants and autoinflammatory phenotypes remains uncertain.</p>
+        <p>ROSAH (retinal dystrophy, optic nerve edema, splenomegaly, anhidrosis, and headaches) syndrome is a relatively newly recognized dominantly inherited autoinflammatory disease caused by gain-of-function mutations in <i>ALPK1</i>, encoding a novel kinase that serves as a sensor for bacterial seven-carbon sugars and activates NF-κB. Many patients lose their vision by adulthood; fevers, arthritis, and elevated acute-phase reactants are also frequently observed.</p>
+        <div class="acronym" aria-label="ROSAH mnemonic">
+          <div><span class="letter">R</span><div class="body"><b>Retinal dystrophy</b>Progressive vision loss by adulthood in many patients</div></div>
+          <div><span class="letter">O</span><div class="body"><b>Optic nerve edema</b>Ocular involvement alongside fevers and arthritis</div></div>
+          <div><span class="letter">S</span><div class="body"><b>Splenomegaly</b>Visceral enlargement with elevated acute-phase reactants</div></div>
+          <div><span class="letter">A</span><div class="body"><b>Anhidrosis</b>Reduced sweating</div></div>
+          <div><span class="letter">H</span><div class="body"><b>Headaches</b>Dominant gain-of-function <i>ALPK1</i> kinase mutation</div></div>
+        </div>
+      </div>
+
+      <div class="tab" data-label="DADA2, VEXAS &amp; Complex">
+        <p>Although the exact disease mechanism remains to be established, recessive loss-of-function germline mutations in the gene encoding adenosine deaminase 2 (ADA2) cause a vasculopathy that can manifest as livedoid rash, early-onset lacunar strokes, and/or polyarteritis nodosa (<a href="ch375-s1.html">Chap. 375</a>). TNF inhibitors are highly effective in preventing strokes in these patients. Deficiency of ADA2 (DADA2) may also present with immunodeficiency or bone marrow failure.</p>
+        <p>Myeloid-restricted somatic mutations in an essential ubiquitylation enzyme have recently been implicated in a severe adult-onset autoinflammatory disease called VEXAS (vacuoles, E1 enzyme, X-linked, autoinflammatory, somatic) syndrome, which can present as relapsing polychondritis (<a href="ch378-s1.html">Chap. 378</a>), Sweet’s syndrome, vasculitis, or myelodysplastic syndrome. VEXAS syndrome is estimated to affect ~1 in 4000 men over the age of 50.</p>
+        <div class="acronym" aria-label="VEXAS mnemonic">
+          <div><span class="letter">V</span><div class="body"><b>Vacuoles</b>Part of the VEXAS acronym (adult-onset autoinflammatory syndrome)</div></div>
+          <div><span class="letter">E</span><div class="body"><b>E1 enzyme</b>Essential ubiquitylation enzyme</div></div>
+          <div><span class="letter">X</span><div class="body"><b>X-linked</b>Estimated ~1 in 4000 men over age 50</div></div>
+          <div><span class="letter">A</span><div class="body"><b>Autoinflammatory</b>Relapsing polychondritis, Sweet’s syndrome, vasculitis</div></div>
+          <div><span class="letter">S</span><div class="body"><b>Somatic</b>Myeloid-restricted mutation; also myelodysplastic syndrome</div></div>
+        </div>
+        <aside class="callout evidence">
+          <p class="callout-title">Beyond Monogenic Syndromes · Complex Disorders</p>
+          <p>Finally, it should be noted that several common, genetically complex disorders are now sometimes considered autoinflammatory, because of evidence that elements of the innate immune system, such as the inflammasome, play a role in the pathogenesis and may thus lead to novel therapeutic strategies. Two prominent examples are gout and atherosclerosis. Recent data have implicated endothelial inflammasome activation in the disruption of the blood-brain barrier induced by sepsis.</p>
+        </aside>
+      </div>
+    </div>
+
+    <div class="widget" id="w-autoinflam-classifier">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Classifier</span>
+        <h4>Sort the Monogenic Autoinflammatory Syndromes</h4>
+      </div>
+      <div class="w-body"><!-- filled by assets/js/chapters/ch381-s1.js --></div>
+    </div>
+
+    <div class="reveal" data-q="How do COPA syndrome and STING-associated vasculopathy converge on the same signaling pathway despite carrying opposite mutation effects (loss-of-function vs gain-of-function)?">
+      <p>Gain-of-function mutations in <em>TMEM173</em> constitutively activate <strong>STING</strong> (a double-stranded DNA sensor), while loss-of-function mutations in <em>COPA</em> disrupt retrograde Golgi-to-ER transport needed to <strong>inactivate STING</strong>—so both drive excessive type I interferon production.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="global-considerations" data-toc="Global Considerations">
+    <h2>Global Considerations</h2>
+    <p>All the disorders discussed in this chapter have been observed in multiple populations. However, as noted herein, FMF is most frequently observed in Mediterranean and Middle Eastern populations and HIDS in northern European populations, particularly the Dutch. A recessive founder mutation in <i>ADA2</i> is particularly common in the Middle East and is associated with polyarteritis nodosa.</p>
+
+    <div class="cards" aria-label="Geographic enrichment summary">
+      <div class="card">
+        <span class="tag">Mediterranean &amp; Middle East</span>
+        <h4>FMF</h4>
+        <p>Highest frequency in Armenians, Arabs, Turks, and non-Ashkenazi Jews; also Ashkenazi Jews, Italians, and rare non-Mediterranean cases.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Northern Europe</span>
+        <h4>HIDS / MKD</h4>
+        <p>Predominantly found in northern European ancestry, particularly Dutch populations.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Middle East Founder</span>
+        <h4>DADA2 (<i>ADA2</i>)</h4>
+        <p>A recessive founder mutation in <i>ADA2</i> is particularly common in the Middle East and associates with polyarteritis nodosa.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient of Middle Eastern ancestry presents with systemic polyarteritis nodosa–like vasculitis rather than classic 24–72 h serositis. Beyond FMF, which recessive monogenic founder mutation deserves consideration?">
+      <p><strong>Deficiency of ADA2 (DADA2)</strong>—a recessive founder mutation in <em>ADA2</em> is particularly common in the Middle East and is associated with polyarteritis nodosa (plus livedoid rash, early-onset lacunar strokes, immunodeficiency, or marrow failure). TNF inhibitors are highly effective in preventing strokes.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Beck DB et al: Estimated prevalence and clinical manifestations of <i>UBA1</i> variants associated with VEXAS syndrome in a clinical population. JAMA 329:318, 2023.</li>
+      <li>Davidson S et al: Dominant negative OTULIN-related autoinflammatory syndrome. J Exp Med 221:e20222171, 2024.</li>
+      <li>Harapas CR et al: Organellar homeostasis and innate immune sensing. Nat Rev Immunol 22:535, 2022.</li>
+      <li>Lee PY et al: Evaluation and management of deficiency of adenosine deaminase 2: An international consensus statement. JAMA Netw Open 6:e2315894, 2023.</li>
+      <li>Lee W et al: Interrupting an IFN-γ-dependent feedback loop in the syndrome of pyogenic arthritis with pyoderma gangrenosum and acne. Ann Rheum Dis 83:787, 2024.</li>
+      <li>Oda H et al: Biallelic human SHARPIN loss of function induces autoinflammation and immunodeficiency. Nat Immunol 25:764, 2024.</li>
+      <li>Reygaerts T et al: Pyrin variant E148Q potentiates inflammasome activation and the effect of pathogenic mutations in <i>cis</i>. Rheumatology (Oxford) 63:882, 2024.</li>
+      <li>Wei C et al: Brain endothelial GSDMD activation mediates inflammatory BBB breakdown. Nature 629:893, 2024.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 381 · Familial Mediterranean Fever &amp; Autoinflammatory Diseases">[
+        {"q": "How do autoinflammatory diseases differ immunologically from classic autoimmune diseases?", "a": "Autoinflammatory disorders are driven predominantly by innate immunity (myeloid effector cells and germline receptors for PAMPs and endogenous danger signals) with relatively infrequent high-titer autoantibodies or antigen-specific T cells."},
+        {"q": "What is the carrier frequency of FMF mutations in affected populations, and why does family history miss many cases?", "a": "Carrier frequencies reach as high as 1:10 (likely reflecting a selective advantage, supported by bubonic plague pandemic selection). Particularly where families are small, a positive family history is elicited in only ~50% of cases."},
+        {"q": "Describe pyrin’s size, key N-terminal domain, and main downstream inflammasome effectors.", "a": "Pyrin (encoded by <em>MEFV</em> on 16p13.3) is a 781-amino-acid (~95-kDa) protein whose N-terminal 92-amino-acid PYRIN domain nucleates an inflammasome activating caspase-1, IL-1β and IL-18 secretion, and gasdermin d-mediated pyroptosis."},
+        {"q": "Which bacterial toxin pathway triggers normal pyrin inflammasome activation?", "a": "Certain bacterial toxins that block leukocyte cytoskeletal assembly by inactivating RhoA GTPase trigger pyrin inflammasome activation as part of normal host defense."},
+        {"q": "By what age do 90% of FMF patients experience their first attack, and how long does a typical attack last?", "a": "90% have their first attack by age 20 (episodes can begin in early infancy). Typical attacks last 24–72 h (1–3 days in Table 381-1), with arthritic attacks tending to last somewhat longer."},
+        {"q": "Which classic cutaneous lesion characterizes FMF, and which genotype carries the highest frequency of it?", "a": "Erysipelas-like erythema—a raised erythematous rash on the dorsum of the foot, ankle, or lower leg showing perivascular granulocytes and monocytes on biopsy—seen most often in M694V homozygotes."},
+        {"q": "What fluid is found on exploratory laparotomy, thoracentesis, or arthrocentesis during an acute FMF attack?", "a": "A sterile, neutrophil-rich exudate (peritoneal, pleural, or synovial). Even after repeated arthritic attacks, radiographic joint changes are rare."},
+        {"q": "Which rheumatologic and vasculitic conditions occur at increased frequency in FMF or with the M694V mutation?", "a": "IgA vasculitis (Henoch-Schönlein purpura) and polyarteritis nodosa occur at increased frequency in FMF; chronic sacroiliitis can occur irrespective of HLA-B27. M694V is a risk factor for Behçet’s syndrome and ankylosing spondylitis."},
+        {"q": "What clinical finding triggers suspicion for systemic AA amyloidosis in FMF, and how is it established?", "a": "Proteinuria <em>between</em> attacks (unlike transient albuminuria/hematuria during flares). Renal or rectal biopsy is used most often to establish the diagnosis."},
+        {"q": "List the six risk factors for AA amyloidosis in FMF stated in Chapter 381.", "a": "M694V homozygous genotype, positive family history (independent of FMF mutational status), <em>SAA1</em> genotype, male gender, noncompliance with colchicine or IL-1 inhibitory therapy, and national origin (paralleling infant mortality rate)."},
+        {"q": "Contrast the exon 10 M694V mutation with the exon 2 E148Q variant in <em>MEFV</em>.", "a": "M694V homozygotes have earlier onset and more arthritis, rash, and amyloidosis. E148Q (common in certain Asian populations) more often affects overall inflammation than causing FMF alone, though in <em>cis</em> with an exon 10 mutation it may increase penetrance."},
+        {"q": "What percentage of patients with clinically typical FMF have two identifiable <em>MEFV</em> mutations in <em>trans</em>?", "a": "Only ~70%. In single-mutation cases, clinical judgment and sometimes a therapeutic trial of colchicine or an IL-1 inhibitor help confirm the diagnosis."},
+        {"q": "State the usual adult dose and efficacy of daily oral colchicine in FMF.", "a": "1.2–1.8 mg/d daily oral colchicine gives substantial symptom reduction in two-thirds of patients and some improvement in &gt;90%, while preventing amyloidosis in compliant patients. Intermittent attack-only dosing is inferior and unproven for amyloidosis."},
+        {"q": "How should clinicians minimize common GI side effects of oral colchicine?", "a": "Start at a low dose and gradually advance as tolerated, split the daily dose, use simethicone for flatulence, and avoid dairy products (for lactose intolerance)."},
+        {"q": "Why must cyclosporine and IV colchicine be managed with extreme caution in FMF patients?", "a": "Cyclosporine inhibits hepatic excretion of colchicine via MDR1, risking toxicity after renal transplant for amyloidosis. Intravenous colchicine should not be given to patients already taking oral colchicine because of severe, sometimes fatal toxicity."},
+        {"q": "What neuromuscular complication can colchicine cause in elderly patients with renal insufficiency?", "a": "A myoneuropathy characterized by proximal muscle weakness and elevated creatine kinase (CK)."},
+        {"q": "Compare the three injectable IL-1 inhibitors used in colchicine-refractory or intolerant FMF.", "a": "Canakinumab (anti-IL-1β mAb, monthly SC) is FDA approved from a phase 3 RCT; rilonacept (IL-1 receptor fusion protein, weekly SC) reduced attacks in a small RCT; anakinra (IL-1 receptor antagonist, daily SC) has substantial anecdotal support and may reduce established amyloid deposits."},
+        {"q": "What distinguishes TRAPS clinically and genetically from FMF?", "a": "Dominant <em>TNFRSF1A</em> (12p13, p55 TNF receptor) mutations causing longer attacks (often &gt;7 days, up to weeks), migratory myalgia with overlying painful erythema, periorbital edema/conjunctivitis, and ~15% amyloidosis risk (especially cysteine mutations, T50M)."},
+        {"q": "Which biologic class must be avoided in TRAPS, and which agents work?", "a": "Avoid monoclonal anti-TNF antibodies because they may exacerbate TRAPS attacks. Glucocorticoids, etanercept (less favorable long-term), and IL-1 blockade (monthly SC canakinumab is FDA approved) are used."},
+        {"q": "How do <em>MVK</em> mutations in HIDS/MKD mechanistically trigger the pyrin inflammasome?", "a": "Mevalonate kinase deficiency depletes geranylgeranyl pyrophosphate, causing mislocalization and inactivation of RhoA GTPase, which in turn activates the pyrin inflammasome."},
+        {"q": "Which urine test is markedly elevated during attacks in all patients with HIDS/MKD, unlike serum IgD?", "a": "Urinary mevalonate. Serum IgD does not track disease activity, may be normal in occasional <em>MVK</em> patients, and can be modestly elevated in FMF or TRAPS."},
+        {"q": "Rank the three cryopyrinopathies (<em>NLRP3</em>/1q44) from mildest to most severe and name their FDA-approved IL-1 blockers.", "a": "FCAS (cold-induced urticaria-like rash) → MWS (~25% amyloidosis, sensorineural hearing loss) → NOMID (continuous with flares, chronic aseptic meningitis, epiphyseal/patellar overgrowth, clubbing). Canakinumab (printed as bimonthly; dosed every 8 weeks per FDA label) and weekly rilonacept are approved for FCAS/MWS; daily anakinra is approved for NOMID."},
+        {"q": "What is Schnitzler’s syndrome, and what links it to CAPS?", "a": "A middle-age–onset disorder of recurrent fever, urticarial rash, elevated acute-phase reactants, monoclonal IgM gammopathy, and abnormal bone remodeling. Somatic <em>NLRP3</em> mosaicism occurs rarely, and IL-1 inhibition is the treatment of choice."},
+        {"q": "Name the characteristic features, shared susceptibility loci, and treatment options of PFAPA.", "a": "Clock-like childhood periodic fever with aphthous stomatitis, pharyngitis, and cervical adenitis resolving by early adulthood; shares non-Mendelian loci (<em>IL12A</em>, <em>IL10</em>, <em>STAT4</em>, <em>CCR1-CCR3</em>) with aphthous ulcers and Behçet’s. Treated with intermittent glucocorticoids, daily colchicine/cimetidine/apremilast, or tonsillectomy/adenoidectomy."},
+        {"q": "Distinguish PAPA syndrome and <em>NLRC4</em> inflammasomopathy.", "a": "PAPA (dominant <em>PSTPIP1</em>) activates pyrin noncanonically, causing trauma-induced sterile pyogenic arthritis, pyoderma gangrenosum, and cystic acne. Dominant <em>NLRC4</em> mutations elevate IL-1 and IL-18, causing infantile enterocolitis, recurrent macrophage activation syndrome, or mild cold urticaria."},
+        {"q": "How do <em>TMEM173</em> (STING), <em>COPA</em>, and proteasome mutations cause type I interferonopathies?", "a": "De novo gain-of-function <em>TMEM173</em> constitutively activates STING (vasculopathy, pulmonary fibrosis); loss-of-function <em>COPA</em> impairs retrograde Golgi-to-ER STING inactivation (alveolar hemorrhage/ILD, arthritis, glomerulopathy); Mendelian/digenic proteasome mutations cause CANDLE syndrome."},
+        {"q": "What are the relopathies, Blau’s syndrome, Yao’s syndrome, and ROSAH syndrome?", "a": "Relopathies dysregulate NF-κB or TNF-induced cell death (<em>OTULIN</em>, <em>TNFAIP3</em>, <em>RELA</em>, <em>SHARPIN</em>, <em>RIPK1</em>). Blau’s (<em>NOD2/CARD15</em> gain-of-function) causes granulomatous dermatitis, uveitis, and arthritis; Yao’s involves common <em>NOD2/CARD15</em> variants with uncertain causality; ROSAH (dominant <em>ALPK1</em> gain-of-function) causes retinal dystrophy, optic nerve edema, splenomegaly, anhidrosis, and headaches."},
+        {"q": "Compare DADA2 and VEXAS syndrome by genetics, hallmark clinical presentation, and key treatment or prevalence fact.", "a": "DADA2 (recessive <em>ADA2</em> loss-of-function; Middle East founder mutation) causes livedoid rash, early lacunar strokes, polyarteritis nodosa, immunodeficiency, or marrow failure—TNF inhibitors prevent strokes. VEXAS (myeloid somatic E1 ubiquitylation enzyme mutation) presents in adults (~1 in 4000 men &gt;50) as relapsing polychondritis, Sweet’s syndrome, vasculitis, or myelodysplastic syndrome."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 381 · Familial Mediterranean Fever &amp; Autoinflammatory Diseases">[
+        {"q": "A 19-year-old Armenian man has had 4 years of recurrent 48-hour fevers with unilateral sharp pleuritic chest pain and acute knee effusions separated by symptom-free months. Genetic testing detects only a single pathogenic exon 10 <em>MEFV</em> mutation. Which conclusion is most appropriate?", "options": ["Exclude FMF and evaluate exclusively for adult Still’s disease because FMF always requires biallelic mutations", "Keep FMF on the active diagnosis and consider a therapeutic trial of colchicine or an IL-1 inhibitor", "Classify him as an asymptomatic carrier because exon 10 variants are benign unless paired with E148Q", "Withhold treatment until a second exon 10 mutation appears on repeat sequencing"], "answer": 1, "explain": "Only ~70% of patients with clinically typical FMF have two identifiable mutations in <em>trans</em>, reflecting gain-of-function mutations with a dosage effect. Excluding FMF solely because only one mutation is found is a classic trap; clinical judgment and a therapeutic trial of colchicine or an IL-1 inhibitor help confirm the diagnosis."},
+        {"q": "A northern European infant with recurrent 4-day fevers, painful cervical adenopathy, palm-and-sole maculopapular rash, and oral ulcers is found to carry biallelic <em>MVK</em> mutations. Which molecular defect explains why this disorder shares the same downstream inflammasome as FMF?", "options": ["Constitutive activation of STING on the Golgi membrane triggering type I interferon release", "Loss of ubiquitin ligase SHARPIN causing unregulated NF-κB signaling", "Depletion of geranylgeranyl pyrophosphate leading to RhoA GTPase mislocalization, inactivation, and pyrin inflammasome activation", "Ligand-independent aggregation of misfolded p55 TNF receptors within the endoplasmic reticulum"], "answer": 2, "explain": "Mevalonate kinase (<em>MVK</em>) generates nonsterol isoprenoids including geranylgeranyl pyrophosphate, required for membrane localization of RhoA GTPase. RhoA mislocalization inactivates it and triggers the pyrin inflammasome—the same complex sensitized in FMF. STING drives interferonopathies, SHARPIN drives relopathies, and misfolded p55 TNFR1 drives TRAPS."},
+        {"q": "During an acute febrile episode, a 22-year-old man with FMF develops abdominal rigidity, rebound tenderness, air-fluid levels on upright radiographs, and transient 1+ albuminuria. What is the single most accurate bedside interpretation?", "options": ["The acute abdominal picture reflects sterile neutrophil-rich peritonitis, and AA amyloidosis should only be suspected if proteinuria persists between attacks", "Transient albuminuria during the flare confirms established systemic AA amyloidosis requiring immediate renal biopsy", "Normal serum IgD rules out hereditary recurrent fever syndromes in this patient", "Air-fluid levels on upright radiographs definitively exclude FMF peritonitis and mandate immediate exploratory laparotomy"], "answer": 0, "explain": "FMF abdominal attacks can mimic a surgical abdomen with rigidity, rebound, and air-fluid levels, yet laparotomy shows only a sterile neutrophil-rich peritoneal exudate. Transient albuminuria and hematuria occur during acute attacks; proteinuria <em>between</em> attacks is the specific clue to suspect AA amyloidosis and pursue renal or rectal biopsy."},
+        {"q": "A 56-year-old man with FMF who underwent renal transplantation for AA amyloidosis is started on cyclosporine while continuing oral colchicine 1.8 mg/d. He later develops severe proximal muscle weakness and elevated CK. Which mechanism best accounts for this toxicity?", "options": ["Cyclosporine directly triggers de novo somatic <em>NLRP3</em> mutations in skeletal muscle", "Colchicine converts into a toxic anti-TNF antibody in the presence of calcineurin inhibitors", "Elevated serum amyloid A directly blocks neuromuscular acetylcholine release", "Cyclosporine inhibits hepatic excretion of colchicine via MDR1, causing drug accumulation and colchicine myoneuropathy"], "answer": 3, "explain": "Cyclosporine inhibits hepatic excretion of colchicine through the multidrug resistance 1 (MDR1) transport system, precipitating colchicine toxicity in post-transplant recipients. Elderly patients with renal insufficiency are also prone to colchicine myoneuropathy (proximal weakness and elevated CK)."},
+        {"q": "A 30-year-old woman taking oral colchicine 1.2 mg/d presents with a severe acute FMF abdominal attack. A house officer proposes administering intravenous colchicine to abort the episode rapidly. Which response is correct?", "options": ["Switch permanently to intermittent oral dosing at attack onset, which prevents amyloidosis equally well", "Do not administer IV colchicine to a patient already taking oral colchicine because severe, sometimes fatal toxicity has been observed", "Give IV colchicine alongside simethicone and dairy restriction to avoid acute GI cramps", "Double the oral dose only during pregnancy and avoid all baseline prophylaxis beforehand"], "answer": 1, "explain": "Intravenous colchicine must never be given to patients already receiving oral colchicine due to severe, sometimes fatal toxicity. Intermittent attack-only oral dosing is inferior to daily prophylaxis and unproven for preventing amyloidosis; simethicone and dairy avoidance address oral GI intolerance, not acute IV toxicity."},
+        {"q": "A 12-year-old boy has recurrent 10-day fevers, pleurisy, periorbital edema, and tender migratory myalgia with overlying erythematous skin plaques. Sequencing reveals a cysteine substitution in <em>TNFRSF1A</em>. Which therapy should be specifically AVOIDED?", "options": ["Monoclonal anti-TNF antibodies, because they may exacerbate TRAPS attacks", "Monthly subcutaneous canakinumab, which has FDA approval for TRAPS", "Glucocorticoids during acute flares, which generally outperform prophylactic colchicine", "Etanercept, which can ameliorate attacks even though long-term experience is less favorable"], "answer": 0, "explain": "Monoclonal anti-TNF antibodies may paradoxically exacerbate TRAPS attacks and should be avoided. In contrast, monthly SC canakinumab (FDA approved), glucocorticoids, and etanercept (though less favorable long term) are therapeutic options in TRAPS."},
+        {"q": "A 4-year-old Dutch child presents with recurrent 3–5 day fevers since infancy, painful cervical adenopathy, and aphthous ulcers. Serum IgD is completely normal. What is the single best metabolic test during an acute attack to evaluate HIDS/MKD?", "options": ["Serum C-reactive protein after full recovery", "Urine porphobilinogen between flares", "Urinary mevalonate during an acute attack", "Serum immunoglobulin G subclass panel"], "answer": 2, "explain": "Occasional patients with pathogenic <em>MVK</em> mutations and recurrent fever have normal serum IgD levels, and IgD does not track disease activity. However, all patients with <em>MVK</em> mutations have markedly elevated urinary mevalonate levels during their attacks."},
+        {"q": "An infant exhibits near-continuous urticaria-like rash, chronic aseptic meningitis, optic disc edema, and progressive epiphyseal and patellar overgrowth, yet standard germline sequencing of <em>NLRP3</em> is negative. What explains this result and guides therapy?", "options": ["The child must have PFAPA because <em>NLRP3</em> syndromes never cause CNS inflammation", "The diagnosis is FCAS, which responds only to avoidance of cold exposure", "Absence of a germline <em>NLRP3</em> mutation predicts resistance to IL-1 inhibitors", "Approximately one-third of NOMID patients carry somatic <em>NLRP3</em> mosaicism and still respond dramatically to daily anakinra"], "answer": 3, "explain": "This phenotype is classic NOMID (most severe CAPS). Approximately one-third of patients with clinical NOMID lack germline <em>NLRP3</em> mutations because they are mosaic for somatic <em>NLRP3</em> mutations—and they still respond dramatically to IL-1 inhibition (daily anakinra is FDA approved for NOMID)."},
+        {"q": "A 52-year-old man presents with recurrent fever, urticarial rash, elevated acute-phase reactants, abnormal bone remodeling, and a monoclonal IgM gammopathy. Which diagnosis and first-line therapy match this presentation?", "options": ["Schnitzler’s syndrome; IL-1 inhibition is the treatment of choice", "Blau’s syndrome; daily oral cimetidine is the treatment of choice", "DADA2; intravenous colchicine is the treatment of choice", "MWS; monoclonal anti-TNF antibody is the treatment of choice"], "answer": 0, "explain": "Middle-age onset of recurrent fever, urticarial rash, elevated acute-phase reactants, monoclonal IgM gammopathy, and abnormal bone remodeling defines Schnitzler’s syndrome (rarely associated with somatic <em>NLRP3</em> mosaicism), for which IL-1 inhibition is the treatment of choice."},
+        {"q": "A child presents with diffuse alveolar hemorrhage, interstitial lung disease, arthritis, and glomerulopathy due to a loss-of-function mutation in <em>COPA</em>. Which pathophysiologic mechanism drives this disorder?", "options": ["Constitutive activation of the NLRC4 inflammasome causing excess IL-18 and macrophage activation syndrome", "Loss of adenosine deaminase 2 causing early lacunar strokes", "Impaired retrograde Golgi-to-ER transport of STING, preventing STING inactivation and driving type I interferon excess", "Gain-of-function mutation in <em>ALPK1</em> sensing seven-carbon bacterial sugars"], "answer": 2, "explain": "<em>COPA</em> encodes a chaperone protein needed for retrograde transport of STING from the Golgi to the endoplasmic reticulum—a step required for STING inactivation. Loss-of-function <em>COPA</em> mutations therefore cause constitutive type I interferon signaling, similar in pathway output to gain-of-function <em>TMEM173</em> (STING) mutations."},
+        {"q": "A patient develops progressive retinal dystrophy with optic nerve edema, splenomegaly, anhidrosis, headaches, fevers, and arthritis. Which syndrome, gene, and innate pathway are implicated?", "options": ["PAPA syndrome — <em>PSTPIP1</em> — noncanonical pyrin inflammasome activation", "ROSAH syndrome — gain-of-function <em>ALPK1</em> — bacterial seven-carbon sugar sensing activating NF-κB", "Blau’s syndrome — <em>NOD2/CARD15</em> — granulomatous dermatitis, uveitis, and arthritis", "CANDLE syndrome — proteasome subunit mutations — type I interferonopathy"], "answer": 1, "explain": "ROSAH (retinal dystrophy, optic nerve edema, splenomegaly, anhidrosis, and headaches) is a dominantly inherited autoinflammatory disease caused by gain-of-function mutations in <em>ALPK1</em>, a kinase that senses bacterial seven-carbon sugars and activates NF-κB. PAPA causes trauma-induced pyogenic arthritis, pyoderma gangrenosum, and cystic acne; Blau’s causes granulomatous dermatitis, uveitis, and arthritis; CANDLE features neutrophilic dermatosis with lipodystrophy."},
+        {"q": "A 61-year-old man presents with relapsing polychondritis, Sweet’s syndrome, cutaneous vasculitis, and features of myelodysplastic syndrome. Which condition fits best, and how does it contrast with DADA2?", "options": ["DADA2, which affects ~1 in 4000 men over 50 via X-linked somatic mutations", "Yao’s syndrome, which is prevented by TNF inhibitors to stop lacunar strokes", "FCAS, which arises from somatic E1 enzyme mutations in myeloid cells", "VEXAS syndrome (myeloid-restricted somatic E1 ubiquitylation enzyme mutation), whereas DADA2 is recessive germline <em>ADA2</em> loss-of-function causing PAN/lacunar strokes prevented by TNF inhibitors"], "answer": 3, "explain": "VEXAS (vacuoles, E1 enzyme, X-linked, autoinflammatory, somatic) affects an estimated ~1 in 4000 men over age 50 and presents with relapsing polychondritis, Sweet’s syndrome, vasculitis, or MDS. By contrast, DADA2 stems from recessive germline loss-of-function <em>ADA2</em> mutations (with a Middle Eastern founder mutation) causing livedoid rash, early-onset lacunar strokes, and PAN, where TNF inhibitors effectively prevent strokes."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

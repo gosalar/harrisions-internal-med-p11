@@ -1,0 +1,1176 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 379 · Sarcoidosis — Part 11</title>
+<meta name="description" content="Harrison's 22e Ch 379 Sarcoidosis: epidemiology, immunopathogenesis, diagnostic triad, exclusionary mimics, baseline workup, and multisystem organ involvement.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch379-s1.js"></script>
+<style>
+#w-granuloma-pathway .gp-meta,
+#w-scadding-explorer .sc-tags,
+#w-vitd-pathway .vd-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 8px;
+}
+#w-granuloma-pathway .gp-pill,
+#w-scadding-explorer .sc-pill,
+#w-vitd-pathway .vd-pill {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  line-height: 1.3;
+  padding: 4px 8px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--surface-2);
+  color: var(--ink);
+}
+#w-scadding-explorer .sc-pill.on,
+#w-vitd-pathway .vd-pill.alert {
+  border-color: var(--bad);
+  background: var(--bad-soft);
+  color: var(--bad);
+}
+#w-scadding-explorer .sc-pill.safe,
+#w-vitd-pathway .vd-pill.safe {
+  border-color: var(--good);
+  background: var(--good-soft);
+  color: var(--good);
+}
+#w-dx-decision .dx-stem {
+  background: var(--info-soft);
+  border-left: 3px solid var(--info);
+  padding: 10px 12px;
+  margin: 10px 0;
+  color: var(--ink);
+}
+#w-dx-decision .dx-opts {
+  display: grid;
+  gap: 8px;
+  margin-top: 8px;
+}
+#w-dx-decision .dx-opts button {
+  width: 100%;
+  text-align: left;
+  white-space: normal;
+  line-height: 1.4;
+}
+#w-mimic-sorter .ms-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 10px 0;
+}
+#w-mimic-sorter .ms-controls input[type="search"] {
+  flex: 1 1 180px;
+  min-width: 0;
+  font-size: 16px;
+}
+#w-mimic-sorter .ms-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+#w-mimic-sorter .ms-item {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 8px 10px;
+  background: var(--surface);
+  min-width: 0;
+}
+#w-mimic-sorter .ms-cat {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+  margin-bottom: 2px;
+}
+#w-mimic-sorter .ms-name {
+  font-size: 0.94rem;
+  line-height: 1.35;
+  color: var(--ink);
+}
+#w-mimic-sorter .ms-drill-card {
+  border: 1px solid var(--line-strong);
+  background: var(--surface-2);
+  padding: 12px;
+  border-radius: var(--radius);
+  margin: 10px 0;
+}
+#w-mimic-sorter .ms-drill-item {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 4px 0 8px;
+}
+#w-baseline-checklist .bl-freq-list {
+  display: grid;
+  gap: 6px;
+  margin-top: 10px;
+}
+#w-baseline-checklist .bl-freq-btn {
+  display: grid;
+  grid-template-columns: minmax(0, 148px) minmax(0, 1fr) 44px;
+  gap: 8px;
+  align-items: center;
+  width: 100%;
+  text-align: left;
+  padding: 6px 8px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--surface);
+  color: var(--ink);
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.88rem;
+}
+#w-baseline-checklist .bl-freq-btn[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+#w-baseline-checklist .bl-track {
+  display: block;
+  height: 10px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  overflow: hidden;
+}
+#w-baseline-checklist .bl-fill {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+}
+#w-baseline-checklist .bl-pct {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+#w-baseline-checklist .bl-check-note {
+  font-size: 0.82rem;
+  color: var(--muted);
+  display: block;
+  margin-top: 2px;
+}
+#w-scadding-explorer .sc-svg-wrap,
+#w-granuloma-pathway .gp-svg-wrap,
+#w-vitd-pathway .vd-svg-wrap {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 8px;
+  overflow: hidden;
+}
+#w-granuloma-pathway .gp-svg-wrap svg,
+#w-scadding-explorer .sc-svg-wrap svg,
+#w-vitd-pathway .vd-svg-wrap svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+#w-baseline-checklist .bl-chk-wrap {
+  display: grid;
+  gap: 6px;
+}
+#w-baseline-checklist .w-check {
+  align-items: flex-start;
+}
+@media (max-width: 480px) {
+  #w-baseline-checklist .bl-freq-btn {
+    grid-template-columns: minmax(0, 1fr) 44px;
+  }
+  #w-baseline-checklist .bl-track {
+    grid-column: 1 / -1;
+    order: 3;
+  }
+}
+</style>
+</head>
+<body data-root=".." data-ch="379" data-section="ch379-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 379</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 2</span>
+    </p>
+    <h1>Sarcoidosis</h1>
+    <div class="folio-meta">
+      <span>Sarcoidosis</span>
+      <span>Alicia K. Gerke</span>
+      <span>40 min read</span>
+      <span>6 figures</span>
+      <span>2 tables</span>
+    </div>
+    <p class="folio-lede">Sarcoidosis is a multisystem granulomatous great imitator that requires disciplined exclusion of infectious, environmental, drug, and malignant mimics before attributing tissue findings to the disease. Because cardiac, ocular, neurologic, or hypercalcemic involvement can present silently yet progress to irreversible injury or sudden death, every internist must pair targeted baseline screening with organ-specific vigilance.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Apply the three-part diagnostic framework and distinguish sarcoidosis granulomas from infectious and hypersensitivity mimics.</li>
+        <li>Explain the CD4<sup>+</sup> T<sub>H</sub>1/T<sub>H</sub>17/Treg immunopathogenesis and the unregulated macrophage 1-α-hydroxylase mechanism behind hypercalcemia.</li>
+        <li>Compare global epidemiology, mortality drivers, and classic acute syndromes (Löfgren versus Heerfordt) alongside chronic lupus pernio.</li>
+        <li>Execute baseline evaluation upon initial diagnosis and recognize when biopsy can be deferred versus when tissue sampling is required.</li>
+        <li>Recognize pulmonary Scadding stages, fibrosis complications, WHO group 5 pulmonary hypertension, and key extrapulmonary manifestations across organ systems.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>Diagnosis rests on three pillars: a compatible clinical presentation, nonnecrotizing granulomatous inflammation in ≥1 tissue, and exclusion of alternative causes—because sarcoidosis is never diagnosed with absolute certainty.</li>
+        <li>Heightened oligoclonal CD4<sup>+</sup> T<sub>H</sub>1 polarization (IFN-γ, IL-1, IL-2, IL-15, IL-18, CXCR3) against an undetermined antigen drives tightly formed granulomas; altered Treg and T<sub>H</sub>17 responses are thought to impair resolution.</li>
+        <li>Lungs are involved in &gt;90% of cases, yet roughly half of patients have extrapulmonary disease; baseline eye examination, ECG, pulmonary function tests, chest imaging, and serum screening are mandatory even without symptoms.</li>
+        <li>Acute Löfgren and Heerfordt syndromes usually resolve spontaneously, whereas pulmonary fibrosis, cardiac involvement (often silent), optic neuropathy, lupus pernio, and acute hypercalcemia threaten severe morbidity or death.</li>
+        <li>Activated macrophages convert vitamin D to calcitriol independently of PTH, causing hypercalciuria (up to 50%) and hypercalcemia (10–20%) that can precipitate nephrocalcinosis and renal dysfunction.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="overview" data-toc="Overview">
+    <h2>Overview</h2>
+    <aside class="callout key">
+      <p class="callout-title">Core Definition</p>
+      <p>Sarcoidosis is a systemic inflammatory disease of unknown cause characterized by the formation of <dfn data-tip="Organized clusters of macrophages, epithelioid cells, and multinucleated giant cells without abundant central necrosis.">nonnecrotizing granulomatous inflammation</dfn>. Sarcoidosis affects the lung in &gt;90% of cases but can afflict almost any other organ system as well.</p>
+    </aside>
+
+    <div class="stats" aria-label="Opening sarcoidosis benchmarks">
+      <div class="stat"><span class="n">&gt;90%</span><span class="l">Cases with lung involvement</span></div>
+      <div class="stat"><span class="n">&gt;150 yr</span><span class="l">Since first skin description</span></div>
+      <div class="stat"><span class="n">1899</span><span class="l">Boeck coined “sarkoid”</span></div>
+    </div>
+
+    <ol class="timeline">
+      <li><span class="when">&gt;150 YR AGO</span>The disease was first described by Dr. Jonathan Hutchinson of London, England, as a skin malady of symmetrical purple plaques (later termed <dfn data-tip="Chronic violaceous indurated plaques affecting the nose, cheeks, lips, and ears; associated with severe systemic disease.">lupus pernio</dfn>) and raised red lesions (Mortimer’s malady).</li>
+      <li><span class="when">1899</span>The skin lesions were noted to be “sarkoid” by Caeser Boeck, a Norwegian dermatologist, as they resembled sarcoma, albeit the lesions were largely benign and granulomatous in their histology.</li>
+      <li><span class="when">MODERN ERA</span>The advent of imaging and other clinical technology later unveiled the multiorgan involvement associated with sarcoidosis.</li>
+    </ol>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">Caeser Boeck</span>; the Norwegian dermatologist’s name is spelled Caesar Boeck.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/10827505/">Multiple benign sarcoid of the skin—100 years since Caesar Boeck’s pioneering article, Tidsskr Nor Laegeforen, 1999 (PubMed)</a>
+    </aside>
+
+    <p>However, despite even modern advances in immunology, genetics, and genomics, there is still considerable mystery regarding the exact etiology of the inflammation and the factors that contribute to variability of disease presentation and clinical course. Because of this considerable heterogeneity and lack of large, randomized treatment trials, decisions regarding diagnosis and management continue to be challenging.</p>
+
+    <div class="reveal" data-q="Why did Boeck choose the word “sarkoid,” and why do diagnosis and treatment remain challenging today despite modern genomics?">
+      <p>Boeck noted that the skin lesions resembled <strong>sarcoma</strong> on appearance, though they were benign and granulomatous histologically. Today, management remains challenging because of <strong>unknown etiology</strong>, substantial <strong>heterogeneity in presentation and clinical course</strong>, and a <strong>lack of large, randomized treatment trials</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="epidemiology" data-toc="Epidemiology">
+    <h2>Epidemiology</h2>
+    <p>Sarcoidosis occurs throughout the world, affecting all genders, races, and ages. Epidemiologic studies regarding the incidence, prevalence, and mortality rates of sarcoidosis are difficult to conduct and compare; this is due to the potential for nonstandardized case definition, differing methods of case acquisition, and lack of known etiology. Regional variabilities due to race and gender, as well as phenotypic variability, further confound epidemiologic measurements. Taken as a whole, epidemiologic studies highlight the variation in disease globally.</p>
+
+    <h3>INCIDENCE AND PREVALENCE</h3>
+    <p>The incidence and prevalence of sarcoidosis vary by race, gender, geographic region, ethnicity, and season. An increased familial risk has been noted.</p>
+
+    <div class="stats" aria-label="Key epidemiologic figures">
+      <div class="stat"><span class="n">71 / 100k</span><span class="l">Annual incidence, U.S. Black Women’s Health Study (2% prevalence)</span></div>
+      <div class="stat"><span class="n">35.5 / 100k</span><span class="l">African Americans (U.S. studies)</span></div>
+      <div class="stat"><span class="n">24 / 100k</span><span class="l">Northern Europeans (Sweden)</span></div>
+      <div class="stat"><span class="n">35–45 yr</span><span class="l">Peak age at incidence</span></div>
+    </div>
+
+    <div class="hbars" aria-label="Reported annual incidence per 100,000 population">
+      <div class="hbar"><span class="lab">U.S. Black Women’s Health Study</span><span class="track"><span class="fill" style="--v:100%"></span><span class="val">71 / 100,000</span></span></div>
+      <div class="hbar"><span class="lab">African Americans (U.S.)</span><span class="track"><span class="fill" style="--v:50%"></span><span class="val">35.5 / 100,000</span></span></div>
+      <div class="hbar"><span class="lab">Northern Europeans (Sweden)</span><span class="track"><span class="fill" style="--v:33.8%"></span><span class="val">24 / 100,000</span></span></div>
+    </div>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Populations &amp; Trends</span>
+        <h4>Geography, Sex Ratio &amp; Age</h4>
+        <p>The highest incidence in the world occurs in African Americans (35.5 per 100,000) and Northern European populations (24 per 100,000) as described by studies from the United States and Sweden. A higher incidence occurring in women is consistent across most studies, although the ratio does not usually exceed 2:1. The U.S. Black Women’s Health Study cohort found a particularly high annual incidence of 71 per 100,000 and a prevalence of 2%. Some studies suggest an increase in incidence over time in the populations of some countries such as the United States and Japan.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Modifiers &amp; Detection</span>
+        <h4>Age, Season &amp; Risk Factors</h4>
+        <p>Peak incidence of the disease occurs between 35 and 45 years of age, but a significant proportion of cases do happen after age 55, with men manifesting disease earlier than women. The overall perceived incidence rate may be underestimated, as identification of subclinical sarcoidosis may only be possible in screening population studies or at autopsy. Certain occupations and exposures and an elevated body mass index have been identified as risk factors for development of sarcoidosis, whereas smoking is associated with reduced odds of incident sarcoidosis. Seasonal variation is also reported, with a predominance of diagnoses occurring in the springtime.</p>
+      </div>
+    </div>
+
+    <p>Differences in presentation and severity are also seen among populations.</p>
+    <div class="compare">
+      <div>
+        <h4>Race, Ancestry &amp; Socioeconomic Status</h4>
+        <ul>
+          <li>Cardiac and ocular involvement are more commonly observed in Japanese populations.</li>
+          <li>Europeans tend to develop erythema nodosum, which is uncommon among Japanese and black populations.</li>
+          <li>Several studies suggest that overall severity is higher in black populations, with black patients presenting with more frequent involvement of extrapulmonary disease and three times the likelihood of familial disease.</li>
+          <li>While most sarcoidosis patients have lung involvement, black and female patients tend to have more severe lung disease.</li>
+          <li>Finally, lower income has also been associated with severity of disease and potentially greater disability and impairment (particularly increased dyspnea and onset of new organ involvement), suggesting that socioeconomic status may impact disease course.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sex-Associated Phenotypes</h4>
+        <ul>
+          <li><strong>Women:</strong> increased risk for developing erythema nodosum and ocular, musculoskeletal, and neurologic disease.</li>
+          <li><strong>Women (pulmonary):</strong> tend to have more severe lung disease alongside black patients.</li>
+          <li><strong>Men:</strong> higher risk for hypercalcemia.</li>
+          <li><strong>Age of onset:</strong> men manifest disease earlier than women (overall peak 35–45 years; significant proportion after age 55).</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Which sex is at higher risk for hypercalcemia versus erythema nodosum, ocular, musculoskeletal, and neurologic disease—and why might perceived incidence be underestimated?">
+      <p><strong>Men</strong> carry higher risk for <strong>hypercalcemia</strong>, whereas <strong>women</strong> have increased risk for <strong>erythema nodosum, ocular, musculoskeletal, and neurologic disease</strong> (and tend to have more severe lung disease alongside black patients). Perceived incidence may be <strong>underestimated</strong> because subclinical sarcoidosis may only be identified in population screening studies or at autopsy.</p>
+    </div>
+
+    <h3>MORTALITY</h3>
+    <p>Mortality rates vary considerably based on the study setting, with population screenings noting lower rates of mortality than those reported from referral centers. These occurrences may reflect differences in disease severity.</p>
+
+    <div class="compare">
+      <div>
+        <h4>United States &amp; Europeans</h4>
+        <ul>
+          <li>Analysis of death certificates from the United States shows an average age- and gender-adjusted mortality rate of <strong>4.32 per 1,000,000</strong>.</li>
+          <li>Mortality rates are higher in women and in African Americans.</li>
+          <li><strong>Pulmonary fibrosis</strong> is the leading cause of death in this population.</li>
+          <li>In Europeans and Americans, respiratory mortality predominates.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Japan</h4>
+        <ul>
+          <li>Lower mortality rates are seen in Japan, with estimates at <strong>0.1 per million people</strong>.</li>
+          <li>In Japan, mortality from sarcoidosis itself is usually attributed to <strong>cardiac involvement</strong>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A 42-year-old Japanese patient and a 42-year-old African-American woman both have sarcoidosis. How do their leading causes of sarcoidosis-related death and skin/extrapulmonary risks differ?">
+      <p>In <strong>Japan</strong>, mortality is lower (0.1 per million) and is usually attributed to <strong>cardiac involvement</strong> (cardiac and ocular disease are also more common). In the <strong>United States</strong> (4.32 per 1,000,000), mortality is higher in women and African Americans, with <strong>pulmonary fibrosis</strong> as the leading cause of death. African-American patients also show more frequent extrapulmonary disease, more severe lung disease, and 3× the likelihood of familial disease; erythema nodosum is uncommon in both Japanese and black populations.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="etiology" data-toc="Etiology">
+    <h2>Etiology</h2>
+    <aside class="callout key">
+      <p class="callout-title">Working Hypothesis · Gene × Environment</p>
+      <p>The cause of sarcoidosis is unknown; however, current evidence strongly indicates a heightened host immune response to an undetermined environmental exposure in a genetically susceptible individual. It is unknown if there are multiple different antigens that induce the same disease process. The immunologic response in sarcoidosis appears to be physiologic, although it is either exaggerated or is deficient in its regulatory mechanisms.</p>
+    </aside>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Antigen Transmissibility</span>
+        <h4>Kveim-Siltzbach &amp; Transplant Evidence</h4>
+        <p>The transmissibility of the immune response also supports the presence of an antigen. For example, the <dfn data-tip="Historical diagnostic test using a homogenate of human splenic tissue from sarcoidosis patients injected intradermally.">Kveim-Siltzbach reagent</dfn> (historically used to diagnose sarcoidosis) is a homogenate of human splenic tissue from patients with sarcoidosis that, when injected into the skin, induces a systemic granulomatous response in patients with early sarcoidosis. In a similar fashion, transplant recipients can develop a sarcoid-like inflammatory response after receiving organ tissue from another person with sarcoidosis.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Candidate Antigens &amp; Genetics</span>
+        <h4>Microbial Proteins &amp; Host Susceptibility</h4>
+        <p>Histologic inflammatory responses like sarcoidosis occur in the lungs of patients with known inorganic and organic exposures such as beryllium, mycobacteria, or fungi, resulting in these antigens being studied as potential causes. Mycobacterial proteins (e.g., mKatG, ESAT-6, mycobacterial superoxide dismutase A, antigen 85A, heat shock proteins) have been found disproportionately in sarcoidosis granulomas. Heightened macrophage immune responses against these peptides within blood and bronchoalveolar lavage (BAL) have also been noted in patients with sarcoidosis. In a similar manner in other cohorts, <i>Cutibacterium acnes</i> (formerly <i>Propionibacterium acnes</i>) has been implicated. A genetic predisposition is also suspected, as antigen recognition and presentation molecule polymorphisms have been associated with sarcoidosis development and phenotype. Similarly, gene–environment interactions have been identified, suggesting a complex interaction of a susceptible host in a predisposing environment.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="What two observations—one historical diagnostic test and one surgical scenario—support a transmissible antigen in sarcoidosis?">
+      <p>(1) The <strong>Kveim-Siltzbach reagent</strong> (human splenic tissue homogenate from patients with sarcoidosis injected into the skin) induces a systemic granulomatous response in early sarcoidosis, and (2) <strong>transplant recipients</strong> can develop a sarcoid-like inflammatory response after receiving organ tissue from a donor with sarcoidosis.</p>
+    </div>
+
+    <p>Epidemiologically, the role of antigens in pulmonary sarcoidosis is further supported by case-cluster events and occupational association. Whereas numerous familial case clusters support a genetic predisposition to sarcoidosis in at least a proportion of cases, spatial clustering of nonrelated sarcoidosis cases suggests exposure to an inciting environmental antigen.</p>
+
+    <div class="stats" aria-label="Firefighter and World Trade Center incidence rates">
+      <div class="stat"><span class="n">13–15 / 100k</span><span class="l">Baseline annual incidence, U.S. firefighters</span></div>
+      <div class="stat"><span class="n">86 / 100k</span><span class="l">WTC “sarcoid-like” disease, year 1</span></div>
+      <div class="stat"><span class="n">22 / 100k</span><span class="l">WTC rates over the next 4 years</span></div>
+    </div>
+
+    <p>For example, a baseline higher incidence is noted in U.S. firefighters, with an annual incidence of sarcoidosis occurring in 13–15 per 100,000 individuals. Following the World Trade Center event and building collapses, the rates of “sarcoid-like” disease were 86 per 100,000 in the first year and 22 per 100,000 over the next 4 years, with the highest risk associated with working in the debris piles. Interestingly, the cases included not only those with lung disease but also those with multisystem involvement, which would not be expected from a localized inhalational exposure.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Associated Occupations &amp; Exposures</h4>
+        <ul>
+          <li><strong>Occupations:</strong> employment in agriculture, teaching, metalworking, radiation, cotton ginning, and automobiles has also been associated with sarcoidosis.</li>
+          <li><strong>Environmental exposures:</strong> increased rates of sarcoidosis have been found in association with musty or humid environments, mold and mildew, insecticides, air conditioning, raising birds, and exposure to wood stoves/burning and fireplaces.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Inverse Predictor (Protective Association)</h4>
+        <ul>
+          <li><strong>Smoking:</strong> on the other hand, smoking is consistently a negative predictor of disease; the mechanism of this is unknown, although it is perhaps related to immunomodulatory effects of nicotine and smoke.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>These epidemiologic studies would indicate that the inciting exposure may be a bioaerosol or an inorganic agent, which may explain some of the epidemiologic variability of clinical presentation by race, age, gender, and ethnicity. Additionally, the inciting antigen may not be a single agent; rather, differing antigens may exist for each individual or population.</p>
+
+    <div class="reveal" data-q="How do familial clusters and World Trade Center debris-pile clusters point to two distinct halves of the sarcoidosis etiology model?">
+      <p><strong>Familial clusters</strong> point to shared genetic predisposition (such as antigen recognition and presentation molecule polymorphisms), whereas <strong>spatial clustering of nonrelated individuals</strong>—especially WTC responders working in debris piles who developed both lung and multisystem disease—supports an inciting environmental exposure triggering a systemic immune cascade.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pathogenesis" data-toc="Pathogenesis">
+    <h2>Pathogenesis</h2>
+    <aside class="callout key">
+      <p class="callout-title">Immunopathogenic Hallmark · T<sub>H</sub>1 Polarization</p>
+      <p>Type 1 (T<sub>H</sub>1) immune polarization is the immunopathogenic hallmark of sarcoidosis, characterized by highly polarized CD4+ T<sub>H</sub>1 lymphocytes and less so by CD8+ lymphocytes, producing interferon-gamma (IFN-γ).</p>
+    </aside>
+
+    <p>Like other granulomatous processes, granulomas of sarcoidosis are presumably forming around a poorly degradable or insoluble material that is identified and presented to lymphocytes by dendritic cells or macrophages via the major histocompatibility complex (Fig. 379-1). The initial innate immune response triggers the production of cytokines and chemokines that begin the cascade of granulomatous inflammation, attracting cells of the adaptive immune response. Activated lymphocytes and mononuclear cells migrate to the site of granulomatous inflammation in a process driven by amplification of <dfn data-tip="A small number of expanded T-cell clones responding to a restricted set of (still undefined) antigenic peptides.">oligoclonal T cells</dfn> of undefined antigenic specificity.</p>
+
+    <p>T<sub>H</sub>1-promoting immunoregulatory cytokines and chemokines (interleukin [IL]-1, IL-2, IL-15, IL-18, CXCR3) are consistently upregulated at sites of inflammation, propagating the immune response, activating macrophages, and forming granulomas. The accumulation of inflammatory cells at granuloma formation sites appears to be the result of both in situ proliferation and redistribution of the peripheral blood to the lung. Alterations in regulatory T cells and T<sub>H</sub>17 cells may also play a role in the body’s inability to control the inflammation. Although most patients with sarcoidosis eventually recover, the critical step as to why some patients with sarcoidosis transition to fibrosis is not understood.</p>
+
+    <div class="widget" id="w-granuloma-pathway">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Pathway</span>
+        <h4>Immunopathogenesis Stage Explorer</h4>
+      </div>
+      <div class="w-body"></div>
+    </div>
+
+    <figure class="fig" id="fig-379-1">
+      <img src="../assets/img/ch379/fig379-1.png" alt="Vertical flowchart with four labeled stages from top to bottom: &quot;Antigen Presentation&quot; (a yellow dendritic-shaped cell displaying blue &quot;MHC&quot; molecules binding red diamond &quot;Unknown antigen&quot;), &quot;T Cell Response&quot; (&quot;TCR&quot; with α and β chains on an activated &quot;CD4+ T cell&quot;, with a downward &quot;Th-1 response&quot; arrow that branches leftward via a curved arrow to a &quot;TH17 cell&quot;, connected to the granuloma by a double-headed curved arrow), &quot;Granulomatous Inflammation&quot; (a pink-rimmed circular cluster of mixed rounded immune cells), and &quot;Regulatory Response&quot; (&quot;Treg&quot; cell branching downward to side-by-side lung illustrations labeled &quot;Resolution&quot; and &quot;Fibrosis&quot;, the latter showing scattered dark nodules)." width="720" height="1644">
+      <figcaption><b>Figure 379-1</b> Immunopathogenesis of sarcoidosis. Granulomatous inflammation of sarcoidosis is presumed to be due to a heightened immune response to an undetermined antigen in a genetically predisposed individual. The antigen presentation via the major histocompatibility complex (MHC) activates CD4+ T cells, leading to a polarized T<sub>H</sub>1 response. Activated lymphocytes, macrophages, and monocytes migrate to sites of inflammation, leading to a cascade of tightly formed noncaseating granulomas. Altered T-regulatory (Treg) and T<sub>H</sub>17 responses are thought to be involved in lack of resolution of granulomatous inflammation or progression to fibrosis in some cases.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Follow the four vertical stages downward: unknown antigen presented via MHC engages the αβ TCR on a CD4+ T cell, driving a T<sub>H</sub>1 response alongside a branching T<sub>H</sub>17 feedback loop into the rimmed granuloma, before a Treg-associated regulatory fork diverges toward resolution or fibrosis.</p>
+      </aside>
+    </figure>
+
+    <div class="reveal" data-q="Which two mechanisms account for the accumulation of inflammatory cells at granuloma sites—and what remains unknown about disease outcome?">
+      <p>Inflammatory cells accumulate through both <strong>in situ proliferation</strong> and <strong>redistribution of peripheral blood cells to the lung</strong> (explaining why peripheral lymphopenia can appear alongside active tissue inflammation). What remains <strong>not understood</strong> is the critical step causing some patients to transition from resolving granulomas to irreversible fibrosis.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="clinical-presentation" data-toc="Clinical Presentation">
+    <h2>Clinical Presentation</h2>
+    <p>The clinical presentation of patients varies considerably from asymptomatic to progressive organ dysfunction.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Löfgren Syndrome (Acute · up to 10%)</h4>
+        <ul>
+          <li>Fever</li>
+          <li>Erythema nodosum</li>
+          <li>Ankle arthralgias</li>
+          <li>Bilateral hilar lymphadenopathy</li>
+          <li><strong>Prognosis:</strong> typically excellent with full spontaneous resolution</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Heerfordt Syndrome (Acute · Less Common)</h4>
+        <ul>
+          <li>Facial nerve palsy</li>
+          <li>Fever</li>
+          <li>Anterior uveitis</li>
+          <li>Bilateral enlargement of the parotid glands</li>
+          <li><strong>Prognosis:</strong> typically excellent with full spontaneous resolution</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Subacute / Chronic</span>
+        <h4>Insidious Onset</h4>
+        <p>In subacute or chronic cases, symptoms such as chronic cough, dyspnea, atypical chest pain, or intermittent joint or muscle pain tend to have a more insidious onset. Nonspecific symptoms of fevers, malaise, night sweats, and weight loss are often present.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Organ-Threatening / Incidental</span>
+        <h4>Fulminant Extremes &amp; Silent Discovery</h4>
+        <p>In rare cases, presentation of sarcoidosis can be fatal, usually related to heart failure, sudden cardiac death, or neurologic involvement. More fulminant and organ-threatening symptoms can include acute hypercalcemia, blindness, arrhythmias, heart block, or neurologic demise, necessitating hospitalization. In many cases, findings of sarcoidosis are found incidentally on imaging, prompting further workup.</p>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Specialist Fragmentation &amp; Delayed Diagnosis</p>
+      <p>Symptoms vary depending on organ involvement and intensity of inflammatory response; therefore, patients can present to different clinical specialists. Cardiopulmonary symptoms such as cough, chest pain, or shortness of breath can mimic more common diseases, contributing to delays in diagnosis.</p>
+    </aside>
+
+    <h4>Quick Syndrome Distinctions</h4>
+    <div class="flip-grid">
+      <div class="flip"><div class="front">Löfgren Syndrome</div><div class="back">Up to 10% of cases: fever, erythema nodosum, ankle arthralgias, and bilateral hilar lymphadenopathy. Usually resolves spontaneously.</div></div>
+      <div class="flip"><div class="front">Heerfordt Syndrome</div><div class="back">Less common acute syndrome: facial nerve palsy, fever, anterior uveitis, and bilateral parotid enlargement. Usually resolves spontaneously.</div></div>
+      <div class="flip"><div class="front">Fatal Presentations</div><div class="back">Rare; usually related to heart failure, sudden cardiac death, or neurologic involvement.</div></div>
+    </div>
+
+    <div class="reveal" data-q="A 30-year-old woman presents with 2 weeks of fever, tender red nodules on both anterior shins, bilateral ankle pain, and bilateral hilar lymphadenopathy. What is the syndrome and expected course?">
+      <p>This is classic <strong>Löfgren syndrome</strong> (seen in up to 10% of sarcoidosis cases). Unlike chronic fibrotic or cardiac presentations, these acute syndromes typically carry an <strong>excellent prognosis with full spontaneous resolution</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="establishing-a-diagnosis" data-toc="Establishing a Diagnosis">
+    <h2>Establishing a Diagnosis</h2>
+    <p>The diagnosis of sarcoidosis is made using three main criteria:</p>
+
+    <ol class="steps">
+      <li><b>Compatible clinical presentation</b>(1) A compatible clinical presentation.</li>
+      <li><b>Nonnecrotizing granulomatous inflammation</b>(2) The presence of nonnecrotizing granulomatous inflammation in one or more tissues.</li>
+      <li><b>Exclusion of alternative causes</b>(3) Exclusion of alternative causes of granulomatous inflammation.</li>
+    </ol>
+
+    <p>The diagnostic workup for sarcoidosis should also include assessment of extent and severity of organ involvement, a review of prognostic factors, and a determination of whether therapy will benefit the patient.</p>
+
+    <aside class="callout def">
+      <p class="callout-title">No Diagnostic Serum Biomarker</p>
+      <p>If a compatible clinical picture or radiographic finding suggests sarcoidosis, then biopsy should be considered as the next step. There are no well-established, clinically useful diagnostic serum biomarkers that can secure a diagnosis.</p>
+    </aside>
+
+    <div class="tabs">
+      <div class="tab" data-label="Superficial Sites">
+        <p>Noninvasive sites for biopsy can include skin, conjunctiva, or superficial lymph nodes, avoiding higher-risk intrathoracic procedures when accessible lesions are present.</p>
+      </div>
+      <div class="tab" data-label="Bronchoscopy &amp; EBUS">
+        <p>In cases where lung involvement and mediastinal/hilar lymphadenopathy are the prominent feature, bronchoscopy is the preferred method for diagnosis. Endobronchial ultrasound-guided lymph node sampling has high diagnostic yield and low procedural risk. Granulomas can line all segments of airway walls, providing the “cobblestone” appearance seen during bronchoscopy. If needed, transbronchial lung tissue biopsies can also be done to confirm sarcoidosis with lung infiltrates.</p>
+      </div>
+      <div class="tab" data-label="BAL Findings">
+        <p>BAL studies of lymphocyte subpopulations can be performed and characteristically reveal an elevated percentage of lymphocytes. A CD4:CD8 lymphocyte ratio &gt;3.5 supports a diagnosis of sarcoidosis, particularly when combined with consistent clinical and radiographic findings (albeit a normal ratio does not exclude sarcoidosis). BAL is also important to exclude infection.</p>
+      </div>
+      <div class="tab" data-label="EUS, Surgery &amp; PET-CT">
+        <p>Endoscopic ultrasound through the esophagus can be considered as an alternative biopsy approach based on clinical presentation and location of inflammation. Rarely, surgical lung biopsy or mediastinoscopy may be indicated when less invasive procedures have proven nondiagnostic and no other accessible sites for biopsy have been identified. <sup>18</sup>F-fluorodeoxyglucose (FDG) positron emission tomography (PET)–computed tomography (CT) can also be helpful to identify active tissue inflammation and a site to biopsy in difficult cases.</p>
+      </div>
+    </div>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · When Biopsy May Be Deferred</p>
+      <p>In some cases, the clinical presentation can be so compelling that lymph node sampling may not be necessary. For example, this can occur in patients with classic Löfgren syndrome, Heerfordt syndrome, or lupus pernio. Similarly, deferring biopsy in asymptomatic patients with symmetrical bilateral hilar lymphadenopathy may be considered based on patient-oriented discussions. In all cases, however, close clinical follow-up is still recommended, as the diagnosis of sarcoidosis is never fully secure.</p>
+    </aside>
+
+    <div class="widget" id="w-dx-decision">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Case Decisions</span>
+        <h4>Choose the Best Next Diagnostic Step</h4>
+      </div>
+      <div class="w-body"></div>
+    </div>
+
+    <div class="reveal" data-q="Does a normal BAL CD4:CD8 lymphocyte ratio exclude sarcoidosis, and why is BAL still routinely valuable during bronchoscopy?">
+      <p><strong>No.</strong> While a CD4:CD8 ratio &gt;3.5 supports sarcoidosis alongside consistent clinical and radiographic findings, a normal ratio does not exclude it. BAL remains essential because it characterizes lymphocytosis and <strong>helps exclude infection</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pathology" data-toc="Pathology">
+    <h2>Pathology</h2>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Architecture</span>
+        <h4>Cellular Layout of the Granuloma</h4>
+        <p>The sarcoidosis granuloma is an organized collection of macrophages, epithelioid cells, and multinucleated giant cells (which form as the epithelioid cells fuse). These cells are surrounded by a well-circumscribed rim of lymphocytes and fibroblasts. CD4+ T lymphocytes are also found interspersed within the granuloma center, while CD8+ T lymphocytes and B lymphocytes reside at the periphery.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Inclusions &amp; Fate</span>
+        <h4>Microscopic Clues &amp; Scarring</h4>
+        <p>Additionally, inclusions occasionally appear in sarcoidosis granulomas; these can include asteroid bodies, birefringent calcium carbonate or oxalate crystals, Schaumann bodies, and Hamazaki-Wesenberg bodies (especially in lymph nodes). Although most inflammatory granulomas tend to resolve, hyalinization and fibrosis of the granulomas can occur.</p>
+      </div>
+    </div>
+
+    <p>Sarcoidosis granulomas are nonnecrotizing; however, punctuate necrosis may be present on rare occasions. More abundant necrosis strongly indicates alternative causes of granulomatous inflammation such as infection, and loosely formed nonnecrotizing granulomas would suggest an alternative diagnosis such as hypersensitivity pneumonitis (Fig. 379-2).</p>
+
+    <figure class="fig" id="fig-379-2">
+      <img src="../assets/img/ch379/fig379-2.png" alt="Three side-by-side histologic photomicrographs labeled A, B, and C. Panel A shows a round, tightly packed granuloma ringed by a concentric rim of flattened cells and fibers with no central clearing; panel B shows a pale pink, acellular eosinophilic center surrounded by inflammatory cells; panel C shows thin alveolar walls containing a loose cluster of lymphocytes and a multinucleated giant cell near the upper right." width="1415" height="463">
+      <figcaption><b>Figure 379-2</b> Comparison of granulomas. (A) The sarcoidosis granuloma is tightly formed and nonnecrotizing. (B) The infectious granuloma as seen in tuberculosis or fungal infections is tightly formed but with a necrotizing center. (C) The granuloma in hypersensitivity pneumonitis is loosely formed and without necrosis.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Compare two visual axes across panels A–C: <strong>compactness</strong> (tightly formed concentric rim in A and B vs. loose cluster in C) and <strong>center integrity</strong> (solid cellular center without clearing in A vs. pale eosinophilic necrotic center in B).</p>
+      </aside>
+    </figure>
+
+    <p>A histopathologic examination of the involved organ tissue reveals granulomas in sarcoidosis; however, diagnosis heavily relies on exclusion of other causes of granulomas. The differential diagnosis can be broad and must be considered in the clinical context (Table 379-1). A careful history assessment for environmental exposures or other inflammatory diseases is imperative to secure confidence in the diagnosis of sarcoidosis. Infections can be difficult to differentiate from sarcoidosis and require special histologic stains and cultures. Necrotizing sarcoidosis granulomatosis, characterized by necrosis, is a rare and less well-established entity that often involves vasculitis. Given the numerous causes of granulomatous inflammation and disease mimics, the diagnosis of sarcoidosis is never made with absolute certainty, and new symptoms or signs that occur during the disease process should be fully evaluated.</p>
+
+    <div class="table-block" id="table-379-1">
+      <p class="table-cap"><span class="t-label">Table 379-1</span><span class="t-title">Common Exclusionary Causes of Granulomatous Disease in the Diagnosis of Sarcoidosis</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th>INFECTIONS</th>
+      <th>OTHER INFLAMMATORY DISEASES</th>
+      <th>MALIGNANCY RELATED</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>
+      <p><strong>Mycobacterial infection</strong></p>
+      <ul>
+      <li>Tuberculosis</li>
+      <li>Atypical mycobacteria</li>
+      </ul>
+      <p><strong>Fungal infection</strong></p>
+      <ul>
+      <li>Histoplasmosis</li>
+      <li>Coccidiomycosis</li>
+      <li>Blastomycosis</li>
+      <li>Aspergillosis</li>
+      <li>Cryptococcus</li>
+      </ul>
+      <p><strong>Parasitic infection</strong></p>
+      <ul>
+      <li>Toxoplasmosis</li>
+      <li>Schistosomiasis</li>
+      </ul>
+      <p><strong>Other bacterial and viral infection (less common)</strong></p>
+      <ul>
+      <li>Herpes zoster</li>
+      <li>Tularemia (<em>Francisella tularensis</em>)</li>
+      <li>Q fever (<em>Coxiella burnetii</em>)</li>
+      <li><em>Bartonella henselae</em></li>
+      </ul>
+      </td>
+      <td>
+      <p><strong>Environmental exposure</strong></p>
+      <ul>
+      <li>Hypersensitivity pneumonitis</li>
+      <li>Aspiration pneumonitis</li>
+      <li>Chronic beryllium disease</li>
+      <li>Silicosis</li>
+      <li>Talc inhalation or injection</li>
+      <li>Local or systemic reaction to tattoo ink</li>
+      </ul>
+      <p><strong>Medication sarcoid-like reaction</strong></p>
+      <ul>
+      <li>Immune checkpoint inhibitors</li>
+      <li>Antiretroviral therapy</li>
+      <li>Interferon</li>
+      <li>TNF-α antagonist</li>
+      </ul>
+      <p><strong>Autoimmune/Inflammatory</strong></p>
+      <ul>
+      <li>ANCA-associated vasculitis</li>
+      <li>Granulomatous-lymphocytic interstitial lung disease (associated with common variable immunodeficiency)</li>
+      <li>IgG4-related disease</li>
+      <li>Rheumatoid nodules</li>
+      <li>Inflammatory bowel disease</li>
+      <li>Bronchocentric granulomatosis</li>
+      </ul>
+      </td>
+      <td>
+      <p><strong>Malignancy</strong></p>
+      <ul>
+      <li>Local granulomatous reaction surrounding tumor</li>
+      <li>Systemic sarcoid-like reaction to malignancy</li>
+      </ul>
+      <p><strong>Chemotherapy or immunotherapy</strong></p>
+      <ul>
+      <li>Sarcoid-like reaction</li>
+      </ul>
+      </td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: ANCA, antineutrophil cytoplasmic antibodies; TNF, tumor necrosis factor.</p>
+    </div>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>Table 379-1 prints <span class="book-as-printed">Coccidiomycosis</span>; the standard mycologic spelling of the disease caused by <i>Coccidioides</i> is coccidioidomycosis.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/27470238/">2016 IDSA Clinical Practice Guideline for the Treatment of Coccidioidomycosis, Clin Infect Dis, 2016 (PubMed)</a>
+    </aside>
+
+    <div class="widget" id="w-mimic-sorter">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Differential</span>
+        <h4>Exclusionary Granuloma Filter &amp; Classifier</h4>
+      </div>
+      <div class="w-body"></div>
+    </div>
+
+    <div class="reveal" data-q="A lung biopsy shows tightly formed granulomas, but abundant central necrosis is present. Another biopsy shows loosely formed granulomas without necrosis. What alternative categories do each point toward?">
+      <p><strong>Abundant central necrosis</strong> strongly points toward <strong>infection</strong> (such as tuberculosis or fungal infections), requiring special stains and cultures; only rare punctuate necrosis occurs in sarcoidosis (or the rare, less well-established entity necrotizing sarcoidosis granulomatosis, which often involves vasculitis). <strong>Loosely formed nonnecrotizing granulomas</strong> suggest an alternative such as <strong>hypersensitivity pneumonitis</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="diagnostic-evaluation" data-toc="Diagnostic Evaluation">
+    <h2>Diagnostic Evaluation</h2>
+    <p>The initial evaluation of sarcoidosis patients includes a complete history and physical exam, as well as assessment of organ involvement and severity of disease. Once diagnosis is suspected, a full review of symptoms is warranted to elucidate any potential pulmonary and extrapulmonary involvement, as about half of patients will have extrapulmonary involvement. Almost every organ system in the body can be affected by sarcoidosis (Fig. 379-3).</p>
+
+    <div class="compare">
+      <div>
+        <h4>Mandatory Baseline Workup</h4>
+        <ul>
+          <li>A baseline set of testing (at minimum) should be done in all patients on initial evaluation, including pulmonary function tests, chest imaging, a baseline ophthalmologic investigation to evaluate for clinically silent uveitis, and an electrocardiogram (ECG) (Table 379-2).</li>
+          <li>Serum tests for abnormal calcium metabolism and any significant hepatic, renal, or hematologic involvement should also be performed.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Hematologic Causes &amp; Follow-up</h4>
+        <ul>
+          <li>Hematologic abnormalities are frequent and can be attributed to redistribution of T cells to sites of disease, splenic sequestration, granulomatous bone marrow involvement, or immune mediation.</li>
+          <li>Routine asymptomatic follow-up testing is more controversial regarding its utility, but repeat testing should be done to evaluate the onset of any new signs or symptoms as the disease evolves. Abnormal initial testing may require further workup.</li>
+        </ul>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-379-3">
+      <img src="../assets/img/ch379/fig379-3.png" alt="Anterior full-body anatomical silhouette with labels and percentages: on the left, Eyes: 12%, Ear/Nose/Throat: 3%, ↑ Calcium: 4% (without a leader line), Peripheral Lymph Nodes: 15% (two leader lines to neck and right axillary nodes), Liver: 12%, and Kidneys: 1%; on the right, Neurologic: 5%, Salivary/Parotid Glands: 4%, Lungs: 95%, Heart: 2%, Spleen: 7%, Skin: 16% (leader line to left forearm), and Bones/Joints/Muscles: 1% (three leader lines to right thigh muscle, left femur shaft, and left knee joint)." width="703" height="1172">
+      <figcaption><b>Figure 379-3</b> Frequency of organ involvement in sarcoidosis. Organ involvement upon presentation. (RP Baughman et al: Am J Respir Crit Care Med 164:1885, 2001.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>These percentages capture organ involvement <strong>upon initial presentation</strong> (Baughman et al., 2001)—not cumulative lifetime rates. That is why values such as ↑ Calcium (4%) appear lower here than the overall hypercalcemia rate cited later in the chapter (10–20%).</p>
+      </aside>
+    </figure>
+
+    <div class="table-block" id="table-379-2">
+      <p class="table-cap"><span class="t-label">Table 379-2</span><span class="t-title">Baseline Testing upon Initial Diagnosis of Sarcoidosis</span></p>
+      <table class="data">
+      <tbody>
+      <tr><td>Full history, review of systems, physical exam</td></tr>
+      <tr><td>Pulmonary function testing</td></tr>
+      <tr><td>Chest imaging</td></tr>
+      <tr><td>Eye exam</td></tr>
+      <tr><td>Serum creatinine, alkaline phosphatase, calcium level, complete blood counts</td></tr>
+      <tr><td>25- and 1,25-hydroxyvitamin D levels if assessing vitamin D metabolism</td></tr>
+      <tr><td>Electrocardiogram</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note">Note: Further testing is dependent upon signs or symptoms indicating potential organ involvement.</p>
+    </div>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>Table 379-2 prints <span class="book-as-printed">25- and 1,25-hydroxyvitamin D levels</span>; the active hormone calcitriol is biochemically 1,25-dihydroxyvitamin D (paired with 25-hydroxyvitamin D).</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7159433/">Diagnosis and Detection of Sarcoidosis: An Official ATS Clinical Practice Guideline, Am J Respir Crit Care Med, 2020 (PMC)</a>
+    </aside>
+
+    <div class="widget" id="w-baseline-checklist">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Workup &amp; Data</span>
+        <h4>Initial Evaluation Checklist &amp; Presentation Frequency Chart</h4>
+      </div>
+      <div class="w-body"></div>
+    </div>
+
+    <div class="reveal" data-q="Why must a newly diagnosed asymptomatic patient still receive a baseline eye exam and ECG—and what four mechanisms explain hematologic abnormalities on the CBC?">
+      <p>The baseline eye exam screens for <strong>clinically silent uveitis</strong> (risking permanent vision loss if missed), and the baseline ECG screens for silent conduction block, ST-T abnormalities, Q waves, frequent PVCs, or resting tachycardia that can herald cardiac sarcoidosis. CBC abnormalities arise from: (1) redistribution of T cells to sites of disease, (2) splenic sequestration, (3) granulomatous bone marrow involvement, or (4) immune mediation.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="organ-involvement" data-toc="Organ Involvement">
+    <h2>Organ Involvement</h2>
+    <p>Explore each organ system below from the most frequently affected thoracic structures through rare extrapulmonary sites—noting silent threats, preferred imaging, and mimics that must be ruled out.</p>
+
+    <h3>LUNGS</h3>
+    <p>The lungs are involved in &gt;90% of patients with sarcoidosis. Pulmonary function tests are important to measure initial lung impairment and to assess improvement or deterioration over time. Many patients have normal lung function testing or a normal lung exam despite the presence of granulomatous inflammation and abnormal imaging findings.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Physiology &amp; Upper-Lobe Pattern</h4>
+        <ul>
+          <li>A <strong>restrictive pattern</strong> is often seen in those with more advanced disease.</li>
+          <li><strong>Airflow obstruction</strong> can occur in up to one-third of patients.</li>
+          <li>Sarcoidosis tends to be <strong>upper-lobe predominant</strong> on lung imaging.</li>
+          <li>Chest x-rays are classically used to “stage,” or describe the pattern of presentation in the lungs, known as <dfn data-tip="Radiographic staging system (Stages 1–4) describing bilateral hilar lymphadenopathy, parenchymal infiltrates, and fibrosis, paired with spontaneous resolution rates.">Scadding stages</dfn> (Fig. 379-4).</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Chest CT, Pleura &amp; Upper Airway</h4>
+        <ul>
+          <li>Although chest CT is not indicated in every patient, it is commonly performed to determine extent of lung disease and to guide biopsies.</li>
+          <li>Sarcoidosis granulomas have a <strong>lymphangitic distribution</strong> in the lung along the pleural and subpleural areas and interlobular septa and around the bronchovascular bundles.</li>
+          <li>Classic findings of sarcoidosis on chest CT scans are widespread small nodules with a bronchovascular and subpleural distribution (Fig. 379-5A, B), thickened interlobular septa, mediastinal and hilar lymphadenopathy, and conglomerate masses with architectural distortion (Fig. 379-5C).</li>
+          <li>In advanced cases of pulmonary involvement, CT findings include honeycombing, cyst or cavity formation, and bronchiectasis.</li>
+          <li>Nodular sarcoidosis or necrotizing sarcoid granulomatosis can present with nodular masses.</li>
+          <li>Pleural effusions tend to be indirectly related (e.g., infections, heart failure), but rarely, sarcoidosis can cause lymphocytic, exudative pleural effusions.</li>
+          <li>Upper respiratory tract involvement can also occur rarely within the larynx, pharynx, and sinuses and is associated with more chronic severe disease.</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Progressive Pulmonary Fibrosis</p>
+      <p>Progressive pulmonary fibrosis with irreversible scarring is a significant cause of complications and death in patients with sarcoidosis. Fibrosis can be complicated by cavitary lung disease, chronic pulmonary aspergillosis or aspergillomas, and pulmonary hypertension. Airflow obstruction is common in these patients due to central airway scarring and distortion of the lung structure. Fibrosis can occur even in the setting of anti-inflammatory therapy.</p>
+    </aside>
+
+    <div class="widget" id="w-scadding-explorer">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Radiology</span>
+        <h4>Scadding Stage &amp; Resolution Explorer</h4>
+      </div>
+      <div class="w-body"></div>
+    </div>
+
+    <figure class="fig" id="fig-379-4">
+      <img src="../assets/img/ch379/fig379-4.png" alt="Four stacked horizontal rows representing Stage 1 to Stage 4, each showing a text label on the left, a frontal chest radiograph, a lung diagram, and a vertical black bar under &quot;RESOLUTION RATE:&quot;: Stage 1 (&quot;Bilateral hilar lymphadenopathy without parenchymal lung involvement&quot;, green hilar nodes, blue band labeled 55–90%), Stage 2 (&quot;Bilateral hilar lymphadenopathy and parenchymal lung involvement&quot;, green hilar nodes with parenchymal stippling, blue band labeled 40–70%), Stage 3 (&quot;Parenchymal lung involvement without lymphadenopathy&quot;, parenchymal stippling without green nodes, blue band labeled 10–20%), and Stage 4 (&quot;Pulmonary fibrosis with architectural distortion and volume loss&quot;, radiograph with left lower-zone volume loss and lung diagram with dark fibrotic patches, solid black bar with no blue band labeled 0%)." width="1215" height="1422">
+      <figcaption><b>Figure 379-4</b> Scadding stages in sarcoidosis.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Read down the rows from Stage 1 to Stage 4: compare the green hilar nodes (Stages 1–2 only), parenchymal stippling/fibrosis (Stages 2–4), and the shrinking blue band in the right column—spontaneous resolution drops from 55–90% in Stage 1 to 0% in Stage 4.</p>
+      </aside>
+    </figure>
+
+    <figure class="fig" id="fig-379-5">
+      <img src="../assets/img/ch379/fig379-5.png" alt="Three side-by-side axial chest CT images labeled A, B, and C. Panels A and B show bilateral small nodules and thickening along the bronchovascular bundles, interlobular septa, and subpleural surfaces; panel C shows large bilateral peribronchovascular mass-like consolidations extending from the hila with bright punctate calcifications in the mediastinal and hilar lymph nodes." width="1448" height="377">
+      <figcaption><b>Figure 379-5</b> Imaging findings in sarcoidosis. (A and B) Chest computed tomography images of sarcoidosis show widespread small nodules in a perilymphatic and subpleural distribution and prominent bronchovascular bundle thickening. (C) Large peribronchovascular mass-like consolidations extending along the hila along with partially calcified mediastinal and hilar lymphadenopathy in a patient with sarcoidosis.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Notice the anatomic “tracking” along lymphatics in A and B (small nodules hugging fissures, subpleural edges, and branching bronchovascular bundles) versus advanced conglomerate peribronchovascular masses with bright calcified lymph nodes in C.</p>
+      </aside>
+    </figure>
+
+    <div class="reveal" data-q="A patient with Stage 4 fibrotic sarcoidosis develops worsening wheezing and a new pleural effusion. Why can airflow obstruction occur—and what should you assume first about the effusion?">
+      <p><strong>Airflow obstruction</strong> develops from <strong>central airway scarring and structural distortion</strong> (overall occurring in up to one-third of pulmonary sarcoidosis patients). A <strong>pleural effusion</strong> is usually <strong>indirectly related</strong> (e.g., infection or heart failure), so evaluate secondary causes before attributing it to rare lymphocytic, exudative sarcoid effusion.</p>
+    </div>
+
+    <h3>HEART</h3>
+    <p>Granulomas can infiltrate any part of the heart, causing rhythm abnormalities, heart failure, pericardial effusion, and even sudden death. In the broader general population, cardiac sarcoidosis is the cause of a significant proportion of cases of new-onset atrioventricular block, cardiomyopathy, and ventricular dysrhythmias, particularly in younger age groups.</p>
+
+    <div class="stats" aria-label="Cardiac sarcoidosis prevalence by region">
+      <div class="stat"><span class="n">&lt;5%</span><span class="l">Clinical cardiac involvement (U.S. patients)</span></div>
+      <div class="stat"><span class="n">23%</span><span class="l">Clinical cardiac involvement (Japanese patients)</span></div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Pulmonary Severity Does Not Predict Cardiac Risk</p>
+      <p>Clinical evidence of cardiac involvement in patients with known sarcoidosis is found in &lt;5% of U.S. sarcoidosis patients and 23% of Japanese patients, although autopsy studies suggest a higher rate of subclinical involvement. Severity of pulmonary involvement does not appear to predict the presence of cardiac sarcoidosis, and therefore every patient should be queried for potential cardiac symptoms, as cardiac sarcoidosis can have life-threatening complications. Isolated cardiac sarcoidosis can also rarely occur.</p>
+    </aside>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Arrhythmias &amp; Heart Failure</span>
+        <h4>Lethal Manifestations</h4>
+        <p>Sudden death is the most common cause of death among cardiac sarcoidosis patients, and it can occur as the initial presentation of the disease. Ventricular tachycardia is the most frequent tachyarrhythmia, but atrial tachycardias are also found in relation to ventricular dysfunction, dilated atria, or severe pulmonary disease. Heart failure is most often due to involvement of the myocardium but can also be caused by infiltration of valves or papillary muscles.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Risk Stratification</span>
+        <h4>Predictors of Sudden Death</h4>
+        <ul>
+          <li>Severity of heart failure</li>
+          <li>Left ventricular end-diastolic diameter</li>
+          <li>Sustained ventricular tachycardia</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>Several imaging tests are used for evaluating and diagnosing cardiac sarcoidosis.</p>
+    <div class="tabs">
+      <div class="tab" data-label="ECG &amp; Monitoring">
+        <p>ECG should be obtained on initial evaluation of every patient with sarcoidosis to reveal the presence of any conduction block, ST-T wave abnormalities, Q waves, frequent premature ventricular complexes, or resting tachycardia. Symptoms or unexpected abnormalities on ECG should prompt further cardiac evaluation, which can include a Holter monitor, signal-averaged ECG, or further cardiac imaging.</p>
+      </div>
+      <div class="tab" data-label="Biopsy Limits">
+        <p>Diagnosis of cardiac sarcoidosis can be difficult, since gold-standard biopsies lack sensitivity due to the patchy presence of granulomas in cardiac tissue, predominant location at base of the heart, and the lack of right ventricular involvement.</p>
+      </div>
+      <div class="tab" data-label="Nuclear Scans">
+        <p>Historically, thallium-201 scintigraphy or technetium-sestamibi single-photon emission CT nuclear scans have been used to identify segmental defects that correspond either to a granulomatous disease or a fibrous scar. In contrast to coronary artery disease, patients with cardiac sarcoidosis have perfusion defects that reverse with exercise or dipyridamole, termed <i>reverse redistribution</i>.</p>
+      </div>
+      <div class="tab" data-label="Cardiac MRI (Preferred)">
+        <p>More current imaging studies now support the use of enhanced cardiac magnetic resonance imaging (MRI) as a preferred diagnostic tool due to its superior resolution and ability to detect early myocardial involvement with high sensitivity and specificity. The use of these imaging techniques has largely obviated the need for myocardial biopsy in the diagnosis of cardiac involvement.</p>
+      </div>
+      <div class="tab" data-label="PET/CT &amp; Echo">
+        <p>Cardiac PET/CT can also be used in some cases to detect the presence of active inflammation in cases where cardiac MRI is unavailable, unable to be done (noncompatible devices or claustrophobia), or inconclusive. Echocardiography can help identify ventricular dysfunction, valve dysfunction, abnormal septal wall thickness, or wall motion abnormalities that may also be contributing to the clinical picture.</p>
+      </div>
+    </div>
+
+    <p>In patients with rhythm disturbances, prompt referral to an electrophysiologist is warranted for consideration of potential mapping or implantation of cardiac devices. Traditional treatments for cardiac arrhythmias and heart failure are indicated depending on the presentation, as well as immunosuppressive medications. The optimal amount of time dedicated to the course of immunosuppressive therapy is unclear, although the presence of cardiac sarcoidosis generally portends a more chronic and protracted course. Serial imaging and response to therapy can help guide potential therapy duration. Heart transplantation can be considered for refractory severe cardiac sarcoidosis, resulting in better short- and intermediate-term survival rates as compared to other transplant recipients.</p>
+
+    <div class="reveal" data-q="A young patient with mild Stage 1 pulmonary sarcoidosis develops intermittent palpitations and frequent PVCs. Why might an endomyocardial biopsy miss the diagnosis, and what is the preferred diagnostic test?">
+      <p>Endomyocardial biopsy lacks sensitivity because granulomas are <strong>patchy</strong>, predominantly affect the <strong>base of the heart</strong>, and often <strong>spare the right ventricle</strong>. <strong>Enhanced cardiac MRI</strong> is the preferred test for superior resolution and high sensitivity/specificity in early myocardial involvement (with <strong>cardiac PET/CT</strong> when MRI is unavailable, precluded by noncompatible devices/claustrophobia, or inconclusive).</p>
+    </div>
+
+    <h3>PULMONARY ARTERY HYPERTENSION</h3>
+    <aside class="callout key">
+      <p class="callout-title">WHO Group 5 Classification</p>
+      <p>Pulmonary hypertension (PH) in sarcoidosis, classified as a World Health Organization group 5 cause of PH, can complicate the clinical course and contribute significantly to morbidity and mortality.</p>
+    </aside>
+
+    <div class="compare">
+      <div>
+        <h4>Mechanisms (Multifactorial)</h4>
+        <ul>
+          <li>Granulomatous vasculitis</li>
+          <li>Pulmonary arterial occlusion by lymphadenopathy</li>
+          <li>Thrombosis</li>
+          <li>Pulmonary venous occlusion</li>
+          <li>Destruction of the vascular bed</li>
+          <li>Left heart dysfunction due to myocardial involvement</li>
+          <li>Portopulmonary hypertension from associated liver cirrhosis</li>
+          <li>Hypoxic vasoconstriction related to parenchymal abnormalities</li>
+          <li>In some cases, precapillary PH can occur in the absence of other cardiopulmonary disease, resembling idiopathic PH.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>When to Evaluate &amp; How to Confirm</h4>
+        <ul>
+          <li><strong>Evaluate for PH if:</strong> symptoms are disproportionate to the amount of parenchymal disease, extensive parenchymal abnormalities are present, the patient desaturates on 6-min walk test, or diffusing capacity is low.</li>
+          <li><strong>Screen:</strong> echocardiography is a useful noninvasive technique screening test to evaluate pulmonary pressures, systolic or diastolic function, and valvular disease.</li>
+          <li><strong>Gold standard:</strong> right heart catheterization is the gold standard for diagnosis.</li>
+          <li><strong>Treatment note:</strong> treating granulomatous disease with corticosteroids may result in the improvement of pulmonary pressures in some, but not all, cases, and pulmonary vasodilator therapy can be considered on a case-by-case basis.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Which clinical clues should trigger evaluation for pulmonary hypertension in sarcoidosis—and how do echocardiography and right heart catheterization differ in their roles?">
+      <p>Evaluate for PH in patients with <strong>symptoms disproportionate to parenchymal disease</strong>, <strong>extensive parenchymal abnormalities</strong>, <strong>desaturation on 6-min walk test</strong>, or a <strong>low diffusing capacity</strong>. <strong>Echocardiography</strong> is a useful noninvasive screening test, whereas <strong>right heart catheterization</strong> is the diagnostic gold standard.</p>
+    </div>
+
+    <h3>NERVOUS SYSTEM INVOLVEMENT</h3>
+    <p>Sarcoidosis affecting the nervous system is highly associated with systemic disease but also can occur in the absence of significant pulmonary or systemic disease. Neurosarcoidosis has a predilection for the base of the brain.</p>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">CNS &amp; Cranial Nerves</span>
+        <h4>Basal Brain &amp; Cranial Neuropathy</h4>
+        <p>Cranial nerve involvement, particularly with the facial and optic nerves, is the most common manifestation and can be a result of granulomatous basal meningitis or direct involvement of the nerve. Facial nerve palsy is associated with good prognosis compared to other neurologic findings. Inflammation of the hypothalamus and pituitary gland can cause neuroendocrine abnormalities that can persist even after immunosuppressive treatment. Other findings can include space-occupying masses, acute or chronic meningitis, peripheral neuropathy, and neuromuscular or spinal cord involvement. Rare presentations include seizures or neuropsychiatric symptoms.</p>
+      </div>
+      <div class="card">
+        <span class="tag">MRI, CSF &amp; Biopsy</span>
+        <h4>Diagnostic Workup Strategy</h4>
+        <p>Gadolinium-enhanced MRI is the preferred test for evaluating brain parenchyma, meninges, dura, and the spinal cord. MRI findings of leptomeningeal or parenchymal enhancement or multiple white matter lesions in a periventricular distribution are the more common abnormalities and are sensitive diagnostic findings. However, the appearance of sarcoidosis lesions is often nonspecific, mimicking malignancies or infections. Chest imaging can be helpful in diagnosis since many patients will have a pulmonary abnormality that can be biopsied. Cerebrospinal fluid (CSF) analysis most often reveals mononuclear cell pleocytosis and/or elevated proteins. Elevated CSF angiotensin-converting enzyme, high soluble IL-2 receptor, increased lysozyme, decreased glucose, and oligoclonal bands can also be seen but are not diagnostic. CSF analysis is important to help exclude infection. Histologic confirmation of disease in the brain or spinal cord is occasionally necessary when significant diagnostic uncertainty exists or a patient is not responding to therapy. Otherwise, a diagnosis can be established with an acceptable degree of certainty by biopsy of a nonneurologic site, such as the lung, together with consistent clinical features and imaging and exclusion of other causes.</p>
+      </div>
+    </div>
+
+    <aside class="callout note">
+      <p class="callout-title">Peripheral Nerves &amp; Pain Syndromes</p>
+      <p>Peripheral nerves can also be affected in sarcoidosis. Pain is a common symptom among sarcoidosis patients and may be related to neuropathic or fibromyalgia syndromes. Small-fiber neuropathy has increasingly been noted to be a cause of pain and autonomic dysfunction. Large-fiber neuropathies can be evaluated by performing nerve biopsy or nerve conduction studies. Unfortunately, pain syndromes, regardless of their underlying cause, often do not respond well to immunosuppressive medications.</p>
+    </aside>
+
+    <div class="reveal" data-q="A patient presents with subacute meningitis, hypothalamic-pituitary dysfunction, and elevated CSF ACE. Is CSF ACE diagnostic—and how is tissue confirmation usually obtained safely?">
+      <p><strong>No.</strong> Elevated CSF ACE (along with soluble IL-2 receptor, lysozyme, decreased glucose, and oligoclonal bands) can be seen but is <strong>not diagnostic</strong>; CSF analysis is critical to exclude infection. Rather than biopsying the brain immediately, obtaining chest imaging and biopsying an accessible <strong>nonneurologic site (such as the lung)</strong> with consistent features, MRI, and exclusion of mimics usually establishes the diagnosis with acceptable certainty.</p>
+    </div>
+
+    <h3>CUTANEOUS</h3>
+    <p>Sarcoidosis causes many forms of skin lesions, with maculopapular, nodular eruptions and plaques being the most common types involving granulomatous inflammation of the tissue itself. Other skin lesions include infiltration of old scars or tattoos, hypo- and hyperpigmented areas, scales, annular lesions, ulcerations, and subcutaneous nodules or masses. Most of the time, lesions are not painful or pruritic.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Erythema Nodosum (Nongranulomatous)</h4>
+        <ul>
+          <li>Nonspecific, <strong>nongranulomatous</strong> lesions—a well-established manifestation of sarcoidosis.</li>
+          <li>Commonly found in <strong>Europeans and women</strong>.</li>
+          <li>Raised, tender, erythematous bumps or nodules found on the <strong>anterior legs</strong>.</li>
+          <li>Often a prominent feature of <strong>Löfgren syndrome</strong>.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Lupus Pernio (Chronic Granulomatous)</h4>
+        <ul>
+          <li>Distinctive chronic lesion consisting of indurated plaques and violaceous discoloration of the nose, cheeks, lips, and ears, and frequently involves the nasal mucosa (Fig. 379-6).</li>
+          <li>Appears most commonly among members of the <strong>African-American female population</strong>.</li>
+          <li>Often associated with more severe disease including <strong>bone cysts, pulmonary fibrosis, and a prolonged clinical course</strong>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-379-6">
+      <img src="../assets/img/ch379/fig379-6.png" alt="Close-up clinical photograph of the lower face showing the nose, philtrum, upper lip, and adjacent medial cheeks, with multiple confluent pink-to-tan papules and plaques covering the nasal tip and alae and extending onto the philtrum and cheeks." width="642" height="485">
+      <figcaption><b>Figure 379-6</b> Cutaneous sarcoidosis. Extensive involvement of the nose and philtrum extending onto the cheeks is seen. The lesions include confluent papules and plaques, some of which are vaguely annular on the philtrum. (Courtesy of Dr. Misha Rosenbach, MD.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">Clinical recognition</p>
+        <p>Inspect the central-facial distribution (nasal tip, alae, philtrum, medial cheeks) and confluent papules/plaques—some vaguely annular on the philtrum. Biopsying cutaneous lesions provides accessible diagnostic tissue when needed.</p>
+      </aside>
+    </figure>
+
+    <p>Overall, skin lesions can be treated with topical or injected corticosteroids, although disfiguring or symptomatic lesions may need systemic therapy.</p>
+
+    <div class="reveal" data-q="Contrast erythema nodosum with lupus pernio in terms of histology, typical patient group, and systemic prognosis.">
+      <p><strong>Erythema nodosum</strong> is <strong>nongranulomatous</strong> (anterior leg tender erythematous nodules), seen more in <strong>Europeans and women</strong>, and is a prominent feature of acute <strong>Löfgren syndrome</strong> with an excellent prognosis. <strong>Lupus pernio</strong> is a chronic <strong>granulomatous</strong> violaceous indurated plaque of the nose, cheeks, lips, and ears (often nasal mucosa), commonest in <strong>African-American women</strong>, and signals <strong>more severe disease</strong> (bone cysts, pulmonary fibrosis, prolonged course).</p>
+    </div>
+
+    <h3>EYE INVOLVEMENT</h3>
+    <aside class="callout pitfall">
+      <p class="callout-title">Emergency · Optic Neuropathy</p>
+      <p>Optic neuropathy can lead to sudden permanent vision loss and should be treated as an emergency with immediate initiation of immunosuppressive therapy.</p>
+    </aside>
+
+    <p>Ocular sarcoidosis can affect any part of the eye or orbit, with clinical manifestations ranging from asymptomatic to permanent vision loss. Given the potential for permanent vision loss, ophthalmologic examination is recommended on initial exam in sarcoidosis patients and with any change in visual symptoms.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Uveitis &amp; Chronic Sequelae</h4>
+        <ul>
+          <li><strong>Uveitis</strong> (anterior, posterior, or panuveitis) is the most common manifestation and is often bilateral.</li>
+          <li>Chronic uveitis may lead to synechiae formation, glaucoma, cataracts, cystoid macular edema, and blindness.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Other Ocular Findings &amp; Biopsy</h4>
+        <ul>
+          <li>Other eye lesions include conjunctival or eyelid granulomas, lacrimal gland enlargement, keratoconjunctivitis sicca, dacryocystitis, retinal vasculitis, and periorbital swelling.</li>
+          <li>If conjunctival nodules are present, biopsy can be a relatively noninvasive way to obtain diagnostic tissue.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient with sarcoidosis has visible conjunctival nodules; another presents with sudden acute vision loss. How do your diagnostic opportunity and clinical urgency differ?">
+      <p>Visible <strong>conjunctival nodules</strong> offer a relatively <strong>noninvasive biopsy site</strong> to obtain diagnostic tissue. Sudden vision loss raises concern for <strong>optic neuropathy</strong>, which can cause permanent blindness and must be treated as an <strong>emergency with immediate initiation of immunosuppressive therapy</strong>.</p>
+    </div>
+
+    <h3>LIVER</h3>
+    <div class="stats" aria-label="Hepatic sarcoidosis frequencies">
+      <div class="stat"><span class="n">≤80%</span><span class="l">Hepatic granulomas in autopsy studies (pulmonary sarcoidosis)</span></div>
+      <div class="stat"><span class="n">≤1/3</span><span class="l">Cases with abnormal LFTs (ALP most common)</span></div>
+      <div class="stat"><span class="n">≤15%</span><span class="l">Clinically significant liver disease</span></div>
+    </div>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Labs &amp; Imaging</span>
+        <h4>Cholestatic Signal &amp; Nodules</h4>
+        <p>Hepatic granulomas are found very frequently in patients with pulmonary sarcoidosis (up to 80% in some autopsy studies) but are much less often clinically significant (up to 15%). Conversely, hepatic sarcoidosis can occur without involving the lungs. Liver function tests are abnormal in up to one-third of sarcoidosis cases, with an elevated alkaline phosphatase as the most common lab abnormality. Elevated transaminases are also frequent, while elevated bilirubin levels are more indicative of significant progressive sarcoidosis liver disease. Hepatomegaly is commonly seen. Imaging of the liver often shows hepatomegaly and/or small, innumerable nodules of low attenuation.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Course, Mimics &amp; Care</span>
+        <h4>Symptoms, Complications &amp; Transplant</h4>
+        <p>Patients who do present with symptoms experience abdominal pain, pruritus, fevers, weight loss, and jaundice. Hepatic sarcoidosis can infrequently progress to chronic cholestasis, hepatocellular disease, portal hypertension, Budd-Chiari syndrome, or cirrhosis. The pattern of presentation depends on the extent and location of granulomatous inflammation and fibrosis in the liver. Extensive evaluation of alternative causes should be performed when cases of isolated hepatic granulomas are involved, because liver granulomas are associated with a large differential diagnosis. Immunosuppressives may be effective when a patient experiences symptomatic liver dysfunction, but not in every case. Liver transplantation remains a viable option when hepatic failure occurs.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Compare an isolated alkaline phosphatase elevation versus a rising bilirubin in hepatic sarcoidosis—and why do isolated liver granulomas warrant extra caution?">
+      <p><strong>Elevated alkaline phosphatase</strong> is the most common abnormal liver lab (LFTs are abnormal in up to one-third), whereas <strong>elevated bilirubin</strong> signals more significant <strong>progressive</strong> sarcoidosis liver disease. Because liver granulomas carry a large differential diagnosis, <strong>isolated hepatic granulomas</strong> require extensive evaluation for alternative causes before attributing them to sarcoidosis.</p>
+    </div>
+
+    <h3>MUSCULOSKELETAL</h3>
+    <div class="compare">
+      <div>
+        <h4>Joints, Bone &amp; Marrow</h4>
+        <ul>
+          <li><strong>Acute arthritis</strong> (such as that seen in Löfgren syndrome) is common in sarcoidosis, especially early in the course of disease. Pain is a potential indication to treat.</li>
+          <li><strong>Chronic arthritis or synovitis</strong> is rarer than the acute presentations.</li>
+          <li>The most common joints affected by sarcoidosis are the <strong>ankles, knees, elbows, wrists, and small joints of the hands and feet</strong>.</li>
+          <li>Bone lesions, characteristically identified as <strong>lacy, reticular osteolytic lesions</strong> on radiographs, can be frequently asymptomatic but occasionally cause pain.</li>
+          <li>Bone marrow involvement can cause hematologic abnormalities such as anemia and lymphopenia.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Muscle Involvement</h4>
+        <ul>
+          <li>Cases of symptomatic muscle involvement present with pain, tenderness, or weakness and have physical findings that are consistent with <strong>myositis, chronic myopathy, or muscle nodules</strong>.</li>
+          <li>Myopathy is more commonly found in <strong>women</strong> and can be the sole presentation of disease.</li>
+          <li><strong>MRI or nuclear bone scans</strong> are useful to identify active inflammation in patients with musculoskeletal symptoms or to differentiate nonsarcoidosis causes.</li>
+          <li>Electromyogram studies and biopsy may also be helpful in the diagnostic workup.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>HYPERCALCEMIA</h3>
+    <div class="stats" aria-label="Calcium metabolism frequencies">
+      <div class="stat"><span class="n">10–20%</span><span class="l">Patients with hypercalcemia</span></div>
+      <div class="stat"><span class="n">≤50%</span><span class="l">Patients with hypercalciuria</span></div>
+    </div>
+
+    <p>Hypercalcemia occurs in only about 10–20% of patients with sarcoidosis, but hypercalciuria is much more frequent and is seen in up to 50% of patients.</p>
+
+    <ol class="steps">
+      <li><b>Normal Renal Control</b>Normally, conversion of vitamin D to its active form is a highly regulated process that occurs in the kidney via the action of 1-alpha-hydroxylase (CYP27B1) controlled by parathyroid gland.</li>
+      <li><b>Unregulated Granuloma Conversion</b>High calcium levels are due to dysregulated production of the active form of vitamin D (1,25-hydroxyvitamin D<sub>3</sub> or calcitriol) by activated macrophages and granulomas in the setting of abundant cytokines such as IFN-γ.</li>
+      <li><b>Calcium Rise Despite Low PTH</b>The conversion of vitamin D to calcitriol by macrophages occurs unregulated, causing increased intestinal absorption and bone resorption and thereby raising serum calcium despite low parathyroid hormone levels.</li>
+      <li><b>Renal Consequence &amp; Action</b>Hypercalcemia, left untreated, leads to nephrocalcinosis and subsequent renal dysfunction. Patients with evidence of hypercalcemia should monitor vitamin D intake, avoid excessive sunlight, and maintain hydration. In severe acute symptomatic cases, hypercalcemia is a cause of hospital admission requiring more urgent corticosteroid therapy.</li>
+    </ol>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">1,25-hydroxyvitamin D<sub>3</sub></span>; the chemical name for calcitriol is 1,25-dihydroxyvitamin D<sub>3</sub>.</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7159433/">Diagnosis and Detection of Sarcoidosis: An Official ATS Clinical Practice Guideline, Am J Respir Crit Care Med, 2020 (PMC)</a>
+    </aside>
+
+    <div class="widget" id="w-vitd-pathway">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Pathophysiology</span>
+        <h4>Calcitriol &amp; Calcium Regulation Switcher</h4>
+      </div>
+      <div class="w-body"></div>
+    </div>
+
+    <div class="reveal" data-q="Predict the serum calcium, PTH, and calcitriol profile in active sarcoidosis hypercalcemia—and why are patients advised to avoid excessive sunlight?">
+      <p>Expect <strong>elevated serum calcium</strong>, <strong>elevated calcitriol</strong> (printed as 1,25-hydroxyvitamin D<sub>3</sub>; biochemically 1,25-dihydroxyvitamin D<sub>3</sub>), and <strong>low parathyroid hormone (PTH)</strong>. Sunlight boosts vitamin D substrate, feeding the unregulated macrophage 1-α-hydroxylase (CYP27B1) pathway driven by IFN-γ; untreated hypercalcemia leads to nephrocalcinosis and renal dysfunction.</p>
+    </div>
+
+    <h3>KIDNEY</h3>
+    <p>Renal dysfunction is mostly related to hypercalcemia and nephrocalcinosis associated with sarcoidosis, rather than direct granulomatous infiltration. However, sarcoidosis can cause interstitial nephritis (with and without granulomas), which is generally responsive to treatment. Urinalysis usually reveals sterile pyuria, bland sediment, or mild proteinuria.</p>
+
+    <h3>LYMPHOID SYSTEM</h3>
+    <p>Peripheral lymphadenopathy can be the presenting sign of sarcoidosis in a minority of cases. The extrathoracic glands most frequently involved are the cervical, axillary, epitrochlear, and inguinal glands. Enlarged glands are discrete, movable, and nontender without ulceration or drainage. Splenomegaly in sarcoidosis is common but is usually clinically silent. Hypodense nodules can be seen on imaging. Infrequently, splenic involvement may cause pressure, pain, constitutional symptoms, or hematologic abnormalities that require splenectomy.</p>
+
+    <h3>PAROTID GLANDS</h3>
+    <p>Parotid or salivary involvement occurs in 4% of sarcoidosis patients, often associated with Heerfordt syndrome (parotitis, uveitis, fever, facial palsy). Patients with parotid gland involvement can be asymptomatic or present with painful, swollen glands or xerostomia. Parotid enlargement is self-limiting in many cases and can present like Sjögren’s syndrome.</p>
+
+    <h3>GASTROINTESTINAL TRACT</h3>
+    <p>Gastrointestinal tract involvement is a rare manifestation of sarcoidosis and most commonly involves the stomach than any other parts. Patients may present with dysphagia, bleeding, nausea or vomiting, pain, weight loss, or obstructive symptoms.</p>
+
+    <h3>REPRODUCTIVE ORGANS</h3>
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Exclude Malignancy First</p>
+      <p>Granulomas may occur in the reproductive system, most commonly appearing within the female uterus or the male epididymis. Given the rarity of involvement, any new nodules or masses in these organs require careful attention to exclude malignancy.</p>
+    </aside>
+
+    <h4>Rapid Organ-System Distinction Flip Cards</h4>
+    <div class="flip-grid">
+      <div class="flip"><div class="front">Kidney Urinalysis</div><div class="back">Dysfunction is mostly from hypercalcemia/nephrocalcinosis; interstitial nephritis gives sterile pyuria, bland sediment, or mild proteinuria.</div></div>
+      <div class="flip"><div class="front">Peripheral Nodes</div><div class="back">Cervical, axillary, epitrochlear, and inguinal nodes: discrete, movable, nontender, without ulceration or drainage.</div></div>
+      <div class="flip"><div class="front">Parotid Mimic</div><div class="back">4% of patients; can mimic Sjögren’s syndrome with painful swelling or xerostomia, often self-limiting.</div></div>
+      <div class="flip"><div class="front">GI &amp; Reproductive Sites</div><div class="back">GI most commonly involves the stomach. Reproductive most commonly involves uterus or epididymis—exclude malignancy first!</div></div>
+    </div>
+
+    <div class="reveal" data-q="What is the primary driver of renal dysfunction in sarcoidosis, and why must a new nodule in the uterus or epididymis never be assumed benign?">
+      <p>Renal dysfunction is driven mostly by <strong>hypercalcemia and nephrocalcinosis</strong> rather than direct granulomatous infiltration (though interstitial nephritis with or without granulomas also occurs and generally responds to treatment). Because sarcoidosis of the reproductive organs is rare, any new mass or nodule in the <strong>uterus or epididymis</strong> requires careful evaluation to <strong>exclude malignancy</strong>.</p>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 379 · Sarcoidosis">
+      [
+        {"q": "Who first described sarcoidosis skin lesions, and who coined the term “sarkoid” in 1899?", "a": "Dr. Jonathan Hutchinson (London) first described symmetrical purple plaques (lupus pernio) and raised red lesions (Mortimer’s malady) &gt;150 years ago; Caeser Boeck (Norway) coined “sarkoid” in 1899."},
+        {"q": "Which two populations carry the highest reported sarcoidosis incidence, and what did the U.S. Black Women’s Health Study show?", "a": "African Americans (35.5 per 100,000) and Northern Europeans in Sweden (24 per 100,000). The U.S. Black Women’s Health Study reported 71 per 100,000 annual incidence and 2% prevalence."},
+        {"q": "At what ages does sarcoidosis incidence peak, and which season predominates?", "a": "Peak incidence is 35–45 years (with a significant proportion after age 55; men present earlier than women). Diagnoses predominate in springtime."},
+        {"q": "How do sarcoidosis mortality rate and leading cause of death differ between the U.S. and Japan?", "a": "U.S. average age- and gender-adjusted mortality is 4.32 per 1,000,000, led by pulmonary fibrosis (higher in women and African Americans). Japan’s estimate is 0.1 per million, usually attributed to cardiac involvement."},
+        {"q": "Which lifestyle factor consistently predicts reduced odds of incident sarcoidosis?", "a": "Smoking is consistently a negative predictor of sarcoidosis, perhaps related to immunomodulatory effects of nicotine and smoke."},
+        {"q": "What historical reagent and clinical observation support a transmissible antigen in sarcoidosis?", "a": "The Kveim-Siltzbach reagent (sarcoid splenic homogenate injected into skin) induces granulomatous responses in early sarcoidosis, and organ transplant recipients can develop sarcoid-like inflammation from affected donor tissue."},
+        {"q": "Which microbial antigens have been implicated in sarcoidosis granulomas?", "a": "Mycobacterial proteins (mKatG, ESAT-6, superoxide dismutase A, antigen 85A, heat shock proteins) and, in other cohorts, <i>Cutibacterium acnes</i> (formerly <i>Propionibacterium acnes</i>)."},
+        {"q": "How did sarcoid-like disease incidence change in firefighters after the World Trade Center collapse?", "a": "From a baseline of 13–15 per 100,000 in U.S. firefighters to 86 per 100,000 in year 1 and 22 per 100,000 over the next 4 years—highest among debris-pile workers, including multisystem cases."},
+        {"q": "What immune polarization and key cytokines characterize sarcoidosis pathogenesis?", "a": "Highly polarized CD4+ T<sub>H</sub>1 lymphocytes (less so CD8+) producing IFN-γ, with upregulated IL-1, IL-2, IL-15, IL-18, and CXCR3. Altered Treg and T<sub>H</sub>17 responses are thought to impair resolution."},
+        {"q": "Define the four features of Löfgren syndrome.", "a": "Fever, erythema nodosum, ankle arthralgias, and bilateral hilar lymphadenopathy. Seen in up to 10% of cases and usually resolves spontaneously."},
+        {"q": "Define the four features of Heerfordt syndrome.", "a": "Facial nerve palsy, fever, anterior uveitis, and bilateral parotid gland enlargement. Less common than Löfgren syndrome and typically resolves spontaneously."},
+        {"q": "List the three main diagnostic criteria for sarcoidosis.", "a": "(1) Compatible clinical presentation, (2) nonnecrotizing granulomatous inflammation in one or more tissues, and (3) exclusion of alternative causes of granulomatous inflammation."},
+        {"q": "How do you interpret a BAL CD4:CD8 ratio &gt;3.5 versus a normal ratio?", "a": "A ratio &gt;3.5 supports sarcoidosis alongside consistent clinical and radiographic findings, but a normal ratio does not exclude sarcoidosis. BAL also excludes infection."},
+        {"q": "In which classic clinical presentations may lymph node biopsy be deferred?", "a": "Classic Löfgren syndrome, Heerfordt syndrome, lupus pernio, or asymptomatic symmetrical bilateral hilar lymphadenopathy after patient-oriented discussion—always with close clinical follow-up."},
+        {"q": "Where do CD4+ versus CD8+ and B lymphocytes reside inside a sarcoidosis granuloma?", "a": "CD4+ T lymphocytes sit interspersed in the granuloma center alongside macrophages, epithelioid cells, and multinucleated giant cells; CD8+ T and B lymphocytes reside at the periphery."},
+        {"q": "Name the four microscopic inclusions occasionally seen in sarcoidosis granulomas.", "a": "Asteroid bodies, birefringent calcium carbonate or oxalate crystals, Schaumann bodies, and Hamazaki-Wesenberg bodies (especially in lymph nodes)."},
+        {"q": "How do sarcoidosis, infectious, and hypersensitivity pneumonitis granulomas differ histologically (Fig. 379-2)?", "a": "Sarcoidosis: tightly formed, nonnecrotizing. Infectious (TB/fungi): tightly formed with a necrotizing center. Hypersensitivity pneumonitis: loosely formed without necrosis."},
+        {"q": "Which four medication classes in Table 379-1 can trigger a sarcoid-like reaction?", "a": "Immune checkpoint inhibitors, antiretroviral therapy, interferon, and TNF-α antagonists."},
+        {"q": "What baseline tests are recommended at initial diagnosis of every sarcoidosis patient (Table 379-2)?", "a": "Full history/ROS/physical exam, PFTs, chest imaging, eye exam, serum creatinine/alkaline phosphatase/calcium/CBC, 25- and 1,25-hydroxyvitamin D levels (if assessing vitamin D metabolism), and ECG."},
+        {"q": "What are the Scadding stages and their spontaneous resolution rates (Fig. 379-4)?", "a": "Stage 1: bilateral hilar lymphadenopathy (BHL) alone (55–90%). Stage 2: BHL + parenchymal involvement (40–70%). Stage 3: parenchymal only (10–20%). Stage 4: pulmonary fibrosis with distortion/volume loss (0%)."},
+        {"q": "What is the classic distribution of sarcoidosis nodules on chest CT?", "a": "Perilymphatic/lymphangitic: upper-lobe predominant small nodules along pleural/subpleural areas, interlobular septa, and thickened bronchovascular bundles."},
+        {"q": "Name complications of progressive fibrotic pulmonary sarcoidosis.", "a": "Cavitary lung disease, chronic pulmonary aspergillosis or aspergillomas, pulmonary hypertension, and central-airway-scarring airflow obstruction."},
+        {"q": "Why does endomyocardial biopsy have low sensitivity in cardiac sarcoidosis, and what is the preferred diagnostic test?", "a": "Granulomas are patchy, predominate at the base of the heart, and often spare the right ventricle. Enhanced cardiac MRI is preferred (cardiac PET/CT if MRI is unavailable, contraindicated, or inconclusive)."},
+        {"q": "What are the three listed predictors of sudden death in cardiac sarcoidosis?", "a": "Severity of heart failure, left ventricular end-diastolic diameter, and sustained ventricular tachycardia."},
+        {"q": "Which WHO group classifies sarcoidosis-associated pulmonary hypertension, and what is the diagnostic gold standard?", "a": "WHO group 5 pulmonary hypertension. Echocardiography screens noninvasively, but right heart catheterization is the gold standard for diagnosis."},
+        {"q": "Which cranial nerves are most commonly affected in neurosarcoidosis, and what is the prognosis of facial palsy?", "a": "The facial and optic nerves (from basal meningitis or direct nerve involvement). Facial nerve palsy carries a good prognosis compared with other neurologic findings."},
+        {"q": "Compare erythema nodosum and lupus pernio histologically and prognostically.", "a": "Erythema nodosum is nongranulomatous, acute, common in Europeans/women (Löfgren). Lupus pernio is chronic granulomatous (nose/cheeks/lips/ears), common in African-American women, linked to bone cysts and pulmonary fibrosis."},
+        {"q": "Which ocular manifestation of sarcoidosis is a medical emergency?", "a": "Optic neuropathy—it can cause sudden permanent vision loss and requires immediate immunosuppressive therapy."},
+        {"q": "What is the most common abnormal liver function test in sarcoidosis, and what indicates progressive liver disease?", "a": "Elevated alkaline phosphatase is most common (LFTs abnormal in up to one-third). Elevated bilirubin indicates significant progressive sarcoidosis liver disease."},
+        {"q": "Why do hypercalciuria (up to 50%) and hypercalcemia (10–20%) develop in sarcoidosis?", "a": "Activated macrophages/granulomas express unregulated 1-alpha-hydroxylase (CYP27B1) driven by cytokines such as IFN-γ, overproducing calcitriol independently of PTH and raising calcium absorption/resorption."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 379 · Sarcoidosis">
+      [
+        {"q": "A 32-year-old European woman presents with 10 days of fever, tender red nodules over both anterior shins, bilateral ankle arthralgias, and symmetric bilateral hilar lymphadenopathy on chest x-ray. Which management decision is most appropriate?", "options": ["Schedule urgent surgical mediastinoscopy to exclude lymphoma", "Recognize classic Löfgren syndrome, consider deferring biopsy, and arrange close clinical follow-up", "Begin immediate high-dose IV corticosteroids for suspected optic neuropathy", "Order serum ACE to confirm the diagnosis definitively before discussing follow-up"], "answer": 1, "explain": "Fever, erythema nodosum, ankle arthralgias, and bilateral hilar lymphadenopathy define classic Löfgren syndrome, where biopsy may be deferred with close clinical follow-up and prognosis is typically spontaneous resolution. Serum ACE is not an established diagnostic biomarker securing sarcoidosis, and surgical biopsy is reserved for difficult nondiagnostic cases."},
+        {"q": "How do epidemiologic mortality patterns compare between the United States and Japan?", "options": ["U.S. mortality is 0.1 per million and usually cardiac", "Japan has higher mortality than the U.S., mainly from pulmonary fibrosis", "Both countries have equal mortality led by hepatic cirrhosis", "U.S. mortality averages 4.32 per 1,000,000 led by pulmonary fibrosis, whereas Japan’s is 0.1 per million led by cardiac involvement"], "answer": 3, "explain": "Death-certificate data show an average U.S. age- and gender-adjusted mortality of 4.32 per 1,000,000 (higher in women and African Americans; pulmonary fibrosis leads). Japan reports lower mortality (~0.1 per million), usually attributed to cardiac involvement."},
+        {"q": "A cohort study finds that U.S. firefighters working in World Trade Center debris piles had an incidence of 86 per 100,000 in year 1 (baseline 13–15 per 100,000), including multisystem disease. Which epidemiologic factor is instead consistently associated with reduced odds of incident sarcoidosis?", "options": ["Smoking", "Working in humid, musty buildings", "Wood stove or fireplace exposure", "Elevated body mass index"], "answer": 0, "explain": "Smoking is consistently a negative predictor of incident sarcoidosis (possibly via immunomodulatory effects of nicotine and smoke). Humid/musty environments, mold, wood stoves/fireplaces, and elevated BMI are all associated with increased risk."},
+        {"q": "Why can patients with active pulmonary sarcoidosis display lymphopenia in peripheral blood alongside dense lymphocytic accumulation in the lung?", "options": ["Granulomas secrete myelotoxic autoantibodies that destroy CD4+ stem cells", "B cells replace all circulating T cells after IFN-γ exposure", "Inflammatory cell accumulation reflects both in situ proliferation and redistribution from peripheral blood to disease sites", "Treg overactivity causes rapid apoptosis exclusively in bone marrow"], "answer": 2, "explain": "Sarcoidosis causes inflammatory cells to accumulate via both in situ proliferation and redistribution of peripheral blood T cells to the lung/disease sites—one of the four mechanisms cited for hematologic abnormalities on the CBC."},
+        {"q": "A 45-year-old man undergoes bronchoscopy with EBUS-TBNA for bilateral hilar lymphadenopathy. BAL shows lymphocytosis with a CD4:CD8 ratio of 1.9 and negative stains/cultures. How should this ratio be interpreted?", "options": ["It reliably excludes sarcoidosis because ratios must exceed 3.5", "A normal ratio does not exclude sarcoidosis; interpret histology and clinical/radiographic context together", "It establishes hypersensitivity pneumonitis regardless of pathology", "It proves occult mycobacterial infection despite negative cultures"], "answer": 1, "explain": "A BAL CD4:CD8 ratio &gt;3.5 supports sarcoidosis in the proper clinical/radiographic setting, but a normal ratio does not exclude the diagnosis. Confirming nonnecrotizing granulomas and excluding infection remain central."},
+        {"q": "A transbronchial lung biopsy reveals loosely formed, nonnecrotizing granulomas along alveolar walls without a tight concentric fibrous rim. Which diagnosis does this morphology favor over sarcoidosis?", "options": ["Tuberculosis", "Deep fungal infection", "Necrotizing sarcoidosis granulomatosis", "Hypersensitivity pneumonitis"], "answer": 3, "explain": "Loosely formed nonnecrotizing granulomas point toward hypersensitivity pneumonitis (Fig. 379-2C). Tuberculosis and fungal infections form tight granulomas with central necrosis (Fig. 379-2B), whereas sarcoidosis granulomas are tightly formed and nonnecrotizing (Fig. 379-2A)."},
+        {"q": "Which medication class is listed in Table 379-1 as a cause of medication-induced sarcoid-like reactions?", "options": ["TNF-α antagonists", "Loop diuretics", "Proton pump inhibitors", "Statins"], "answer": 0, "explain": "Table 379-1 lists four medication classes causing sarcoid-like reactions: immune checkpoint inhibitors, antiretroviral therapy, interferon, and TNF-α antagonists. The other drug classes are not listed."},
+        {"q": "A newly diagnosed patient has Stage 1 bilateral hilar lymphadenopathy with zero visual complaints and no palpitations. According to Table 379-2, which pair of organ-specific screening tests is still mandatory at baseline?", "options": ["Right heart catheterization and gadolinium brain MRI", "Cardiac PET/CT and liver biopsy", "Baseline ophthalmologic (eye) exam and electrocardiogram (ECG)", "EMG and 24-hour urine oxalate collection"], "answer": 2, "explain": "Baseline testing in all newly diagnosed patients includes a full history/exam, PFTs, chest imaging, eye exam (to catch clinically silent uveitis), basic labs (creatinine, ALP, calcium, CBC; vitamin D levels if assessing metabolism), and ECG (to detect silent block, arrhythmias, or ST-T/Q changes)."},
+        {"q": "A chest radiograph shows bilateral hilar lymphadenopathy plus diffuse parenchymal infiltrates without fibrosis or volume loss. What Scadding stage and approximate spontaneous resolution rate apply (Fig. 379-4)?", "options": ["Stage 1 · 55–90%", "Stage 2 · 40–70%", "Stage 3 · 10–20%", "Stage 4 · 0%"], "answer": 1, "explain": "Stage 2 combines bilateral hilar lymphadenopathy AND parenchymal lung involvement, carrying a 40–70% spontaneous resolution rate. Stage 1 is BHL alone (55–90%), Stage 3 is parenchymal only (10–20%), and Stage 4 is fibrosis (0%)."},
+        {"q": "A 38-year-old woman with minimal Stage 1 pulmonary sarcoidosis presents with new complete AV block and nonsustained VT. Which diagnostic test is preferred to detect myocardial involvement?", "options": ["Enhanced cardiac MRI", "Endomyocardial biopsy of the right ventricle as first-line", "Resting chest x-ray alone to gauge pulmonary severity", "Coronary angiography to look for reverse redistribution"], "answer": 0, "explain": "Enhanced cardiac MRI is the preferred diagnostic test due to superior resolution and high sensitivity/specificity for early myocardial disease (cardiac PET/CT if MRI is unavailable, contraindicated, or inconclusive). Endomyocardial biopsy lacks sensitivity because granulomas are patchy, basal, and often spare the right ventricle; pulmonary severity does not predict cardiac involvement; and reverse redistribution is a nuclear SPECT scan finding (thallium-201 or technetium-sestamibi), not a coronary angiographic sign."},
+        {"q": "A patient with advanced fibrotic pulmonary sarcoidosis desaturates during a 6-minute walk test and has a disproportionately low diffusing capacity. How is sarcoidosis-related pulmonary hypertension classified and definitively diagnosed?", "options": ["WHO group 1 · diagnosed by chest CT alone", "WHO group 3 · diagnosed by serum BNP", "WHO group 4 · diagnosed by V/Q scan", "WHO group 5 · screened by echocardiography and confirmed by right heart catheterization"], "answer": 3, "explain": "Sarcoidosis-associated PH is classified as WHO group 5, with multifactorial mechanisms. Echocardiography is a useful noninvasive screening test, while right heart catheterization is the diagnostic gold standard."},
+        {"q": "A 41-year-old man presents with unilateral facial palsy, basal leptomeningeal enhancement on gadolinium MRI, mononuclear CSF pleocytosis, and elevated CSF ACE. Which statement is true?", "options": ["Elevated CSF ACE definitively establishes neurosarcoidosis without further testing", "Brain biopsy is mandatory in every patient before checking chest imaging", "CSF ACE is not diagnostic and CSF must exclude infection; chest imaging plus biopsy of an accessible nonneurologic site usually confirms the diagnosis", "Optic neuropathy carries the same benign prognosis as isolated facial nerve palsy"], "answer": 2, "explain": "CSF ACE, sIL-2R, lysozyme, low glucose, and oligoclonal bands can be abnormal in neurosarcoidosis but are not diagnostic, and CSF helps exclude infection. Chest imaging often identifies a safer nonneurologic site (e.g., lung) to biopsy. Facial nerve palsy carries a good prognosis, whereas optic neuropathy is a vision-threatening emergency."},
+        {"q": "A patient with established sarcoidosis develops sudden blurred vision and pain in the right eye, suspicious for optic neuropathy. What is the correct immediate step?", "options": ["Reassure and repeat an annual eye exam", "Treat as an emergency with immediate initiation of immunosuppressive therapy", "Apply artificial tears for keratoconjunctivitis sicca and recheck in 6 weeks", "Perform hepatic ultrasound to screen for concomitant Budd-Chiari syndrome"], "answer": 1, "explain": "Optic neuropathy can cause sudden, permanent vision loss and must be treated as an emergency with immediate initiation of immunosuppressive therapy. Routine surveillance or tear replacement alone risks irreversible blindness."},
+        {"q": "A 50-year-old man with chronic sarcoidosis is admitted with lethargy, calcium 13.4 mg/dL, worsening renal function, and nephrocalcinosis. Which mechanism and hormonal pattern explain this complication?", "options": ["PTH-secreting granuloma cells causing elevated PTH and low calcitriol", "Direct bone lysis by CD8+ T cells with suppressed 1-α-hydroxylase", "Excessive renal CYP27B1 activation causing high PTH and low urinary calcium", "Unregulated macrophage 1-α-hydroxylase (CYP27B1) production of calcitriol driven by cytokines such as IFN-γ, raising calcium despite low PTH"], "answer": 3, "explain": "Activated macrophages and granulomas express unregulated 1-α-hydroxylase (CYP27B1) in the setting of abundant IFN-γ, converting vitamin D to calcitriol independently of PTH. This raises intestinal absorption and bone resorption, driving hypercalcemia (10–20%) and hypercalciuria (up to 50%) despite suppressed PTH; acute severe cases require urgent corticosteroids."}
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

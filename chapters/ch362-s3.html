@@ -1,0 +1,550 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 362 · Primary Immunodeficiencies Affecting Regulatory Pathways (Table 362-1) — Part 11</title>
+<meta name="description" content="Interactive guide to primary immunodeficiencies affecting immune regulation: HLH subsets, ALPS, monogenic colitis and autoimmunity, somatic mutations, and PID mimics.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+  /* Scoped Slide Lab helpers (strictly theme CSS variables) */
+  #w-hlh-workbench .hlh-split,
+  #w-colitis-sorter .cs-split,
+  #w-phenotype-modulators .pm-split {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 14px;
+  }
+  @media (min-width: 780px) {
+    #w-hlh-workbench .hlh-split,
+    #w-phenotype-modulators .pm-split {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+      align-items: start;
+    }
+  }
+  #w-hlh-workbench .hlh-clues {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+    margin: 10px 0 12px;
+  }
+  #w-hlh-workbench .hlh-match-list {
+    display: grid;
+    gap: 8px;
+    margin: 10px 0 0;
+    padding: 0;
+    list-style: none;
+  }
+  #w-hlh-workbench .hlh-match-item {
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--line-strong);
+    background: var(--surface);
+    padding: 8px 10px;
+    font-size: 0.92rem;
+    min-width: 0;
+  }
+  #w-hlh-workbench .hlh-match-item.is-hit {
+    border-left-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  #w-hlh-workbench .hlh-match-item.is-top {
+    border-left-color: var(--good);
+    background: var(--good-soft);
+  }
+  #w-hlh-workbench .hlh-match-item b {
+    color: var(--ink);
+  }
+  #w-hlh-workbench .hlh-svg-wrap,
+  #w-phenotype-modulators .pm-svg-wrap {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    padding: 10px;
+    min-width: 0;
+  }
+  #w-hlh-workbench svg text,
+  #w-phenotype-modulators svg text {
+    font-family: var(--font-body);
+    fill: var(--ink);
+  }
+  #w-hlh-workbench svg .svg-muted,
+  #w-phenotype-modulators svg .svg-muted {
+    fill: var(--muted);
+  }
+  #w-hlh-workbench svg .svg-node {
+    fill: var(--surface);
+    stroke: var(--line-strong);
+    stroke-width: 1.5;
+    transition: opacity 180ms ease;
+  }
+  #w-hlh-workbench svg .svg-node.is-active {
+    fill: var(--accent-soft);
+    stroke: var(--accent);
+    stroke-width: 2.4;
+  }
+  #w-hlh-workbench svg .svg-node.is-dim {
+    opacity: 0.35;
+  }
+  #w-colitis-sorter .cs-prompt {
+    border: 1px solid var(--line-strong);
+    border-left: 4px solid var(--info);
+    background: var(--info-soft);
+    padding: 12px 14px;
+    margin: 10px 0 12px;
+  }
+  #w-colitis-sorter .cs-kicker {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--info);
+    margin-bottom: 4px;
+  }
+  #w-colitis-sorter .cs-progress {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--muted);
+  }
+  #w-colitis-sorter .cs-options {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    margin: 10px 0;
+  }
+  @media (min-width: 600px) {
+    #w-colitis-sorter .cs-options {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  #w-colitis-sorter .cs-opt {
+    text-align: left;
+    justify-content: flex-start;
+    padding: 10px 12px;
+    min-height: 44px;
+    white-space: normal;
+    line-height: 1.35;
+  }
+  #w-colitis-sorter .cs-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  #w-colitis-sorter .cs-ref-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 8px;
+    margin-top: 10px;
+  }
+  @media (min-width: 640px) {
+    #w-colitis-sorter .cs-ref-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+  #w-colitis-sorter .cs-ref-card {
+    border: 1px solid var(--line);
+    background: var(--surface);
+    padding: 10px 12px;
+    min-width: 0;
+  }
+  #w-colitis-sorter .cs-ref-card .tag {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--accent);
+    background: var(--accent-soft);
+    padding: 2px 6px;
+    margin-bottom: 5px;
+  }
+  #w-colitis-sorter .cs-ref-card h5 {
+    font-family: var(--font-display);
+    font-size: 1rem;
+    margin: 0 0 4px;
+    color: var(--ink);
+  }
+  #w-colitis-sorter .cs-ref-card p {
+    font-size: 0.88rem;
+    margin: 0;
+    color: var(--ink-soft);
+    line-height: 1.45;
+  }
+  #w-hlh-workbench .hlh-btn-row,
+  #w-phenotype-modulators .pm-btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 8px 0 10px;
+  }
+  #w-phenotype-modulators .pm-detail {
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    background: var(--surface);
+    padding: 12px 14px;
+    min-width: 0;
+  }
+  #w-phenotype-modulators .pm-detail h5 {
+    font-family: var(--font-display);
+    font-size: 1.05rem;
+    margin: 0 0 6px;
+    color: var(--ink);
+  }
+  #w-phenotype-modulators .pm-detail ul {
+    margin: 6px 0 0;
+    padding-left: 18px;
+    font-size: 0.92rem;
+  }
+</style>
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch362-s3.js"></script>
+</head>
+<body data-root=".." data-ch="362" data-section="ch362-s3">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 362</span>
+      <span class="sep">/</span>
+      <span>Page 3 of 3</span>
+    </p>
+    <h1>Primary Immunodeficiencies Affecting Regulatory Pathways (Table 362-1)</h1>
+    <div class="folio-meta">
+      <span>Primary Immune Deficiency Diseases</span>
+      <span>Alain Fischer</span>
+      <span>10 min read</span>
+    </div>
+    <p class="folio-lede">Primary immunodeficiencies are not defined by infection alone: when homeostatic checkpoints break down, the dominant presentation can be hyperinflammation, nonmalignant lymphoproliferation, severe early-onset colitis, or multisystem autoimmunity. Recognizing these regulatory syndromes—and separating them from somatic phenocopies, cytokine autoantibodies, and acquired triggers—lets you secure a molecular diagnosis before irreversible organ damage or wrong-target therapy occurs.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Classify inherited hemophagocytic lymphohistiocytosis (HLH) into its three subsets using functional assays, pigment findings, and EBV/colitis clues.</li>
+        <li>Distinguish autoimmune lymphoproliferative syndrome (ALPS) from HLH using double-negative TCRαβ<sup>+</sup> T-cell expansion, apoptosis genetics, and immunoglobulins.</li>
+        <li>Differentiate central thymic selection failure (APECED/<em>AIRE</em>) from peripheral Treg, IL-2 receptor, IL-10, CTLA-4/LRBA, and STAT3 dysregulation.</li>
+        <li>Sequence acute stabilization versus curative hematopoietic stem cell transplantation (HSCT) for HLH and IPEX, and explain the need for molecular diagnosis before targeted therapy.</li>
+        <li>Identify diagnostic pitfalls—variable mutation penetrance, modifier genes, EBV triggers, bidirectional somatic mutations, and cytokine-neutralizing autoantibodies.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>Regulatory PIDs impair immune homeostasis—causing HLH (cytotoxicity defects), ALPS (Fas-mediated apoptosis defects), or colitis/autoimmunity—either alone or alongside infection susceptibility.</li>
+        <li>HLH is driven by unremitting CD8<sup>+</sup> T-cell and macrophage activation (often EBV-triggered); immunosuppression achieves remission, but HSCT is the only curative therapy.</li>
+        <li>ALPS hallmark: blood CD4<sup>–</sup>CD8<sup>–</sup> TCRαβ<sup>+</sup> T cells (2–50%) with IgG/IgA hypergammaglobulinemia, lymphoproliferation, and autoimmunity (70%).</li>
+        <li>IPEX (<em>FOXP3</em>), IPEX-like IL-2R defects (CD25/CD122), IL-10/IL-10R, CTLA-4/LRBA, STAT3 GOF, <em>IK2F1</em> (<em>IKZF1</em>) GOF, BACH2, APECED (<em>AIRE</em>), and PLAID/APLAID each disrupt distinct tolerance checkpoints.</li>
+        <li>Early referral for molecular diagnosis guides targeted treatment, genetic counseling, and prenatal diagnosis—while guarding against somatic reversion, somatic phenocopies (e.g., VEXAS), and cytokine autoantibodies.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="primary-immunodeficiencies-affecting" data-toc="Regulatory Pathways">
+    <h2>Primary Immunodeficiencies Affecting Regulatory Pathways (Table 362-1)</h2>
+    <p><strong>Core idea:</strong> Immune dysregulation—not only infection—is a major manifestation of primary immunodeficiencies (PIDs). An increasing number of PIDs have been found to cause homeostatic dysregulation of the immune system, either alone or in association with increased vulnerability to infections. Defects of this type affecting the innate immune system and autoinflammatory syndromes will not be covered in this chapter. However, three specific entities (hemophagocytic lymphohistiocytosis [HLH], lymphoproliferation, and autoimmunity) will be described below.</p>
+    <div class="cards" aria-label="Three regulatory PID entities covered in this section">
+      <div class="card">
+        <span class="tag">Entity 01 · Cytotoxicity</span>
+        <h4><a href="#hemophagocytic-lymphohistiocytosis">HLH</a></h4>
+        <p>Unremitting CD8<sup>+</sup> T-cell &amp; macrophage activation triggered most often by EBV; three inherited subsets.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Entity 02 · Apoptosis</span>
+        <h4><a href="#autoimmune-lymphoproliferative-syndrome">ALPS</a></h4>
+        <p>Defective Fas-mediated lymphocyte death driving splenomegaly, lymphadenopathy, and autoimmunity (70%).</p>
+      </div>
+      <div class="card">
+        <span class="tag">Entity 03 · Tolerance</span>
+        <h4><a href="#colitis-autoimmunity-and-primary-immunodeficiencies">Colitis &amp; Autoimmunity</a></h4>
+        <p>Treg (IPEX), IL-2R/IL-10, CTLA-4/LRBA/STAT3, thymic negative selection (APECED), and PLAID/APLAID.</p>
+      </div>
+    </div>
+    <h3 id="hemophagocytic-lymphohistiocytosis" data-toc="HLH">Hemophagocytic Lymphohistiocytosis</h3>
+    <aside class="callout def">
+      <p class="callout-title">Core Mechanism &amp; Trigger</p>
+      <p><strong>HLH</strong> is characterized by an unremitting activation of CD8<sup>+</sup> T lymphocytes and macrophages that leads to organ damage (notably in the liver, bone marrow, and central nervous system). This syndrome results from a broad set of inherited diseases, most of which impair T and NK lymphocyte cytotoxicity. The manifestations of HLH are often induced by a viral infection. <strong>EBV is the most frequent trigger.</strong> In severe forms of HLH, disease onset may start during the first year of life or even (in rare cases) at birth.</p>
+    </aside>
+
+    <p><strong>Bedside recognition &amp; functional screening:</strong> Diagnosis relies on the identification of the characteristic symptoms of HLH (fever, hepatosplenomegaly, edema, neurologic diseases, blood cytopenia, increased liver enzymes, hypofibrinogenemia, high triglyceride [hyperferritinemia] levels, elevated markers of T-cell activation, and hemophagocytic features in the bone marrow or cerebrospinal fluid). Functional assays of postactivation <dfn data-tip="Measured by CD107 fluorescence appearing at the lymphocyte cell membrane after activation; suggests genetically determined HLH when impaired.">cytotoxic granule exocytosis</dfn> (CD107 fluorescence at the cell membrane) can suggest genetically determined HLH. The conditions can be classified into three subsets:</p>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">high triglyceride [hyperferritinemia] levels</span>; <em>hyperferritinemia</em> denotes elevated ferritin rather than high triglycerides (<em>hypertriglyceridemia</em>). In the HLH-2004 diagnostic criteria, hypertriglyceridemia (and/or hypofibrinogenemia) and hyperferritinemia are two distinct laboratory criteria.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/16937360/">Henter JI et al., HLH-2004 guidelines, Pediatr Blood Cancer 48(2):124–131, 2007</a>
+    </aside>
+
+    <div class="tabs" aria-label="Three inherited HLH subsets">
+      <div class="tab" data-label="1 · Familial HLH (AR)">
+        <p><strong>1. Familial HLH with autosomal recessive inheritance</strong>, including perforin deficiency (30% of cases) that can be recognized by assessing intracellular perforin expression; Munc13-4 deficiency (30% of cases); syntaxin 11 deficiency (10% of cases); Munc18-2 deficiency (20% of cases); rare deficiencies in FAAP24 and RHOG; and a few residual cases that lack a known molecular defect.</p>
+        <div class="hbars" aria-label="Reported percentages in familial HLH">
+          <div class="hbar"><span class="lab">Perforin deficiency</span><span class="track"><span class="fill" style="--v:30%"></span><span class="val">30%</span></span></div>
+          <div class="hbar"><span class="lab">Munc13-4 deficiency</span><span class="track"><span class="fill" style="--v:30%"></span><span class="val">30%</span></span></div>
+          <div class="hbar"><span class="lab">Munc18-2 deficiency</span><span class="track"><span class="fill" style="--v:20%"></span><span class="val">20%</span></span></div>
+          <div class="hbar"><span class="lab">Syntaxin 11 deficiency</span><span class="track"><span class="fill" style="--v:10%"></span><span class="val">10%</span></span></div>
+        </div>
+        <p class="w-note">Remaining fraction: rare FAAP24 and RHOG deficiencies plus a few residual cases without a known molecular defect (not assigned individual percentages in the text).</p>
+      </div>
+      <div class="tab" data-label="2 · Partial Albinism">
+        <p><strong>2. HLH with partial albinism.</strong> Three conditions combine HLH and abnormal pigmentation, where hair examination can help in the diagnosis: Chédiak-Higashi syndrome, Griscelli syndrome, and Hermansky-Pudlak syndrome type II. Chédiak-Higashi syndrome is also characterized by the presence of giant lysosomes within leukocytes (Chap. 67), in addition to a primary neurologic disorder with slow progression of symptoms over time.</p>
+        <div class="cards" aria-label="Three syndromes combining HLH with partial albinism">
+          <div class="card"><span class="tag">Hair exam</span><h4>Chédiak-Higashi</h4><p>Giant lysosomes within leukocytes (Chap. 67) + slowly progressive primary neurologic disorder.</p></div>
+          <div class="card"><span class="tag">Hair exam</span><h4>Griscelli</h4><p>Combines HLH with abnormal pigmentation; hair examination can help in the diagnosis.</p></div>
+          <div class="card"><span class="tag">Hair exam</span><h4>Hermansky-Pudlak II</h4><p>Combines HLH with partial albinism / abnormal pigmentation.</p></div>
+        </div>
+      </div>
+      <div class="tab" data-label="3 · XLP &amp; XLP2 (X-linked)">
+        <p><strong>3. XLP</strong> is characterized in most patients by the induction of HLH following EBV infection, while other patients develop progressive hypogammaglobulinemia similar to what is observed in CVID and/or certain lymphomas. XLP is caused by a mutation in the <i>SH2DIA</i> gene that encodes the adaptor protein SAP (associated with a SLAM family receptor). Several immunologic abnormalities have been described, including low 2B4-mediated NK cell cytotoxicity, impaired differentiation of NKT cells, defective antigen-induced T-cell death, and defective T-cell helper activity for B cells.</p>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>The book prints <span class="book-as-printed"><em>SH2DIA</em></span> (with the letter <em>I</em>); the official HGNC gene symbol is <em>SH2D1A</em> (numeral <em>1</em>, encoding SH2 domain containing 1A / SAP).</p>
+          <a class="source" href="https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:10820">HGNC Gene Symbol Report: SH2D1A (HGNC:10820)</a>
+        </aside>
+        <p>A related disorder (<strong>XLP2</strong>) has recently been described. It is also X-linked and induces HLH (frequently after EBV infection), although the clinical manifestation may be less pronounced. The condition is associated with a deficiency of the antiapoptotic molecule XIAP. The pathophysiology of XLP2 remains unclear; however, it may be related to control of inflammation in macrophages as there is a functional link between XIAP and NLRC4, an inflammasome component, in which gain of function can also induce HLH. XLP2 is also frequently associated with colitis.</p>
+      </div>
+    </div>
+
+    <div class="widget" id="w-hlh-workbench">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Diagnostic Matcher</span>
+        <h4>HLH Subset &amp; Cytotoxic Pathway Workbench</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Toggle bedside clues, hair/lab findings, or triggers present in a patient with suspected inherited HLH to highlight the matching subset(s) and disrupted pathway node:</p>
+      </div>
+    </div>
+
+    <ol class="steps" aria-label="HLH treatment and adult distinction">
+      <li><b>Emergency immunosuppression (bridge to remission)</b>HLH is a life-threatening complication. The treatment of this condition requires aggressive immunosuppression with either the cytotoxic agent etoposide or anti–T-cell antibodies; specific therapy targeting the IFN-γ pathway (JAK1), which is critical in causing HLH, is an additional option to consider.</li>
+      <li><b>Curative consolidation</b>Once remission has been achieved, HSCT should be performed, since it provides the only curative form of therapy.</li>
+    </ol>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Adult Contrast · Acquired HLH</p>
+      <p>Of note, acquired forms of HLH are more commonly observed in adults as a complication of infection, malignancies, or autoimmune diseases or sometimes on its own.</p>
+    </aside>
+
+    <div class="reveal" data-q="A 9-month-old infant recovers from HLH after etoposide-based immunosuppression. Why is stopping therapy after remission insufficient in inherited HLH—and what diagnostic step before HSCT also narrows the risk to relatives?">
+      <p>Aggressive immunosuppression (etoposide, anti–T-cell antibodies, or IFN-γ/JAK1 pathway therapy) calms the unremitting CD8<sup>+</sup> T-cell and macrophage activation, achieving remission, but it does <strong>not</strong> correct the underlying inherited cytotoxicity defect. <strong>HSCT is the only curative therapy</strong> once remission is achieved. Identifying the exact subset (e.g., AR familial HLH vs X-linked <i>SH2DIA</i> [<i>SH2D1A</i>]/XIAP) also informs genetic counseling and prenatal diagnosis (detailed in the Conclusion).</p>
+    </div>
+    <h3 id="autoimmune-lymphoproliferative-syndrome" data-toc="ALPS">Autoimmune Lymphoproliferative Syndrome</h3>
+    <div class="stats" aria-label="ALPS hallmark figures">
+      <div class="stat"><span class="n">70%</span><span class="l">Autoimmune manifestations</span></div>
+      <div class="stat"><span class="n">2–50%</span><span class="l">Blood CD4<sup>–</sup>CD8<sup>–</sup> TCRαβ<sup>+</sup> T cells</span></div>
+      <div class="stat"><span class="n">IgG &amp; IgA</span><span class="l">Frequent hypergammaglobulinemia</span></div>
+      <div class="stat"><span class="n">Fas</span><span class="l">Core defective apoptosis pathway</span></div>
+    </div>
+
+    <p><strong>Core idea:</strong> Failure of Fas-mediated lymphocyte apoptosis lets T and B cells accumulate, driving nonmalignant lymphoproliferation, autoimmunity, and heightened malignancy risk. <i>Autoimmune lymphoproliferative syndrome</i> (ALPS) is characterized by nonmalignant T and B lymphoproliferation causing splenomegaly and enlarged lymph nodes; 70% of patients also display autoimmune manifestations such as autoimmune cytopenias, Guillain-Barré syndrome, uveitis, and hepatitis (Chaps. 70 and <a href="ch360-s1.html">360</a>). A hallmark of ALPS is the presence of <dfn data-tip="Double-negative αβ T cells (CD4–CD8– TCRαβ+) circulating at 2–50% in blood; a diagnostic hallmark of ALPS.">CD4<sup>–</sup>CD8<sup>–</sup> TCRαβ<sup>+</sup> T cells</dfn> (2–50%) in the blood of affected individuals. Hypergammaglobulinemia involving IgG and IgA is also frequently observed. The syndrome is caused by a defect in Fas-mediated apoptosis of lymphocytes, which can thus accumulate and mediate autoimmunity. Furthermore, ALPS can lead to malignancies.</p>
+
+    <div class="compare" aria-label="Heterozygous versus biallelic Fas mutations in ALPS">
+      <div>
+        <h4>Heterozygous <em>Fas</em> Mutation (Most Patients)</h4>
+        <p>Most patients carry a heterozygous mutation in the gene encoding Fas that is characterized by dominant inheritance and variable penetrance, depending on the nature of the mutation.</p>
+      </div>
+      <div>
+        <h4>Biallelic <em>Fas</em> Mutation (Rare, Severe)</h4>
+        <p>A rare and severe form of the disease with early onset can be observed in patients carrying a biallelic mutation of Fas, which profoundly impairs the protein’s expression and/or function.</p>
+      </div>
+    </div>
+
+    <div class="cards two" aria-label="Additional genetic associations and treatment in ALPS">
+      <div class="card">
+        <span class="tag">Other Genes · Uncharacterized Cases</span>
+        <h4>Beyond Classic <em>Fas</em></h4>
+        <p>Fas-ligand, caspase 10, caspase 8, and somatic neuroblastoma RAS viral oncogene homologue (NRAS) and KRAS mutations have also been reported in a few cases of ALPS. Many cases of ALPS have not been precisely delineated at the molecular level.</p>
+      </div>
+      <div class="card">
+        <span class="tag">B Cell–Predominant Variant</span>
+        <h4>Protein Kinase Cδ</h4>
+        <p>A B cell–predominant ALPS has recently been found associated with a protein kinase Cδ gene mutation.</p>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Therapy &amp; Toxicity Balance</p>
+      <p>Treatment of ALPS is essentially based on the use of proapoptotic drugs, which need to be carefully administered in order to avoid toxicity.</p>
+    </aside>
+
+    <div class="reveal" data-q="A child has chronic splenomegaly, enlarged lymph nodes, autoimmune cytopenias, elevated IgG and IgA, and 18% circulating CD4–CD8– TCRαβ+ T cells. If a parent carries the same heterozygous Fas mutation without symptoms, does that exclude ALPS?">
+      <p><strong>No.</strong> Most ALPS patients carry a <strong>heterozygous mutation</strong> in the gene encoding Fas with dominant inheritance and <strong>variable penetrance</strong>, depending on the nature of the mutation—so an asymptomatic carrier parent does not exclude the diagnosis. By contrast, rare biallelic Fas mutations cause severe, early-onset disease by profoundly impairing protein expression and/or function.</p>
+    </div>
+    <h3 id="colitis-autoimmunity-and-primary-immunodeficiencies" data-toc="Colitis &amp; Autoimmunity">Colitis, Autoimmunity, and Primary Immunodeficiencies</h3>
+    <p><strong>Core idea:</strong> Severe gut inflammation and multisystem autoimmunity occur when peripheral regulatory T-cell pathways, IL-10 signaling, checkpoint/cytokine tuning, or central thymic negative selection fail. Several PIDs (most of which are T cell–related) can cause severe gut inflammation.</p>
+
+    <div class="tabs" aria-label="Immune dysregulation pathways causing colitis and autoimmunity">
+      <div class="tab" data-label="Treg · IL-2R · IL-10">
+        <p>The prototypic example is <i>immunodysregulation polyendocrinopathy enteropathy X-linked syndrome</i> (IPEX), characterized by a widespread inflammatory enteropathy, food intolerance, skin rashes, autoimmune cytopenias, and diabetes. The syndrome is caused by loss-of-function mutations in the gene encoding the transcription factor FOXP3, which is required for the acquisition of effector function by regulatory T cells. In most cases of IPEX, CD4<sup>+</sup>CD25<sup>+</sup> regulatory T cells are absent from the blood. This condition has a poor prognosis and requires aggressive immunosuppression. The only possible curative approach is allogeneic HSCT.</p>
+        <p>IPEX-like syndromes that lack a <i>FOXP3</i> mutation have also been described. In some cases, CD25 (IL-2 receptor α subunit) and CD122 (IL-2 receptor β subunit) deficiencies have been found. Defective IL-2 receptor expression also impairs regulatory cell expansion/function. This functional T-cell deficiency means that IL-2 receptor–deficient patients are also at increased risk of opportunistic infections.</p>
+        <p>It is noteworthy that abnormalities in regulatory T cells have been described in other PID settings, such as in Omenn syndrome, STAT5b deficiency, STIM1 (Ca flux) deficiency, and WAS; these abnormalities may account (at least in part) for the occurrence of inflammation and autoimmunity. The autoimmune features observed in a small fraction of patients with DiGeorge’s syndrome may have the same cause. Severe, early-onset inflammatory gut disease has been described in patients with a deficiency in the IL-10 receptor or IL-10.</p>
+      </div>
+      <div class="tab" data-label="CTLA-4 · STAT3 · Ikaros">
+        <p>Dominant mutations in genes encoding the regulatory molecule CTLA-4, recessive mutations in the gene encoding LRBA (a molecule involved in recycling of CTLA-4), as well as dominant gain-of-function mutation of STAT3 cause a multifaceted lymphoproliferative and autoimmune syndrome, frequently involving inflammatory bowel disease that can be associated with hypogammaglobulinemia. Molecular diagnosis is required before adapted targeted therapies are undertaken. Gain-of-function mutation of <i>IK2F1</i> (Ikaros) or BACH2 deficiency can also cause colitis with multiple autoimmune features.</p>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>The book prints <span class="book-as-printed"><em>IK2F1</em></span> (with the numeral <em>2</em>); the official HGNC gene symbol is <em>IKZF1</em> (letter <em>Z</em>, encoding IKAROS family zinc finger 1).</p>
+          <a class="source" href="https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:13176">HGNC Gene Symbol Report: IKZF1 (HGNC:13176)</a>
+        </aside>
+        <aside class="callout key">
+          <p class="callout-title">Therapeutic Principle</p>
+          <p>In the CTLA-4 / LRBA / STAT3 GOF spectrum, <strong>molecular diagnosis precedes targeted therapy</strong>—similar phenotypes hide distinct genetic lesions requiring adapted treatments.</p>
+        </aside>
+      </div>
+      <div class="tab" data-label="APECED (AIRE)">
+        <p>A distinct autoimmune entity is observed in <i>autoimmune polyendocrinopathy candidiasis ectodermal dysplasia</i> (APECED) syndrome, which is characterized by autosomal recessive inheritance. It consists of multiple autoimmune manifestations that can affect solid organs in general and endocrine glands in particular. Mild, chronic <i>Candida</i> infection is often associated with this syndrome. The condition is due to mutations in the autoimmune regulator (<i>AIRE</i>) gene and results in impaired thymic expression of self-antigens by medullary epithelial cells and impaired negative selection of self-reactive T cells that leads to autoimmune manifestations.</p>
+      </div>
+      <div class="tab" data-label="PLAID / APLAID">
+        <p>A combination of hypogammaglobulinemia, autoantibody production, cold-induced urticaria or skin granulomas, or autoinflammation has been reported and has been termed <i>PLCγ2-associated antibody deficiency and immune dysregulation</i> (PLAID or APLAID).</p>
+      </div>
+    </div>
+
+    <div class="compare" aria-label="Comparing IPEX and APECED tolerance checkpoints">
+      <div>
+        <h4>IPEX (<em>FOXP3</em> · Peripheral Tolerance)</h4>
+        <ul>
+          <li>X-linked loss of function</li>
+          <li>CD4<sup>+</sup>CD25<sup>+</sup> Tregs typically absent in blood</li>
+          <li>Enteropathy, food intolerance, rashes, cytopenias, diabetes</li>
+          <li>Poor prognosis; aggressive immunosuppression + allogeneic HSCT</li>
+        </ul>
+      </div>
+      <div>
+        <h4>APECED (<em>AIRE</em> · Central Tolerance)</h4>
+        <ul>
+          <li>Autosomal recessive inheritance</li>
+          <li>Impaired thymic medullary self-antigen expression &amp; negative selection</li>
+          <li>Solid-organ &amp; endocrine autoimmunity + mild chronic <em>Candida</em></li>
+          <li>Distinct from Treg-driven severe enteropathy syndromes</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="widget" id="w-colitis-sorter">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Classifier &amp; Reference</span>
+        <h4>Regulatory PID Differential Drill &amp; Pathway Ledger</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Practice matching clinical signatures from this chapter to their molecular defect, or switch to the filterable ledger to compare every regulatory PID by tolerance axis.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Two infants present with IPEX-like enteropathy and autoimmunity, but neither carries a FOXP3 mutation; one also develops recurrent opportunistic infections. Which receptor defect explains both features, and why?">
+      <p><strong>CD25 (IL-2 receptor α subunit)</strong> or <strong>CD122 (IL-2 receptor β subunit)</strong> deficiency. Defective IL-2 receptor expression impairs regulatory T-cell expansion and function (producing the IPEX-like autoimmune enteropathy) <em>and</em> creates a broader functional T-cell deficiency—putting patients at increased risk of opportunistic infections.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="conclusion" data-toc="Conclusion">
+    <h2>Conclusion</h2>
+    <aside class="callout key">
+      <p class="callout-title">Core Mandate · Refer Early for Molecular Diagnosis</p>
+      <p>The variety and complexity of the clinical manifestations of the many different PIDs strongly indicate that it is important to raise awareness of these diseases. Indeed, early diagnosis is essential for establishing an appropriate therapeutic regimen. Hence, patients with suspected PIDs must always be referred to experienced clinical centers that are able to perform appropriate molecular and genetic tests. A precise molecular diagnosis is not only necessary for initiating the most suitable treatment but also important for genetic counseling and prenatal diagnosis.</p>
+    </aside>
+
+    <p><strong>Why diagnosis is often delayed or obscured:</strong> One pitfall that may hamper diagnosis is the high variability that is associated with many PIDs. Variable disease expression can result from the differing consequences of various mutations associated with a given condition, as exemplified by WAS and, to a lesser extent, XLA or CTLA4 deficiency. There can also be effects of modifier genes (as also suspected in XLA) and environmental factors such as EBV infection that can be the main trigger of disease in XLP conditions. Furthermore, it has recently been established that somatic mutations in an affected gene can attenuate the phenotype of a number of T-cell PIDs. This has been described for ADA deficiency, X-linked SCID, RAG deficiencies, NF-κB essential modulator (NEMO) deficiency, and, most frequently, WAS. In contrast, somatic mutations can create disease states analogous to PID, as reported for ALPS. The VEXAS syndrome characterized by late-onset inflammation, severe and treatment-resistant vasculitis, and cytopenias is caused by somatic mutation in the X-linked gene <i>UBA-1</i>. Lastly, cytokine-neutralizing autoantibodies can mimic a PID, as shown for IFN-γ, IL-6, IL-7, and type I interferon.</p>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed"><em>UBA-1</em></span> (with a hyphen); the official HGNC gene symbol is <em>UBA1</em> (without a hyphen, encoding ubiquitin like modifier activating enzyme 1).</p>
+      <a class="source" href="https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:12469">HGNC Gene Symbol Report: UBA1 (HGNC:12469)</a>
+    </aside>
+
+    <div class="widget" id="w-phenotype-modulators">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Phenotype Explorer</span>
+        <h4>Why PIDs Vary and Mimic Each Other</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Select a modifier mechanism below to see how it shifts clinical expression along the PID spectrum—from attenuated presentations to late-onset mimics:</p>
+      </div>
+    </div>
+
+    <div class="flip-grid" aria-label="Quick recall flip cards for Conclusion pitfalls">
+      <div class="flip"><div class="front">VEXAS Syndrome</div><div class="back">Late-onset inflammation, severe treatment-resistant vasculitis, and cytopenias caused by somatic mutation in X-linked <i>UBA-1</i> (official symbol: <i>UBA1</i>).</div></div>
+      <div class="flip"><div class="front">Most Frequent Somatic Attenuation</div><div class="back">WAS (also described in ADA deficiency, X-linked SCID, RAG deficiencies, and NEMO deficiency).</div></div>
+      <div class="flip"><div class="front">Cytokine Autoantibodies</div><div class="back">Autoantibodies neutralizing IFN-γ, IL-6, IL-7, or type I interferon can mimic a PID.</div></div>
+      <div class="flip"><div class="front">Unresolved Molecular Causes</div><div class="back">Disease-causing gene mutations are still not identified in all cases, as illustrated by CVID and IgA deficiency.</div></div>
+    </div>
+
+    <p>Many aspects of the pathophysiology of PIDs are still unknown, and the disease-causing gene mutations have not been identified in all cases (as illustrated by CVID and IgA deficiency). However, our medical understanding of PIDs has now reached the stage where scientifically based approaches to the diagnosis and treatment of these diseases can be implemented. <strong>A genetic diagnosis has become a milestone step in the care of PID patients.</strong></p>
+
+    <div class="reveal" data-q="A 66-year-old man presents with late-onset systemic inflammation, severe treatment-resistant vasculitis, and cytopenias. What somatic mimic belongs in your differential, and how does the role of somatic mutation differ here compared with WAS?">
+      <p><strong>VEXAS syndrome</strong> (somatic mutation in the X-linked gene <i>UBA-1</i>; official symbol: <i>UBA1</i>) belongs in the differential. Somatic mutations act <em>bidirectionally</em> across PIDs: in <strong>VEXAS</strong> and certain <strong>ALPS</strong> cases (somatic NRAS/KRAS), they <em>create</em> disease states analogous to PID; in T-cell PIDs—most frequently <strong>WAS</strong> (and also ADA, X-linked SCID, RAG, and NEMO deficiencies)—somatic mutations can <em>attenuate</em> the phenotype.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading" data-toc="Further Reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">9 references · open to read</span></summary>
+      <div class="body">
+    <ul>
+      <li>Abolhassani H et al: Current genetic landscape in common variable immune deficiency. Blood 135:656, 2020.</li>
+      <li>Casanova JL et al: Guidelines for genetic studies in single patients: Lessons from primary immunodeficiencies. J Exp Med 211:2137, 2014.</li>
+      <li>Fischer A: Gene therapy for inborn errors of immunity: Past, present and future. Nat Rev Immunol 23:397, 2023.</li>
+      <li>Holland SM: Chronic granulomatous disease. Hematol Oncol Clin North Am 27:89, viii, 2013.</li>
+      <li>Kwan A et al: Newborn screening for severe combined immunodeficiency in 11 screening programs in the United States. JAMA 312:729, 2014.</li>
+      <li>Notarangelo LD: Functional T cell immunodeficiencies (with T cells present). Annu Rev Immunol 31:195, 2013.</li>
+      <li>Ochs HD et al (eds): <i>Primary Immunodeficiencies: A Molecular and Genetic Approach</i>. New York, Oxford University Press, 2013.</li>
+      <li>Picard C, Fischer A: Contribution of high-throughput DNA sequencing to the study of primary immunodeficiencies. Eur J Immunol 44:2854, 2014.</li>
+      <li>Tangye SG et al: Human inborn errors of immunity: 2022 update on the classification from the International Union of Immunological Societies Expert Committee. J Clin Immunol 42:1473, 2022.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 362 · Regulatory PIDs">[
+        {"q": "Which two immune cell populations undergo unremitting activation in HLH, and which three organs suffer prominent damage?", "a": "CD8<sup>+</sup> T lymphocytes and macrophages, leading to organ damage notably in the liver, bone marrow, and central nervous system."},
+        {"q": "What is the most frequent viral trigger of inherited HLH?", "a": "Epstein-Barr virus (EBV); in severe inherited forms, disease onset may start during the first year of life or rarely at birth."},
+        {"q": "Which functional cellular assay suggests genetically determined HLH?", "a": "Postactivation cytotoxic granule exocytosis measured by CD107 fluorescence at the cell membrane."},
+        {"q": "List the four quantified autosomal recessive familial HLH defects and their reported percentages.", "a": "Perforin deficiency (30%, detected via intracellular perforin expression), Munc13-4 deficiency (30%), Munc18-2 deficiency (20%), and syntaxin 11 deficiency (10%), plus rare FAAP24/RHOG and residual unknown defects."},
+        {"q": "Which three conditions combine HLH with partial albinism, and what simple bedside examination helps diagnose them?", "a": "Chédiak-Higashi syndrome, Griscelli syndrome, and Hermansky-Pudlak syndrome type II; hair examination helps identify abnormal pigmentation."},
+        {"q": "Which two distinctive features set Chédiak-Higashi syndrome apart among the partial-albinism HLH syndromes?", "a": "Giant lysosomes within leukocytes (Chap. 67) and a slowly progressive primary neurologic disorder."},
+        {"q": "What gene and protein are mutated in XLP, and what three major clinical phenotypes occur?", "a": "The <i>SH2DIA</i> gene (official symbol: <i>SH2D1A</i>) encoding adaptor protein SAP (associated with a SLAM family receptor); causes EBV-triggered HLH, CVID-like progressive hypogammaglobulinemia, and/or certain lymphomas."},
+        {"q": "How does XLP2 differ from classic XLP in gene defect, clinical severity, and associated bowel disease?", "a": "XLP2 is caused by XIAP deficiency (linked functionally to the NLRC4 inflammasome); HLH manifestations (often post-EBV) may be less pronounced, and it is frequently associated with colitis."},
+        {"q": "What therapies control acute inherited HLH, and what is the only curative therapy once remission is achieved?", "a": "Aggressive immunosuppression with etoposide or anti–T-cell antibodies (with IFN-γ/JAK1 pathway therapy as an additional option), followed by HSCT once in remission."},
+        {"q": "Which common adult conditions trigger acquired HLH?", "a": "Infections, malignancies, or autoimmune diseases—or acquired HLH can occasionally arise on its own."},
+        {"q": "What circulating T-cell population and immunoglobulin pattern are hallmarks of ALPS?", "a": "CD4<sup>–</sup>CD8<sup>–</sup> TCRαβ<sup>+</sup> T cells (2–50% of blood) with frequent IgG and IgA hypergammaglobulinemia."},
+        {"q": "How often do ALPS patients exhibit autoimmune manifestations, and what specific examples occur?", "a": "In 70% of patients: autoimmune cytopenias, Guillain-Barré syndrome, uveitis, and hepatitis (Chaps. 70 and 360)."},
+        {"q": "Contrast heterozygous versus biallelic Fas mutations in ALPS.", "a": "Heterozygous mutations (most patients) show dominant inheritance and variable penetrance; rare biallelic mutations profoundly impair Fas expression/function and cause severe, early-onset disease."},
+        {"q": "Which non-Fas gene mutations are linked to rare ALPS cases or B cell–predominant ALPS?", "a": "Fas-ligand, caspase 10, caspase 8, and somatic NRAS/KRAS mutations in a few cases; protein kinase Cδ mutation in B cell–predominant ALPS."},
+        {"q": "What is the gene, inheritance, hallmark T-cell finding, and only curative treatment in IPEX?", "a": "X-linked loss-of-function mutations in <i>FOXP3</i>; blood CD4<sup>+</sup>CD25<sup>+</sup> regulatory T cells are absent in most cases; aggressive immunosuppression with allogeneic HSCT as the only curative approach."},
+        {"q": "Which two IL-2 receptor subunit deficiencies cause IPEX-like disease—and why do they increase opportunistic infection risk?", "a": "CD25 (IL-2Rα) and CD122 (IL-2Rβ) deficiencies; impaired IL-2R expression disrupts Treg expansion/function while also causing functional T-cell deficiency."},
+        {"q": "Which three disorders form a lymphoproliferative/IBD/hypogammaglobulinemia triad requiring molecular diagnosis before targeted therapy?", "a": "Dominant CTLA-4 mutations, recessive LRBA mutations (CTLA-4 recycling), and dominant gain-of-function STAT3 mutations."},
+        {"q": "What distinguishes APECED (<i>AIRE</i>) mechanistically and clinically from IPEX?", "a": "Autosomal recessive <i>AIRE</i> mutations impair thymic medullary self-antigen expression and negative selection (central tolerance), causing solid-organ/endocrine autoimmunity plus mild chronic <i>Candida</i> infection."},
+        {"q": "Which features define PLAID or APLAID?", "a": "<i>PLCγ2</i>-associated hypogammaglobulinemia, autoantibody production, cold-induced urticaria or skin granulomas, or autoinflammation."},
+        {"q": "Name the somatic mimic causing late-onset inflammation, treatment-resistant vasculitis, and cytopenias, plus four PID-mimicking cytokine autoantibodies.", "a": "VEXAS syndrome (somatic mutation in X-linked <i>UBA-1</i>; official symbol: <i>UBA1</i>); cytokine-neutralizing autoantibodies against IFN-γ, IL-6, IL-7, and type I interferon."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 362 · Regulatory PIDs">[
+        {"q": "A 5-month-old boy presents with persistent fever, hepatosplenomegaly, cytopenias, elevated liver enzymes, hypofibrinogenemia, and CNS irritability following EBV infection. Hair examination is normal, and postactivation CD107 cell-membrane fluorescence is reduced. Which single additional assay directly identifies 30% of autosomal recessive familial HLH cases?", "options": ["Blood CD4<sup>–</sup>CD8<sup>–</sup> TCRαβ<sup>+</sup> T-cell count", "Serum IgG and IgA quantification", "Intracellular perforin expression", "CD4<sup>+</sup>CD25<sup>+</sup> Treg count"], "answer": 2, "explain": "Perforin deficiency accounts for 30% of familial HLH cases and can be recognized directly by assessing intracellular perforin expression. CD4<sup>–</sup>CD8<sup>–</sup> TCRαβ<sup>+</sup> T cells and high IgG/IgA point to ALPS, while absent CD4<sup>+</sup>CD25<sup>+</sup> Tregs point to IPEX."},
+        {"q": "A 2-year-old child presents with EBV-triggered HLH, pigment dilution of the hair, giant lysosomes inside peripheral leukocytes, and a slowly progressive neurologic disorder. Which condition best fits this presentation?", "options": ["Chédiak-Higashi syndrome", "Griscelli syndrome", "Hermansky-Pudlak syndrome type II", "XLP2 (XIAP deficiency)"], "answer": 0, "explain": "All three partial-albinism syndromes (Chédiak-Higashi, Griscelli, and Hermansky-Pudlak type II) combine HLH with abnormal pigmentation identifiable on hair exam, but Chédiak-Higashi uniquely combines giant leukocyte lysosomes (Chap. 67) with a slowly progressive primary neurologic disorder. XLP2 lacks partial albinism and is linked to colitis."},
+        {"q": "Two brothers carry distinct family presentations: one died of EBV-induced HLH, while the other developed CVID-like progressive hypogammaglobulinemia and lymphoma. Which protein and receptor-adaptor pathway is disrupted?", "options": ["XIAP interacting with NLRC4", "FOXP3 in CD4<sup>+</sup>CD25<sup>+</sup> Tregs", "AIRE in thymic medullary epithelial cells", "SAP adaptor encoded by <i>SH2DIA</i> (official symbol: <i>SH2D1A</i>; SLAM family receptor pathway)"], "answer": 3, "explain": "Classic XLP (<i>SH2DIA</i> / official symbol <i>SH2D1A</i>; SAP) produces EBV-triggered HLH, CVID-like hypogammaglobulinemia, and/or lymphoma, with defective 2B4-mediated NK cytotoxicity, NKT differentiation, antigen-induced T-cell death, and T-cell help for B cells. XIAP/NLRC4 defines XLP2 (frequently with colitis), not the classic SAP-linked CVID/lymphoma triad."},
+        {"q": "An infant with genetically confirmed familial HLH enters remission after etoposide therapy. What is the single most appropriate next step to achieve cure?", "options": ["Discontinue therapy permanently and monitor ferritin annually", "Proceed to hematopoietic stem cell transplantation (HSCT)", "Switch to chronic proapoptotic therapy as monotherapy", "Observe for spontaneous somatic attenuation"], "answer": 1, "explain": "Aggressive immunosuppression (etoposide, anti–T-cell antibodies, or IFN-γ/JAK1 pathway therapy) induces remission, but HSCT is the only curative form of therapy for inherited HLH. Proapoptotic drugs are used in ALPS, not HLH, and spontaneous somatic attenuation is not a curative plan."},
+        {"q": "A 7-year-old presents with chronic nonmalignant splenomegaly, generalized lymphadenopathy, autoimmune hemolytic anemia, elevated IgG and IgA, and 24% blood CD4<sup>–</sup>CD8<sup>–</sup> TCRαβ<sup>+</sup> T cells. What is the most common molecular cause and inheritance pattern?", "options": ["Biallelic Fas mutation causing universally lethal neonatal onset", "Autosomal recessive mutation in <i>AIRE</i>", "X-linked loss-of-function mutation in <i>FOXP3</i>", "Heterozygous Fas mutation with dominant inheritance and variable penetrance"], "answer": 3, "explain": "Most ALPS patients carry a heterozygous Fas mutation with dominant inheritance and variable penetrance. Rare biallelic Fas mutations cause severe early-onset disease rather than the typical childhood presentation; <i>AIRE</i> causes APECED and <i>FOXP3</i> causes IPEX."},
+        {"q": "A patient displays a B cell–predominant variant of ALPS without classic Fas, Fas-ligand, caspase 8, caspase 10, NRAS, or KRAS mutations. Which gene mutation has recently been associated with this specific ALPS phenotype?", "options": ["<i>BACH2</i>", "<i>LRBA</i>", "Protein kinase Cδ", "<i>STAT5b</i>"], "answer": 2, "explain": "A B cell–predominant ALPS variant has recently been linked to a protein kinase Cδ gene mutation. <i>LRBA</i> causes CTLA-4 recycling loss with IBD/hypogammaglobulinemia, <i>BACH2</i> causes colitis with multiple autoimmune features, and <i>STAT5b</i> is listed among other PIDs with Treg abnormalities."},
+        {"q": "A newborn boy develops intractable watery enteropathy, severe food intolerance, eczematous skin rash, autoimmune cytopenias, and diabetes; blood CD4<sup>+</sup>CD25<sup>+</sup> T cells are absent. What is the definitive curative intervention?", "options": ["Allogeneic hematopoietic stem cell transplantation (HSCT)", "Chronic anti–T-cell antibody monotherapy alone", "Dietary elimination with IgG replacement alone", "Hair microscopy and etoposide bridging"], "answer": 0, "explain": "This classic IPEX presentation (<i>FOXP3</i> loss of function with absent CD4<sup>+</sup>CD25<sup>+</sup> Tregs) carries a poor prognosis requiring aggressive immunosuppression, and allogeneic HSCT is the only possible curative approach. Hair exam/etoposide addresses HLH, not IPEX."},
+        {"q": "An infant has an IPEX-like enteropathy and autoimmunity without a <i>FOXP3</i> mutation, plus recurrent opportunistic infections. Which defect most directly explains both the Treg loss and the infection susceptibility?", "options": ["IL-10 deficiency alone", "CD25 (IL-2Rα) or CD122 (IL-2Rβ) deficiency", "<i>AIRE</i> deficiency", "PLAID / <i>PLCγ2</i> dysregulation"], "answer": 1, "explain": "Defective IL-2 receptor expression (CD25/α subunit or CD122/β subunit) impairs both regulatory T-cell expansion/function (causing IPEX-like autoimmunity) and broader T-cell function, creating increased risk for opportunistic infections. <i>AIRE</i> disrupts thymic negative selection with mild chronic <i>Candida</i>, not opportunistic T-cell infections with IPEX-like disease."},
+        {"q": "An adolescent has multifaceted lymphoproliferation, inflammatory bowel disease, multisystem autoimmunity, and hypogammaglobulinemia. Which trio of genes should be evaluated before initiating adapted targeted therapy?", "options": ["Perforin, Munc13-4, and syntaxin 11", "CTLA-4, LRBA, and STAT3 (gain of function)", "Fas-ligand, NRAS, and KRAS", "<i>AIRE</i>, <i>PLCγ2</i>, and <i>UBA-1</i> (<i>UBA1</i>)"], "answer": 1, "explain": "Dominant CTLA-4 mutations, recessive LRBA mutations (impairing CTLA-4 recycling), and dominant gain-of-function STAT3 mutations produce overlapping lymphoproliferation, autoimmunity, IBD, and hypogammaglobulinemia—requiring molecular diagnosis before adapted targeted therapy. The other trios correspond to familial HLH, ALPS variants, and APECED/PLAID/VEXAS."},
+        {"q": "A 10-year-old girl has autoimmune involvement of multiple endocrine glands and solid organs alongside mild, chronic mucocutaneous <i>Candida</i> infection. What is the underlying tolerance failure?", "options": ["Peripheral absence of CD4<sup>+</sup>CD25<sup>+</sup> Tregs due to <i>FOXP3</i> loss", "Unchecked CD8<sup>+</sup> T-cell granule exocytosis due to perforin deficiency", "Defective Fas-mediated apoptosis in mature lymphocytes", "Impaired thymic medullary self-antigen expression and negative selection due to <i>AIRE</i> mutations"], "answer": 3, "explain": "Autosomal recessive APECED (<i>AIRE</i> mutation) impairs thymic expression of self-antigens by medullary epithelial cells, preventing negative selection of self-reactive T cells and leading to endocrine/solid-organ autoimmunity plus mild chronic <i>Candida</i> infection—distinct from peripheral <i>FOXP3</i> Treg failure in IPEX."},
+        {"q": "A patient presents with hypogammaglobulinemia, autoantibodies, and cold-induced urticaria accompanied by skin granulomas. Which entity matches this clinical cluster?", "options": ["XLP (SAP deficiency)", "APECED (<i>AIRE</i> deficiency)", "PLAID / APLAID (<i>PLCγ2</i>-associated)", "Omenn syndrome"], "answer": 2, "explain": "<i>PLCγ2</i>-associated antibody deficiency and immune dysregulation (PLAID or APLAID) combines hypogammaglobulinemia, autoantibody production, and cold-induced urticaria, skin granulomas, or autoinflammation. Omenn syndrome is linked with Treg abnormalities and inflammation, not cold-induced urticaria."},
+        {"q": "Which statement correctly contrasts somatic mutations across PIDs as described in the Conclusion?", "options": ["Somatic mutations can attenuate T-cell PIDs (most frequently WAS), whereas somatic mutations in ALPS and <i>UBA-1</i> (<i>UBA1</i>; VEXAS) create PID-like disease", "Somatic mutations exclusively worsen disease severity in T-cell PIDs such as WAS", "Somatic mutations occur only in autosomal recessive disorders and never mimic PIDs", "Somatic mutations in <i>UBA-1</i> (<i>UBA1</i>) cause attenuated ADA deficiency"], "answer": 0, "explain": "Somatic mutations act in both directions: they can attenuate T-cell PID phenotypes (ADA deficiency, X-linked SCID, RAG, NEMO, and most frequently WAS), or they can create PID-like diseases such as ALPS and late-onset VEXAS syndrome (severe treatment-resistant vasculitis, inflammation, cytopenias from somatic <i>UBA-1</i> [official symbol: <i>UBA1</i>] mutation)."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

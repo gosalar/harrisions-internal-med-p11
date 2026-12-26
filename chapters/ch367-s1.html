@@ -1,0 +1,1012 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 367 · Autoimmunity and Autoimmune Diseases — Part 11</title>
+<meta name="description" content="Interactive Harrison's 22e Ch 367 lesson on autoimmunity and autoimmune diseases: tolerance failure, genetics, epigenetics, innate/adaptive mechanisms, autoantibody pathology, infectious triggers, paraneoplastic and iatrogenic syndromes, and prevention.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+  #w-ad-atlas .ad-toolbar,
+  #w-gene-matrix .gm-toolbar,
+  #w-autoab-matcher .am-toolbar,
+  #w-trigger-lab .tl-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 12px;
+  }
+  #w-ad-atlas .ad-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 6px;
+    max-height: 290px;
+    overflow-y: auto;
+    padding: 4px 2px;
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line);
+  }
+  #w-ad-atlas .ad-pill {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 10px;
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    background: var(--surface);
+    font-size: 0.9rem;
+    line-height: 1.3;
+    min-width: 0;
+  }
+  #w-ad-atlas .ad-pill[data-cat="organ"] { border-left: 3px solid var(--info); }
+  #w-ad-atlas .ad-pill[data-cat="systemic"] { border-left: 3px solid var(--accent); }
+  #w-ad-atlas .ad-tag {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 2px 6px;
+    background: var(--surface-2);
+    color: var(--ink-soft);
+    white-space: nowrap;
+    flex: none;
+  }
+  #w-ad-atlas .quiz-stage {
+    padding: 14px;
+    background: var(--surface-2);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+  }
+  #w-ad-atlas .quiz-prompt {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 4px 0 12px;
+    color: var(--ink);
+  }
+  #w-gene-matrix .gm-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  #w-gene-matrix .gm-chip {
+    min-height: 36px;
+    padding: 5px 10px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 0.86rem;
+    cursor: pointer;
+    line-height: 1.2;
+  }
+  #w-gene-matrix .gm-chip[aria-pressed="true"] {
+    background: var(--accent);
+    color: var(--on-accent);
+    border-color: var(--accent);
+  }
+  #w-gene-matrix .gm-chip:focus-visible,
+  #w-ad-atlas button:focus-visible,
+  #w-innate-cascade button:focus-visible,
+  #w-autoab-matcher button:focus-visible,
+  #w-trigger-lab button:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  #w-gene-matrix .gm-bar-row {
+    display: grid;
+    grid-template-columns: minmax(90px, 120px) minmax(0, 1fr) 36px;
+    gap: 8px;
+    align-items: center;
+    padding: 4px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 0.86rem;
+  }
+  #w-gene-matrix .gm-bar-row.is-hit {
+    background: var(--accent-soft);
+    padding-inline: 6px;
+    margin-inline: -6px;
+  }
+  #w-gene-matrix .gm-track {
+    height: 10px;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    position: relative;
+    overflow: hidden;
+  }
+  #w-gene-matrix .gm-fill {
+    display: block;
+    height: 100%;
+    background: var(--accent);
+  }
+  #w-innate-cascade .ic-svg-wrap {
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    padding: 8px;
+    border-radius: var(--radius);
+    overflow-x: auto;
+    max-width: 100%;
+    min-width: 0;
+  }
+  #w-innate-cascade .ic-svg-wrap .w-svg {
+    min-width: 560px;
+    display: block;
+  }
+  #w-innate-cascade .ic-node {
+    cursor: pointer;
+  }
+  #w-innate-cascade .ic-node rect {
+    transition: opacity 0.15s ease;
+  }
+  #w-innate-cascade .ic-node:focus-visible rect {
+    stroke: var(--accent);
+    stroke-width: 3;
+  }
+  #w-innate-cascade .ic-controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  #w-autoab-matcher .am-panel {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+  #w-autoab-matcher .am-card {
+    border: 1px solid var(--line-strong);
+    background: var(--surface-2);
+    padding: 12px 14px;
+    border-radius: var(--radius);
+  }
+  #w-autoab-matcher .am-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 8px;
+    margin-top: 10px;
+  }
+  #w-autoab-matcher .am-item {
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    background: var(--surface);
+    padding: 9px 11px;
+    font-size: 0.9rem;
+    min-width: 0;
+  }
+  #w-trigger-lab .tl-case-box {
+    border: 1px solid var(--line-strong);
+    border-left: 4px solid var(--info);
+    background: var(--info-soft);
+    padding: 12px 14px;
+    margin-bottom: 12px;
+    border-radius: var(--radius);
+  }
+  #w-trigger-lab .tl-step-tag {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--info);
+    font-weight: 600;
+    margin-bottom: 4px;
+    display: block;
+  }
+  #w-ad-atlas .w-input,
+  #w-gene-matrix .w-input,
+  #w-autoab-matcher .w-input {
+    font-size: 16px;
+    min-height: 44px;
+  }
+  @media (pointer: coarse) {
+    #w-ad-atlas button,
+    #w-gene-matrix button,
+    #w-innate-cascade button,
+    #w-autoab-matcher button,
+    #w-trigger-lab button {
+      min-height: 44px;
+    }
+  }
+</style>
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch367-s1.js"></script>
+</head>
+<body data-root=".." data-ch="367" data-section="ch367-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 367</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 1</span>
+    </p>
+    <h1>Autoimmunity and Autoimmune Diseases</h1>
+    <div class="folio-meta">
+      <span>Autoimmunity and Autoimmune Diseases</span>
+      <span>Mariana J. Kaplan</span>
+      <span>40 min read</span>
+      <span>3 tables</span>
+    </div>
+    <p class="folio-lede">Autoimmunity is universal and often harmless, whereas autoimmune diseases (ADs) occur when innate and adaptive tolerance break down to cause chronic, tissue-damaging illness affecting at least 7.6–9.4% of the U.S. population. Understanding these shared genetic, epigenetic, cellular, and environmental pathways lets an internist recognize multi-year preclinical autoantibodies, spot paraneoplastic or drug-induced mimics, and select targeted biologic or small-molecule therapies.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Distinguish benign, universal autoimmunity (including natural IgM autoAbs) from clinically pathogenic organ-specific and systemic autoimmune diseases.</li>
+        <li>Analyze how HLA haplotypes, shared risk genes (Table 367-2), epigenetic reprogramming, X-chromosome dosing, aging, and environmental hits converge to break self-tolerance.</li>
+        <li>Trace how impaired dead-cell clearance, nucleic acid sensors (TLR-7–9 and cytosolic receptors), NETs, dendritic cells, type I IFNs, and trained immunity propagate innate and adaptive injury.</li>
+        <li>Match key disease-associated autoantibodies (Table 367-3) and inflammatory cytokines to their pathogenic mechanisms and therapeutic targets.</li>
+        <li>Differentiate infectious triggers (molecular mimicry, bystander activation, epitope spreading, superAgs, adjuvant effects), paraneoplastic syndromes, ICI-related irAEs, and drug-induced lupus.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li><strong>Autoimmunity ≠ autoimmune disease:</strong> ~150 ADs arise from multistep tolerance breakdown, many affect predominantly females, rank in the top 10 causes of death in women, and cluster with other ADs, cancers, and premature cardiovascular disease.</li>
+        <li><strong>Shared polygenic soil + environmental hits:</strong> MZ twin concordance of 15–30% versus &lt;5% in DZ twins highlights genetics (led by HLA) alongside epigenetic modifications, smoking, UV light, silica/solvents, diet, vitamin D deficiency, and two X chromosomes.</li>
+        <li><strong>Unresolved cell death fuels innate inflammation:</strong> Delayed apoptotic clearance, complement deficiency, and oxidized nucleic acids from NETosis engage TLR-7–9 and cytosolic sensors, driving type I IFN, inflammasome, and maladaptive trained immunity.</li>
+        <li><strong>Adaptive precision drives both damage and therapy:</strong> Somatically mutated high-affinity IgG autoAbs, T-cell dysregulation (Tregs and activating vs. inhibitory PD-1/CTLA-4 pathways), immune complexes, and cytokines (TNF, IL-1b, IL-6, IL-17, type I IFNs) explain organ injury and modern biologics/JAK inhibitors.</li>
+        <li><strong>External and iatrogenic triggers mimic primary AD:</strong> Infections (e.g., group A <em>Streptococcus</em>, EBV, coxsackievirus, SARS-CoV-2), occult malignancies (e.g., ovarian cancer anti-NMDA receptor encephalitis), ICIs (irAEs in up to 85%), and classic drugs (antihistone-positive lupus) demand careful bedside attribution.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="definition-incidence-and-prevalence" data-toc="Definition &amp; Burden">
+    <h2>Definition, Incidence, and Prevalence</h2>
+    <p>A key function of the human immune system is to protect the body from harmful external and internal insults, including infections, various toxins, and cancer cells. In addition to the chemical and structural barriers that protect from noxious agents, the immune system provides two mechanisms of defense: innate and adaptive immune responses.</p>
+
+    <p>Importantly, an effective immune system should be able to distinguish self from nonself and avoid harmful responses to the body’s tissues. As such, while self-recognition is important developmentally to clear dead cells throughout the body and to shape the lymphocytes’ immune receptors repertoire, bona fide autoreactive responses that are harmful to the organism are suppressed under normal conditions.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Autoimmunity</h4>
+        <p><dfn data-tip="Adaptive immune responses (autoAbs or T cells) reactive to autoAgs; universal and not necessarily pathogenic.">Autoimmunity</dfn> is defined as the development of adaptive immune responses (autoantibodies [autoAbs] or T lymphocyte responses) that react with autoantigens (autoAgs). This phenomenon is present in all individuals, does not necessarily carry pathogenic consequences, and tends to be more prevalent with age.</p>
+      </div>
+      <div>
+        <h4>Autoimmune Diseases (ADs)</h4>
+        <p>In contrast, in <dfn data-tip="Clinical conditions caused by aberrant innate and adaptive loss of self-tolerance leading to tissue attack and damage.">autoimmune diseases (ADs)</dfn>, an aberrant response of the innate and adaptive immune system develops, leading to a loss of tolerance to self that results in clinically relevant pathogenic responses. In these instances, the immune system attacks various cells, tissues, and organs by mistaking them for external organisms, causing damage and clinical manifestations.</p>
+      </div>
+    </div>
+
+    <div class="stats" aria-label="Key epidemiologic figures for autoimmune diseases">
+      <div class="stat"><span class="n">~150</span><span class="l">Described ADs (organ-specific &amp; systemic)</span></div>
+      <div class="stat"><span class="n">7.6–9.4%</span><span class="l">U.S. prevalence estimate (2009)</span></div>
+      <div class="stat"><span class="n">~25–31 M</span><span class="l">Estimated affected U.S. individuals</span></div>
+      <div class="stat"><span class="n">Top 10</span><span class="l">Leading causes of death in women</span></div>
+    </div>
+
+    <p>Approximately 150 ADs (organ-specific and systemic) have been described (some of them are highlighted in Table 367-1). With scientific and technologic advances, a better characterization of the pathogenic pathways leading to clinical manifestations in autoimmunity is being defined, and it is very likely that new definitions of diseases (based on clinical features and/or on pathophysiologic pathways) will continue to emerge.</p>
+
+    <p>Overall, AD are chronic and incurable conditions that significantly affect the quality of life and, in many cases, are characterized by accelerated mortality. From various epidemiologic studies, there appears to be an ongoing trend for increased incidence and prevalence of many ADs. It was estimated that, in the United States in 2009, the prevalence of AD was 7.6–9.4% of the general population, or ~25–31 million people, which is likely an underestimation. ADs can occur at any age, and many of them affect predominantly females. As a group, ADs are in the top 10 leading causes of death in women.</p>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Clustered Patient Risks</p>
+      <p>An individual affected by an AD has a high risk of developing another autoimmune condition, of having other family members who will develop autoimmunity, and of developing certain cancers and premature cardiovascular disease.</p>
+    </aside>
+
+    <div class="widget" id="w-ad-atlas">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Atlas &amp; Classifier</span>
+        <h4>Organ-Specific vs. Systemic AD Explorer (Table 367-1)</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Browse and filter all 58 diseases listed in Table 367-1, or switch to Classifier Practice to test whether you can separate organ-specific from systemic ADs.</p>
+      </div>
+    </div>
+
+    <div class="table-block" id="table-367-1">
+      <p class="table-cap"><span class="t-label">Table 367-1</span><span class="t-title">Examples of Some Organ-Specific and Systemic Autoimmune Diseases (ADs)</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th scope="col">ORGAN-SPECIFIC AD</th>
+      <th scope="col">SYSTEMIC AD</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>
+      <ul>
+      <li>Hashimoto’s thyroiditis</li>
+      <li>Graves’ disease</li>
+      <li>Type 1 diabetes mellitus</li>
+      <li>Addison’s disease</li>
+      <li>Pernicious anemia</li>
+      <li>Celiac disease</li>
+      <li>Autoimmune hepatitis</li>
+      <li>Primary biliary cholangitis</li>
+      <li>Primary sclerosing cholangitis</li>
+      <li>Vitiligo</li>
+      <li>Pemphigus and other autoimmune bullous diseases</li>
+      <li>Multiple sclerosis</li>
+      <li>Myasthenia gravis</li>
+      <li>Autoimmune polyglandular syndromes</li>
+      <li>Autoimmune oophoritis</li>
+      <li>Autoimmune orchitis</li>
+      <li>Primary CNS angiitis</li>
+      <li>Isolated aortitis</li>
+      <li>Cutaneous arteritis</li>
+      <li>Cutaneous leukocytoclastic angiitis</li>
+      <li>Guillain-Barré syndrome</li>
+      <li>Immune thrombocytopenic purpura</li>
+      <li>Autoimmune hemolytic anemia</li>
+      <li>Autoimmune pancreatitis</li>
+      <li>Dermatitis herpetiformis</li>
+      <li>Autoimmune autonomic ganglionopathy</li>
+      <li>Autoimmune encephalitis</li>
+      <li>Autoimmune inner ear disease</li>
+      <li>Autoimmune myocarditis</li>
+      <li>Autoimmune myelofibrosis</li>
+      <li>Autoimmune retinopathy</li>
+      <li>Autoimmune sudden sensorineural hearing loss</li>
+      <li>Chronic inflammatory demyelinating polyneuropathy</li>
+      <li>Cutaneous lupus</li>
+      </ul>
+      </td>
+      <td>
+      <ul>
+      <li>Systemic lupus erythematosus</li>
+      <li>Rheumatoid arthritis</li>
+      <li>Primary antiphospholipid syndrome</li>
+      <li>Ankylosing spondylitis</li>
+      <li>Idiopathic inflammatory myopathies</li>
+      <li>Sjögren syndrome</li>
+      <li>Progressive systemic sclerosis</li>
+      <li>Mixed connective tissue disease</li>
+      <li>Giant cell arteritis</li>
+      <li>Takayasu arteritis</li>
+      <li>Polyarteritis nodosa</li>
+      <li>ANCA-associated vasculitis</li>
+      <li>Anti glomerular basement membrane disease</li>
+      <li>Cryoglobulinemic vasculitis</li>
+      <li>IgA vasculitis (Henoch-Schönlein)</li>
+      <li>Hypocomplementemic urticarial vasculitis</li>
+      <li>Kawasaki disease</li>
+      <li>Behcet’s disease</li>
+      <li>Cogan’s syndrome</li>
+      <li>Psoriasis/psoriatic arthritis</li>
+      <li>Inflammatory bowel disease</li>
+      <li>Rheumatic fever</li>
+      <li>Sarcoidosis</li>
+      <li>Undifferentiated connective tissue disease</li>
+      </ul>
+      </td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: ANCA, antineutrophil cytoplasmic antibody; CNS, central nervous system; IgA, immunoglobulin A.</p>
+    </div>
+
+    <div class="reveal" data-q="A healthy 72-year-old has low-titer autoantibodies without symptoms or organ injury. Does this meet the definition of an autoimmune disease (AD), and why is self-recognition still physiologically useful?">
+      <p><strong>No — it reflects autoimmunity, not autoimmune disease.</strong> Autoimmunity (adaptive autoAb or T-cell reactivity to self) occurs in all individuals, becomes more prevalent with age, and is not necessarily pathogenic. Physiological self-recognition also serves developmental roles: clearing dead cells throughout the body and shaping lymphocytes’ immune receptor repertoire. AD requires aberrant innate and adaptive loss of tolerance producing clinically relevant tissue damage.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pathogenesis" data-toc="Pathogenesis &amp; Genetics">
+    <h2>Pathogenesis</h2>
+    <h3 data-toc="Genetics &amp; Epigenetics">GENETIC AND EPIGENETIC FACTORS</h3>
+    <p>The development of AD is considered a multistep process, where both genetic and environmental factors play key roles in leading to immune dysregulation and loss of tolerance, which can precede the development of clinical symptoms by many years. A variety of susceptibility genes associated to autoimmunity have been described, and there is familiar aggregation of AD.</p>
+
+    <div class="stats" aria-label="Twin concordance in T1DM, RA, MS, and SLE">
+      <div class="stat"><span class="n">15–30%</span><span class="l">Monozygotic twin concordance (T1DM, RA, MS, SLE)</span></div>
+      <div class="stat"><span class="n">&lt;5%</span><span class="l">Dizygotic twin concordance</span></div>
+      <div class="stat"><span class="n">16</span><span class="l">Exemplar risk loci in Table 367-2</span></div>
+    </div>
+
+    <p>Furthermore, in type 1 diabetes mellitus (T1DM), rheumatoid arthritis (RA), multiple sclerosis (MS), and systemic lupus erythematosus (SLE), the disease concordance in monozygotic and dizygotic twins is between 15 and 30% and &lt;5%, respectively. This suggests that epigenetic factors also play important roles in AD susceptibility. Many genes associated with enhanced risk for AD are known to regulate immune responses, and some of the identified genes are associated with more than one AD. In most cases, ADs are polygenic, although monogenic disorders that lead to autoimmunity have been described and helped clarify pathways that lead to loss of immunologic tolerance.</p>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · HLA Haplotype &amp; Aberrant Self-Antigen Presentation</p>
+      <p>Among the susceptibility genes that have been identified, specific human leukocyte antigen (HLA)-DR types, deficiency in complement component genes, and genes associated with the type I interferon (IFN) pathway and with B- and T-cell function have all been associated with enhanced autoimmunity risk. HLA haplotype is considered the best predictor of AD risk and has been linked to the development of autoAbs in family members of AD patients.</p>
+      <p>One potential mechanism linked to HLA is that aberrant self-Ags (e.g., misfolded, posttranslationally modified during cell death, citrullinated) that are transported by major histocompatibility complex (MHC) class II can exhibit antigenic ability that is different from normal self-Ags and promote autoimmunity. This phenomenon has been reported, for example, in organ-specific autoimmunity such as Graves’ disease and in systemic autoimmunity such as RA. Abs binding to autoAg complexes with MHC class II molecules are associated with enhanced risk of various systemic ADs such as RA and antineutrophil cytoplasmic antigen (ANCA)-associated vasculitis (AAV).</p>
+    </aside>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">antineutrophil cytoplasmic antigen (ANCA)-associated vasculitis</span>; it should read <strong>antineutrophil cytoplasmic antibody (ANCA)-associated vasculitis</strong> (matching Tables 367-1 and 367-3 Abbreviations).</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/35110333/">2022 ACR/EULAR GPA Classification Criteria, Ann Rheum Dis 2022 (PMID 35110333)</a>
+    </aside>
+
+    <p>There is significant overlap between specific gene variants and several different ADs, indicating common genetic pathways that may explain risk for more than one disease. For example, a common haplotype of the signal transducer and activation of transcription 4 (<i>STAT4</i>) gene has been associated with susceptibility to SLE, RA, and primary Sjögren syndrome, whereas polymorphisms in protein tyrosine phosphatase nonreceptor type 22 (<i>PTPN22</i>) are associated with T1DM, SLE, RA, and other ADs. A list of some of the genes associated with AD risk is provided in Table 367-2.</p>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">signal transducer and activation of transcription 4</span>; the official HGNC/NCBI gene name is <strong>signal transducer and activator of transcription 4</strong> (<em>STAT4</em>).</p>
+      <a class="source" href="https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:11365">HGNC Gene Report: STAT4 (HGNC:11365)</a>
+    </aside>
+
+    <div class="widget" id="w-gene-matrix">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Genetic Overlap</span>
+        <h4>Shared Risk-Gene Pleiotropy Explorer (Table 367-2)</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Filter by gene or disease to visualize how single susceptibility loci in Table 367-2 confer overlapping risk across multiple ADs.</p>
+      </div>
+    </div>
+
+    <div class="table-block" id="table-367-2" data-filter>
+      <p class="table-cap"><span class="t-label">Table 367-2</span><span class="t-title">Genetic Polymorphisms Associated with Autoimmune Disease Risk</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th scope="col">GENE</th>
+      <th scope="col">DISEASE ASSOCIATIONS WITH SOME ADs</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <th scope="row"><em>HLA-DRB1</em></th>
+      <td>MS, RA, T1DM, JIA, IIM, IBD, Graves’ disease, Hashimoto’s thyroiditis, Addison’s disease</td>
+      </tr>
+      <tr>
+      <th scope="row"><em>TNF</em></th>
+      <td>SLE, RA, ankylosing spondylitis</td>
+      </tr>
+      <tr>
+      <th scope="row"><em>IL10</em></th>
+      <td>SLE, RA, MS, psoriasis</td>
+      </tr>
+      <tr>
+      <th scope="row"><em>IL2/IL2R</em></th>
+      <td>MS, RA, celiac disease, T1DM, psoriasis</td>
+      </tr>
+      <tr>
+      <th scope="row"><em>IL6</em></th>
+      <td>RA, SLE, vasculitis, JIA</td>
+      </tr>
+      <tr>
+      <th scope="row"><em>IL17A</em></th>
+      <td>SLE, RA, MS, spondyloarthropathies</td>
+      </tr>
+      <tr>
+      <th scope="row"><em>IFNG</em></th>
+      <td>SLE, RA, MS</td>
+      </tr>
+      <tr>
+      <th scope="row"><em>FOXP3</em></th>
+      <td>T1DM, autoimmune thyroid disease, MS</td>
+      </tr>
+      <tr>
+      <th scope="row"><em>TLR7</em></th>
+      <td>SLE</td>
+      </tr>
+      <tr>
+      <th scope="row"><em>IL23A</em></th>
+      <td>Graves’ disease, psoriasis, IBD, MS</td>
+      </tr>
+      <tr>
+      <th scope="row"><em>MIF</em></th>
+      <td>RA, MS, SLE</td>
+      </tr>
+      <tr>
+      <th scope="row"><em>HLA-B</em></th>
+      <td>Ankylosing spondylitis</td>
+      </tr>
+      <tr>
+      <th scope="row"><em>C4A</em></th>
+      <td>SLE</td>
+      </tr>
+      <tr>
+      <th scope="row"><em>IL33</em></th>
+      <td>RA, ankylosing spondylitis,</td>
+      </tr>
+      <tr>
+      <th scope="row"><em>STAT4</em></th>
+      <td>RA, SLE, primary Sjögren syndrome</td>
+      </tr>
+      <tr>
+      <th scope="row"><em>PTPN22</em></th>
+      <td>SLE, RA, JIA, T1DM, vasculitides, autoimmune thyroid diseases, vitiligo</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: AD, autoimmune disease; IBD, inflammatory bowel disease; IIM, idiopathic inflammatory myopathies; JIA, juvenile idiopathic arthritis; MS, multiple sclerosis; RA, rheumatoid arthritis; SLE, systemic lupus erythematosus; T1DM, type 1 diabetes mellitus.</p>
+    </div>
+
+    <p>Epigenetic factors have been implicated in early onset of some ADs, as well as in the development of lymphocyte autoreactivity and aberrant trained immunity in innate immune cells. Indeed, both metabolic and epigenetic programming characterized by various histone modifications, changes in DNA methylation, and other immunomodulatory alterations have been described in various ADs. Environmental factors that alter genes through epigenetic modifications may have subsequent effects on autoimmunity susceptibility in the offspring of individuals affected by AD.</p>
+
+    <div class="reveal" data-q="In SLE, RA, T1DM, and MS, monozygotic twins share 15–30% concordance while dizygotic twins share &lt;5%. What dual conclusion should you draw from those two numbers?">
+      <p>The gap between monozygotic (15–30%) and dizygotic (&lt;5%) concordance confirms a substantial <strong>inherited genetic contribution</strong> (with HLA haplotype as the strongest predictor). Yet because 70–85% of genetically identical twins remain discordant, <strong>epigenetic modifications, environmental “hits,” and stochastic events</strong> are equally essential to cross the threshold into overt AD.</p>
+    </div>
+
+    <h3 data-toc="Environmental Factors">ENVIRONMENTAL FACTORS</h3>
+    <p>Many studies support the concept that several “hits” from the environment, as well as poorly understood stochastic events in genetically predisposed individuals, will contribute to the development of clinically relevant AD.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Exposures &amp; Mechanisms">
+        <p>Many environmental exposures have been linked to an enhanced risk for developing clinical autoimmunity, including ultraviolet light; infections (discussed in detail later in the chapter) and mucosal dysbiosis; tobacco use; exposure to silica, solvents, pesticides, or mercury; certain dietary exposures in childhood (sugar, cow’s milk, food additives) and adulthood; various medications; and recreational drugs. The mechanisms by which environmental factors promote autoimmunity are complex and incompletely defined and include synthesis of reactive oxygen species (ROS), induction of proinflammatory pathways leading to DNA damage, lipid peroxidation that induces protein modification, and neoAg formation. These inflammatory pathways may promote activation of innate and adaptive immune responses that contribute to AD development.</p>
+      </div>
+      <div class="tab" data-label="Smoking, Silica &amp; Solvents">
+        <p>Cigarette smoking is a known risk factor for some ADs, including RA, Graves’ disease, SLE, and MS. It has been hypothesized that smoking promotes citrullination and carbamylation of proteins in the lung, which, in individuals who carry certain genetic risk alleles and synthesize autoAbs characteristic of the disease (anticitrullinated protein peptide Abs [ACPAs]) or rheumatoid factor, can promote the development of full-blown disease. Other described associations include silica and SLE and solvents and systemic sclerosis.</p>
+      </div>
+      <div class="tab" data-label="Diet &amp; Vitamin D">
+        <p>Various proinflammatory dietary factors, including the consumption of sugary beverages and red meat, have been associated with increased risk for T1DM, inflammatory bowel disease (IBD), and RA. Deficiency of vitamin D has also been associated with enhanced risk for AD, including T1DM, Crohn’s disease, SLE, and MS. Other dietary factors associated with T1DM include no breast feeding in infancy, higher gluten intake in early childhood, and lower omega-3 fatty acid intake. Overall, more research is needed to better understand the impact of diet and other environmental factors in AD risk in specific populations.</p>
+      </div>
+    </div>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Classic Exposure–Disease Pairings</p>
+      <p>Keep three high-yield associations in mind when taking an occupational and social history: <strong>tobacco smoking</strong> → RA (via pulmonary protein citrullination/carbamylation with genetic risk alleles and ACPAs/RF), Graves’ disease, SLE, and MS; <strong>silica</strong> → SLE; and <strong>solvents</strong> → systemic sclerosis.</p>
+    </aside>
+
+    <h3 data-toc="Sex &amp; X-Chromosome">SEX</h3>
+    <p>Many ADs show skewing toward enhanced incidence and prevalence in women. Sex hormones, X-chromosome dosing, presence of specific immune-related genes in sex chromosomes, and various environmental effects on sex hormones have been proposed to play important roles in modulating differences in immune responses and in autoimmunity development. Both innate and adaptive immune responses differ between healthy men and women, and this may have a significant effect in modulating autoimmunity. For example, Ag-specific responses to both foreign and self-Ags are enhanced in women compared to men, and young women appear to generate more autoAgs than young men.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Estrogen Effects</h4>
+        <p>Estrogen modulates neutrophil immunometabolism and maturation, activates B- and T-cell responses, and promotes Ab production.</p>
+      </div>
+      <div>
+        <h4>Androgen Effects</h4>
+        <p>Androgens decrease B-cell and neutrophil maturation and can suppress autoAb synthesis in SLE. However, the specific roles of sex hormones in autoimmunity need to be better defined.</p>
+      </div>
+    </div>
+
+    <aside class="callout evidence">
+      <p class="callout-title">Mechanistic Insight · Two X Chromosomes &amp; TLR-7</p>
+      <p>A higher incidence of autoimmunity has been associated with the presence of two X chromosomes (in women and in men with Klinefelter syndrome [XXY]) due to enhanced expression of X-linked immunity-related genes encoding for molecules such as Toll-like receptor (TLR)-7, TLR-8, and IRAK-1. Because TLR-7 recognizes endogenous RNA-containing self-Ags and promotes the synthesis of type I IFNs, a group of cytokines with crucial roles in SLE and other systemic ADs, this is an important putative mechanism for augmented autoimmunity risk. Indeed, a breakdown in X chromosome inactivation mechanisms has been implicated in autoimmunity.</p>
+    </aside>
+
+    <div class="reveal" data-q="Why do men with Klinefelter syndrome (XXY) share an elevated risk of autoimmunity such as SLE with women?">
+      <p>Because the risk reflects <strong>X-chromosome gene dosing</strong>, not hormones alone. Carrying two X chromosomes (and breakdown in X-chromosome inactivation) enhances expression of X-linked immunity genes including <strong>TLR-7, TLR-8, and IRAK-1</strong>. TLR-7 detects endogenous RNA-containing self-Ags and drives type I IFN synthesis, a central pathway in SLE and other systemic ADs.</p>
+    </div>
+
+    <h3 data-toc="Aging (Inflammaging)">AGING</h3>
+    <aside class="callout note">
+      <p class="callout-title">Concept · Inflammaging</p>
+      <p>Immune aging has been proposed as a mechanism promoting autoimmunity. Aging leads to accumulation of senescent innate and adaptive immune cells with proinflammatory features (<dfn data-tip="Accumulation of senescent innate and adaptive immune cells with proinflammatory features during aging.">inflammaging</dfn>). In predisposed subjects, it is considered that inflammaging may promote overt AD. Among the observed features, genomic instability, mitochondrial dysfunction, and inefficient clearance of intracellular debris, including cellular stress responses, potentiate aberrant T-cell and myeloid cell dysfunction. Immune senescence has been implicated in ADs such as RA and giant cell arteritis.</p>
+    </aside>
+  </section>
+
+  <section class="sec" id="the-innate-immune-system-and" data-toc="Innate Immunity">
+    <h2>The Innate Immune System and Autoimmunity</h2>
+    <h3 data-toc="Cell Death &amp; Clearance">ABERRANT CELL DEATH AND CELL DEATH CLEARANCE</h3>
+    <p>The innate immune system cells express a variety of sensors that can detect nucleic acids derived from exogenous and endogenous sources. Genetic, epigenetic, and environmental factors can lead to various forms of dysregulated/proinflammatory cell death and/or impaired clearance of dead cell debris. Some specific forms of cell death may particularly promote autoAg generation and induction of autoimmune responses.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Nucleic Acid Sensors</h4>
+        <p>Certain TLRs (7–9) can sense nucleic acids and may not properly distinguish between self- and microorganism-derived nucleic acids. Single-stranded RNA (TLR-7 ligand) and unmethylated CpG motifs (TLR-9 ligand) can be found as self-Ags derived from dead cells. Similarly, cytosolic sensors of DNA and RNA are widely expressed across various cell types and tissues and can detect various RNAs and DNAs (including mitochondrial DNA) that can access the cell to stimulate type I IFN synthesis and/or inflammasome assembly and secretion of proinflammatory cytokines.</p>
+      </div>
+      <div>
+        <h4>Steady-State Containment</h4>
+        <p>In the steady state, however, risk of responding to self-nucleic acids is usually contained due to their instability, presence of certain DNA sequences that inhibit TLR signaling, and sequestration of nucleic acid–sensing TLRs in the endosomes. However, in genetically predisposed individuals, these mechanisms may be impaired and tolerance break may occur.</p>
+      </div>
+    </div>
+
+    <p>Factors such as ultraviolet light, infections, and other insults leading to tissue injury may promote enhanced cell death that can contribute to fueling the fire in individuals at risk. In genetically predisposed individuals, an imbalance in dead cell handling can promote the externalization and modification of DNA, RNA, and other intracellular autoAgs, leading to downstream innate and adaptive immune dysregulation, autoAb development, and the formation of immune complexes (ICs) that deposit in various organs, stimulate immune and stromal cells, and promote damage.</p>
+
+    <ol class="steps">
+      <li><b>Delayed apoptotic clearance &amp; nuclease failure</b>Delay in the engulfment of apoptotic cells by phagocytes (through genetic or acquired defects) and/or impaired function of intracellular or extracellular nucleases that can clear the nucleic acids and other cellular debris can lead to prolonged exposure of modified autoAgs.</li>
+      <li><b>Secondary necrosis</b>Furthermore, a delayed clearance of dead cells promotes the breakdown of these apoptotic cells with release of proinflammatory components and nucleic acids to the extracellular space through secondary necrosis. Indeed, abnormalities in receptors or ligands that facilitate cell death clearance are associated with increased predisposition to SLE and other ADs, both in humans and in animal models of disease.</li>
+      <li><b>Complement deficiency &amp; inflammatory cell death</b>There is a high frequency of SLE in patients with various deficiencies of complement pathway components, which is considered linked to impaired clearance of dying cells. Dysregulation of other types of cell death such as pyroptosis, necroptosis, and NETosis has been associated with autoimmune and chronic inflammatory conditions. For example, oxidation of nucleic acids by ROS or enzymes during NETosis can enhance the half-life of modified RNA and DNA and prevent their degradation.</li>
+    </ol>
+
+    <div class="widget" id="w-innate-cascade">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Interactive Pathway</span>
+        <h4>Aberrant Cell Death → Nucleic Acid Sensing Circuit</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Toggle between steady-state containment and three predisposition lesions, or tap any pathway node to read its mechanism from Chapter 367.</p>
+      </div>
+    </div>
+
+    <h3 data-toc="Innate Cells &amp; Pathways">DYSREGULATION OF INNATE IMMUNE CELLS AND INNATE IMMUNE PATHWAYS</h3>
+    <p>Many innate immune cells and/or innate immune pathways show evidence of dysregulation in patients with AD, but also in those at risk or in relatives of patients with these conditions. Dysregulation in the type I IFN pathway driven by genetic, epigenetic, and environmental factors has been proposed to play a role in the pathogenesis of several ADs and their associated organ damage, including SLE, primary Sjögren syndrome, and idiopathic inflammatory myopathies (IIMs). Type I IFNs play important roles in antiviral defense, but many of the effects of chronic exposure or enhanced cellular response to type I IFNs can promote several features characteristic of immune dysregulation in various systemic ADs. Activation of the inflammasome, complement pathway, and various mechanisms of neuro-immunomodulation in innate immune cells have also been implicated in autoimmunity initiation and perpetuation.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Neutrophils">
+        <h4>Neutrophils</h4>
+        <p>Neutrophils, the first innate immune system cellular responders to noxious stimuli, are implicated in the initiation of, perpetuation of, and organ damage in many systemic ADs. Certain proinflammatory subsets of neutrophils (<dfn data-tip="Low-density granulocytes: proinflammatory neutrophil subsets implicated in systemic AD pathogenesis.">low-density granulocytes [LDGs]</dfn>), as well as dysregulation in mechanisms of neutrophil cell death including the formation of <dfn data-tip="Neutrophil extracellular traps: meshwork of modified nucleic acids and granule proteins released during NETosis.">neutrophil extracellular traps</dfn> (NETs; a meshwork composed of various modified nucleic acids and granule proteins), have been proposed to play important roles in disease pathogenesis. Dysregulated NET formation promotes the externalization of modified autoAgs and the induction of aberrant innate and tissue stromal inflammatory responses. Abnormal NET formation and clearance have been implicated in the pathogenesis of SLE, AAV, IIM, primary antiphospholipid syndrome (APS), and RA.</p>
+      </div>
+      <div class="tab" data-label="Dendritic Cells">
+        <h4>Dendritic Cells (DCs)</h4>
+        <p>Both conventional (myeloid) DCs and plasmacytoid DCs (which synthesize large amounts of IFN-α) have been implicated in the pathogenesis of a variety of ADs, particularly SLE. While myeloid DCs can promote tolerogenic responses, such as the generation and maintenance of T regulatory cells (Tregs), their strong antigen-presenting cell (APC) capabilities can lead to priming and differentiation of autoreactive lymphocytes. Myeloid DCs have been reported to have abnormal phenotype and function in many DCs. Plasmacytoid DCs, major producers of type I IFNs in the body, have also been implicated in the pathogenesis of SLE and found to have abnormal phenotype and function in several ADs.</p>
+      </div>
+      <div class="tab" data-label="Monocytes, Mφ &amp; NK">
+        <h4>Monocytes, Macrophages, and Natural Killer (NK) Cells</h4>
+        <p>A causal link between the dysregulation of monocytes and macrophages and the development of AD has been proposed. In many ADs, these cells infiltrate affected tissues and show evidence of activation and dysregulation. Subsets of inflammatory monocytes are expanded in several ADs. Defective phagocytosis by macrophages, neutrophils, and other phagocytes has been proposed to play an important role in AD by extending the half-life of modified autoAgs. NK cells have also been reported to be dysregulated in ADs and to play a putative pathogenic role in AD.</p>
+      </div>
+      <div class="tab" data-label="Trained Immunity">
+        <h4>Trained Immunity</h4>
+        <p>This concept describes innate immune responses that are faster and more robust to a second stimulus than to the first one. Trained immunity is acquired through an initial exposure to a stimulus that triggers an immune response that “trains” the stimulated cells. This leads to significant changes in the epigenetic landscape of innate immune cells with modifications in their chromatin structure (decondensation, histone modifications that include methylation and acetylation, and DNA hypomethylation). These changes can occur in hematopoietic cells (and therefore are transmitted to their progeny) or directly in tissue-resident cells. While trained immunity can be beneficial in the case of infections, it can also lead to aberrant inflammation and autoimmunity in maladaptive conditions.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="How can deficiencies of complement components—which are typically associated with inflammation—paradoxically produce a high frequency of SLE?">
+      <p>Complement components facilitate the clearance of dying cells. When complement pathway components are deficient, <strong>apoptotic debris is not cleared promptly</strong>, leading to prolonged exposure of modified intracellular autoAgs, breakdown via secondary necrosis, and immune-complex–driven activation of nucleic acid sensors.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="the-adaptive-immune-system-and" data-toc="Adaptive Immunity">
+    <h2>The Adaptive Immune System and Autoimmunity</h2>
+    <h3 data-toc="Lymphocyte Autoreactivity">LYMPHOCYTE AUTOREACTIVITY</h3>
+    <p>Ag specificities generate randomly, and many lymphocytes can generate autoreactive responses directed at autoAgs. Several regulatory mechanisms are in place to induce self-tolerance, but if they become dysregulated, autoimmune responses can follow. Central and peripheral tolerance mechanisms exist in mammals to avoid autoreactivity.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Central Tolerance</h4>
+        <p>Among central tolerance mechanisms, autoreactive T cells and high-affinity autoreactive B cells are deleted in the thymus and the bone marrow, respectively.</p>
+      </div>
+      <div>
+        <h4>Peripheral Tolerance</h4>
+        <p>Regarding peripheral tolerance, several mechanisms have been proposed, including lymphocyte anergy due to lack of costimulation, cell death and removal of autoreactive lymphocytes, suppression of autoreactive responses by regulatory lymphocytes, and inhibitory costimulatory signals. Other factors include idiotypic network interactions (where Abs are directed against autoAbs), cytokine switching leading to immunosuppression, competition for Ag among different lymphocyte clones, and decreased frequency of lymphocyte precursors.</p>
+      </div>
+    </div>
+
+    <p>In AD, central and/or peripheral tolerance are impaired due to a variety of putative mechanisms. The break of tolerance against self-Ags can trigger and/or contribute to autoimmunity. These Ags may be found in all cell types (e.g., chromatin, DNA) or be highly specific for a specific cell type (e.g., thyroglobulin, myelin basic protein).</p>
+
+    <h4 data-toc="T Lymphocytes">T Lymphocytes</h4>
+    <p>T lymphocytes have important pathogenic roles in AD through a variety of mechanisms, including direct cell cytotoxicity, release of proinflammatory cytokines, reactive nitrogen or oxygen species, and promoting B-cell dysregulation. Abnormalities in the number and function of Tregs can have amplifying effects in autoimmunity in SLE, RA, and IBD.</p>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · The T-Cell Activation–Inhibition Balance</p>
+      <p>A tight balance must exist between T-cell-activating/costimulatory pathways and T-cell inhibitory receptors such as programmed cell death protein 1 (PD-1) and cytotoxic T lymphocyte-associated antigen 4 (CTLA-4) and T-cell-related cytokines (interleukin [IL]-2, IL-6, IL-17, IL-33) to prevent the development of autoimmunity. As such, dysregulation in one or more of these pathways, in a predisposed host, may promote immune dysregulation and autoimmune responses. Polymorphisms in various genes responsible for T-cell regulation and function have been implicated in AD risk. Autoreactive CD4 and/or CD8 T cells have been described in AD, including SLE and RA. A variety of therapies that target aberrant T-cell function have been proven effective in many ADs, strongly supporting the role of T cells in autoimmunity.</p>
+    </aside>
+
+    <div class="reveal" data-q="Why might an autoreactive T cell escape deletion in the thymus yet still fail to cause disease in a healthy individual?">
+      <p>Because <strong>peripheral tolerance</strong> backs up central thymic deletion through multiple layers: lymphocyte anergy (lack of costimulation), deletion/removal of autoreactive cells, suppression by Tregs, inhibitory receptors such as <strong>PD-1 and CTLA-4</strong>, idiotypic networks, immunosuppressive cytokine switching, competition for Ag, and low precursor frequency. Disease develops when this balance tips in a predisposed host.</p>
+    </div>
+
+    <h4>B Cells and AutoAbs</h4>
+    <div class="compare">
+      <div>
+        <h4>Natural AutoAbs</h4>
+        <p>Abs that react with self-molecules can be detected in healthy individuals. These so-called <dfn data-tip="Primarily IgM, unmutated V(D)J, moderate affinity; present in healthy individuals for infection defense and homeostasis.">natural autoAbs</dfn> are primarily IgM, are encoded by unmutated V(D)J genes, and display a moderate affinity for self-Ags. They are considered to provide a first line of defense against infections as well as contributing to the immune system’s homeostasis.</p>
+      </div>
+      <div>
+        <h4>Pathogenic High-Affinity AutoAbs</h4>
+        <p>On the other hand, high-affinity, somatically mutated IgG autoAbs can perturb various homeostatic pathways, including cell clearance, cell effector functions, and Ag-receptor signaling. These pathogenic high-affinity autoAbs found in AD can form through somatic-hypermutation, class-switch DNA recombination, and Ag-driven clonal selection.</p>
+      </div>
+    </div>
+
+    <p>AutoAbs are ubiquitous in AD, and they play important roles in disease diagnosis and, in some cases, assessment of disease severity. IgA autoAbs have also been described to play a putative role in AD, particularly in conditions where mucosal immune responses are proposed to play pathogenic roles. Some autoAbs can be pathogenic in a variety of different ways, including interfering with the function of various cells or soluble molecules, activation of inflammatory cascades through the complement pathway, opsonization of cells or various soluble factors, and activation of cells through the promotion of IC formation by engaging activating Fc receptors. Of interest, autoAbs not only develop in patients with AD but also are more likely to develop in their family members. In other cases, autoAbs are used as diagnostic tools or as markers of disease activity or worse disease outcomes, but a specific pathogenic role has not been identified. Examples of diseases that are mediated by these autoAb-related mechanisms are listed in Table 367-3.</p>
+
+    <div class="table-block" id="table-367-3">
+      <p class="table-cap"><span class="t-label">Table 367-3</span><span class="t-title">Examples of Autoantibody-Mediated Disease Mechanisms</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th scope="col">DISEASE</th>
+      <th scope="col">AUTOANTIBODIES</th>
+      <th scope="col">PATHOGENIC MECHANISM</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <th scope="row">Rheumatoid arthritis</th>
+      <td>ANCA, anti-carbamylated Abs, rheumatoid factor</td>
+      <td>Osteoclast activation promoting bone resorption; activation of macrophages, synovial fibroblasts, neutrophils, mast cells, DCs, platelets; immune complex formation with modified autoAgs with activating properties</td>
+      </tr>
+      <tr>
+      <th scope="row">Systemic lupus erythematosus</th>
+      <td>Anti-RNP, anti-dsDNA, etc.</td>
+      <td>Formation of immune complexes with activation of various immune cells; deposition of immune complexes in tissue promoting tissue damage; induction of type I IFNs through immune complex formation</td>
+      </tr>
+      <tr>
+      <th scope="row">Goodpasture’s disease</th>
+      <td>Anti-type IV collagen Abs</td>
+      <td>Abs target basal membrane and promote kidney and lung injury</td>
+      </tr>
+      <tr>
+      <th scope="row">T1DM</th>
+      <td>Anti-insulin, glutamic acid decarboxylase, protein tyrosine phosphatase</td>
+      <td>Association with insulitis and diabetes onset</td>
+      </tr>
+      <tr>
+      <th scope="row">Pernicious anemia</th>
+      <td>Anti–parietal cell antibodies</td>
+      <td>Damage to parietal cells by Abs leads to lack of intrinsic factor</td>
+      </tr>
+      <tr>
+      <th scope="row">Idiopathic inflammatory myopathies</th>
+      <td>Anti-aminoacyl-transfer RNA synthetase Abs, anti-Mi2, anti-MDA5, anti-TIF1 gamma, anti-HMGCR, etc.</td>
+      <td>Activation of inflammatory immune cells, NET formation, induction of muscle atrophy pathways, induction of ROS</td>
+      </tr>
+      <tr>
+      <th scope="row">Sjögren syndrome</th>
+      <td>Anti-Ro, anti-La, rheumatoid factor</td>
+      <td>Anti-Ro Abs can induce neonatal lupus in offspring of SLE and Sjögren patients. IgG anti-Ro can cross the placenta and damage the fetal heart, inducing congenital heart block</td>
+      </tr>
+      <tr>
+      <th scope="row">ANCA-associated vasculitis</th>
+      <td>Anti-myeloperoxidase; anti-proteinase 3</td>
+      <td>Induction of NET, activation of neutrophils, endothelial cell damage</td>
+      </tr>
+      <tr>
+      <th scope="row">Graves’ disease</th>
+      <td>Anti-TSHR</td>
+      <td>Anti-TSHR Abs target TSHR on thyroid cells, leading to enhanced thyroid hormones’ synthesis</td>
+      </tr>
+      <tr>
+      <th scope="row">Hashimoto’s thyroiditis</th>
+      <td>Anti-thyroid peroxidase and anti-thyroglobulin</td>
+      <td>AutoAbs promote complement fixation to thyroid cells, leading to proinflammatory responses and T-cell-mediated cytotoxic injury of thyroid cells</td>
+      </tr>
+      <tr>
+      <th scope="row">Myasthenia gravis</th>
+      <td>Anti-acetylcholine receptor</td>
+      <td>Antagonizes acetylcholine receptor on cells</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: Abs, antibodies; Ags, antigens; ANCA, antineutrophil cytoplasmic antibody; DCs, dendritic cells; dsDNA, double-stranded DNA; HMGCR, hydroxymethylglutaryl coenzyme A reductase; IFN, interferon; IgG, immunoglobulin G; MDA5, melanoma differentiation-associated protein 5; NET, neutrophil extracellular trap; RNA, ribonucleic acid; RNP, ribonucleoprotein; ROS, reactive oxygen species; SLE, systemic lupus erythematosus T1DM, type 1 diabetes mellitus; TIF1, transcription intermediary factor 1; TSHR, thyroid-stimulating hormone receptor.</p>
+    </div>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>In the Rheumatoid arthritis row, the book prints <span class="book-as-printed">ANCA, anti-carbamylated Abs, rheumatoid factor</span>; it should read <strong>ACPA (anti-citrullinated protein antibodies), anti-carbamylated Abs, rheumatoid factor</strong>. The prose below Table 367-3 describes ACPAs (not ANCA) promoting macrophage, synovial fibroblast, and osteoclast activation in RA.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/22505457/">Harre et al., J Clin Invest 2012 (PMID 22505457)</a>
+    </aside>
+
+    <div class="widget" id="w-autoab-matcher">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · AutoAb &amp; Cytokine Lab</span>
+        <h4>Autoantibody Mechanism Matcher &amp; Cytokine Target Filter</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Practice matching signature autoAbs to their pathogenic or clinical associations (Table 367-3 &amp; prose), or explore cytokine and B-cell therapeutic targets.</p>
+      </div>
+    </div>
+
+    <p>In several organ-specific and systemic ADs, distinct autoAgs that are targeted by the immune system have been described.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Thyroid, Muscle &amp; Heart">
+        <p>For example, in Graves’ disease (an autoimmune condition that leads to hyperthyroidism and ophthalmopathy), autoAbs are directed against thyroid-stimulating hormone (TSH) receptor on thyroid cells, and engagement of this receptor leads to enhanced thyroid hormone synthesis. In turn, it has been proposed that TSH receptor and MHC class II complexes present on thyroid epithelial cells can induce autoAb synthesis through presentation of cryptic epitopes.</p>
+        <p>In Hashimoto’s thyroiditis, there is formation of autoAbs to thyroid peroxidase and thyroglobulin that promote complement fixation to thyroid cells, leading to a proinflammatory response and T-cell-mediated cytotoxic injury of thyroid cells. In myasthenia gravis, autoAbs can interact and disrupt the function of the acetylcholine receptor, muscle-specific kinase receptor, and other cell surface receptors in the postsynaptic muscle membrane, leading to muscle weakness. Cardiac myosin has been identified as an important autoAg in myocarditis.</p>
+      </div>
+      <div class="tab" data-label="T1DM, MS, GI &amp; Liver">
+        <p>In T1DM, autoAbs that target β-cell antigens lead to destruction of pancreatic cells that synthesize insulin. Individuals at risk of developing T1DM already can have detectable islet-antigen-specific Abs preceding clinical disease by several years, and their titers may increase as risk of disease progresses. Abs to other autoAgs besides insulin can be detected in this disease and include glutamic acid decarboxylase and insulinoma Ag. Those that develop Abs to multiple targets have a higher risk of evolving into clinically apparent T1DM.</p>
+        <p>In MS, autoAbs to myelin basic protein (MBP) and myelin oligodendrocyte glycoprotein and higher frequencies of T cells that are specific for MBP have been detected and considered pathogenic. In addition, myelin-specific and lipid-specific Abs that can fix complement and induce Ab-dependent cytotoxicity have been described in MS.</p>
+        <p>In pernicious anemia/autoimmune gastritis, the most common cause for vitamin B<sub>12</sub> deficiency and the end stage of autoimmune gastritis, there is autoAb production and T-cell responses to gastric parietal cells that make intrinsic factor, the protein that promotes absorption of vitamin B<sub>12</sub> by the intestine. This immune-mediated destruction of gastric parietal cells (targeting the H<sup>+</sup>/K<sup>+</sup>-ATP in their cell membranes) reduces their ability to secrete intrinsic factor in the stomach. Between 70 and 90% of patients with pernicious anemia have autoAbs to these structures. In primary biliary cholangitis, elevated levels of antimitochondrial (primarily to pyruvate dehydrogenase complex) Abs are characteristic and can precede disease onset by a decade, although whether they have a pathogenic role remains unclear.</p>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>The book prints <span class="book-as-printed">H<sup>+</sup>/K<sup>+</sup>-ATP</span>; the parietal cell proton pump enzyme should read <strong>H<sup>+</sup>/K<sup>+</sup>-ATPase</strong>.</p>
+          <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/27538411/">Toh, Immunol Res 2017 (PMID 27538411)</a>
+        </aside>
+      </div>
+      <div class="tab" data-label="RA, IIM &amp; Preclinical Abs">
+        <p>AutoAbs that recognize citrullinated peptides (ACPA), carbamylated peptides, and IgG (rheumatoid factor) are characteristic of many patients with RA and are associated with worse prognosis. The presence of ACPAs is quite specific for RA, and these autoAbs can be detected in serum of individuals up to a decade before diagnosis. A role for lung and synovial NETs in generating citrullinated and carbamylated autoAgs and promoting autoAb formation has been reported. ACPAs can be directly pathogenic in RA and promote macrophage, synovial fibroblast, and osteoclast activation and NET formation, promoting inflammation and bone damage. Furthermore, anticarbamylated peptide autoAbs are associated with bone damage in RA.</p>
+        <p>Myositis-specific autoantibodies (MSAs) are present in most juvenile and adult cases of IIM. Some interesting examples for associations of autoAbs with disease manifestations arise in these group of muscle diseases. For example, in adult IIM, anti-TIF1γ Abs are associated with myositis-associated cancer, anti-HMGCR Abs with statin-induced myositis, and anti-cN1A Abs with inclusion body myositis. In SLE, Sjögren syndrome, RA, systemic sclerosis, and celiac disease, autoAbs can be detected in serum harvested years before clinical diagnosis of AD is made. It is important to emphasize that the autoAgs associated with many ADs remain unknown.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A woman with Sjögren syndrome and a man with Graves’ disease both carry pathogenic IgG autoAbs. Contrast the clinical mechanism of anti-Ro in pregnancy, anti-TSHR in Graves’, and anti-AChR in myasthenia gravis.">
+      <p><strong>Same immunoglobulin class, three distinct actions:</strong> <em>Anti-TSHR</em> in Graves’ engages TSHR on thyroid cells, leading to enhanced thyroid hormone synthesis; <em>anti-acetylcholine receptor</em> in myasthenia gravis antagonizes the receptor on postsynaptic muscle membranes; and <em>IgG anti-Ro</em> crosses the placenta from mothers with SLE or Sjögren syndrome to induce neonatal lupus and damage the fetal heart, causing congenital heart block.</p>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Expanded · Pathogenic</span>
+        <h4>Age-Associated B Cells (ABCs)</h4>
+        <p><dfn data-tip="Age-associated B cells: expanded pathogenic B-cell population driving cytokines, autoAbs, and T-cell stimulation.">Age-associated B cells (ABCs)</dfn> represent a distinct B-cell population that is found expanded in several ADs such as SLE, MS, and RA. ABCs have pathogenic roles in these conditions, through cytokine and autoAb production and T-cell stimulation.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Refractory · Maintenance</span>
+        <h4>Long-Lived Plasma Cells</h4>
+        <p>Autoreactive long-lived plasma cells, which are more refractory to conventional immunosuppression than other cells, are considered to have an essential role in the maintenance of AD and, potentially, in the development of disease flares.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Regulatory · Protective</span>
+        <h4>Regulatory B Cells (Bregs)</h4>
+        <p>On the other hand, <dfn data-tip="Regulatory B cells: suppress immune responses and restrain tissue pathology.">regulatory B cells (Bregs)</dfn> suppress immune responses and can restrain tissue pathology; as such, their dysfunction may be implicated in autoimmunity predisposition and propagation. Dysregulation of B-cell and plasma cell subsets appears to be a shared feature among many ADs.</p>
+      </div>
+    </div>
+
+    <h4>Immune Complexes (ICs)</h4>
+    <aside class="callout note">
+      <p class="callout-title">Pathogenic Role · Immune Complexes (ICs)</p>
+      <p>ICs have a key role in many ADs, especially those that affect the kidney. They can also modulate immune function in direct and indirect ways, including promoting the uptake of nucleic acids into innate immune cells where they stimulate type I IFN synthesis. ICs can stimulate many immune and stromal cells, producing immune stimulation and tissue damage (Table 367-3).</p>
+    </aside>
+
+    <h4>Inflammatory Cytokines</h4>
+    <p>Inflammatory cytokines including TNF, IL-1b, IL-6, IL-17, and type I IFNs are involved in the development and perpetuation of various ADs. Indeed, discoveries related to the role of cytokines in AD have led to major therapeutic advances.</p>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Cytokine &amp; JAK Blockade</span>
+        <h4>TNF &amp; Type I IFN Pathways</h4>
+        <p>For example, blocking TNF is highly effective in significant percentages of patients with RA, psoriasis, seronegative spondyloarthropathies, and IBD. Identifying type I IFNs as major players in autoimmunity has led to the development and use of strategies to downregulate downstream signaling pathways for this group of cytokines. This has included the use of Janus kinase (JAK) inhibitors in several ADs such as RA, psoriatic arthritis, IBD, SLE, and primary Sjögren syndrome, as well as in some organ-specific ADs such as vitiligo and alopecia areata. Drugs that specifically target type I IFN receptor or type I IFNs themselves are being used in the clinic or tested in clinical trials.</p>
+      </div>
+      <div class="card">
+        <span class="tag">T- &amp; B-Cell Targeting</span>
+        <h4>IL-17/IL-23/IFN-γ &amp; CD19/CD20/BLyS</h4>
+        <p>Other drugs that target aberrant T-cell responses and their downstream effects, including IL-17, IL-23, IL-12/23, and IFN-γ, are also available for use or are being developed. Furthermore, therapies that target abnormal B-cell and plasma cell responses, including anti-CD19, anti-CD20, and anti-BLys, have been developed and approved for SLE, RA, and/or AAV or are being tested in clinical trials.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="How do natural autoAbs differ from pathogenic autoAbs, and why do autoreactive long-lived plasma cells complicate long-term immunosuppression?">
+      <p><strong>Natural autoAbs</strong> are primarily IgM, encoded by unmutated V(D)J genes, moderate-affinity, and support homeostasis and first-line infection defense. <strong>Pathogenic autoAbs</strong> are typically high-affinity, somatically mutated IgG generated via somatic hypermutation, class-switch DNA recombination, and Ag-driven clonal selection. <strong>Long-lived plasma cells</strong> are more refractory to conventional immunosuppression than other lymphocytes, sustaining AD and potentially driving flares.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="some-proposed-specific-mechanisms-that" data-toc="Specific Triggers">
+    <h2>Some Proposed Specific Mechanisms That Promote Autoimmunity</h2>
+    <h3 data-toc="Infections &amp; Autoimmunity">INFECTIONS AND AUTOIMMUNITY</h3>
+    <p>Infections have been extensively described as triggers of AD and as inducers of clinical flares in people with established autoimmunity. Various mechanisms have been proposed, including molecular mimicry, release of hidden self-Ags, epitope spreading, adjuvant effects, epigenetic modifications, and dysregulation of innate immune responses triggered, for example, by direct viral damage.</p>
+
+    <h4>Molecular Mimicry, Bystander Mechanisms, and Epitope Spreading</h4>
+    <div class="tabs">
+      <div class="tab" data-label="Mimicry &amp; Spreading">
+        <p><dfn data-tip="Cross-reactivity between self-epitopes and structurally similar microbial Ags presented by APCs.">Molecular mimicry</dfn> may play a potential role in a variety of ADs; here, self-epitopes that share structural similarities to microbial Ags are presented by APCs. A well-established example of molecular mimicry is rheumatic fever, where Abs to the M-protein of group A <i>Streptococcus</i> cross-react with myosin, laminin, and other proteins present in the heart, as well as with neuronal Ags. When these Abs deposit in the heart, they can initiate an inflammatory response, leading to carditis and valvular damage, whereas their deposit in the brain can promote Sydenham’s chorea, a specific manifestation of rheumatic fever.</p>
+        <p>Ab deposition can also lead to enhanced cell death with new autoAg release and a perpetuation of a vicious inflammatory cycle. In this case, during <dfn data-tip="Expansion of autoimmune responses to self-epitopes distinct from the initiating microbial epitope.">epitope spreading</dfn>, autoimmune responses develop to self-epitopes that are different from the initiating microbe-specific epitope during an infection.</p>
+      </div>
+      <div class="tab" data-label="Viruses, Dysbiosis &amp; SuperAgs">
+        <p>Several viral infections have been hypothesized to trigger autoimmunity through molecular mimicry and/or epitope spreading, including Epstein-Barr virus (EBV; linked to SLE, MS, RA, celiac disease, and Sjögren syndrome), coxsackievirus (linked to myocarditis, Hashimoto’s thyroiditis, and T1DM), and influenza A virus (linked to T1DM and IgA vasculitis [Henoch-Schönlein]). Besides molecular mimicry, EBV has been linked to MS through reprogramming of B cells that have been latently infected. Molecular mimicry has also been associated with the etiology of RA, including a potential role for <i>Porphyromonas gingivalis</i> through the generation of enzymes that promote Ag citrullination in the gingiva. Gastrointestinal dysbiosis may also play a role in the development of the early stages of RA.</p>
+        <p>Microbial <dfn data-tip="Microbial molecules (e.g., staphylococcal protein A and enterotoxins) activating T and B cells independently of Ag specificity.">superAgs</dfn>, including staphylococcal protein A and staphylococcal enterotoxins, can stimulate a broad number of T and B cells by interacting with immune receptors, independent of Ag specificity. If autoreactive lymphocytes express these receptors, autoimmune responses may be triggered through these bacterial molecules.</p>
+      </div>
+      <div class="tab" data-label="Bystander, Adjuvant &amp; SARS-CoV-2">
+        <p>Another mechanism by which infections have been implicated in autoimmunity is by enhancing the immunogenicity of autoAgs through innate immune signals triggered by the microbe or its products. This bystander mechanism is many times mediated by cytokine release and activation of autoreactive lymphocytes. Infections can also promote an adjuvant effect, when the microbial Ag activates innate immunity to self-organs, as supported by animal models of RA and MS.</p>
+        <p>It is important to note that, often, the link between infections and AD development is circumstantial and causality has not been proven. Support of causality has come from animal models, such as the case of autoimmune myocarditis triggered by coxsackievirus B3 or cytomegalovirus. More recently, SARS-CoV-2 infection has been linked to myocarditis development, autoAb synthesis, and, in some cases, new-onset autoimmunity including APS, multisystem inflammatory syndrome in children (MIS-C), Kawasaki disease, and Guillain-Barré syndrome.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient develops rheumatic fever after group A <em>Streptococcus</em> pharyngitis, and later shows antibodies targeting cardiac epitopes unrelated to the M-protein. Contrast molecular mimicry, epitope spreading, and microbial superAg activation.">
+      <p><strong>Molecular mimicry</strong> starts when Abs to the streptococcal M-protein cross-react with structurally similar host proteins (myosin, laminin, neuronal Ags). <strong>Epitope spreading</strong> occurs next as Ab-driven cell death exposes new self-epitopes distinct from the initiating microbial epitope. By contrast, <strong>superAgs</strong> (such as staphylococcal protein A and enterotoxins) bypass Ag specificity altogether, broadly stimulating T and B cells through immune receptors.</p>
+    </div>
+
+    <h4>The “Hygiene Hypothesis”</h4>
+    <aside class="callout note">
+      <p class="callout-title">Epidemiologic Hypothesis · Microbial Regulation</p>
+      <p>This hypothesis is linked to the role of parasites in preventing autoimmune and allergic responses in developing countries, where the prevalence of parasitic infections is high. This mechanism has been implicated in potential higher risk for certain ADs in developed countries with less prevalence of various infections with parasites, viruses, and bacteria known to dampen immune responses or shift to anti-inflammatory milieus by stimulation of immune regulatory pathways. This may apply to both pathogenic microbes and gut commensal bacteria. This hypothesis may help explain geographical variations in the distribution of some ADs. While the hygiene hypothesis is supported by epidemiologic data, the mechanisms triggering this immunosuppressive effect remain to be better characterized.</p>
+    </aside>
+
+    <h4>Sequestered AutoAg Exposure from Immune-Privileged Sites</h4>
+    <p>This phenomenon has been proposed to protect vital tissues and organs (eye, brain, and testis) from injury by inflammatory responses directed at foreign microbial antigens. This special immunologic status is associated with long survival rates of allografts and xenografts, when compared to nonprivileged sites.</p>
+    <div class="compare">
+      <div>
+        <h4>Eye Immune Privilege</h4>
+        <p>The eye is considered an immune-privileged site as an evolutionary mechanism to prevent vision loss from inflammatory injury. A variety of mechanisms in the eye confer immune privilege (immunosuppressive cytokines, low MHC expression, lack of lymphatic drainage).</p>
+      </div>
+      <div>
+        <h4>Testis Immune Privilege</h4>
+        <p>Immune privilege in the testis confers protection from systemic immune attack to preserve male fertility. Several mechanisms have been proposed to play a role, including physical structure, local anti-inflammatory milieu (including sex hormones), and systemic immune tolerance.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Contrast how the “hygiene hypothesis” and immune-privileged sites (eye, brain, testis) protect against autoimmune injury, and note what limits the hygiene hypothesis.">
+      <p>The <strong>hygiene hypothesis</strong> proposes that systemic exposure to parasites, viruses, bacteria, and gut commensals dampens immune responses or shifts toward anti-inflammatory regulatory pathways (helping explain geographical variation in ADs), though its exact immunosuppressive mechanisms remain to be better characterized. By contrast, <strong>immune-privileged sites</strong> shield specific vital organs locally—for example, immunosuppressive cytokines, low MHC expression, and lack of lymphatic drainage in the eye, and physical structure, local anti-inflammatory milieu (including sex hormones), and systemic tolerance in the testis.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="paraneoplastic-syndromes-cancer-and" data-toc="Paraneoplastic &amp; Iatrogenic">
+    <h2>Paraneoplastic Syndromes, Cancer, and Autoimmunity</h2>
+    <p>Various tumor Ags can be targets of adaptive autoimmunity; these can include Ags expressed in nonmalignant cells within the tumor. A variety of cancers are associated with autoimmune responses that present as paraneoplastic syndromes and other autoimmune responses. Frequently, these syndromes can present before the diagnosis of the underlying neoplasia. A variety of mechanisms have been implicated, including disruption of central tolerance, peripheral immune dysregulation, and modification of self-Ags with cross-reactivity.</p>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Paraneoplastic Conditions</span>
+        <h4>Recognized Autoimmune Syndromes</h4>
+        <p>Some paraneoplastic autoimmune conditions include Lambert-Eaton myasthenic syndrome, paraneoplastic pemphigus, dermatomyositis, Sweet’s syndrome, thymoma-associated multiorgan autoimmunity, autoimmune hemolytic anemia, immune thrombocytopenia, vitiligo, and thyroiditis.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Associated Neoplasms &amp; Prognosis</span>
+        <h4>Common Cancers &amp; Dual Impact</h4>
+        <p>Cancers commonly associated with autoimmunity include melanoma, thyroid cancer, and non-small-cell lung cancer. In some cases, these events may be associated with favorable disease outcomes that may suggest a beneficial effect from the autoimmune response. The autoimmune manifestations can be severe, and management of these patients is difficult given the coexistent malignancy.</p>
+      </div>
+    </div>
+
+    <aside class="callout case">
+      <p class="callout-title">Clinical Example · Paraneoplastic Encephalitis</p>
+      <p>One specific example is the development of encephalitis through generation of Abs to <i>N</i>-methyl-D-aspartate glutamate receptor in women affected by ovarian cancer.</p>
+    </aside>
+
+    <h3 data-toc="Iatrogenic Autoimmunity">IATROGENIC AUTOIMMUNITY</h3>
+    <div class="compare">
+      <div>
+        <h4>Checkpoint Inhibitors</h4>
+        <p>Immune checkpoint inhibitors (ICIs) have revolutionized cancer treatment. They act by blocking inhibitory molecules involved in regulating T lymphocytes, promoting the destruction of tumors by the adaptive immune system. <dfn data-tip="Immune-related adverse events: tissue-specific autoimmune toxicities from ICI therapy.">Immune-related adverse events (irAEs)</dfn> have been described as toxic complications related to tissue-specific autoimmunity from the use of ICIs, and they can persist after withholding therapy and using immunomodulatory therapy to control them. Among these complications, DM, arthritis, thyroiditis, and colitis are prevalent. Up to 85% of individuals treated with an ICI may develop irAEs. Most of these are mild, and overall survival and time to malignancy progression are not influenced by the development of these immune complications.</p>
+      </div>
+      <div>
+        <h4>Drug-Induced Autoimmunity</h4>
+        <p>In addition to ICIs, many drugs have been linked to the development of autoimmunity. These include antibiotics, antihypertensives, antiarrhythmics, TNF inhibitors, and antiseizure medications, among many others. Drug-induced lupus is a well-described entity, and patients developing this condition have characteristic detection of antihistone Abs. In many cases, discontinuation of the drug may be sufficient for symptoms to be abrogated or decreased.</p>
+      </div>
+    </div>
+
+    <div class="widget" id="w-trigger-lab">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Bedside Walkthrough</span>
+        <h4>Trigger Attribution &amp; Iatrogenic Autoimmunity Cases</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Work through three Chapter 367 clinical cases to separate molecular mimicry, paraneoplastic syndromes, ICI-related irAEs, and classic drug-induced lupus.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Compare how ICI-induced irAEs and classic drug-induced lupus differ in typical persistence after stopping the offending drug, characteristic autoAb (for lupus), and prognostic meaning for cancer patients.">
+      <p><strong>ICI-related irAEs</strong> occur in up to 85% of treated patients (most mild: DM, arthritis, thyroiditis, colitis), <em>can persist</em> even after withholding the ICI and using immunomodulatory therapy, and do not influence overall survival or time to malignancy progression. In contrast, <strong>drug-induced lupus</strong> (triggered by drugs such as antibiotics, antihypertensives, antiarrhythmics, TNF inhibitors, and antiseizure agents) characteristically displays <strong>antihistone Abs</strong>, and discontinuing the drug is often sufficient to abrogate or decrease symptoms.</p>
+    </div>
+
+    <h3 data-toc="Prevention &amp; Treatment">PREVENTION AND TREATMENT OF AUTOIMMUNITY</h3>
+    <p>The hope is that better understanding of the pathophysiology of overt development of ADs and their associated organ damage will lead to primary or secondary prevention strategies in conditions such as T1DM, RA, and SLE.</p>
+
+    <aside class="callout evidence">
+      <p class="callout-title">Prevention Trials &amp; Early-Intervention Prerequisite</p>
+      <p>One promising example is where infants at risk of developing multiple T1DM autoAbs and clinical disease are being studied to determine if certain interventions (oral insulin) can delay or stop progression to overt disease. Studies have also been performed on people considered at risk for RA to assess delayed disease progression, but more studies are needed to better characterize the utility of these preventive strategies. Overall, opportunities to initiate early therapy depend on the availability of serologic tests that can predict disease, to initiate treatments that have a good efficacy-to-safety ratio.</p>
+    </aside>
+
+    <p>Specific treatments for ADs are included in chapters focusing on individual diseases and include a variety of immunomodulatory agents (e.g., antimalarials) and immunosuppressive drugs (spanning those drugs with broad effects on the immune system, such as corticosteroids or cyclophosphamide, to highly specific biologic agents targeting specific cytokines or immune cells). It is the hope that the development of personalized medicine approaches will lead in the future to the specific targeting of dysregulated immune cell components while sparing other critical cells and functions of the immune system.</p>
+  </section>
+
+  <section class="sec" id="further-reading" data-toc="Further Reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Enhancing NIH Research on Autoimmune Diseases. Consensus Study Report. The National Academies of Sciences, Engineering, Medicine, 2022.</li>
+      <li>Gupta S, Kaplan MJ: Bite of the wolf: Innate immune responses propagate autoimmunity in lupus. J Clin Immunol 131:e144918, 2021.</li>
+      <li>Johnson D, Jang W: Infectious diseases, autoantibodies and autoimmunity. J Autoimm 137:102962, 2023.</li>
+      <li>Singh N et al: Immune-related adverse events after immune check point inhibitors: Understanding the intersection with autoimmunity. Immunol Rev 318:81, 2023.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 367 · Autoimmunity and Autoimmune Diseases">[
+        {"q": "How does autoimmunity differ from autoimmune disease (AD)?", "a": "Autoimmunity is the presence of adaptive autoAbs or T cells reactive to self-Ags—it occurs in all individuals, rises with age, and is not necessarily harmful. AD occurs when aberrant innate and adaptive tolerance breakdown causes clinically relevant tissue damage."},
+        {"q": "Approximately how many ADs have been described, and what was the estimated 2009 U.S. prevalence?", "a": "Approximately 150 organ-specific and systemic ADs have been described, with a 2009 U.S. prevalence estimate of 7.6–9.4% (~25–31 million people), likely an underestimation."},
+        {"q": "Beyond female predominance, what four additional risks cluster in an individual with an AD?", "a": "High risk of developing another AD, having family members who develop autoimmunity, developing certain cancers, and developing premature cardiovascular disease."},
+        {"q": "What are the monozygotic versus dizygotic twin concordance rates in T1DM, RA, MS, and SLE?", "a": "Monozygotic twins show 15–30% concordance whereas dizygotic twins show &lt;5% concordance, supporting both polygenic inheritance and key epigenetic/environmental effects."},
+        {"q": "Which genetic predictor is considered the best predictor of AD risk?", "a": "HLA haplotype, which is also linked to autoAb development in family members of AD patients (e.g., aberrant self-Ags presented by MHC class II)."},
+        {"q": "Name three diseases associated with the <em>STAT4</em> haplotype in Table 367-2.", "a": "RA, SLE, and primary Sjögren syndrome."},
+        {"q": "Which gene polymorphism in Table 367-2 is associated with SLE, RA, JIA, T1DM, vasculitides, autoimmune thyroid diseases, and vitiligo?", "a": "<em>PTPN22</em>."},
+        {"q": "How is cigarette smoking hypothesized to promote full-blown RA in genetically predisposed individuals?", "a": "Smoking promotes citrullination and carbamylation of proteins in the lung, driving disease progression in individuals carrying genetic risk alleles who make ACPAs or rheumatoid factor."},
+        {"q": "Name two classic non-smoking environmental exposure–AD pairings cited in Chapter 367.", "a": "Silica exposure with SLE, and solvent exposure with systemic sclerosis."},
+        {"q": "Which dietary exposures are specifically linked to increased risk of T1DM?", "a": "Sugary beverages and red meat (also linked to IBD and RA), vitamin D deficiency, no breastfeeding in infancy, higher gluten intake in early childhood, and lower omega-3 fatty acid intake."},
+        {"q": "Why does carrying two X chromosomes (women and Klinefelter syndrome [XXY]) raise autoimmunity risk?", "a": "Enhanced expression of X-linked immune genes—including TLR-7, TLR-8, and IRAK-1—promotes recognition of endogenous RNA self-Ags and type I IFN synthesis, amplified by impaired X-chromosome inactivation."},
+        {"q": "What is inflammaging, and which two ADs are cited as examples involving immune senescence?", "a": "Aging-related accumulation of senescent, proinflammatory innate and adaptive immune cells (with genomic instability, mitochondrial dysfunction, and inefficient debris clearance), implicated in RA and giant cell arteritis."},
+        {"q": "What self-ligands are sensed by TLR-7 and TLR-9, and what normally contains their reactivity?", "a": "TLR-7 senses single-stranded RNA and TLR-9 senses unmethylated CpG motifs. Steady-state safeguards include nucleic acid instability, inhibitory DNA sequences, and endosomal sequestration of these TLRs."},
+        {"q": "Why do deficiencies in complement pathway components predispose to SLE?", "a": "Deficient complement impairs clearance of dying cells, prolonging exposure of modified autoAgs and promoting secondary necrosis."},
+        {"q": "What are low-density granulocytes (LDGs) and neutrophil extracellular traps (NETs)?", "a": "LDGs are proinflammatory neutrophil subsets; NETs are meshworks of modified nucleic acids and granule proteins whose dysregulation externalizes modified autoAgs in SLE, AAV, IIM, primary APS, and RA."},
+        {"q": "Contrast the roles of conventional (myeloid) DCs and plasmacytoid DCs in autoimmunity.", "a": "Myeloid DCs can promote tolerogenic Tregs or prime autoreactive lymphocytes via strong APC activity; plasmacytoid DCs are major producers of type I IFNs (IFN-α) implicated in SLE and other ADs."},
+        {"q": "What defines trained immunity in innate immune cells?", "a": "A faster, stronger innate response to a second stimulus than to the first, driven by epigenetic/chromatin reprogramming (decondensation, histone methylation/acetylation, DNA hypomethylation) in hematopoietic or tissue-resident cells."},
+        {"q": "Distinguish central tolerance from peripheral tolerance.", "a": "Central tolerance deletes autoreactive T cells in the thymus and high-affinity autoreactive B cells in the bone marrow. Peripheral tolerance uses anergy, cell death, regulatory lymphocytes, inhibitory costimulation, idiotypic networks, cytokine switching, clone competition, and low precursor frequency."},
+        {"q": "Contrast natural autoAbs with pathogenic high-affinity autoAbs.", "a": "Natural autoAbs are mainly IgM from unmutated V(D)J genes with moderate affinity, aiding host defense and homeostasis. Pathogenic autoAbs are high-affinity, somatically mutated IgG arising via somatic hypermutation, class-switch recombination, and clonal selection."},
+        {"q": "How do anti-TSHR autoAbs in Graves’ disease differ mechanistically from anti-acetylcholine receptor autoAbs in myasthenia gravis?", "a": "Anti-TSHR Abs stimulate the TSH receptor on thyroid cells to enhance thyroid hormone synthesis, whereas anti-acetylcholine receptor Abs antagonize the receptor on postsynaptic muscle membranes."},
+        {"q": "Which maternal autoAb crosses the placenta to cause neonatal lupus and congenital heart block?", "a": "IgG anti-Ro antibodies in offspring of patients with SLE or Sjögren syndrome."},
+        {"q": "What three clinical phenotypes are linked to anti-TIF1γ, anti-HMGCR, and anti-cN1A in adult IIM?", "a": "Anti-TIF1γ: myositis-associated cancer; anti-HMGCR: statin-induced myositis; anti-cN1A: inclusion body myositis."},
+        {"q": "How long before diagnosis can ACPAs in RA and antimitochondrial Abs in PBC be detected?", "a": "Both can be detected up to a decade before clinical disease onset (antimitochondrial Abs mainly target the pyruvate dehydrogenase complex; ACPAs are highly specific for RA and directly pathogenic)."},
+        {"q": "Name three B-cell or plasma cell subsets central to AD dysregulation.", "a": "Age-associated B cells (ABCs; expanded, pathogenic), autoreactive long-lived plasma cells (refractory to conventional immunosuppression; maintain disease/flares), and regulatory B cells (Bregs; suppress inflammation and restrain pathology)."},
+        {"q": "Contrast molecular mimicry, epitope spreading, and microbial superAgs.", "a": "Molecular mimicry involves cross-reactivity between microbial and self-epitopes (e.g., GAS M-protein and heart/brain). Epitope spreading widens immunity to new self-epitopes released after injury. SuperAgs (e.g., staphylococcal protein A, enterotoxins) activate T and B cells independently of Ag specificity."},
+        {"q": "Name the classic immune-privileged sites and mechanisms protecting the eye.", "a": "Eye, brain, and testis. Eye privilege involves immunosuppressive cytokines, low MHC expression, and lack of lymphatic drainage; testis privilege involves physical structure, local anti-inflammatory milieu (including sex hormones), and systemic tolerance."},
+        {"q": "Which autoantibody and underlying malignancy define the classic paraneoplastic encephalitis highlighted in Chapter 367?", "a": "Antibodies against the <em>N</em>-methyl-D-aspartate glutamate receptor occurring in women with ovarian cancer."},
+        {"q": "How do ICI-related irAEs compare with classic drug-induced lupus?", "a": "ICI irAEs affect up to 85% of treated patients (DM, arthritis, thyroiditis, colitis), may persist after withholding therapy and using immunomodulators, and do not affect overall survival or progression. Drug-induced lupus features antihistone Abs, and stopping the offending drug often suffices."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 367 · Autoimmunity and Autoimmune Diseases">[
+        {"q": "A 68-year-old healthy woman has incidentally detected low-titer autoantibodies on a research panel, with normal organ function and no clinical symptoms. Which statement best describes this finding?", "options": ["It represents universal autoimmunity rather than autoimmune disease because no tolerance-breaking tissue damage is present", "It confirms subclinical systemic autoimmune disease requiring immediate glucocorticoids", "It proves she has primary Sjögren syndrome because autoantibodies never occur in healthy adults", "It indicates defective central tolerance exclusively within the bone marrow"], "answer": 0, "explain": "Autoimmunity (adaptive autoAb or T-cell reactivity against self-Ags) occurs in all individuals, rises with age, and is not necessarily pathogenic. Autoimmune disease requires aberrant innate and adaptive loss of tolerance causing clinically relevant damage, so empirical immunosuppression is unwarranted."},
+        {"q": "Which pair of autoimmune conditions is correctly classified as organ-specific and systemic, respectively, according to Table 367-1?", "options": ["Systemic lupus erythematosus (organ-specific) and Hashimoto’s thyroiditis (systemic)", "Behcet’s disease (organ-specific) and vitiligo (systemic)", "Primary CNS angiitis (organ-specific) and rheumatoid arthritis (systemic)", "Ankylosing spondylitis (organ-specific) and cutaneous lupus (systemic)"], "answer": 2, "explain": "Table 367-1 places primary CNS angiitis (along with isolated aortitis, cutaneous arteritis, cutaneous leukocytoclastic angiitis, and cutaneous lupus) under organ-specific ADs, whereas RA, SLE, Behcet’s disease, and ankylosing spondylitis are systemic ADs."},
+        {"q": "In SLE, RA, T1DM, and MS, monozygotic twin concordance is 15–30% compared with &lt;5% in dizygotic twins. Which interpretation is most accurate?", "options": ["Disease susceptibility is determined solely by Mendelian monogenic inheritance", "Environmental exposures play no role once an HLA risk haplotype is present", "Epigenetic modifications account for the entirety of familial aggregation without inherited risk", "Both inherited genetic susceptibility and non-genetic factors (epigenetics, environment, stochastic events) are required"], "answer": 3, "explain": "Higher monozygotic (15–30%) than dizygotic (&lt;5%) concordance confirms a strong inherited genetic component (mostly polygenic, led by HLA), while incomplete monozygotic concordance (70–85% discordant) highlights crucial roles for epigenetic factors, environmental hits, and stochastic events."},
+        {"q": "A 42-year-old man with Klinefelter syndrome (XXY) develops photosensitive rash, arthritis, and elevated type I IFN activity. Which mechanism best explains his heightened risk compared with XY men?", "options": ["Elevated androgen levels stimulating B-cell maturation and autoAb synthesis", "Enhanced expression of X-linked immunity genes such as TLR-7, TLR-8, and IRAK-1", "Complete absence of endosomal sequestration of TLR-9 in XY men", "Lack of X-chromosome inactivation in normal Y-linked complement genes"], "answer": 1, "explain": "Two X chromosomes (in women and XXY men) raise expression of X-linked immune genes including TLR-7, TLR-8, and IRAK-1; TLR-7 senses endogenous RNA self-Ags and drives type I IFN synthesis. Androgens actually decrease B-cell/neutrophil maturation and can suppress SLE autoAb synthesis."},
+        {"q": "A patient with inherited complement pathway deficiency develops SLE. Which upstream cellular event directly connects complement loss to systemic autoimmunity?", "options": ["Accelerated thymic deletion of regulatory T cells", "Increased estrogen-mediated neutrophil maturation", "Impaired clearance of dying cells leading to prolonged autoAg exposure and secondary necrosis", "Enhanced enzymatic degradation of oxidized DNA during NETosis"], "answer": 2, "explain": "Complement components facilitate apoptotic cell clearance. Their deficiency delays dead-cell engulfment, causing secondary necrosis and release of modified nucleic acids and intracellular autoAgs that drive innate sensing, autoAb formation, and immune-complex deposition."},
+        {"q": "Which statement correctly describes trained immunity in innate immune cells?", "options": ["A faster and stronger innate response on second exposure driven by epigenetic chromatin remodeling", "Clonal selection of high-affinity somatically mutated IgG plasma cells", "Thymic deletion of self-reactive CD4<sup>+</sup> and CD8<sup>+</sup> T cells", "Cross-reactivity between streptococcal M-protein and cardiac myosin"], "answer": 0, "explain": "Trained immunity reflects epigenetic/chromatin changes (decondensation, histone methylation/acetylation, DNA hypomethylation) in hematopoietic or tissue-resident innate cells, yielding enhanced responses to a second stimulus. Clonal IgG mutation describes adaptive B cells; M-protein cross-reactivity describes molecular mimicry."},
+        {"q": "A neonate born to a mother with Sjögren syndrome presents with congenital heart block. Which maternal autoantibody mechanism accounts for this presentation?", "options": ["Anti-TSHR antibodies crossing the placenta to suppress fetal thyroid hormone synthesis", "IgG anti-Ro antibodies crossing the placenta and damaging the fetal heart", "Natural unmutated IgM autoAbs forming complement-fixing immune complexes in the placenta", "Anti-acetylcholine receptor antibodies blocking fetal neuromuscular junctions"], "answer": 1, "explain": "Table 367-3 notes that IgG anti-Ro antibodies in SLE or Sjögren syndrome cross the placenta, induce neonatal lupus, and damage the fetal heart, causing congenital heart block. Anti-TSHR stimulates thyroid hormone synthesis (Graves’), and natural IgM autoAbs are typically non-pathogenic."},
+        {"q": "Which autoantibody–clinical phenotype pairing is correct in an adult patient with idiopathic inflammatory myopathy (IIM)?", "options": ["Anti-HMGCR with inclusion body myositis", "Anti-cN1A with statin-induced myositis", "Anti-TIF1γ with myositis-associated cancer", "Antimitochondrial pyruvate dehydrogenase complex Ab with statin-induced myositis"], "answer": 2, "explain": "In adult IIM, anti-TIF1γ is linked to myositis-associated cancer, anti-HMGCR to statin-induced myositis, and anti-cN1A to inclusion body myositis. Antimitochondrial Abs targeting pyruvate dehydrogenase complex characterize primary biliary cholangitis, not IIM."},
+        {"q": "A 55-year-old woman presents with macrocytic anemia and low vitamin B<sub>12</sub> due to pernicious anemia. What proportion of pernicious anemia patients have autoAbs targeting gastric parietal cells (H<sup>+</sup>/K<sup>+</sup>-ATPase; printed as H<sup>+</sup>/K<sup>+</sup>-ATP in the book), and what key functional deficit results?", "options": ["10–25%; impaired pepsinogen activation only", "30–50%; excess gastric acid hypersecretion", "95–100%; loss of pancreatic digestive enzymes", "70–90%; reduced secretion of intrinsic factor for vitamin B<sub>12</sub> absorption"], "answer": 3, "explain": "Between 70 and 90% of patients with pernicious anemia (the end stage of autoimmune gastritis) have autoAbs targeting gastric parietal cells (H<sup>+</sup>/K<sup>+</sup>-ATPase; printed as H<sup>+</sup>/K<sup>+</sup>-ATP in the book), reducing intrinsic factor secretion and causing vitamin B<sub>12</sub> deficiency."},
+        {"q": "A patient with RA has active disease despite conventional immunosuppression. Which B-cell/plasma-cell lineage is specifically described as more refractory to conventional immunosuppression and essential to sustaining AD and flares?", "options": ["Autoreactive long-lived plasma cells", "Regulatory B cells (Bregs)", "Natural unmutated IgM-secreting B cells", "Thymic double-negative B-cell precursors"], "answer": 0, "explain": "Autoreactive long-lived plasma cells are more refractory to conventional immunosuppression than other cells and maintain AD and potentially flares. Bregs suppress immune responses rather than sustaining flares, and natural IgM autoAbs participate in homeostasis."},
+        {"q": "Following a group A <em>Streptococcus</em> infection, a patient develops acute carditis and Sydenham’s chorea, and later acquires autoantibodies against cardiac antigens unrelated to the streptococcal M-protein. Which sequence best explains the early and late phases?", "options": ["SuperAg activation followed by the hygiene hypothesis", "Molecular mimicry followed by epitope spreading", "Adjuvant effect followed by central tolerance deletion", "Immune privilege loss followed by trained immunity"], "answer": 1, "explain": "Rheumatic fever is the classic example of molecular mimicry (M-protein Abs cross-reacting with myosin, laminin, and neuronal Ags). Subsequent Ab-driven cell death exposes new self-epitopes distinct from the microbial trigger, representing epitope spreading. SuperAgs act independent of Ag specificity."},
+        {"q": "A 46-year-old smoker has periodontal disease with <em>Porphyromonas gingivalis</em> and early preclinical RA autoantibodies. How is <em>P. gingivalis</em> hypothesized to contribute to RA pathogenesis?", "options": ["Destroying endosomal TLR-7 directly inside gingival epithelial cells", "Blocking PD-1 and CTLA-4 receptors on synovial Tregs", "Generating enzymes that promote antigen citrullination in the gingiva", "Producing staphylococcal enterotoxin superAgs targeting pancreatic β cells"], "answer": 2, "explain": "Chapter 367 notes that molecular mimicry in RA includes a potential role for <em>Porphyromonas gingivalis</em> via enzymes that promote Ag citrullination in the gingiva, alongside lung citrullination/carbamylation from smoking and GI dysbiosis. PD-1/CTLA-4 blockade characterizes ICI therapy, not <em>P. gingivalis</em>."},
+        {"q": "A 24-year-old woman presents with new-onset acute encephalitis; workup reveals autoantibodies against the <em>N</em>-methyl-D-aspartate glutamate receptor. Which underlying malignancy should immediately be evaluated?", "options": ["Thyroid carcinoma", "Non-small-cell lung cancer", "Cutaneous melanoma", "Ovarian cancer"], "answer": 3, "explain": "Chapter 367 highlights encephalitis from Abs to the <em>N</em>-methyl-D-aspartate glutamate receptor in women with ovarian cancer. Melanoma, thyroid cancer, and NSCLC are common cancers linked to paraneoplastic autoimmunity broadly, but ovarian cancer is the specific classic example for anti-NMDA receptor encephalitis."},
+        {"q": "A 61-year-old man receiving an immune checkpoint inhibitor (ICI) for melanoma develops autoimmune thyroiditis and mild colitis. What should the internist counsel him regarding incidence, course, and cancer prognosis?", "options": ["irAEs occur in up to 85% of ICI-treated patients, may persist even after withholding the drug, and do not influence overall survival or time to progression", "irAEs occur in &lt;5% of patients and always reverse immediately after one day off therapy", "Classic antihistone Abs confirm ICI-induced thyroiditis and predict rapid tumor progression", "irAEs prove permanent failure of adaptive anti-tumor immunity and require lifelong cyclophosphamide"], "answer": 0, "explain": "Up to 85% of individuals treated with ICIs develop irAEs (most mild: DM, arthritis, thyroiditis, colitis), which can persist even after withholding therapy and using immunomodulators, without influencing overall survival or time to malignancy progression. Antihistone Abs characterize classic drug-induced lupus, not ICI thyroiditis."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

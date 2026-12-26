@@ -1,0 +1,898 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 370 · Rheumatoid Arthritis — Part 11</title>
+<meta name="description" content="Clinical features, extraarticular manifestations, epidemiology, HLA-DRB1 genetics, and environmental risk factors of rheumatoid arthritis.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch370-s1.js"></script>
+<style>
+  /* Scoped Slide Lab styles — strictly CSS variables */
+  #w-ra-joint-deformity .jd-layout,
+  #w-extraarticular-explorer .ea-layout,
+  #w-epi-genetics-atlas .eg-layout,
+  #w-gene-env-risk .ge-layout {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 16px;
+    align-items: start;
+  }
+  #w-ra-joint-deformity .jd-svg-wrap,
+  #w-gene-env-risk .ge-svg-wrap,
+  #w-epi-genetics-atlas .eg-svg-wrap {
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 10px;
+    min-width: 0;
+  }
+  #w-ra-joint-deformity .jd-node {
+    cursor: pointer;
+    outline: none;
+  }
+  #w-ra-joint-deformity .jd-node circle,
+  #w-ra-joint-deformity .jd-node rect {
+    fill: var(--surface);
+    stroke: var(--line-strong);
+    stroke-width: 2;
+    transition: fill 0.15s ease, stroke 0.15s ease;
+  }
+  #w-ra-joint-deformity .jd-node[data-tier="early"] circle,
+  #w-ra-joint-deformity .jd-node[data-tier="early"] rect {
+    stroke: var(--accent);
+  }
+  #w-ra-joint-deformity .jd-node[data-tier="spared"] circle,
+  #w-ra-joint-deformity .jd-node[data-tier="spared"] rect {
+    stroke: var(--good);
+    stroke-dasharray: 4 3;
+  }
+  #w-ra-joint-deformity .jd-node[data-tier="critical"] circle,
+  #w-ra-joint-deformity .jd-node[data-tier="critical"] rect {
+    stroke: var(--bad);
+  }
+  #w-ra-joint-deformity .jd-node[aria-pressed="true"] circle,
+  #w-ra-joint-deformity .jd-node[aria-pressed="true"] rect {
+    fill: var(--accent);
+    stroke: var(--ink);
+    stroke-width: 2.5;
+  }
+  #w-ra-joint-deformity .jd-node[aria-pressed="true"] text {
+    fill: var(--on-accent);
+  }
+  #w-ra-joint-deformity .jd-node:focus-visible circle,
+  #w-ra-joint-deformity .jd-node:focus-visible rect {
+    stroke: var(--ink);
+    stroke-width: 3;
+  }
+  #w-ra-joint-deformity .jd-mode-bar,
+  #w-extraarticular-explorer .ea-mode-bar,
+  #w-epi-genetics-atlas .eg-mode-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  #w-ra-joint-deformity .jd-tag,
+  #w-extraarticular-explorer .ea-tag,
+  #w-epi-genetics-atlas .eg-tag,
+  #w-gene-env-risk .ge-tag {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 2px 7px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    background: var(--surface-2);
+    color: var(--ink-soft);
+    margin-bottom: 6px;
+  }
+  #w-ra-joint-deformity .jd-tag.is-critical,
+  #w-extraarticular-explorer .ea-tag.is-critical {
+    background: var(--bad-soft);
+    border-color: var(--bad);
+    color: var(--bad);
+  }
+  #w-ra-joint-deformity .jd-tag.is-spared,
+  #w-epi-genetics-atlas .eg-tag.is-protect {
+    background: var(--good-soft);
+    border-color: var(--good);
+    color: var(--good);
+  }
+  #w-ra-joint-deformity .jd-tag.is-early,
+  #w-epi-genetics-atlas .eg-tag.is-high {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  #w-extraarticular-explorer .ea-bar-list {
+    display: grid;
+    gap: 8px;
+    min-width: 0;
+  }
+  #w-extraarticular-explorer .ea-bar-btn {
+    width: 100%;
+    text-align: left;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 9px 10px;
+    display: grid;
+    gap: 5px;
+    cursor: pointer;
+    color: var(--ink);
+  }
+  #w-extraarticular-explorer .ea-bar-btn:hover {
+    border-color: var(--accent);
+    background: var(--surface-2);
+  }
+  #w-extraarticular-explorer .ea-bar-btn[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  #w-extraarticular-explorer .ea-bar-top {
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    font-size: 13.5px;
+    font-weight: 600;
+  }
+  #w-extraarticular-explorer .ea-bar-num {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--accent);
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  #w-extraarticular-explorer .ea-track {
+    display: block;
+    height: 7px;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    overflow: hidden;
+  }
+  #w-extraarticular-explorer .ea-fill {
+    display: block;
+    height: 100%;
+    background: var(--accent);
+  }
+  #w-extraarticular-explorer .ea-fill.is-bad {
+    background: var(--bad);
+  }
+  #w-extraarticular-explorer .ea-fill.is-warn {
+    background: var(--warn);
+  }
+  #w-extraarticular-explorer .ea-case-opts {
+    display: grid;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  #w-extraarticular-explorer .ea-case-opts .btn {
+    text-align: left;
+    justify-content: flex-start;
+    white-space: normal;
+    line-height: 1.35;
+    padding: 10px 12px;
+  }
+  #w-ra-joint-deformity .jd-quiz-opts {
+    display: grid;
+    gap: 7px;
+    margin-top: 10px;
+  }
+  #w-ra-joint-deformity .jd-quiz-opts .btn {
+    text-align: left;
+    justify-content: flex-start;
+    white-space: normal;
+    line-height: 1.35;
+    padding: 9px 11px;
+  }
+  #w-epi-genetics-atlas .eg-bars {
+    display: grid;
+    gap: 7px;
+    min-width: 0;
+  }
+  #w-epi-genetics-atlas .eg-bar-row {
+    width: 100%;
+    text-align: left;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 8px 10px;
+    display: grid;
+    grid-template-columns: minmax(90px, 134px) minmax(0, 1fr) 74px;
+    gap: 8px;
+    align-items: center;
+    font-size: 13px;
+    color: var(--ink);
+    cursor: pointer;
+    font-family: inherit;
+  }
+  #w-epi-genetics-atlas .eg-bar-row:hover {
+    border-color: var(--accent);
+    background: var(--surface-2);
+  }
+  #w-epi-genetics-atlas .eg-bar-row[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  #w-epi-genetics-atlas .eg-bar-row:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 1px;
+  }
+  @media (max-width: 420px) {
+    #w-epi-genetics-atlas .eg-bar-row {
+      grid-template-columns: minmax(0, 1fr) auto;
+    }
+    #w-epi-genetics-atlas .eg-bar-track {
+      grid-column: 1 / -1;
+      order: 3;
+    }
+  }
+  #w-epi-genetics-atlas .eg-bar-track {
+    position: relative;
+    height: 10px;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    min-width: 0;
+  }
+  #w-epi-genetics-atlas .eg-bar-range {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    background: var(--accent);
+  }
+  #w-epi-genetics-atlas .eg-bar-range.is-high {
+    background: var(--bad);
+  }
+  #w-epi-genetics-atlas .eg-bar-range.is-low {
+    background: var(--good);
+  }
+  #w-epi-genetics-atlas .eg-bar-val {
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    color: var(--ink-soft);
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    white-space: nowrap;
+  }
+  #w-epi-genetics-atlas .eg-allele-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+  #w-gene-env-risk .ge-controls {
+    display: grid;
+    gap: 12px;
+    min-width: 0;
+  }
+  #w-gene-env-risk .ge-group-label {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    margin: 0 0 6px;
+    display: block;
+  }
+  #w-gene-env-risk .ge-metric-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 8px;
+    margin: 10px 0;
+  }
+  #w-gene-env-risk .ge-metric {
+    padding: 8px 10px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+  }
+  #w-gene-env-risk .ge-metric .k {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+  }
+  #w-gene-env-risk .ge-metric .v {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--ink);
+    font-variant-numeric: tabular-nums;
+  }
+  #w-ra-joint-deformity .w-out,
+  #w-extraarticular-explorer .w-out,
+  #w-epi-genetics-atlas .w-out,
+  #w-gene-env-risk .w-out {
+    min-width: 0;
+  }
+</style>
+</head>
+<body data-root=".." data-ch="370" data-section="ch370-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 370</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 3</span>
+    </p>
+    <h1>Rheumatoid Arthritis</h1>
+    <div class="folio-meta">
+      <span>Rheumatoid Arthritis</span>
+      <span>Ankoor Shah, E. William St. Clair</span>
+      <span>30 min read</span>
+      <span>3 figures</span>
+    </div>
+    <p class="folio-lede">Early recognition of rheumatoid arthritis before irreversible joint damage sets in—paired with vigilance for its systemic manifestations and cardiovascular or skeletal comorbidities—transforms long-term disability into achievable remission. This opening section establishes the clinical patterns, extraarticular spectrum, global epidemiology, HLA-DRB1 immunogenetics, and gene–environment triggers that shape diagnosis and risk stratification.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Distinguish classic rheumatoid arthritis articular patterns and deformities from osteoarthritis and axial spondyloarthritis, including cervical C1–C2 risk.</li>
+        <li>Identify systemic and extraarticular manifestations—especially ILD (UIP vs NSIP), pericarditis, rheumatoid vasculitis, Felty’s syndrome vs T-LGL, and lymphoma—along with cardiovascular and osteoporosis risks.</li>
+        <li>Summarize global prevalence, declining incidence trends, and female predominance across geographic and ethnic populations.</li>
+        <li>Explain how the <em>HLA-DRB1</em> shared epitope, protective alleles, GWAS non-MHC loci (<em>PTPN22</em>, <em>PADI4</em>, <em>APOM</em>), and epigenetic marks contribute to RA risk (especially ACPA-positive disease).</li>
+        <li>Quantify the synergistic interaction between cigarette smoking and shared epitope carriage and weigh the evidence for EBV, <em>Porphyromonas gingivalis</em>, and <em>Prevotella copri</em>.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>RA is a chronic, systemic, symmetric erosive polyarthritis where early rheumatology referral and prompt DMARD initiation make low disease activity and remission achievable goals for most patients.</li>
+        <li>Extraarticular disease affects up to 40% of patients (enriched in smokers, RF/ACPA-positive disease, and early disability), while cardiovascular disease—not joint destruction—is the leading cause of death.</li>
+        <li>RA affects ~0.5–1% of adults worldwide (0.2–0.4% in many Africa/Asia studies, down to 0.1–0.2% on Fig. 370-3, and nearly 7% in some Native American tribes), with declining incidence but stable prevalence as survival improves.</li>
+        <li><em>HLA-DRB1</em> shared epitope alleles (positions 70–74) drive the strongest genetic risk (4× one allele, 8× two alleles) and may bind posttranslationally modified peptides with greater avidity, whereas &gt;100 GWAS loci explain only ~5% of genetic risk.</li>
+        <li>Cigarette smoking interacts synergistically with shared epitope alleles (jumping from 4–6× to 20–40× risk) and supports a theory linking subclinical lung immunity and autoantibodies arising more than a decade before arthritis appears.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="introduction" data-toc="Introduction">
+    <h2>Introduction</h2>
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Core Disease Definition</p>
+      <p>Rheumatoid arthritis (RA) is a chronic inflammatory disease characterized by a symmetric, erosive polyarthritis. It is the most common form of chronic inflammatory arthritis. Since persistently active RA often results in articular cartilage and bone destruction and functional disability, it is vital to diagnose and treat this disease early and aggressively before damage ensues.</p>
+    </aside>
+    <p>Although predominately affecting joints, RA is a systemic disease that may lead to a variety of extraarticular manifestations, including fatigue, subcutaneous nodules, lung involvement, pericarditis, peripheral neuropathy, vasculitis, and hematologic abnormalities.</p>
+    <div class="stats" aria-label="Modern RA paradigm shifts">
+      <div class="stat"><span class="n">2 decades</span><span class="l">Insights revolutionizing diagnosis &amp; care</span></div>
+      <div class="stat"><span class="n">ACPA &amp; RF</span><span class="l">Diagnostic &amp; prognostic autoantibodies</span></div>
+      <div class="stat"><span class="n">20 yr</span><span class="l">Marked improvement in clinical outcomes</span></div>
+      <div class="stat"><span class="n">Goal</span><span class="l">Low disease activity &amp; remission</span></div>
+    </div>
+    <p>Insights gained over the past two decades have revolutionized the contemporary paradigms for the diagnosis and management of RA. Testing for serum antibodies to <dfn data-tip="Autoantibodies directed against citrullinated proteins; serve both diagnostic and prognostic roles in RA.">anti-citrullinated protein antibodies (ACPA)</dfn> and <dfn data-tip="Autoantibody valuable alongside ACPA in diagnostic evaluation and prognosis of suspected RA.">rheumatoid factor</dfn> continues to be valuable in the diagnostic evaluation of patients with suspected RA, and these autoantibodies serve as biomarkers of prognostic significance. Advances in imaging modalities assist clinical decision-making by improving the detection of joint inflammation and monitoring the progression of damage.</p>
+    <div class="compare">
+      <div>
+        <h4>Mechanistic Advances</h4>
+        <p>The science of RA has taken major leaps forward by illuminating new disease-related genes, environmental interactions, and the molecular components and pathways of disease pathogenesis. The relative contribution of these cellular and inflammatory mediators in disease pathogenesis has been further brought to light by the efficacy of the approved biologic and targeted synthetic disease-modifying therapies. Despite these major strides, incomplete understanding of the initiating events of RA and the factors perpetuating the chronic inflammatory response remains a barrier to finding a cure.</p>
+      </div>
+      <div>
+        <h4>Contemporary Care Mindset</h4>
+        <p>The past 20 years have witnessed a remarkable improvement in the outcomes of RA. The crippling arthritis of years past is encountered much less frequently today. Much of this progress can be traced to the expanded therapeutic armamentarium and the renewed sense of urgency to identify patients earlier in the disease process, enabling prompt treatment intervention. This shift in treatment strategy dictates a new mindset for primary care practitioners—namely, one that demands early referral of patients with inflammatory arthritis to a rheumatologist for confirmation of the diagnosis and initiation of disease-modifying therapy, since delays in starting effective treatment are associated with worse outcomes. Reaching a clinical state of low disease activity and remission is now an achievable goal for most patients.</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="Why has the crippling arthritis of past decades declined sharply even though we still lack a cure for RA?">
+      <p>Two shifts drove the change: an <strong>expanded therapeutic armamentarium</strong> (biologic and targeted synthetic disease-modifying therapies) and <strong>early referral to a rheumatologist</strong> to start effective disease-modifying therapy before cartilage and bone destruction occur. A cure remains out of reach because the initiating events and factors perpetuating chronic inflammation are still incompletely understood.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="clinical-features" data-toc="Clinical Features">
+    <h2>Clinical Features</h2>
+    <div class="stats" aria-label="Typical RA presentation benchmarks">
+      <div class="stat"><span class="n">25–55 yr</span><span class="l">Rising incidence window (plateaus to 75)</span></div>
+      <div class="stat"><span class="n">&gt;1 h</span><span class="l">Morning stiffness easing with activity</span></div>
+      <div class="stat"><span class="n">&lt;10%</span><span class="l">Atlantoaxial (C1–C2) subluxation prevalence</span></div>
+      <div class="stat"><span class="n">≤40%</span><span class="l">Extraarticular disease during course</span></div>
+    </div>
+    <p>The incidence of RA increases between 25 and 55 years of age, after which it plateaus until the age of 75 and then decreases. The presenting symptoms are typically related to inflammation of the joints, tendons, and bursae. Patients often complain of early morning joint stiffness lasting &gt;1 h that eases with physical activity. The earliest involved joints are mostly the small joints of the hands and feet. The initial pattern of joint involvement may be monoarticular, oligoarticular (≤4 joints), or polyarticular (&gt;5 joints), usually in a symmetric distribution.</p>
+    <aside class="callout def">
+      <p class="callout-title">Definition · Undifferentiated Inflammatory Arthritis</p>
+      <p>Some patients with inflammatory arthritis will present with too few affected joints to be classified as having RA—so-called undifferentiated inflammatory arthritis. Those with an undifferentiated arthritis who are most likely to be diagnosed later with RA have a higher number of tender and swollen joints, test positive for serum rheumatoid factor (RF) or ACPA, and have higher scores for physical disability.</p>
+    </aside>
+
+    <p>In established RA, the most frequently involved joints are the wrists and metacarpophalangeal (MCP) and proximal interphalangeal (PIP) joints (Fig. 370-1). Distal interphalangeal (DIP) joint involvement may occur in patients with RA, but it is usually due to coexistent osteoarthritis.</p>
+
+    <div class="widget" id="w-ra-joint-deformity">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Articular Distribution &amp; Deformity Matcher</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Tap or focus a joint region on the hand schematic (or choose a site below) to inspect its hallmark finding and differential clue. Switch to <strong>Deformity Match</strong> to test yourself on classic deformities.</p>
+      </div>
+    </div>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Tendons &amp; Wrist</span>
+        <h4>Tenosynovitis &amp; Ulnar Styloid</h4>
+        <p>Flexor tendon tenosynovitis is a frequent hallmark of RA and leads to decreased range of motion, reduced grip strength, and “trigger” fingers. Flexor tendon involvement may also lead to tendon rupture, most commonly the flexor pollicis longus. Inflammation about the ulnar styloid and tenosynovitis of the extensor carpi ulnaris may cause subluxation of the distal ulna, resulting in a “piano-key movement” of the ulnar styloid.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Hands · Deformities</span>
+        <h4>Classic Irreversible Hand Deformities</h4>
+        <p>Progressive destruction of the joints and soft tissues may result in chronic, irreversible deformities. Ulnar deviation is a common deformity of long-standing RA that is caused by subluxation of the MCP joints, with subluxation, or partial dislocation, of the proximal phalanx to the volar side of the hand. Hyperextension of the PIP joint with flexion of the DIP joint (“swan-neck deformity”), flexion of the PIP joint with hyperextension of the DIP joint (“boutonnière deformity”), and subluxation of the first MCP joint with hyperextension of the first interphalangeal (IP) joint (“Z-line deformity”) also may result from damage to the tendons, joint capsule, and other soft tissues.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Feet &amp; Large Joints</span>
+        <h4>Lower Extremities &amp; Shoulders</h4>
+        <p>Although metatarsophalangeal (MTP) joint involvement is an early feature of disease, chronic inflammation of the ankle and midtarsal regions usually comes later and may lead to pes planovalgus (“flat feet”). Large joints, including the knees and shoulders, are often affected in established disease and may remain asymptomatic for many years after onset.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Spine · Red Flag</span>
+        <h4>Cervical C1–C2 vs Thoracolumbar Spine</h4>
+        <p>Atlantoaxial involvement of the cervical spine is clinically noteworthy because of its potential to cause compressive myelopathy and neurologic dysfunction. Neurologic manifestations are rarely a presenting sign or symptom of atlantoaxial disease, but they may slowly evolve over time with progressive instability of C1 on C2. The prevalence of atlantoaxial subluxation has been declining in recent years and occurs now in &lt;10% of patients. Unlike the spondyloarthritides (<a href="ch374-s1.html">Chap. 374</a>), RA rarely affects the thoracic and lumbar spine.</p>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-370-1">
+      <img src="../assets/img/ch370/fig370-1.png" alt="Clinical photograph of the dorsal aspect of a hand resting on a green-teal drape, showing pronounced swelling and prominence over the metacarpophalangeal (MCP) joints with downward step-off and angular deviation of the extended digits. The fingernails have pink polish, the third extended digit from the top wears a gold ring with a dark stone, and a small crusted skin lesion is visible over the proximal interphalangeal joint of the uppermost finger; at the lower left, a shorter digit extends downward toward another fingertip at the bottom edge of the frame." width="705" height="528">
+      <figcaption><b>Figure 370-1</b> Metacarpophalangeal joint swelling and subluxation. (Reproduced with permission from RP Usatine, MA Smith, EJ Mayeaux: The Color Atlas and Synopsis of Family Medicine, 3rd ed. New York, McGraw Hill, 2019; Fig. 97.5.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Look across the knuckle line (MCP row) rather than the fingertips: the dorsal prominence and abrupt step-off reflect volar subluxation of the proximal phalanges, producing the classic angular deviation seen in long-standing RA while the DIP joints remain comparatively spared.</p>
+      </aside>
+    </figure>
+
+    <div class="reveal" data-q="A 52-year-old woman with 2 years of seropositive RA reports new lumbar stiffness and also asks why her DIP joints look knobbly. How should you interpret both findings?">
+      <p>Neither is typical of RA synovitis itself. <strong>DIP joint involvement</strong> in patients with RA is usually due to coexistent <strong>osteoarthritis</strong>, and RA <strong>rarely affects the thoracic and lumbar spine</strong> (unlike the spondyloarthritides, <a href="ch374-s1.html">Chap. 374</a>). By contrast, cervical spine instability at <strong>C1–C2 (atlantoaxial subluxation)</strong> must always be kept in mind because progressive instability can cause compressive myelopathy.</p>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Systemic Extraarticular Burden</p>
+      <p>Extraarticular manifestations may develop during the clinical course of RA in up to 40% of patients, even prior to the onset of arthritis (Fig. 370-2). Patients most likely to develop extraarticular disease have a history of cigarette smoking, have early onset of significant physical disability, and test positive for serum RF or ACPA. Subcutaneous nodules, Sjögren’s disease, interstitial lung disease (ILD), pulmonary nodules, and anemia are among the most frequently observed extraarticular manifestations. Recent studies have shown a decrease in the incidence and severity of at least some extraarticular manifestations, particularly Felty’s syndrome and vasculitis. The most common systemic and extraarticular features of RA are described in more detail in the sections below.</p>
+    </aside>
+
+    <figure class="fig" id="fig-370-2">
+      <img src="../assets/img/ch370/fig370-2.png" alt="Anatomical anterior-view illustration of an adult male body with exposed trachea, lungs, heart, kidneys, gastrointestinal tract, and right lower-extremity skeleton, surrounded by callout labels grouped by organ system (Ocular, Oral, Neurologic, Hematologic with a circular inset depicting a red blood cell and a white blood cell, Pulmonary, Cardiac, Renal, GI, Endocrine, Skeletal, and Skin) listing extraarticular manifestations of rheumatoid arthritis." width="998" height="1134">
+      <figcaption><b>Figure 370-2</b> Extraarticular manifestations of rheumatoid arthritis.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Scan top to bottom by organ axis: ocular and oral sicca (plus periodontitis) and neurologic C1–C2 myelopathy appear superiorly, cardiopulmonary and hematologic syndromes cluster around the thorax and cell inset, and GI, endocrine, skeletal (osteoporosis), and cutaneous findings span the lower body.</p>
+      </aside>
+    </figure>
+
+    <div class="widget" id="w-extraarticular-explorer">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Extraarticular Prevalence Atlas &amp; Case Triage</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Compare the reported frequencies of systemic manifestations from the text, or switch to <strong>Case Triage</strong> to practise three rapid bedside decisions.</p>
+      </div>
+    </div>
+
+    <h3>CONSTITUTIONAL</h3>
+    <p>These signs and symptoms include weight loss, fever, fatigue, malaise, depression, and in the most severe cases, cachexia; they generally reflect a high degree of inflammation and may even precede the onset of joint symptoms.</p>
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Fever &gt;38.3°C (101°F)</p>
+      <p>In general, the presence of a fever of &gt;38.3°C (101°F) at any time during the clinical course should raise suspicion of systemic vasculitis (see below) or infection.</p>
+    </aside>
+
+    <h3>NODULES</h3>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">30–40% · Declining</span>
+        <h4>Risk Profile &amp; Sites</h4>
+        <p>Subcutaneous nodules have been reported to occur in 30–40% of patients and more commonly in those with the highest levels of disease activity, who carry the disease-related shared epitope (SE) (see below), who have a positive test for serum RF, and who show radiographic evidence of joint erosions. However, more recent cohort studies suggest a declining prevalence of subcutaneous nodules, perhaps related to early and more aggressive disease-modifying therapy. When palpated, the nodules are generally firm; nontender; and adherent to periosteum, tendons, or bursae; they develop in areas of the skeleton subject to repeated trauma or irritation such as the forearm, sacral prominences, and Achilles tendon. They may also occur in the lungs, pleura, pericardium, and peritoneum.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Complications · MTX</span>
+        <h4>Local Behavior &amp; Accelerated Nodulosis</h4>
+        <p>Nodules are typically benign, although they can be associated with infection, ulceration, and gangrene. Accelerated growth of smaller nodules may occur in up to 10% of patients taking long-term methotrexate, although the mechanisms behind this phenomenon are unclear.</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="A patient whose RA synovitis is well controlled on long-term methotrexate notices rapid enlargement of small forearm nodules. What phenomenon is this, and which local complications should still be monitored?">
+      <p>This fits <strong>accelerated nodulosis</strong>, seen in up to <strong>10%</strong> of patients taking long-term methotrexate (by unclear mechanisms). Although rheumatoid nodules are typically benign, clinicians must watch for local <strong>infection, ulceration, and gangrene</strong>.</p>
+    </div>
+
+    <h3>SJÖGREN’S SYNDROME</h3>
+    <aside class="callout def">
+      <p class="callout-title">Secondary Sjögren’s Syndrome (~10%)</p>
+      <p>Secondary Sjögren’s syndrome, or Sjögren’s disease (<a href="ch373-s1.html">Chap. 373</a>), is defined by the presence of either keratoconjunctivitis sicca (dry eyes) or xerostomia (dry mouth) in association with another connective tissue disease, such as RA. Approximately 10% of patients with RA have secondary Sjögren’s syndrome.</p>
+    </aside>
+
+    <h3>PULMONARY</h3>
+    <p>Pleuritis, the most common pulmonary manifestation of RA, may result in pleuritic chest pain and dyspnea, as well as a finding of a pleural friction rub and radiographic evidence of a pleural effusion. Pleural effusions tend to be exudative with increased numbers of monocytes and neutrophils. ILD may also occur in patients with RA and is heralded by symptoms of dry cough and progressive shortness of breath. ILD can be associated with cigarette smoking and is generally found in patients with higher disease activity, although it may be diagnosed in up to 3.5% of patients prior to the onset of joint symptoms. Recent studies have shown the overall prevalence of ILD in RA to be as high as 12%. Diagnosis is readily made by high-resolution chest computed tomography (CT) scan, which shows infiltrative opacification, or ground-glass opacities, in the periphery of both lungs.</p>
+    <div class="compare">
+      <div>
+        <h4>UIP Pattern (Usual Interstitial Pneumonia)</h4>
+        <p>Usual interstitial pneumonia (UIP) and nonspecific interstitial pneumonia (NSIP) are the main histologic and radiologic patterns of ILD. UIP causes progressive scarring of the lungs that, on chest CT scan, produces honeycomb changes in the periphery and lower portions of the lungs.</p>
+      </div>
+      <div>
+        <h4>NSIP Pattern (Nonspecific Interstitial Pneumonia)</h4>
+        <p>In contrast, the most common radiographic changes in NSIP are relatively symmetric and bilateral ground-glass opacities with associated fine reticulations, volume loss, and traction bronchiectasis. In both cases, pulmonary function testing shows a restrictive pattern (e.g., reduced total lung capacity) and a reduced diffusing capacity for carbon monoxide (DL<sub>CO</sub>).</p>
+      </div>
+    </div>
+    <p>The presence of ILD confers a poor prognosis. The prognosis of ILD in RA, however, is not quite as poor as that of idiopathic pulmonary fibrosis (e.g., usual interstitial pneumonitis) and responds better to immunosuppressive therapy (Chap. 304). Pulmonary nodules are also common in patients with RA and may be solitary or multiple. Caplan’s syndrome is a rare subset of pulmonary nodulosis characterized by the development of nodules and pneumoconiosis following silica exposure. Less commonly, RA may be associated with respiratory bronchiolitis and bronchiectasis.</p>
+    <div class="reveal" data-q="How can high-resolution CT help separate the two major RA-ILD patterns, and how does RA-ILD compare prognostically with idiopathic pulmonary fibrosis?">
+      <p><strong>UIP</strong> produces progressive scarring with <strong>honeycomb changes</strong> in the periphery and lower lung zones; <strong>NSIP</strong> shows relatively symmetric, bilateral <strong>ground-glass opacities</strong> with fine reticulations, volume loss, and traction bronchiectasis. Both yield a restrictive PFT pattern with reduced DL<sub>CO</sub>. Although ILD carries a poor prognosis in RA, it is somewhat less severe than idiopathic pulmonary fibrosis and responds better to immunosuppressive therapy.</p>
+    </div>
+
+    <h3>CARDIAC</h3>
+    <p>The most frequent site of cardiac involvement in RA is the pericardium. However, clinical manifestations of pericarditis occur in &lt;10% of patients with RA despite pericardial involvement being detectable in nearly one-half of cases by echocardiogram or at autopsy. Up to 20% of patients with RA may have asymptomatic pericardial effusions on echocardiography.</p>
+    <div class="hbars" aria-label="Pericardial detection gap in RA">
+      <div class="hbar"><span class="lab">Clinical pericarditis</span><span class="track"><span class="fill" style="--v:10%"></span><span class="val">&lt;10%</span></span></div>
+      <div class="hbar"><span class="lab">Asymptomatic effusion (echo)</span><span class="track"><span class="fill" style="--v:20%"></span><span class="val">up to 20%</span></span></div>
+      <div class="hbar"><span class="lab">Echo or autopsy involvement</span><span class="track"><span class="fill" style="--v:50%"></span><span class="val">nearly 50%</span></span></div>
+    </div>
+    <p>Cardiomyopathy, another clinically important manifestation of RA, may result from necrotizing or granulomatous myocarditis, coronary artery disease, or diastolic dysfunction. This involvement, too, may be subclinical and only identified by echocardiography or cardiac magnetic resonance imaging (MRI). Rarely, the heart muscle may contain rheumatoid nodules or be infiltrated with amyloid.</p>
+
+    <h3>VASCULITIS</h3>
+    <aside class="callout pitfall">
+      <p class="callout-title">Rare (&lt;1%) but High-Morbidity · Rheumatoid Vasculitis</p>
+      <p>Rheumatoid vasculitis (<a href="ch375-s1.html">Chap. 375</a>) typically occurs in patients with long-standing disease, a positive test for serum RF or ACPA, and hypocomplementemia. The overall incidence has decreased significantly in the past decade to &lt;1% of patients. The cutaneous signs vary and include petechiae, purpura, digital infarcts, gangrene, livedo reticularis, and in severe cases large, painful lower extremity ulcerations. Vasculitic ulcers, which may be difficult to distinguish from those caused by venous insufficiency, may be treated successfully with immunosuppressive agents including cytotoxic treatment and skin grafting in severe cases. Sensorimotor polyneuropathies, such as mononeuritis multiplex, may occur in association with systemic rheumatoid vasculitis; they usually present with new onset of numbness, tingling, or focal muscle weakness.</p>
+    </aside>
+
+    <h3>HEMATOLOGIC</h3>
+    <p>A normochromic, normocytic anemia often develops in patients with RA and is the most common hematologic abnormality. The degree of anemia parallels the degree of inflammation, correlating with the levels of serum C-reactive protein (CRP) and erythrocyte sedimentation rate (ESR). Platelet counts may also be elevated in RA as an acute-phase reactant; immune-mediated thrombocytopenia is rare.</p>
+    <div class="compare">
+      <div>
+        <h4>Felty’s Syndrome (&lt;1%, declining)</h4>
+        <p>Felty’s syndrome is defined by the clinical triad of neutropenia, splenomegaly, and nodular RA and is seen in &lt;1% of patients, although its incidence appears to be declining in the face of more aggressive treatment of the joint disease. It typically occurs in the late stages of severe RA and is more common in whites than other racial groups.</p>
+      </div>
+      <div>
+        <h4>T-Cell Large Granular Lymphocyte Leukemia (T-LGL)</h4>
+        <p>T-cell large granular lymphocyte leukemia (T-LGL) may have a similar clinical presentation and often occurs in association with RA. T-LGL is characterized by a chronic, indolent clonal growth of LGL cells, leading to neutropenia and splenomegaly. As opposed to Felty’s syndrome, T-LGL may develop early in the course of RA. Leukopenia apart from these disorders is uncommon and most often a side effect of drug therapy.</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="How do you differentiate Felty’s syndrome, T-LGL leukemia, and the most common cause of isolated leukopenia in RA?">
+      <p><strong>Felty’s syndrome</strong> (&lt;1%, declining) presents <strong>late</strong> in severe nodular RA (triad: neutropenia, splenomegaly, nodular RA; more common in whites). <strong>T-LGL</strong> also causes neutropenia and splenomegaly via <strong>clonal</strong> expansion of LGL cells, but may arise <strong>early</strong> in RA. Apart from those two disorders, leukopenia is uncommon and <strong>most often a side effect of drug therapy</strong>.</p>
+    </div>
+
+    <h3>LYMPHOMA</h3>
+    <aside class="callout evidence">
+      <p class="callout-title">Cohort Risk · 2–4× Increased Lymphoma</p>
+      <p>Large cohort studies have shown a two- to fourfold increased risk of lymphoma in RA patients compared with the general population. The most common histopathologic type of lymphoma is a diffuse large B-cell lymphoma. The risk of developing lymphoma increases if the patient has high levels of disease activity or Felty’s syndrome.</p>
+    </aside>
+
+    <h3>ASSOCIATED CONDITIONS</h3>
+    <p>In addition to extraarticular manifestations, several conditions associated with RA contribute to disease morbidity and mortality rates. They are worthy of mention because they affect chronic disease management.</p>
+    <div class="cards two">
+      <div class="card">
+        <h4>Cardiovascular Disease</h4>
+        <p>The most common cause of death in patients with RA is cardiovascular disease. The incidence of coronary artery disease and carotid atherosclerosis is higher in RA patients than in the general population even when controlling for traditional cardiac risk factors, such as hypertension, obesity, hypercholesterolemia, diabetes, and cigarette smoking. Furthermore, congestive heart failure (including both systolic and diastolic dysfunction) occurs at an approximately twofold higher rate in RA than in the general population. The presence of elevated serum inflammatory markers appears to confer an increased risk of cardiovascular disease.</p>
+      </div>
+      <div class="card">
+        <h4>Osteoporosis</h4>
+        <p>Osteoporosis is more common in patients with RA than an age- and sex-matched population, with an incidence rate of nearly double that of the healthy population and a prevalence of approximately one-third in postmenopausal women with RA. There is also an increased risk of fragility fracture, with a greater risk among women. The inflammatory milieu of the joint promotes generalized bone loss by activating osteoclasts. Both trabecular and cortical bone are affected by the inflammatory response, with cortical sites more susceptible to bone loss. Chronic use of glucocorticoids and disability-related immobility also contribute to osteoporosis. Hip fractures are more likely to occur in patients with RA and are significant predictors of increased disability and mortality rate in this disease.</p>
+      </div>
+    </div>
+
+    <aside class="callout case">
+      <p class="callout-title">Bedside Application Scenario (Applying Text Features)</p>
+      <p>A 64-year-old white man with 18 years of RF- and ACPA-positive nodular RA presents with a temperature of 38.7°C (101.7°F), a painful lower extremity ulcer, new wrist drop, neutropenia, splenomegaly, and low serum complement.</p>
+    </aside>
+    <div class="reveal" data-q="Which two major systemic complications explain this bedside scenario, and what malignancy surveillance risk stands out?">
+      <p>Fever &gt;38.3°C (101°F), painful leg ulceration, focal motor weakness (mononeuritis multiplex), seropositivity, and hypocomplementemia point strongly to <strong>systemic rheumatoid vasculitis</strong> (always exclude infection first!). Concurrent neutropenia, splenomegaly, and late-stage nodular RA fit <strong>Felty’s syndrome</strong> (distinguish from clonal T-LGL, which can occur earlier), which—along with high disease activity—also heightens risk for <strong>diffuse large B-cell lymphoma</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="epidemiology" data-toc="Epidemiology">
+    <h2>Epidemiology</h2>
+    <div class="stats" aria-label="Global epidemiology of rheumatoid arthritis">
+      <div class="stat"><span class="n">~0.5–1%</span><span class="l">Adult prevalence worldwide</span></div>
+      <div class="stat"><span class="n">~7%</span><span class="l">Yakima, Pima &amp; Chippewa tribes</span></div>
+      <div class="stat"><span class="n">0.2–0.4%</span><span class="l">Many Africa &amp; Asia studies</span></div>
+      <div class="stat"><span class="n">2–3:1</span><span class="l">Female:male ratio (6–8:1 in parts of Latin America/Africa)</span></div>
+    </div>
+    <p>RA affects ~0.5–1% of the adult population worldwide, although the majority of epidemiologic studies have been done in Western countries. There is evidence that the overall incidence of RA has been decreasing in recent decades, whereas the prevalence has remained the same because individuals with RA are living longer. The incidence and prevalence of RA vary based on geographic location, both globally and among certain ethnic groups within a country (Fig. 370-3). For example, the indigenous Yakima, Pima, and Chippewa tribes of North America have reported prevalence rates in some studies of nearly 7%. In contrast, many population studies from Africa and Asia show lower prevalence rates for RA in the range of 0.2–0.4%.</p>
+    <p>Like many other autoimmune diseases, RA occurs more commonly in females than in males, with a 2–3:1 ratio. Interestingly, studies of RA from some of the Latin American and African countries show an even greater predominance of disease in females compared to males, with ratios of 6–8:1. Given this preponderance of females, various theories have been proposed to explain the possible role of estrogen in disease pathogenesis. Broadly speaking, most of the theories center on the role of estrogens and androgens in enhancing and suppressing the immune response, respectively. However, estrogens have both stimulatory and inhibitory effects on the immune system, and their role, if any, on the development of RA is unknown.</p>
+    <div class="reveal" data-q="How can the overall incidence of RA be declining in recent decades while prevalence stays roughly the same?">
+      <p>Because <strong>individuals with RA are living longer</strong>. Prevalence reflects both the rate of new cases (incidence) and the duration patients survive with the disease—so improved longevity keeps total prevalence steady even as new diagnoses decline.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="genetic-considerations" data-toc="Genetic Considerations">
+    <h2>Genetic Considerations</h2>
+    <div class="stats" aria-label="RA genetic risk estimates">
+      <div class="stat"><span class="n">2–10×</span><span class="l">First-degree relative risk</span></div>
+      <div class="stat"><span class="n">40–60%</span><span class="l">Heritability estimate</span></div>
+      <div class="stat"><span class="n">4× / 8×</span><span class="l">Risk with 1 vs 2 shared epitope alleles</span></div>
+      <div class="stat"><span class="n">~5%</span><span class="l">Genetic risk explained by GWAS loci</span></div>
+    </div>
+    <p>It has been recognized for &gt;30 years that genetic factors contribute to the occurrence of RA as well as to its severity. The likelihood that a first-degree relative of a patient will share the diagnosis of RA is 2–10 times greater than in the general population. There remains, however, some uncertainty in the extent to which genetics plays a role in the causative mechanisms of RA. Heritability estimates range from 40 to 60%, although this may be higher in ACPA-positive patients compared to those without ACPA. The estimate of genetic influence has varied across studies, probably due to gene–environment interactions.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="HLA-DRB1 &amp; Shared Epitope">
+        <p>The alleles known to confer the greatest risk of RA are located within the major histocompatibility complex (MHC) and, in particular, those encoding the MHC class II molecules. MHC class II molecules are typically expressed on antigen-presenting cells and are comprised of α and β chains. Most, but probably not all, of this risk is associated with allelic variation in the HLA-DRB1 gene, which encodes the MHC II β-chain molecule. The disease-associated HLA-DRB1 alleles share an amino acid sequence at positions 70–74 in the third hypervariable regions of the HLA-DR β-chain, termed the <i>shared epitope</i> (SE). These amino acids are located in the antigen-binding groove within the hypervariable regions of the HLA-DRβ1 molecule. These hypervariable regions are important not only for determining antigen recognition but also for binding of the MHC-peptide complex to the T-cell receptor (TCR). Peptides derived from posttranslationally modified proteins (via citrullination, acetylation, or carbamylation, for example) may bind with greater avidity to the SE, providing a potential explanation for increased disease risk at a molecular level.</p>
+        <p>The risk of RA is four times higher in persons carrying a single SE allele and eight times higher in those carrying two alleles compared to SE-negative individuals. Carriership of the SE alleles is associated with production of ACPAs and worse disease outcomes. Some HLA-DRB1 alleles bestow a high risk of disease (∗0401), whereas others confer a more moderate risk (∗0101, 0404, 1001, and 0901). Over 90% of patients with RA express at least one of these variants. Interestingly, HLA-DRB1∗1301 and to a lesser extent HLA-DRB1∗1302 confer protection from ACPA-positive RA.</p>
+      </div>
+      <div class="tab" data-label="Geographic Alleles">
+        <p>Additionally, there is geographic variation in disease susceptibility and the identity of the HLA-DRB1 risk alleles. In Greece, for example, where RA tends to be milder than in western European countries, RA susceptibility has been associated with the ∗0101 SE allele. By comparison, the ∗0401 or ∗0404 alleles are found in ~50–70% of northern Europeans and are the predominant risk alleles in this group. The most common disease susceptibility SE alleles in Asians, namely the Japanese, Koreans, and Chinese, are ∗0405 and ∗0901. Lastly, disease susceptibility of Native American populations such as the Pima and Tlingit Indians, where the prevalence of RA can be as high as 7%, is associated with the SE allele ∗1042. The risk of RA conferred by these SE alleles is less in African and Hispanic Americans than in individuals of European ancestry.</p>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>The book prints <span class="book-as-printed">∗1042</span>; it should read <em>HLA-DRB1</em>∗1402 (<em>DRB1</em>∗14:02), the shared epitope allele in the most common full-heritage Native American class II haplotype associated with RA (meta-analysis including Pima, Tohono O’odham, Yakima, and Tlingit; summary OR 2.63, 95% CI 1.08–6.46).</p>
+          <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/7751165/">Williams RC et al., Human Immunology, 1995 (PMID 7751165)</a>
+        </aside>
+      </div>
+      <div class="tab" data-label="GWAS &amp; Non-MHC Loci">
+        <p>Genome-wide association studies (GWAS) have made possible the identification of several non-MHC-related genes that contribute to RA susceptibility. GWASs are based on the detection of single nucleotide polymorphisms (SNPs), which allow for examination of the genetic architecture of complex diseases such as RA. Overall, several themes have emerged from GWAS in RA. First, among the &gt;100 non-MHC loci identified as risk alleles for RA, they individually have only a modest effect on risk; they also contribute to the risk for developing other autoimmune diseases, such as type 1 diabetes mellitus, systemic lupus erythematosus, and multiple sclerosis. Second, although most of the non-HLA associations are described in patients with ACPA-positive disease, there are several risk loci that are unique to ACPA-negative disease. Third, risk alleles vary among ethnic groups. And fourth, the risk loci mostly reside in genes encoding proteins involved in the regulation of the immune response. However, the risk alleles identified by GWAS only account at present for ~5% of the genetic risk, suggesting that rare variants or other classes of DNA variants, such as variants in copy number, may be yet found that significantly contribute to the overall risk model.</p>
+      </div>
+      <div class="tab" data-label="Epigenetics">
+        <p>Epigenetics is the study of heritable traits that affect gene expression but do not modify DNA sequence. Epigenetic mechanisms are theoretically involved in three important aspects of RA: contribution to disease etiology, perpetuation of chronic inflammatory responses, and disease severity. The best-studied epigenetic mechanisms are those regulating posttranslational histone modifications and DNA methylation. DNA methylation patterns have been shown to differ between RA patients and healthy controls, including monozygotic twins, as well as from patients with osteoarthritis. Epigenetics may also offer a mechanistic explanation for how cigarette smoking confers an increased risk for ACPA-positive RA (see below) as those patients with the SE have higher levels of DNA methylation compared to nonsmokers. MicroRNAs, which are noncoding RNAs that function as posttranscriptional regulators of gene expression, represent an additional epigenetic mechanism that may potentially influence cellular responses.</p>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-370-3">
+      <img src="../assets/img/ch370/fig370-3.png" alt="World map with 17 labeled callout boxes showing reported prevalence percentages for selected countries and regions (shaded darker blue against light blue-green landmasses), ranging from 0.1–0.2% (Saudi Arabia, Java) up to 2.5–3.6% (South Africa) and 1.7–4.5% (Lesotho). On the left is a grouped text list of genetic alleles and loci (HLA-DRB1 and non-HLA loci) under European ancestry, Asian ancestry, and Other; the European ancestry list prints &quot;TRAFI/CF: North American&quot; as shown." width="1400" height="683">
+      <figcaption><b>Figure 370-3</b> Global prevalence rates of rheumatoid arthritis (RA) with genetic associations. Listed are the major genetic alleles associated with RA. Although human leukocyte antigen (HLA)-DRB1 mutations are found globally, some alleles have been associated with RA in only certain ethnic groups.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Read the left column alongside the map to link ancestry with susceptibility loci—comparing European (<em>HLA-DRB1 ∗0401, ∗0404, ∗0301, ∗0101</em>; <em>PTPN22</em>, <em>CTLA4</em>, <em>STAT4</em>, <em>TNFAIP3</em>, <em>TRAFI/CF</em> [see Correction below]) and Asian (<em>∗0401, ∗0405, ∗0901</em>; <em>PADI4</em>, <em>CD244</em>) profiles plus Other (<em>CD40</em>)—then compare reported prevalence boxes across latitudes.</p>
+      </aside>
+    </figure>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>Figure 370-3 prints <span class="book-as-printed">TRAFI/CF: North American</span>; it should read <em>TRAF1/C5</em> (chromosome 9 locus encoding TNF receptor–associated factor 1 and complement component 5, associated with anti-CCP–positive RA in North American and Swedish cohorts).</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/17804836/">Plenge RM et al., New England Journal of Medicine, 2007 (PMID 17804836)</a>
+    </aside>
+
+    <div class="widget" id="w-epi-genetics-atlas">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Global Prevalence &amp; Allele Susceptibility Explorer</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Filter reported prevalence ranges from Figure 370-3 and text, or inspect individual <em>HLA-DRB1</em> and non-MHC alleles by ancestry and effect direction.</p>
+      </div>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Non-MHC · European (3–10%)</span>
+        <h4><i>PTPN22</i> (Lymphoid Tyrosine Phosphatase)</h4>
+        <p>Among the best examples of the non-MHC genes contributing to the risk of RA is the gene encoding protein tyrosine phosphatase nonreceptor 22 (<i>PTPN22</i>). This gene varies in frequency among patients from different parts of Europe (e.g., 3–10%) but is absent in patients of East Asian ancestry. <i>PTPN22</i> encodes lymphoid tyrosine phosphatase, a protein that regulates T- and B-cell function. Inheritance of the risk allele for <i>PTPN22</i> produces a gain-of-function in the protein that is hypothesized to result in the abnormal thymic selection of autoreactive T and B cells and appears to be associated exclusively with ACPA-positive disease.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Non-MHC · East Asian (2×)</span>
+        <h4><i>PADI4</i> (Arginine → Citrulline)</h4>
+        <p>The peptidyl arginine deiminase type IV (<i>PADI4</i>) gene is another risk allele that encodes an enzyme involved in the conversion of arginine to citrulline and is postulated to play a role in the development of antibodies to citrullinated antigens. A polymorphism in <i>PADI4</i> has been associated with a twofold increase in the risk of RA, primarily in those of East Asian descent.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Non-MHC · East Asian</span>
+        <h4><i>APOM</i> (Dyslipidemia Link)</h4>
+        <p>Recently, polymorphisms in apolipoprotein M (<i>APOM</i>) in an East Asian population were found to confer an increased risk for RA as well as risk for dyslipidemia, independent of RA disease activity.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="More than 100 non-MHC loci have been discovered by GWAS, yet they account for only ~5% of RA genetic risk. Why?">
+      <p>Each individual SNP-tagged non-MHC locus exerts only a <strong>modest effect on risk</strong>. The remaining unexplained heritability suggests that <strong>rare variants</strong> or other classes of DNA variation—such as <strong>copy number variants</strong>—plus gene–environment interactions and epigenetic changes may contribute substantially to the overall risk model.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="environmental-factors" data-toc="Environmental Factors">
+    <h2>Environmental Factors</h2>
+    <p>In addition to genetic predisposition, a host of environmental factors have been implicated in the pathogenesis of RA. The most reproducible of these environmental links is cigarette smoking.</p>
+
+    <div class="widget" id="w-gene-env-risk">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Gene × Environment Synergy Explorer</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Toggle shared epitope (SE) status, cigarette smoking, and sex to compare the exact risk-multiplier ranges reported in the text.</p>
+      </div>
+    </div>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Reproducible Risk · Lung Hypothesis</span>
+        <h4>Cigarette Smoking &amp; Inhalants / Silica</h4>
+        <p>Numerous cohort and case-control studies have demonstrated that smoking confers a relative risk for developing RA of 1.5–3.5 times. Smoking-related risk interacts in a synergistic manner with MHC risk alleles. The classic SE alleles alone increase the likelihood of developing RA by four- to sixfold; however, this risk increases to 20- to 40-fold when combined with smoking. In particular, women who smoke cigarettes have a nearly 2.5 times greater risk of RA, a risk that persists even 15 years after smoking cessation. A twin who smokes will have a significantly higher risk for RA than their monozygotic co-twin, theoretically with the same genetic risk, who does not smoke. Interestingly, the risk from smoking is almost exclusively related to RF and ACPA-positive disease. However, it has not been shown that smoking cessation, while having many health benefits, reduces the severity or extent of joint inflammation. Inhalant-related occupations and silica inhalants also may increase RA risk. These observations have led to the theory that subclinical lung disease may play a critical early role in the initial development of autoreactive immune cells and account for the occurrence of autoantibodies more than a decade prior to the clinical development of joint disease.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Circumstantial Evidence</span>
+        <h4>Infectious Agents (Streptococci &amp; EBV)</h4>
+        <p>Researchers began to aggressively seek an infectious etiology for RA after the discovery in 1931 that sera from patients with this disease could agglutinate strains of streptococci. Certain viruses such as Epstein-Barr virus (EBV) have garnered the most interest over the past 30 years given their ubiquity, ability to persist for many years in the host, and frequent association with arthritic complaints. For example, titers of IgG antibodies against EBV antigens in the peripheral blood and saliva are significantly higher in patients with RA than in the general population. EBV DNA has also been found in synovial fluid and synovial cells of RA patients. Because the evidence for these links is largely circumstantial, it has not been possible to directly implicate infection as a causative factor in RA.</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="Which environmental link is most reproducible, and why can neither EBV infection nor smoking cessation be turned into a simple cause-and-cure message?">
+      <p><strong>Cigarette smoking</strong> is the most reproducible environmental link (RR 1.5–3.5×; 20–40× with SE alleles), yet in women risk persists <strong>15 years after quitting</strong> and cessation has <strong>not been shown to reduce the severity or extent of joint inflammation</strong>. Meanwhile, <strong>EBV</strong> links (higher blood/saliva IgG titers; synovial DNA) remain largely <strong>circumstantial</strong>, so infection cannot be directly implicated as causative.</p>
+    </div>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Oral Microbiome · PAD Enzyme</span>
+        <h4>Periodontitis &amp; <i>Porphyromonas gingivalis</i></h4>
+        <p>An attractive hypothesis raised by newer studies is that microbial dysbiosis of the oral or gut microbiome may predispose to the development of RA. Recent work suggests that periodontitis in the oral cavity may play a role in disease mechanisms. Multiple studies provide evidence for a link between ACPA-positive RA and cigarette smoking, periodontal disease, and the oral microbiome, specifically <i>Porphyromonas gingivalis</i>. It has been hypothesized that the immune response to <i>P. gingivalis</i> may trigger the development of RA and the bacterial enzyme peptidyl arginine deiminase (PAD) induces ACPA by catalyzing the citrullination of arginine residues on the stimulating autoantigens. Interestingly, <i>P. gingivalis</i> is the only oral bacterial species known to harbor this enzyme. Some studies have shown a relationship between the presence of circulating antibodies to <i>P. gingivalis</i> and RA, as well as with first-degree relatives at risk for this disease. However, it remains unproven whether the observed dysbiosis in the oral cavity precedes the development of disease.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Gut Microbiome · Limited Data</span>
+        <h4><i>Prevotella copri</i></h4>
+        <p>There are also limited data suggesting a role for the gut microbiome in the etiology of RA. Some studies have found that the gut microbiome is different in patients with early RA compared with controls. In particular, <i>Prevotella copri</i> was reported to be enriched in early untreated RA as well as in an “at-risk” population. On the other hand, a common dysbiotic signature does not seem to predominate in patients with RA, and evidence is lacking for a direct immune-modulating effect.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="How do cigarette smoking, Porphyromonas gingivalis, and the shared epitope converge on ACPA-positive RA—and what causal limitation must you keep in mind?">
+      <p>They converge on <strong>protein citrullination and mucosal immunity</strong>: <em>P. gingivalis</em> harbors bacterial <strong>PAD</strong> (converting arginine to citrulline), smoking and silica prime subclinical lung inflammation where autoreactive cells emerge (with higher DNA methylation in SE-positive smokers), and <strong>HLA-DRB1 SE</strong> binds modified citrullinated peptides with higher avidity. Crucially, causality remains unproven for oral/gut dysbiosis (whether dysbiosis precedes disease or exerts a direct immune-modulating effect), and smoking cessation has not been shown to lessen the severity of established joint inflammation.</p>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 370 · Rheumatoid Arthritis">
+      [
+        {"q": "Which morning stiffness duration and activity response characterize typical RA presentation?", "a": "Early morning joint stiffness lasting &gt;1 h that eases with physical activity, typically affecting the small joints of the hands and feet."},
+        {"q": "Which patients with undifferentiated inflammatory arthritis are most likely to progress to RA?", "a": "Those with more tender and swollen joints, positive serum RF or ACPA, and higher scores for physical disability."},
+        {"q": "If a patient with RA has distal interphalangeal (DIP) joint involvement, what is the most likely explanation?", "a": "Coexistent osteoarthritis; established RA predominantly involves the wrists, MCP, and PIP joints."},
+        {"q": "Which flexor tendon is most commonly ruptured due to tenosynovitis in RA?", "a": "The flexor pollicis longus. Flexor tenosynovitis also reduces grip strength and causes &ldquo;trigger&rdquo; fingers."},
+        {"q": "Contrast swan-neck deformity with boutonni&egrave;re deformity.", "a": "Swan-neck is PIP hyperextension with DIP flexion; boutonni&egrave;re is PIP flexion with DIP hyperextension."},
+        {"q": "What causes ulnar deviation and the &ldquo;piano-key movement&rdquo; of the ulnar styloid?", "a": "Ulnar deviation arises from MCP subluxation with volar displacement of the proximal phalanx; piano-key movement results from ulnar styloid inflammation and extensor carpi ulnaris tenosynovitis causing distal ulna subluxation."},
+        {"q": "What is the Z-line deformity in RA?", "a": "Subluxation of the first MCP joint with hyperextension of the first interphalangeal (IP) joint."},
+        {"q": "How does RA spinal involvement differ from the spondyloarthritides (Chap. 374)?", "a": "RA involves the cervical atlantoaxial joint (C1 on C2 instability, &lt;10% prevalence, risking compressive myelopathy) and rarely affects the thoracic or lumbar spine."},
+        {"q": "What clinical profile strongly predicts extraarticular manifestations in RA (occurring in up to 40%)?", "a": "History of cigarette smoking, early onset of significant physical disability, and positive serum RF or ACPA."},
+        {"q": "What should a fever &gt;38.3&deg;C (101&deg;F) at any point in RA prompt you to evaluate?", "a": "Systemic rheumatoid vasculitis or infection, rather than attributing it solely to routine joint activity."},
+        {"q": "What is accelerated nodulosis and which medication triggers it?", "a": "Rapid growth of smaller subcutaneous nodules occurring in up to 10% of patients taking long-term methotrexate, by unclear mechanisms."},
+        {"q": "What defines secondary Sj&ouml;gren&rsquo;s syndrome in RA, and roughly how often does it occur?", "a": "Keratoconjunctivitis sicca (dry eyes) or xerostomia (dry mouth) occurring with another connective tissue disease such as RA; affects approximately 10% of RA patients."},
+        {"q": "What is the most common pulmonary manifestation of RA, and what characterizes its pleural fluid?", "a": "Pleuritis; pleural effusions tend to be exudative with increased monocytes and neutrophils."},
+        {"q": "Contrast UIP and NSIP patterns on high-resolution chest CT in RA-ILD.", "a": "UIP causes honeycomb changes in the periphery and lower lung zones; NSIP shows relatively symmetric bilateral ground-glass opacities with fine reticulations, volume loss, and traction bronchiectasis. Both yield restrictive PFTs and low DL<sub>CO</sub>."},
+        {"q": "What is Caplan&rsquo;s syndrome?", "a": "A rare subset of pulmonary nodulosis characterized by lung nodules and pneumoconiosis following silica exposure."},
+        {"q": "Summarize the gap between clinical and subclinical pericardial involvement in RA.", "a": "Clinical pericarditis occurs in &lt;10% of patients, asymptomatic pericardial effusions occur in up to 20% on echocardiography, and pericardial involvement is detectable in nearly half of cases by echo or autopsy."},
+        {"q": "Which serologic and clinical setting typifies rheumatoid vasculitis (&lt;1%)?", "a": "Long-standing RA with positive serum RF or ACPA and hypocomplementemia, presenting with petechiae, purpura, digital infarcts, gangrene, livedo reticularis, leg ulcers, or mononeuritis multiplex."},
+        {"q": "How do Felty&rsquo;s syndrome and T-cell large granular lymphocyte leukemia (T-LGL) differ in timing and clonality?", "a": "Felty&rsquo;s syndrome (neutropenia, splenomegaly, nodular RA; &lt;1%, declining) develops late in severe RA (more common in whites), whereas T-LGL is a chronic indolent clonal expansion of LGL cells that may develop early in RA."},
+        {"q": "Which lymphoma subtype is most common in RA, and what are its major RA-specific risk factors?", "a": "Diffuse large B-cell lymphoma (overall 2- to 4-fold increased risk), especially in patients with high disease activity or Felty&rsquo;s syndrome."},
+        {"q": "What is the leading cause of death in patients with RA?", "a": "Cardiovascular disease; CAD, carotid atherosclerosis, and CHF (both systolic and diastolic, ~2-fold higher) rise even after controlling for traditional risk factors."},
+        {"q": "Why does RA prevalence remain stable despite declining incidence in recent decades?", "a": "Individuals with RA are living longer; global adult prevalence stays ~0.5&ndash;1%, ranging from 0.2&ndash;0.4% in many Africa/Asia studies to nearly 7% in Yakima, Pima, and Chippewa tribes."},
+        {"q": "Where is the HLA-DRB1 shared epitope located, and how does allele dosage affect RA risk?", "a": "Positions 70&ndash;74 in the third hypervariable region of the HLA-DR &beta;-chain (antigen-binding groove); 1 SE allele confers 4&times; risk and 2 alleles confer 8&times; risk, favoring citrullinated/acetylated/carbamylated peptides."},
+        {"q": "Contrast PTPN22, PADI4, and APOM non-MHC risk genes.", "a": "PTPN22 (gain-of-function regulating T/B selection) is 3&ndash;10% in Europe, absent in East Asia, and exclusive to ACPA-positive RA. PADI4 (citrullination enzyme, 2&times; risk) and APOM (RA plus independent dyslipidemia) are primarily East Asian."},
+        {"q": "How does cigarette smoking interact with shared epitope alleles, and what links <i>Porphyromonas gingivalis</i> to ACPA-positive RA?", "a": "Smoking alone raises risk 1.5&ndash;3.5&times;, classic SE alleles raise it 4&ndash;6&times;, and together they jump to 20&ndash;40&times; (almost exclusively RF/ACPA-positive). <i>P. gingivalis</i> is the only oral bacterium known to harbor PAD enzyme, though causal timing remains unproven."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 370 · Rheumatoid Arthritis">
+      [
+        {
+          "q": "A 46-year-old woman presents with 8 weeks of symmetric wrist, MCP, and MTP swelling with 90 minutes of morning stiffness that improves by mid-morning. Which additional finding most strongly indicates a high risk of progressing from undifferentiated inflammatory arthritis to established RA?",
+          "options": [
+            "Chronic bony enlargement of the bilateral DIP joints",
+            "Symmetric low back stiffness improving with exercise",
+            "Positive serum ACPA and higher baseline physical disability score",
+            "Isolated acute fever of 39.0&deg;C (102.2&deg;F) without synovitis"
+          ],
+          "answer": 2,
+          "explain": "Option C is correct: patients with undifferentiated inflammatory arthritis most likely to be diagnosed later with RA have more tender and swollen joints, positive serum RF or ACPA, and higher physical disability scores. Option A reflects coexistent osteoarthritis rather than RA synovitis, option B points toward spondyloarthritis (Chap. 374), and option D demands investigation for infection or vasculitis."
+        },
+        {
+          "q": "A patient with long-standing RA has hyperextension of the PIP joint combined with flexion of the DIP joint on the index finger, plus subluxation of the distal ulna associated with extensor carpi ulnaris tenosynovitis. What are these two findings?",
+          "options": [
+            "Swan-neck deformity and piano-key movement of the ulnar styloid",
+            "Boutonni&egrave;re deformity and Z-line deformity",
+            "Swan-neck deformity and trigger finger from flexor pollicis longus rupture",
+            "Boutonni&egrave;re deformity and pes planovalgus"
+          ],
+          "answer": 0,
+          "explain": "Option A is correct: swan-neck deformity is PIP hyperextension with DIP flexion, and extensor carpi ulnaris tenosynovitis with ulnar styloid inflammation causes distal ulna subluxation producing the &ldquo;piano-key movement.&rdquo; Option B reverses PIP/DIP posture (boutonni&egrave;re is PIP flexion + DIP hyperextension; Z-line affects the thumb 1st MCP/IP), and option C confuses flexor tenosynovitis with ulnar styloid instability."
+        },
+        {
+          "q": "A 58-year-old man with severe RA develops progressive gait unsteadiness and upper-extremity paresthesias. Which spinal complication must be prioritized first?",
+          "options": [
+            "Lumbar sacroiliitis mimicking ankylosing spondylitis",
+            "Thoracic vertebral syndesmophyte fusion",
+            "Acute cervical disc herniation caused by methotrexate",
+            "Atlantoaxial (C1 on C2) subluxation with compressive myelopathy"
+          ],
+          "answer": 3,
+          "explain": "Option D is correct: atlantoaxial instability (C1 on C2, occurring now in &lt;10% of patients) evolves slowly and can cause compressive myelopathy and neurologic dysfunction. Options A and B describe spondyloarthritides (Chap. 374), as RA rarely affects the thoracic and lumbar spine; methotrexate is not a cause of cervical disc herniation."
+        },
+        {
+          "q": "A 54-year-old woman with RA on long-term methotrexate develops rapid enlargement of several small, firm, nontender subcutaneous nodules over her forearms while her synovitis remains well controlled. Which statement best explains this finding?",
+          "options": [
+            "It represents diffuse large B-cell lymphoma requiring immediate lymphoma chemotherapy",
+            "It is accelerated nodulosis, seen in up to 10% of patients taking long-term methotrexate",
+            "It confirms progression to rheumatoid vasculitis regardless of complement levels",
+            "It indicates secondary Sj&ouml;gren&rsquo;s syndrome with lacrimal infiltration"
+          ],
+          "answer": 1,
+          "explain": "Option B is correct: accelerated growth of smaller nodules occurs in up to 10% of patients on long-term methotrexate, though the mechanism is unclear. Option A is less likely here (lymphoma risk of 2&ndash;4&times; increases with high disease activity or Felty&rsquo;s syndrome, not well-controlled synovitis alone), option C requires vasculitic signs plus typically hypocomplementemia, and option D describes dry eyes/mouth."
+        },
+        {
+          "q": "A 61-year-old man with seropositive RA and a 35-pack-year smoking history presents with dry cough and exertional dyspnea. High-resolution chest CT shows relatively symmetric, bilateral ground-glass opacities with fine reticulations, volume loss, and traction bronchiectasis, without honeycombing. Which pattern and PFT profile match?",
+          "options": [
+            "UIP pattern with obstructive airflow limitation and normal DL<sub>CO</sub>",
+            "Caplan&rsquo;s syndrome with normal spirometry and silica granulomas",
+            "Isolated pleural effusion showing transudative lymphocyte-poor fluid",
+            "NSIP pattern with restrictive lung volumes and reduced DL<sub>CO</sub>"
+          ],
+          "answer": 3,
+          "explain": "Option D is correct: NSIP classically produces bilateral symmetric ground-glass opacities, fine reticulations, volume loss, and traction bronchiectasis; both UIP and NSIP show restrictive PFTs and reduced DL<sub>CO</sub>. Option A describes UIP inaccurately (UIP shows peripheral/lower-zone honeycombing and is also restrictive, not obstructive), option B requires pulmonary nodules plus silica-associated pneumoconiosis, and option C mischaracterizes RA pleural effusions (which are exudative)."
+        },
+        {
+          "q": "A 60-year-old woman with active RA undergoes echocardiography for mild dyspnea and is found to have a small pericardial effusion without chest pain or rub. How common is this finding in RA?",
+          "options": [
+            "Up to 20% show asymptomatic effusions on echo; clinical pericarditis occurs in &lt;10%",
+            "Fewer than 1% show effusions on echo, typically signaling amyloid infiltration",
+            "Nearly 50% develop symptomatic pericarditis requiring urgent pericardiocentesis",
+            "Asymptomatic effusions occur exclusively with hypocomplementemic vasculitis"
+          ],
+          "answer": 0,
+          "explain": "Option A is correct: clinical pericarditis occurs in &lt;10% despite nearly half having pericardial involvement at echo or autopsy, and up to 20% show asymptomatic effusions on echocardiography. Option C confuses asymptomatic echo/autopsy detection (nearly half) with symptomatic pericarditis, and options B and D confuse common subclinical pericardial disease with rare amyloidosis or vasculitis (&lt;1%)."
+        },
+        {
+          "q": "A 38-year-old patient diagnosed with RA only 18 months ago presents with unexplained neutropenia and splenomegaly without subcutaneous nodules. Which diagnosis is especially important to distinguish from Felty&rsquo;s syndrome here?",
+          "options": [
+            "Reactive thrombocytosis from acute-phase inflammation",
+            "T-cell large granular lymphocyte leukemia (T-LGL), which can arise early in RA",
+            "Diffuse large B-cell lymphoma presenting solely with isolated splenomegaly",
+            "Caplan&rsquo;s syndrome"
+          ],
+          "answer": 1,
+          "explain": "Option B is correct: T-LGL causes neutropenia and splenomegaly via indolent clonal LGL expansion and—unlike Felty&rsquo;s syndrome (which occurs late in severe nodular RA)—may develop early in the course of RA. Always also consider drug-induced leukopenia. Option A elevates platelets rather than lowering neutrophils, and option D is pulmonary nodulosis with pneumoconiosis."
+        },
+        {
+          "q": "When counseling a 55-year-old postmenopausal woman with seropositive RA on long-term health risks, which mortality and comorbidity fact should shape chronic disease management?",
+          "options": [
+            "Osteoporosis affects primarily trabecular bone and spares cortical bone",
+            "Lymphoma is the leading cause of death in RA patients overall",
+            "Cardiovascular disease is the leading cause of death, and CHF occurs at roughly twice the general-population rate",
+            "Heart failure rates match the general population once traditional risk factors are controlled"
+          ],
+          "answer": 2,
+          "explain": "Option C is correct: cardiovascular disease is the most common cause of death in RA; CAD and carotid atherosclerosis exceed traditional risk-factor predictions, and both systolic and diastolic CHF occur at ~2&times; the general-population rate. Option A is reversed (both trabecular and cortical bone are affected, with cortical sites more susceptible), option B misstates the leading cause of death, and option D contradicts elevated independent cardiac risk."
+        },
+        {
+          "q": "Epidemiologic registries show that RA incidence has declined over recent decades, yet overall population prevalence has stayed around 0.5&ndash;1%. Which statement best explains this finding?",
+          "options": [
+            "Female-to-male ratios shifted from 6&ndash;8:1 globally to 1:1",
+            "Individuals with RA are living longer, keeping total prevalence stable",
+            "Improved detection turned previously ACPA-negative osteoarthritis into RA",
+            "Higher incidence among East Asian populations offset declines in Europe"
+          ],
+          "answer": 1,
+          "explain": "Option B is correct: overall incidence appears to be declining while prevalence has stayed constant because patients with RA are living longer. Option A is wrong (global F:M ratio is 2&ndash;3:1, with 6&ndash;8:1 reported in some Latin American and African studies), and East Asian/African studies generally report lower prevalence (0.2&ndash;0.4%)."
+        },
+        {
+          "q": "Which pair correctly matches an <i>HLA-DRB1</i> allele with its disease effect or primary geographic association described in the text?",
+          "options": [
+            "<i>HLA-DRB1</i>&lowast;0401 &mdash; protective against ACPA-positive RA",
+            "<i>HLA-DRB1</i>&lowast;0405 and &lowast;0901 &mdash; predominant alleles in northern Europeans",
+            "<i>HLA-DRB1</i>&lowast;0101 &mdash; predominant high-risk allele in Pima and Tlingit populations",
+            "<i>HLA-DRB1</i>&lowast;1301 &mdash; protective against ACPA-positive RA"
+          ],
+          "answer": 3,
+          "explain": "Option D is correct: <i>HLA-DRB1</i>&lowast;1301 (and to a lesser extent &lowast;1302) confers protection from ACPA-positive RA. Option A is opposite (&lowast;0401 bestows high risk), option B swaps ancestry (&lowast;0405 and &lowast;0901 predominate in East Asians, while &lowast;0401/&lowast;0404 predominate in northern Europeans), and option C confuses Greece (&lowast;0101, milder disease) with Native American tribes (printed as &lowast;1042; corrected to &lowast;1402 per Correction above)."
+        },
+        {
+          "q": "A 42-year-old man of East Asian ancestry asks why his European colleague&rsquo;s genetic RA study highlighted <i>PTPN22</i>. What is accurate regarding non-MHC risk genes across ancestries?",
+          "options": [
+            "<i>PTPN22</i> is absent in East Asians; <i>PADI4</i> (2&times; risk) and <i>APOM</i> are primarily East Asian",
+            "<i>PTPN22</i> is equally common in East Asians and drives ACPA-negative RA globally",
+            "GWAS non-MHC loci collectively explain roughly 40&ndash;60% of RA heritability",
+            "<i>PADI4</i> regulates thymic selection and is absent in East Asian populations"
+          ],
+          "answer": 0,
+          "explain": "Option A is correct: <i>PTPN22</i> (3&ndash;10% in Europe, exclusive to ACPA-positive disease) is absent in East Asians; <i>PADI4</i> (encoding the arginine-to-citrulline enzyme, 2&times; risk) and <i>APOM</i> (RA + independent dyslipidemia) are primarily East Asian. Option B contradicts both ancestry and serotype restriction, option C confuses total heritability (40&ndash;60%) with GWAS-explained risk (~5%), and option D describes <i>PTPN22</i>, not <i>PADI4</i>."
+        },
+        {
+          "q": "A heavy smoker who carries classic <i>HLA-DRB1</i> shared epitope alleles asks what quitting smoking changes regarding RA risk and current joint inflammation.",
+          "options": [
+            "Smoking adds no extra risk in SE carriers and drives mainly seronegative RA",
+            "Smoking raises SE risk to 20&ndash;40&times;, but quitting returns risk to baseline in 1 year",
+            "Smoking raises SE risk to 20&ndash;40&times;; cessation has not been shown to lessen joint inflammation",
+            "Smoking lowers SE risk slightly while raising only ACPA-negative disease incidence"
+          ],
+          "answer": 2,
+          "explain": "Option C is correct: cigarette smoking interacts synergistically with classic SE alleles (jumping from 4&ndash;6&times; alone to 20&ndash;40&times; combined, almost exclusively RF/ACPA-positive disease), and—while beneficial for overall health—cessation has not been shown to reduce the severity or extent of joint inflammation. Option B is incorrect because women who smoke retain nearly 2.5&times; greater RA risk even 15 years after quitting; options A and D directly contradict the synergistic risk data."
+        }
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

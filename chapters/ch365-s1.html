@@ -1,0 +1,1130 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 365 · Desensitization — Part 11</title>
+<meta name="description" content="Interactive guide to drug allergy phenotypes, biomarkers, diagnostic testing, rapid multibag desensitization protocols, breakthrough reaction management, and drug-specific approaches from Harrison's 22e Chapter 365.">
+<meta name="theme-color" content="#f6f4ef">
+<style>
+  /* Scoped Slide Lab styles for ch365-s1 (strictly using theme CSS variables) */
+  #w-phenotype-classifier .lab-presets,
+  #w-btr-vignettes .lab-case-bar,
+  #w-drug-explorer .lab-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.45rem;
+    margin-bottom: 0.9rem;
+  }
+  #w-phenotype-classifier .lab-fieldset {
+    border: 1px solid var(--line);
+    padding: 0.7rem 0.8rem;
+    margin: 0 0 0.75rem;
+    min-width: 0;
+    background: var(--bg);
+  }
+  #w-phenotype-classifier .lab-fieldset legend {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding: 0 0.35rem;
+  }
+  #w-phenotype-classifier .lab-checks {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+    gap: 0.4rem;
+  }
+  #w-phenotype-classifier .lab-num-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 0.65rem;
+    margin-top: 0.4rem;
+  }
+  #w-phenotype-classifier .lab-num-grid label,
+  #w-protocol-stepper .proto-dose-label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.25rem;
+    font-size: 0.875rem;
+    color: var(--ink-soft);
+    min-width: 0;
+  }
+  #w-phenotype-classifier .lab-badge-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    margin: 0.5rem 0 0.65rem;
+  }
+  #w-phenotype-classifier .lab-pill,
+  #w-drug-explorer .lab-pill {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 0.2rem 0.5rem;
+    border: 1px solid var(--line-strong);
+    background: var(--surface-2);
+    color: var(--ink);
+  }
+  #w-phenotype-classifier .lab-pill.ok { background: var(--good-soft); color: var(--good); border-color: var(--good); }
+  #w-phenotype-classifier .lab-pill.no { background: var(--bad-soft); color: var(--bad); border-color: var(--bad); }
+  #w-phenotype-classifier .lab-pill.warn { background: var(--warn-soft); color: var(--warn); border-color: var(--warn); }
+  #w-phenotype-classifier .lab-pill.info { background: var(--info-soft); color: var(--info); border-color: var(--info); }
+  #w-phenotype-classifier .lab-subhead {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    margin: 0.75rem 0 0.25rem;
+  }
+  #w-protocol-stepper .proto-controls {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 0.75rem 0;
+  }
+  #w-protocol-stepper .proto-top {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 0.75rem;
+    align-items: end;
+    margin-bottom: 0.75rem;
+  }
+  #w-protocol-stepper .proto-metrics {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(125px, 1fr));
+    gap: 0.5rem;
+    margin: 0.6rem 0 0.85rem;
+  }
+  #w-protocol-stepper .proto-metric {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    padding: 0.5rem 0.65rem;
+    min-width: 0;
+  }
+  #w-protocol-stepper .proto-metric span {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  #w-protocol-stepper .proto-metric strong {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 1rem;
+    color: var(--ink);
+    margin-top: 0.15rem;
+    font-variant-numeric: tabular-nums;
+  }
+  #w-protocol-stepper .proto-bags {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 0.5rem;
+    margin-top: 0.65rem;
+  }
+  #w-protocol-stepper .proto-bag {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    padding: 0.5rem;
+    min-width: 0;
+    text-align: center;
+  }
+  #w-protocol-stepper .proto-bag.is-active {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  #w-protocol-stepper .proto-bag.is-inactive {
+    opacity: 0.5;
+    border-style: dashed;
+  }
+  #w-protocol-stepper .proto-bag-title {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  #w-protocol-stepper .proto-bag-steps {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.25rem;
+    justify-content: center;
+    margin-top: 0.4rem;
+  }
+  #w-protocol-stepper .proto-step-dot {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    min-width: 1.75rem;
+    min-height: 1.75rem;
+    padding: 0.15rem 0.35rem;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    color: var(--ink);
+    cursor: pointer;
+  }
+  #w-protocol-stepper .proto-step-dot.is-done {
+    background: var(--good-soft);
+    border-color: var(--good);
+    color: var(--good);
+  }
+  #w-protocol-stepper .proto-step-dot.is-current {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+  }
+  #w-protocol-stepper .proto-svg-wrap,
+  #w-drug-explorer .drug-svg-wrap {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    padding: 0.5rem;
+    overflow-x: auto;
+    margin-top: 0.7rem;
+  }
+  #w-btr-vignettes .case-stem {
+    border-left: 3px solid var(--info);
+    background: var(--info-soft);
+    padding: 0.75rem 0.9rem;
+    margin-bottom: 0.85rem;
+    color: var(--ink);
+  }
+  #w-btr-vignettes .case-meta {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--info);
+    margin: 0 0 0.25rem;
+    font-weight: 600;
+  }
+  #w-btr-vignettes .case-step-q {
+    font-weight: 600;
+    margin: 0 0 0.55rem;
+    color: var(--ink);
+  }
+  #w-btr-vignettes .case-opts {
+    display: grid;
+    gap: 0.45rem;
+    margin-bottom: 0.7rem;
+  }
+  #w-btr-vignettes .case-opt {
+    text-align: left;
+    padding: 0.6rem 0.75rem;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    color: var(--ink);
+    cursor: pointer;
+    font-size: 0.94rem;
+    line-height: 1.4;
+  }
+  #w-btr-vignettes .case-opt:hover { background: var(--surface-2); }
+  #w-btr-vignettes .case-opt[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  #w-btr-vignettes .case-opt.is-right {
+    border-color: var(--good);
+    background: var(--good-soft);
+    color: var(--ink);
+  }
+  #w-btr-vignettes .case-opt.is-wrong {
+    border-color: var(--bad);
+    background: var(--bad-soft);
+    color: var(--ink);
+  }
+  #w-btr-vignettes .case-progress {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    color: var(--muted);
+    margin-bottom: 0.45rem;
+  }
+  #w-btr-vignettes .case-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+  }
+  #w-drug-explorer .drug-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 0.7rem;
+    margin-top: 0.85rem;
+  }
+  #w-drug-explorer .drug-card {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    padding: 0.75rem 0.85rem;
+    min-width: 0;
+  }
+  #w-drug-explorer .drug-card h5 {
+    font-family: var(--font-display);
+    font-size: 1.02rem;
+    margin: 0.25rem 0 0.35rem;
+    color: var(--ink);
+  }
+  #w-drug-explorer .drug-card p {
+    font-size: 0.89rem;
+    line-height: 1.45;
+    margin: 0.25rem 0;
+    color: var(--ink-soft);
+  }
+  #w-drug-explorer .drug-stat {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--accent);
+    margin-top: 0.4rem;
+    padding-top: 0.4rem;
+    border-top: 1px dashed var(--line);
+    font-weight: 600;
+  }
+  #w-drug-explorer .drug-filter-label {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    margin: 0 0 0.3rem;
+  }
+  #w-drug-explorer .drug-empty {
+    font-size: 0.92rem;
+    color: var(--muted);
+    padding: 0.65rem;
+    border: 1px dashed var(--line-strong);
+  }
+  #w-phenotype-classifier .w-input,
+  #w-protocol-stepper .w-input {
+    font-size: 16px;
+  }
+  #w-protocol-stepper .proto-svg-wrap .w-svg,
+  #w-drug-explorer .drug-svg-wrap .w-svg {
+    min-width: 480px;
+  }
+  @media (pointer: coarse) {
+    #w-protocol-stepper .proto-step-dot {
+      min-width: 44px;
+      min-height: 44px;
+    }
+  }
+</style>
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch365-s1.js"></script>
+</head>
+<body data-root=".." data-ch="365" data-section="ch365-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 365</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 1</span>
+    </p>
+    <h1>Desensitization</h1>
+    <div class="folio-meta">
+      <span>Desensitization</span>
+      <span>Mariana Castells</span>
+      <span>25 min read</span>
+      <span>3 figures</span>
+    </div>
+    <p class="folio-lede">Drug allergy forces clinicians off first-line antibiotics, chemotherapy, biologics, and aspirin onto less effective, costlier alternatives that can worsen morbidity and survival. Rapid drug desensitization uses controlled, escalating exposure to temporarily inhibit immune effector cells so truly allergic patients can safely receive the therapies they need.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Distinguish acute hypersensitivity phenotypes (infusion, type I IgE-dependent and IgE-independent, cytokine release, and mixed reactions) from delayed type II, III, and IV reactions, including SCARS, by timing, symptoms, and biomarkers.</li>
+        <li>Interpret serum tryptase (baseline, acute thresholds, and hereditary alpha tryptasemia), IL-6, skin testing, BAT, serum-specific IgE, patch testing, LTTs, and HLA genotyping with their key limitations.</li>
+        <li>Select candidates and contraindications for drug desensitization (DD), contrasting indications for delabeling/oral challenge, DD, and strict culprit avoidance.</li>
+        <li>Apply multibag, multistep doubling protocols (3-bag 12-step, 4-bag 16-step, and phenotype-specific adaptations) and manage breakthrough reactions (BTRs) safely.</li>
+        <li>Adapt desensitization principles across drug classes — β-lactams, sulfonamides, taxanes, platinums, doxorubicin, monoclonal antibodies, small molecules, NSAIDs/AERD, progestogens, iron, and allopurinol.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li><strong>Phenotype reflects endotype:</strong> Acute tryptase-positive type I reactions, IL-6–positive cytokine release reactions (CRRs), mixed reactions, and benign maculopapular type IV rashes are eligible for DD; SCARS (SJS, TEN, DRESS, AGEP), type II/III reactions, vasculitis, single-organ toxicity, Kounis syndrome, and takotsubo cardiomyopathy are contraindications.</li>
+        <li><strong>DD is temporary, not permanent tolerance:</strong> Incremental low doses recruit phosphatases to IgE receptors and suppress mast cell/basophil signaling, causing transient skin-test conversion, but protection fades after ≥2 half-lives unless dosing is continuous.</li>
+        <li><strong>Multibag doubling protocols are the standard:</strong> Starting at 1/100 (3-bag 12-step, 5.7 h) or 1/1000 (4-bag 16-step, 6.7 h) safely delivers full target doses; steroids do not prevent anaphylaxis, and 1-bag protocols for type I reactions carry higher epinephrine use and failure rates in highly sensitized patients.</li>
+        <li><strong>Breakthrough reactions rarely stop therapy:</strong> BTRs occur in 10–30% of protocols (usually mild), yet 99% of DD protocols reach completion with no reported DD-attributable deaths and efficacy equal to standard infusions.</li>
+        <li><strong>Delabel first when low risk:</strong> Unconfirmed allergy labels (e.g., among the 10–20% claiming penicillin allergy) should be evaluated via delabeling and safe single-dose oral challenges in low-risk patients rather than lifelong avoidance.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="drug-allergy-and-the-need-for-drug">
+    <h2>Drug Allergy and the Need for Drug Desensitization</h2>
+    <p>Drug allergy is a rising clinical burden that limits first-line therapy across infectious disease, oncology, and chronic inflammatory disorders — and rapid drug desensitization (DD) restores safe access to those offending medications.</p>
+    <div class="stats">
+      <div class="stat"><span class="n">1945</span><span class="l">first drug-induced anaphylaxis (penicillin)</span></div>
+      <div class="stat"><span class="n">10–20%</span><span class="l">claiming penicillin allergy</span></div>
+      <div class="stat"><span class="n">1–6 h</span><span class="l">acute / immediate reaction window</span></div>
+      <div class="stat"><span class="n">11.4 ng/mL</span><span class="l">normal serum tryptase upper limit</span></div>
+      <div class="stat"><span class="n">4–6%</span><span class="l">HαT in Caucasian populations</span></div>
+    </div>
+    <p>Drug allergy is a rising problem, paralleling the worldwide increased use of medications, the plethora of new targeted therapies, and the greater longevity of patients. Allergic drug reactions decrease patients’ quality of life, limit treatment options, and can lead to vaccine hesitancy, as seen for the COVID-19 mRNA vaccines. The first cases of reported drug-induced anaphylaxis occurred shortly after the discovery and therapeutic applications of penicillin in 1945, and today, 10–20% of the world’s population engaged in health care claims to have a penicillin allergy. Truly allergic patients cannot use penicillin and are negatively impacted by the decreased efficacy, increased costs, and limited availability of second-line antibiotics. Similarly, the need to avoid the offending medications in allergic patients with malignancies and chronic inflammatory diseases can increase morbidity and impact life expectancy.</p>
+    <aside class="callout key">
+      <p class="callout-title">Core shift in drug delivery</p>
+      <p>To address the needs of drug-allergic patients, a novel modality of drug delivery aimed at curtailing allergic symptoms has culminated in drug desensitization (DD), a treatment option that takes advantage of immune inhibitory mechanisms. Rapid multistep protocols that deliver sequential small doses of drug until the target therapeutic dose is reached in a few hours have shown outstanding safety, efficacy, and wide applicability in thousands of patients with infections, chronic inflammatory diseases, malignancies, and other conditions.</p>
+    </aside>
+
+    <h3>DRUG ALLERGY DEFINITIONS AND RISK FACTORS</h3>
+    <p>Drug allergy and drug hypersensitivity are interchangeable terms that refer to acute and delayed symptoms occurring after exposure to medications. While there is a need to address drug-allergic patients, those with unconfirmed allergy labels should be delabeled, and single-dose oral challenges have been shown to be safe in children and adults at low risk for penicillin allergy.</p>
+    <div class="compare">
+      <div>
+        <h4>Host &amp; clinical risk factors</h4>
+        <ul>
+          <li>Female gender</li>
+          <li>Specific <dfn data-tip="Human leukocyte antigen gene variants strongly associated with specific delayed severe reactions such as SCARS.">HLA</dfn> haplotypes</li>
+          <li>Atopy</li>
+          <li>Polypharmacy</li>
+          <li>Older age</li>
+          <li>Chronic diseases</li>
+          <li>Microbiome changes</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Drug-dependent risk factors</h4>
+        <ul>
+          <li>Route of administration</li>
+          <li>Repeated and high doses</li>
+          <li>Excipients</li>
+          <li>Glycosylation</li>
+        </ul>
+      </div>
+    </div>
+    <p>Because drug allergy is multifactorial, these host and drug-dependent factors interact to shape individual susceptibility.</p>
+
+    <div class="reveal" data-q="A patient carries an unconfirmed childhood label of penicillin allergy and is considered low risk. Should they proceed directly to lifelong avoidance or rapid desensitization, or take another path?">
+      <p>Neither avoidance nor desensitization is the right first step. Unconfirmed allergy labels should be delabeled, and single-dose oral challenges have been shown to be safe in children and adults at low risk for penicillin allergy — preventing unnecessary exposure to less effective, costlier second-line antibiotics.</p>
+    </div>
+
+    <h3>CLASSIFYING HYPERSENSITIVITY REACTIONS</h3>
+    <p>The modern classification of reactions has incorporated timing, severity, biomarkers, and new presentations to the classical Gell and Coombs definitions.</p>
+    <div class="compare">
+      <div>
+        <h4>Acute or immediate reactions</h4>
+        <ul>
+          <li><strong>Timing:</strong> During or within 1–6 h of drug exposure</li>
+          <li><strong>Includes:</strong> Infusion reactions, type I (IgE-dependent and -independent), cytokine release reactions (CRRs), and mixed reactions</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Delayed reactions</h4>
+        <ul>
+          <li><strong>Timing:</strong> 6 h to several days or weeks after drug exposure</li>
+          <li><strong>Includes:</strong> Type II, type III, and type IV reactions (benign skin-limited rashes vs SCARS)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="cards">
+      <div class="card"><span class="tag">Grade 1 · Mild</span><h4>One organ affected</h4><p>Mild reaction affecting a single organ system without vital sign instability.</p></div>
+      <div class="card"><span class="tag">Grade 2 · Moderate</span><h4>Two or more organs</h4><p>Moderate reaction involving two or more organ systems.</p></div>
+      <div class="card"><span class="tag">Grade 3 · Severe</span><h4>Vital sign changes</h4><p>Severe reaction associated with changes in vital signs (e.g., hypotension or oxygen desaturation).</p></div>
+    </div>
+
+    <h3>PHENOTYPES, ENDOTYPES, AND BIOMARKERS</h3>
+    <p>The symptom presentation (<dfn data-tip="Observable clinical symptom pattern of a hypersensitivity reaction.">phenotype</dfn>) depends on the mechanisms of the reactions (<dfn data-tip="Underlying cellular and molecular immune mechanism producing the phenotype.">endotype</dfn>). Acute reactions include infusion reactions, type I IgE-dependent and -independent reactions, cytokine release reactions (CRRs), and mixed reactions (type I and CRR symptoms). Delayed reactions include type II antibody-mediated cytotoxicity; type III immune complex–mediated reactions; and type IV reactions, which include benign reactions, typically skin limited, and severe cutaneous reactions with systemic symptoms (SCARS) such as Stevens-Johnson syndrome (SJS), toxic epidermal necrolysis (TEN), drug reaction with eosinophilia and systemic symptoms (DRESS), and acute generalized eosinophilic pustulosis (AGEP) (Fig. 365-1).</p>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">acute generalized eosinophilic pustulosis (AGEP)</span> (also in the captions of Figs. 365-1 and 365-3); it should read “acute generalized exanthematous pustulosis (AGEP).”</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/31826341/">Penicillin Allergy (Castells M, Khan DA, Phillips EJ), N Engl J Med 381:2338, 2019</a>
+    </aside>
+    <aside class="callout pearl">
+      <p class="callout-title">Drug-specific symptom clue</p>
+      <p>Symptoms are drug specific, and acute musculoskeletal pain is common in reactions to taxanes, oxaliplatin, doxorubicin, and rituximab.</p>
+    </aside>
+
+    <div class="tabs">
+      <div class="tab" data-label="Type I Reactions">
+        <h4>Type I Reactions</h4>
+        <p>Type I reactions result from the activation of mast cells and basophils through IgE-dependent and -independent mechanisms.</p>
+        <div class="compare">
+          <div>
+            <h4>IgE-dependent</h4>
+            <ul>
+              <li>Requires repeated exposures</li>
+              <li>Typical for antibiotics, chemotherapy, and some biologicals</li>
+            </ul>
+          </div>
+          <div>
+            <h4>IgE-independent</h4>
+            <ul>
+              <li>Typically occurs at first exposure</li>
+              <li>Complement activation, inhibition of COX-1, or activation of the <dfn data-tip="Mas-related G-protein–coupled receptor member X2 on mast cells, mediating direct non-IgE degranulation.">MRGPRX2</dfn> receptor</li>
+              <li>MRGPRX2 triggers: quinolones, vancomycin, icatibant, general anesthetics with THIQ binding motif, and basic compounds</li>
+            </ul>
+          </div>
+        </div>
+        <p><strong>Symptoms:</strong> Itching, flushing, hives, angioedema, dyspnea, wheezing, oxygen desaturation, throat tightening, nausea, vomiting, and hypotension with cardiovascular collapse.</p>
+        <p><strong>Biomarkers:</strong> Associated with elevated serum tryptase, a specific biomarker of anaphylaxis released from mast cells and basophils granules. Tryptase levels above the normal range (11.4 ng/mL) or above a patient’s baseline (× 1.6) obtained within 30 min to 4 h of initial symptoms are diagnostic of type I and mixed reactions. Other mast cell–derived mediators include urine <i>N</i>-methylhistamine, prostaglandins, and leukotrienes.</p>
+        <aside class="callout def">
+          <p class="callout-title">Hereditary alpha tryptasemia (HαT)</p>
+          <p>Patients with baseline levels of 7.5 ng/mL or higher may have duplications of the <i>TPSAB1</i> tryptase gene located on chromosome 16, known as hereditary alpha tryptasemia (HαT), a familial autosomal dominant trait present in 4–6% of Caucasian populations, which modulates anaphylaxis severity.</p>
+        </aside>
+      </div>
+      <div class="tab" data-label="Cytokine Release (CRR)">
+        <h4>Cytokine Release Reactions</h4>
+        <p>CRRs can occur at first exposure or after several exposures and are thought to be due to activation of T cells and other immune cells.</p>
+        <ul>
+          <li><strong>Presenting symptoms:</strong> Fever; chills; back, chest, or pelvic pain; headache; oxygen desaturation; and hyper- or hypotension.</li>
+          <li><strong>Biomarker:</strong> Associated with a transient serum elevation of interleukin (IL) 6.</li>
+        </ul>
+      </div>
+      <div class="tab" data-label="Mixed Reactions">
+        <h4>Mixed Reactions</h4>
+        <p>Mixed reactions present with symptoms of type I and CRR reactions and are associated with tryptase and IL-6 elevations (Fig. 365-1).</p>
+        <aside class="callout pearl">
+          <p class="callout-title">Diagnostic takeaway</p>
+          <p>Check <strong>both</strong> acute serum tryptase (30 min to 4 h) and serum IL-6 when patients combine classic type I features (flushing, pruritus, wheezing, throat tightness) with CRR features (fever, chills, back/chest/pelvic pain, hyper- or hypotension).</p>
+        </aside>
+      </div>
+      <div class="tab" data-label="Delayed Type IV">
+        <h4>Delayed Type IV Reactions</h4>
+        <p>Delayed type IV reactions amenable to DD present as benign maculopapular rashes without associated systemic symptoms, whereas SCARS, type II, type III, vasculitis, and single-organ toxic reactions are contraindications for DD because minute amounts of medication can trigger severe reactions.</p>
+        <div class="compare">
+          <div>
+            <h4>Eligible for DD</h4>
+            <ul>
+              <li>Benign maculopapular rashes without associated systemic symptoms</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Contraindications (avoid culprit drug)</h4>
+            <ul>
+              <li>SCARS (SJS, TEN, DRESS, AGEP)</li>
+              <li>Type II antibody-mediated cytotoxicity</li>
+              <li>Type III immune complex–mediated reactions</li>
+              <li>Vasculitis and single-organ toxic reactions</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient develops acute flushing, pruritus, and hypotension during their very first IV vancomycin infusion. What mechanism explains a type I phenotype without prior sensitization — and what tryptase finding confirms mast cell activation if their baseline tryptase is 8.0 ng/mL?">
+      <p>IgE-independent type I reactions occur at first exposure via complement activation, COX-1 inhibition, or direct activation of the <strong>MRGPRX2</strong> receptor (classic triggers include vancomycin, quinolones, icatibant, general anesthetics with the THIQ binding motif, and basic compounds). For tryptase drawn within 30 min to 4 h of initial symptoms, diagnostic elevation is above <strong>11.4 ng/mL</strong> or above baseline <strong>× 1.6</strong> (here &gt; <strong>12.8 ng/mL</strong>). Note also that a baseline tryptase ≥ 7.5 ng/mL raises the possibility of <strong>hereditary alpha tryptasemia (HαT)</strong> due to <i>TPSAB1</i> gene duplications on chromosome 16.</p>
+    </div>
+
+    <div class="widget" id="w-phenotype-classifier">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab 01</span>
+        <h4>Phenotype, Tryptase &amp; DD Eligibility Classifier</h4>
+      </div>
+      <div class="w-body"><!-- filled by assets/js/chapters/ch365-s1.js --></div>
+    </div>
+  </section>
+
+  <section class="sec" id="diagnostic-testing">
+    <h2>Diagnostic Testing</h2>
+    <p>Targeted testing defines the immune mechanism and guides risk stratification — though predictive values are drug specific and negative tests carry important timing and mediator caveats.</p>
+    <aside class="callout key">
+      <p class="callout-title">Predictive power in penicillin and carboplatin</p>
+      <p>Positive and negative predictive values are drug specific, and anaphylaxis to penicillin or carboplatin has not been reported in skin test (ST)–negative patients.</p>
+    </aside>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">In Vivo · Immediate</span>
+        <h4>Skin testing (ST)</h4>
+        <p>Skin testing (ST) elicits a local wheal-and-flare reaction upon epicutaneous or intradermal injection of drugs inducing IgE-mediated reactions. Its use is limited by:</p>
+        <ul>
+          <li>Availability of drug components including excipients</li>
+          <li>Skin toxicity and costs</li>
+          <li>Time elapsed since the patient’s initial reaction (the longer the time, the lower the likelihood that an ST will be positive)</li>
+          <li>Severity of the reaction (anaphylactic reactions can deplete mediators inducing false-negative ST)</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag">In Vitro · Immediate</span>
+        <h4>Basophil activation test (BAT)</h4>
+        <p>The basophil activation test (BAT) provides evidence of IgE sensitization by challenging the patient’s basophils in vitro with the culprit drug, eliminating the need for direct ST, which has a small risk for anaphylaxis.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Serology · Immediate</span>
+        <h4>Serum-specific IgE</h4>
+        <p>Serum-specific IgE antibodies to penicillin and platins are found in allergic patients with low sensitivity.</p>
+      </div>
+      <div class="card">
+        <span class="tag">In Vivo · Delayed Type IV</span>
+        <h4>Skin patch testing</h4>
+        <p>Skin patch testing is helpful to evaluate β-lactams, anticonvulsants, corticosteroids, and other drugs that cause delayed type IV reactions with high specific but low sensitivity.</p>
+      </div>
+      <div class="card">
+        <span class="tag">In Vitro · SCARS</span>
+        <h4>Lymphocyte transformation tests (LTTs)</h4>
+        <p>Lymphocyte transformation tests (LTTs) measure the activation and/or cytokine release of lymphocytes exposed to culprit drugs and can be used to identify drugs inducing SCARS.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Pharmacogenetics · SCARS Risk</span>
+        <h4>HLA genotyping</h4>
+        <p>Certain HLA haplotypes place patients at risk for SCARS when exposed to abacavir, anticonvulsants, allopurinol, vancomycin, and other drugs, and genotyping is available.</p>
+      </div>
+    </div>
+
+    <div class="flip-grid">
+      <div class="flip">
+        <div class="front">Tap to flip: Which two drugs have no reported anaphylaxis in ST-negative patients?</div>
+        <div class="back">Penicillin and carboplatin.</div>
+      </div>
+      <div class="flip">
+        <div class="front">Tap to flip: Which in vitro assay detects IgE sensitization without risking anaphylaxis from ST?</div>
+        <div class="back">The basophil activation test (BAT), which challenges the patient’s basophils in vitro with the culprit drug.</div>
+      </div>
+      <div class="flip">
+        <div class="front">Tap to flip: Which test shows high specificity but low sensitivity for delayed type IV reactions?</div>
+        <div class="back">Skin patch testing (used for β-lactams, anticonvulsants, corticosteroids, and other drugs).</div>
+      </div>
+      <div class="flip">
+        <div class="front">Tap to flip: Name four drugs linked to HLA haplotypes that confer SCARS risk.</div>
+        <div class="back">Abacavir, anticonvulsants, allopurinol, and vancomycin (genotyping is available).</div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient suffered severe anaphylaxis to a drug shortly before evaluation — and another patient reacted 15 years ago. Why can skin testing return a false-negative result in both situations?">
+      <p><strong>Too soon after severe anaphylaxis:</strong> anaphylactic reactions can deplete mast cell mediators, producing a false-negative ST. <strong>Many years later:</strong> the longer the time elapsed since the initial reaction, the lower the likelihood that an ST will remain positive. Both caveats limit ST interpretation alongside availability of drug components/excipients, skin toxicity, and cost.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="drug-desensitization">
+    <h2>Drug Desensitization</h2>
+    <h3>DEFINITIONS AND MECHANISMS</h3>
+    <aside class="callout def">
+      <p class="callout-title">Definition · Temporary immunotherapy</p>
+      <p>DD is a temporary immunotherapy modality, delivered through multistep protocols to safely and timely reintroduce a drug that has induced an acute or delayed allergic reaction.</p>
+    </aside>
+    <ol class="steps">
+      <li><b>Subthreshold antigen delivery</b>IgE-mediated desensitization takes advantage of inhibitory mast cell/basophil pathways, which are activated by low doses of drug antigens.</li>
+      <li><b>Phosphatase recruitment &amp; signal blockade</b>Rapid delivery of incremental doses recruit phosphatases to IgE receptors, blocking signal transduction and the release of mediators when reaching the target dose and protecting against anaphylaxis.</li>
+      <li><b>Transient skin-test conversion</b>Desensitized patients have transient conversion from positive to negative ST.</li>
+    </ol>
+
+    <h3>PROTOCOLS</h3>
+    <p>Based on inhibitory pathways in mast cell models, human protocols have been generated for type I phenotypes with low starting doses and multiple steps that progress by doubling the dose administered in the previous step at constant time intervals.</p>
+    <div class="compare">
+      <div>
+        <h4>3-bag, 12-step protocol (standard)</h4>
+        <ul>
+          <li>First standardized and most used protocol</li>
+          <li>Concentrations: <strong>1/100</strong>, <strong>1/10</strong>, and <strong>undiluted</strong> of the target dose</li>
+          <li>12 doubling steps delivered every <strong>15 min</strong></li>
+          <li>Target dose reached in <strong>5.7 h</strong> (Fig. 365-2)</li>
+          <li>Adapted for IV, PO, SC, IM, intraperitoneal, intraocular, and intrathecal use</li>
+        </ul>
+      </div>
+      <div>
+        <h4>4-bag, 16-step protocol (high risk)</h4>
+        <ul>
+          <li>Starts with a <strong>1/1000</strong> dilution bag (followed by 1/100, 1/10, and full dose)</li>
+          <li>Used for patients with severe initial reactions and associated comorbidities</li>
+          <li>Target dose reached in <strong>6.7 h</strong> (Fig. 365-2)</li>
+        </ul>
+      </div>
+    </div>
+    <aside class="callout pitfall">
+      <p class="callout-title">Caution · One-bag protocols in type I vs CRR</p>
+      <p>The recent use of one-bag protocols for <strong>type I reactions</strong> has produced mixed outcomes, with an increased use of epinephrine during breakthrough reactions (BTRs) and inability to complete treatments in highly sensitized patients. By contrast, <strong>CRRs</strong> have been successfully treated with multistep one-bag protocols.</p>
+    </aside>
+
+    <figure class="fig" id="fig-365-1">
+      <img src="../assets/img/ch365/fig365-1.png" alt="Two-panel diagram of drug hypersensitivity mechanisms and desensitization indications: the top matrix compares seven phenotypes (Infusion Reaction, Type I IgE/non-IgE, Mixed, Cytokine Release, Type II, Type III, and Type IV) across Endotype (cell, complement C3a, opsonization, antibody-dependent cell cytotoxicity, MΦ, and immune-complex illustrations), Biomarkers (TNF-α, IL-6, IL-1β, histamine, tryptase, specific antibody or antibody/antigen complex deposition, IFN-γ, IL-4, IL-5), Symptoms, and Desensitization status (indicated for Type I, Mixed, Cytokine Release, and Type IV; non indicated, regular infusion for Infusion Reaction; not indicated, avoid medication for Type II and Type III). The bottom panel diagrams Type IV severe cutaneous adverse reactions (SCARS; not indicated, avoid medication), linking an antigen-presenting cell and CD4+ or CD8+ cell (penicillin hapten-carrier complex, HLA-1, TCR) to three clinical phenotypes: DRESS (2- to 8-week delay via eosinophils, interferon-γ, interleukin-4, interleukin-5, eotaxin), SJS–TEN (4- to 28-day delay via granzyme B, granulysin, perforin causing keratinocyte death), and AGEP (24- to 48-hour delay via neutrophils homing to the skin, interferon-γ, CXCL8, GM-CSF)." width="1409" height="1486">
+      <figcaption><b>Figure 365-1</b> Drug allergy phenotypes, endotypes, and biomarkers and indications for desensitization. AGEP, acute generalized eosinophilic pustulosis; DRESS, drug reaction with eosinophilia and systemic symptoms; IL, interleukin; SJS-TEN, Stevens-Johnson syndrome–toxic epidermal necrolysis; TNF, tumor necrosis factor. (From The New England Journal of Medicine, Penicillin Allergy, M Castells, DA Khan et al: 381: 2338. Copyright @2019 Massachusetts Medical Society. Reprinted with permission from Massachusetts Medical Society.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Start with the top matrix: scan left to right across the 7 phenotypes to match cellular endotype, biomarkers, and symptoms, then check the bottom row for desensitization status (yellow = indicated; blue = regular infusion; red = avoid medication). Use the bottom panel to distinguish the three contraindicated Type IV SCARS by onset delay — AGEP (24–48 h), SJS–TEN (4–28 days), and DRESS (2–8 weeks) — and their effector pathways.</p>
+      </aside>
+      <aside class="beyond" data-kind="correction" data-label="Correction">
+        <p>In the bottom panel, the artwork labels the peptide-presenting molecule <span class="book-as-printed">HLA-1</span> linking to a <span class="book-as-printed">CD4+ or CD8+ cell</span>; CD8<sup>+</sup> T cells recognize peptides on HLA class I (HLA-1), whereas CD4<sup>+</sup> T cells recognize peptides on HLA class II.</p>
+        <a class="source" href="https://www.ncbi.nlm.nih.gov/books/NBK27156/">Janeway’s Immunobiology (5th ed.), The Major Histocompatibility Complex and Its Functions, NCBI Bookshelf</a>
+      </aside>
+    </figure>
+
+    <div class="widget" id="w-protocol-stepper">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab 02</span>
+        <h4>BWH Multibag, Multistep Protocol Simulator</h4>
+      </div>
+      <div class="w-body"><!-- filled by assets/js/chapters/ch365-s1.js --></div>
+    </div>
+
+    <p>The mechanisms of desensitization for other phenotypes are poorly understood, and CRRs have been successfully treated with multistep one-bag protocols, whereas multiple doses over several days have been used for delayed reactions (see specific drugs).</p>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Premedications</span>
+        <h4>Symptom-tailored, not steroid-reliant</h4>
+        <p>Premedications are tailored to the initial symptoms, and steroids do not protect against anaphylaxis.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Adjuvant · Anti-IgE</span>
+        <h4>Omalizumab</h4>
+        <p>Omalizumab, a monoclonal anti-IgE antibody, has been used as an adjuvant in highly sensitized patients with type I severe IgE-mediated reactions, including life-threatening anaphylaxis.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Durability</span>
+        <h4>Temporary state requiring repeat DD</h4>
+        <p>Desensitization is a temporary phenomenon that does not lead to sustained tolerance and must be repeated with each exposure or if there has been a pause between doses equal to two or more half-lives of the drug.</p>
+      </div>
+    </div>
+    <aside class="callout pearl">
+      <p class="callout-title">Exceptions to repeating every dose</p>
+      <p>The desensitized state can be maintained by continued drug exposure as with antibiotics and aspirin/COX-1 inhibitors. Some patients reactive to taxanes and certain biologicals with uneventful DD protocols may eventually return to regular infusions.</p>
+    </aside>
+
+    <div class="reveal" data-q="A patient completes a 3-bag, 12-step carboplatin desensitization safely with high-dose corticosteroid premedication. Why must desensitization be repeated for the next cycle 3 weeks later — and why did steroids not make regular infusion safe?">
+      <p>Desensitization is a <strong>temporary</strong> phenomenon that does not create sustained tolerance: once there is a pause between doses equal to <strong>two or more half-lives</strong> of the drug, mast cells regain reactivity and DD must be repeated (unlike continuously dosed antibiotics or daily aspirin/COX-1 inhibitors). Moreover, <strong>steroids do not protect against anaphylaxis</strong>, so premedication alone cannot substitute for rapid multistep desensitization.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="indications-breakthrough-reactions-and">
+    <h2>Indications, Breakthrough Reactions, and Outcomes</h2>
+    <h3>INDICATIONS (FIG. 365-2)</h3>
+    <p>Qualifications for DD depend on the need of the medication as first-line therapy, the initial reaction phenotype, and its severity.</p>
+    <div class="compare">
+      <div>
+        <h4>Indicated for drug desensitization</h4>
+        <ul>
+          <li>Type I IgE-dependent and IgE-independent phenotypes</li>
+          <li>Cytokine release reactions (CRRs)</li>
+          <li>Mixed reactions (note: type I and mixed reactions after multiple exposures to antibiotics, chemotherapy, and biologicals indicate IgE sensitization)</li>
+          <li>Nonsevere delayed type IV phenotypes</li>
+          <li>ST-positive patients requiring reexposure (high risk for anaphylaxis)</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Alternative pathways (not routine DD)</h4>
+        <ul>
+          <li><strong>Adjuvant symptom-targeted meds:</strong> Infusion reactions, mild CRRs, and mild delayed reactions</li>
+          <li><strong>Controlled drug challenge:</strong> Mild reactions with negative biomarkers (to assess tolerance)</li>
+          <li><strong>Strict avoidance (contraindicated):</strong> SCARS, type II, type III, vasculitis, single-organ toxicity, Kounis syndrome, takotsubo cardiomyopathy (Fig. 365-3)</li>
+        </ul>
+      </div>
+    </div>
+    <aside class="callout evidence">
+      <p class="callout-title">Outpatient setting outcomes</p>
+      <p>Large clinical series support outpatient settings for the majority of DD, which decreases the starting treatment time and costs and improves patients’ experiences.</p>
+    </aside>
+
+    <figure class="fig" id="fig-365-2">
+      <img src="../assets/img/ch365/fig365-2.png" alt="Three-panel flowchart titled &quot;BWH desensitization&quot;: panel A shows four IV infusion bags (1/1000, 1/100, 1/10, and Full dose) with escalating step rates (2.5–80 mL/h over 15 min per step, final step 2.9 h) grouped into 4-bag 16-step (6.7 h), 3-bag 12-step (5.7 h), 2-bag 8-step, and 1-bag 4-step protocols. Panels B and C present Clinical Vignette 1 (Rituximab: 61-year-old male with marginal zone lymphoma, reaction on 8th lifetime exposure, positive ID skin test 1 mg/mL, grade 2 mixed reaction, 3-bag 12-step protocol, premedications, elevated tryptase 10.2 ng/mL [baseline 6.1 ng/mL] and IL-6 &gt;3000 pg/mL [normal &lt;17.4 pg/mL, baseline &lt;2.9 pg/mL], and Desens #1 step-12 breakthrough reaction [flushing, chills, restlessness, fever of 102.4°F] managed with nl saline 250 mL/h, acetaminophen 650 mg, meperidine 25 mg IV, diphenhydramine 25 mg, and famotidine 20 mg, followed by &quot;Complete rest of steps&quot;) and Clinical Vignette 2 (Carboplatin: 59-year-old with recurrent stage 4 ovarian cancer, itchy hands on 8th exposure and grade 3 type I anaphylaxis on 9th exposure with O₂ desaturation, syncopal episode, epinephrine IM, fluids, antihistamines, steroids, tryptase 52 ng/mL [normal level 11.4 ng/mL], positive skin test, 3-bag 12-step protocol, and completion of rest of treatment cycle via desensitization to carboplatin)." width="1467" height="1759">
+      <figcaption><b>Figure 365-2</b> Desensitization: protocols and applications. A. Multibag, multistep intravenous desensitization protocols. B. Rituximab allergic reaction with mixed phenotype, positive skin test, and elevated tryptase and interleukin (IL) 6 biomarkers and successful treatment with a three-bag 12-step protocol. C. Carboplatin allergic reaction with type I phenotype, positive skin test, and elevated tryptase biomarker and successful treatment with a three-bag 12-step protocol. (Reproduced with permission from L Campos et al: Curr Treat Options Allergy 6:519, 2019.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Panel A stacks the four infusion bags and brackets how 4-bag (6.7 h), 3-bag (5.7 h), 2-bag, and 1-bag protocols combine them. Follow panels B (mixed rituximab reaction: both tryptase and IL-6 rose) and C (grade 3 type I carboplatin anaphylaxis: tryptase 52 ng/mL) top-to-bottom to trace the decision fork away from second-line switching toward allergy evaluation, skin testing, 3-bag 12-step DD, and BTR management.</p>
+      </aside>
+    </figure>
+
+    <div class="widget" id="w-btr-vignettes">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab 03</span>
+        <h4>Clinical Vignettes: Choose the Next Step</h4>
+      </div>
+      <div class="w-body"><!-- filled by assets/js/chapters/ch365-s1.js --></div>
+    </div>
+
+    <figure class="fig" id="fig-365-3">
+      <img src="../assets/img/ch365/fig365-3.png" alt="Horizontal arrow diagram titled &quot;Principles of Drug Desensitization&quot; leading toward a bullseye target labeled &quot;Desensitization,&quot; with four columns beneath check, prohibition, warning, and IV-bag icons. Columns list Indications/Phenotypes (Type 1 IgE/non-IgE, CRR, Mixed reaction, Type IV), Contraindications with an angled arrow reading &quot;No desensitization; avoid culprit drug&quot; (SCARS [SJS/TEN/DRESS/AGEP], organ specific toxicity, cytopenias, serum sickness, vasculitis, Kounis and Tako Tsubo), Risk Factors (severe reactions, pregnancy, pulmonary diseases, acute cardiac diseases, β-blockers, ACE inhibitors, atopy, HLA haplotypes, female gender, polypharmacy, advanced age, Alpha-Gal syndrome), and Drug Formulation (platins, taxanes, monoclonals, antibiotics, CFTCRP, enzymes, iron, NSAIDs, hormones, and small molecules), with legend footnotes defining SCARS, NSAIDs, and CFTCRP." width="1362" height="859">
+      <figcaption><b>Figure 365-3</b> Principles of drug desensitization: Indications, contraindications, risk factors, and drugs with successful desensitizations. ACE, angiotensin-converting enzyme; AGEP, acute generalized eosinophilic pustulosis; DRESS, drug reaction with eosinophilia and systemic symptoms; HLA, human leukocyte antigen; SJS-TEN, Stevens-Johnson syndrome–toxic epidermal necrolysis.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Read the arrow left to right as a four-step bedside screen before ordering DD: confirm an eligible phenotype, rule out hard contraindications (detoured upward to “No desensitization; avoid culprit drug”), weigh risk factors that heighten BTR danger, and verify the drug class has established DD protocols.</p>
+      </aside>
+    </figure>
+
+    <h3>DD BREAKTHROUGH REACTIONS AND OUTCOMES</h3>
+    <div class="stats">
+      <div class="stat"><span class="n">10–30%</span><span class="l">protocols with BTRs (typically mild)</span></div>
+      <div class="stat"><span class="n">99%</span><span class="l">DD protocol completion rate</span></div>
+      <div class="stat"><span class="n">0</span><span class="l">deaths due to DD reported</span></div>
+    </div>
+    <p>BTRs are typically mild with symptoms similar to the initial reaction. They occur in 10–30% of protocols and require symptom-specific management including epinephrine for severe reactions. BTRs do not preclude the completion of the DD protocols in 99% of cases, and no deaths due to DD have been reported.</p>
+    <aside class="callout pitfall">
+      <p class="callout-title">Comorbidities increasing BTR risk &amp; cardiac contraindications</p>
+      <p>Comorbidities such as <strong>pregnancy, cystic fibrosis, decreased lung function, cardiac diseases, advanced cancer, beta blocker and/or angiotensin-converting enzyme inhibitor use, and prior severe reactions</strong> increase the risk during BTRs (Fig. 365-3). <strong>Kounis syndrome and takotsubo cardiomyopathy</strong> resulting from drug-induced anaphylaxis are contraindications for DD (Fig. 365-3).</p>
+    </aside>
+    <aside class="callout evidence">
+      <p class="callout-title">Equivalent clinical efficacy</p>
+      <p>The administration of antibiotics, monoclonal antibodies, and chemotherapy drugs through DD has shown equal efficacy as for standard administration, with the expected clearance of infections, decreased inflammation, and similar cancer responses.</p>
+    </aside>
+
+    <div class="reveal" data-q="During step 12 of a rituximab 3-bag, 12-step desensitization, a patient develops flushing, chills, restlessness, and a fever of 102.4°F (Fig. 365-2B). Should you discontinue the protocol permanently? What targeted bedside therapy supports finishing the dose?">
+      <p>No — BTRs are typically mild, occur in 10–30% of protocols, and do <strong>not</strong> preclude completion in 99% of cases. In Clinical Vignette 1 (Fig. 365-2B), the mixed-phenotype BTR was treated with symptom-specific management — normal saline (250 mL/h), acetaminophen 650 mg, meperidine 25 mg IV, diphenhydramine 25 mg, and famotidine 20 mg — followed by completing the remaining steps. Reserve epinephrine for severe reactions.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="approach-to-specific-drugs">
+    <h2>Approach to Specific Drugs</h2>
+    <p>Desensitization outcomes and pitfalls vary sharply across drug classes — filter the study atlas below before diving into each drug family’s evidence and bedside rules.</p>
+
+    <div class="widget" id="w-drug-explorer">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab 04</span>
+        <h4>Drug-Class Desensitization &amp; BTR-Rate Explorer</h4>
+      </div>
+      <div class="w-body"><!-- filled by assets/js/chapters/ch365-s1.js --></div>
+    </div>
+
+    <h3>ANTIBIOTICS</h3>
+    <p>Antibiotics can induce all the reactions in Fig. 365-1, but the most common are type I IgE-dependent and type IV non-SCARS reactions, both of which can be addressed by DD.</p>
+    <div class="compare">
+      <div>
+        <h4>β-Lactams</h4>
+        <aside class="callout case">
+          <p class="callout-title">Historical index case</p>
+          <p>The first description of penicillin desensitization was in a World War II allergic soldier who presented with wheezing and hypotension after penicillin injection and received oral incremental doses over 30 days until he was able to tolerate a treatment course.</p>
+        </aside>
+        <p>The initial success led to shorter protocols to treat patients with bacterial endocarditis and pregnant women with syphilis who had a history of penicillin-induced anaphylaxis and positive ST. Safe rapid PO and IV desensitization protocols are currently available for all antibiotic classes and can treat high-risk patients, including cystic fibrosis patients with low pulmonary function.</p>
+      </div>
+      <div>
+        <h4>Sulfonamides</h4>
+        <p>Delayed type IV rashes to trimethoprim-sulfamethoxazole occurred in up to 40% of patients with &lt;100 total CD4 T cells/µL during the early 1990s HIV/AIDS epidemic, and DD included incremental doses over multiple days. Reactions have decreased since retroviral treatments, and shorter protocols have evolved. One-day PO and IV multidose protocols have shown consistent safety and efficacy for delayed reactions in non-HIV patients.</p>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>The book prints <span class="book-as-printed">retroviral treatments</span>; it should read “antiretroviral treatments” (antiretroviral therapy, ART).</p>
+          <a class="source" href="https://clinicalinfo.hiv.gov/en/guidelines/adult-and-adolescent-opportunistic-infection/pneumocystis-pneumonia">Guidelines for the Prevention and Treatment of Opportunistic Infections in Adults and Adolescents with HIV: Pneumocystis Pneumonia, Clinicalinfo.hiv.gov (NIH)</a>
+        </aside>
+      </div>
+    </div>
+
+    <h3>CHEMOTHERAPY</h3>
+    <div class="tabs">
+      <div class="tab" data-label="Taxanes">
+        <h4>Taxanes</h4>
+        <p>Over 40% of patients exposed to paclitaxel and docetaxel presented with acute reactions, which have been reduced to 1% by antihistamine and corticosteroid premedication. Moderate to severe reactions attributed to lipid excipients (Cremophor and polysorbate 80) and to IgE sensitization through cross-reactive foods and environmental allergens occur typically at first or second exposure with type I, mixed, and delayed phenotypes.</p>
+        <aside class="callout pitfall">
+          <p class="callout-title">Delayed-to-acute conversion</p>
+          <p>Patients with delayed rashes can convert to acute reactions including anaphylaxis upon subsequent exposures.</p>
+        </aside>
+        <div class="stats">
+          <div class="stat"><span class="n">2002</span><span class="l">first paclitaxel DD reported</span></div>
+          <div class="stat"><span class="n">20% / 22%</span><span class="l">BTRs / returned to standard (940 DDs, 138 pts)</span></div>
+          <div class="stat"><span class="n">95–100%</span><span class="l">completion (25 studies, 976 pts, 2,396 DDs)</span></div>
+          <div class="stat"><span class="n">32% / 20%</span><span class="l">mild BTRs: paclitaxel / docetaxel (0 deaths)</span></div>
+        </div>
+        <p>The first DD to paclitaxel was reported in 2002, and an early study of 940 DDs to paclitaxel and docetaxel in 138 patients described BTRs in 20% of cases, and 22% of desensitized patients returning to standard infusions. A review of 25 studies with 976 patients and 2396 DDs to paclitaxel and docetaxel, completed in 95–100% of cases, the majority with three-bag 12-step protocols, showed 32% paclitaxel and 20% docetaxel mild BTRs and no deaths.</p>
+      </div>
+      <div class="tab" data-label="Platinums">
+        <h4>Platinums</h4>
+        <p>Platinum drug (carboplatin, cisplatin, and oxaliplatin) IgE sensitization requires multiple exposures (typically six or more; less for <i>BRCA</i> mutation carriers), and sensitized patients typically have type I symptoms with pruritus, flushing, urticaria, throat tightening, and hypotension with elevated tryptase (Fig. 365-2). ST is positive in &gt;85% of patients with recent reactions.</p>
+        <ul>
+          <li><strong>Prospective ST study (n = 126):</strong> In a prospective study of 126 women who received six or more carboplatin treatments, repeat ST before each exposure identified reactors, with seven anaphylactic reactions in seven patients who agreed to be reexposed to carboplatin despite positive ST.</li>
+          <li><strong>Carboplatin / cisplatin (2016 study):</strong> Carboplatin DD started in early 2000 and a large study in 2016 with 370 patients (212 carboplatin-allergic and 13 cisplatin-allergic patients), who underwent 2177 DDs, mostly in the outpatient setting with three- or four-bag protocols, showed 20% mild BTRs, nonsuperior costs compared to regular infusions, and a life expectancy advantage at 5 years in ovarian cancer patients compared to nonallergic patients.</li>
+          <li><strong>Mixed chemo/MoAb series:</strong> A study of 272 patients allergic to platins, taxanes, and monoclonals who underwent 1471 DDs with three-bag 12-step protocols reported similar safety.</li>
+        </ul>
+        <aside class="callout pitfall">
+          <p class="callout-title">Oxaliplatin challenges: phenotype switching &amp; OIIT</p>
+          <p>Oxaliplatin reaction phenotypes include CRR and mixed reactions with conversion from type I to CRR and mixed phenotypes during DD. Oxaliplatin-induced immune-mediated thrombocytopenia (OIIT) with bleeding is a rare complication that precludes further DD. Oxaliplatin DD poses challenges due to the heterogeneity of phenotypes and phenotype switching.</p>
+        </aside>
+        <ul>
+          <li><strong>Oxaliplatin 48-patient series (200 DDs, 3-bag 12-step):</strong> Showed mild to moderate BTRs in 18 patients, 1 patient with OIIT, and 2 patients with hemolytic anemia.</li>
+          <li><strong>Oxaliplatin 273-DD study:</strong> Patients with type I, CRR, and mixed reactions indicated a switch from type I to CRR and mixed reactions during DD, with elevated IL-6, and two patients developed OIIT.</li>
+        </ul>
+        <p>The survival of platinum-desensitized patients is noninferior to nonallergic patients.</p>
+      </div>
+      <div class="tab" data-label="Doxorubicin &amp; Others">
+        <h4>Doxorubicin and Other Chemotherapy Drugs</h4>
+        <p>Doxorubicin reactions are rare, occurring at first exposure, and a study of 30 patients and 128 DDs, mostly with three-bag 12-step protocols, showed 16% mild BTRs, and one patient required epinephrine. DDs for etoposide, cyclophosphamide, methotrexate, gemcitabine, and other chemotherapy drugs have shown similar safety.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Contrast two platinum cases: (1) an ovarian cancer patient with positive ST to carboplatin asks whether switching to a second-line drug gives better survival than DD; (2) a patient on oxaliplatin DD develops bleeding with thrombocytopenia (OIIT). What should you advise each?">
+      <p><strong>Carboplatin:</strong> Do not assume second-line therapy is better — in the 2016 study (370 patients, 2,177 DDs), carboplatin DD had 20% mild BTRs, nonsuperior costs, and a 5-year life expectancy advantage in ovarian cancer compared to nonallergic patients (and overall survival in platinum-desensitized patients is noninferior to nonallergic patients). Reexposing an ST-positive patient without DD carries high anaphylaxis risk (7/7 reactors). <strong>Oxaliplatin with OIIT:</strong> Stop DD permanently — oxaliplatin-induced immune-mediated thrombocytopenia (OIIT) with bleeding is a rare complication that precludes further DD.</p>
+    </div>
+
+    <h3>MONOCLONALS/BIOLOGICALS</h3>
+    <p>Infusion reactions of the type I IgE/non-IgE mediated, CRR, mixed, and delayed-reaction phenotypes have been reported for monoclonal antibodies (MoAbs). Hypersensitivity reactions can occur on first exposure or after multiple exposures (Fig. 365-2). Reactions are more frequent with chimeric MoAbs but also occur with humanized and fully humanized MoAbs. Skin testing is limited by cost. DDs have been reported for most IV and SC available MoAbs (Fig. 365-3).</p>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">humanized and fully humanized MoAbs</span>; standard antibody nomenclature distinguishes chimeric, humanized, and “fully human” monoclonal antibodies.</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2881252/">The immunogenicity of humanized and fully human antibodies (Harding FA et al.), mAbs 2(3):256–265, 2010</a>
+    </aside>
+    <aside class="callout pearl">
+      <p class="callout-title">Cetuximab &amp; tick-bite α-gal sensitization</p>
+      <p>Patients with cetuximab-induced anaphylaxis react to galactose-alpha-1-3-galactose, a nonhuman carbohydrate in the Fab chain of cetuximab, due to preexisting IgE acquired through tick bite sensitization.</p>
+    </aside>
+    <div class="compare">
+      <div>
+        <h4>First MoAb series (trastuzumab, infliximab, rituximab)</h4>
+        <ul>
+          <li>23 patients with moderate to severe type I and mixed reactions</li>
+          <li>105 DDs with 3 bags and 12 steps</li>
+          <li><strong>29%</strong> mild BTRs</li>
+        </ul>
+      </div>
+      <div>
+        <h4>16-MoAb outpatient cohort</h4>
+        <ul>
+          <li>104 patients (type I, CRR, mixed, and delayed reactions)</li>
+          <li>526 DDs, mostly 3 bags and 12 steps in the outpatient setting</li>
+          <li><strong>23%</strong> mild BTRs; tryptase elevated in type I and IL-6 in CRR BTRs</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3>SMALL MOLECULES</h3>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Oral Doubling Protocols</span>
+        <h4>EGFR &amp; tyrosine kinase inhibitors</h4>
+        <p>Epidermal growth factor receptor and tyrosine kinase inhibitors such as imatinib, osimertinib, and olaparib can induce type I and type IV reaction phenotypes, and successful DDs with multiple oral doubling doses have been reported, allowing for continued long-term maintenance.</p>
+      </div>
+    </div>
+
+    <h3>NONSTEROIDAL ANTINFLAMMATORY DRUGS (NSAIDS)</h3>
+    <div class="compare">
+      <div>
+        <h4>Type I reactions (IgE-mediated)</h4>
+        <ul>
+          <li>Aspirin (ASA) and other NSAIDs can induce type I reactions with urticaria and anaphylaxis thought to be IgE-mediated</li>
+          <li>For type I reactions in cardiac and neurologic patients, DD with rapid doubling doses has been proven safe and effective</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Aspirin-exacerbated respiratory disease (AERD)</h4>
+        <ul>
+          <li>Occurs in patients with asthma and dysregulated lipid metabolism, presenting with bronchospasm</li>
+          <li>Universal intolerance to <strong>COX-1</strong> inhibitors; tolerate <strong>COX-2</strong> inhibitors</li>
+          <li>Cross-desensitization and tolerance to all COX-1 inhibitors while maintained on daily ASA</li>
+        </ul>
+      </div>
+    </div>
+    <aside class="callout evidence">
+      <p class="callout-title">AAAAI Work Group Report (2020) · AERD</p>
+      <p>The American Academy of Allergy, Asthma, and Immunology Work Group Report in 2020 reviewed 14 series of ASA DDs with intranasal ketorolac or oral aspirin in &gt;900 AERD patients. More than 70% of patients reported improvement of asthma, lack of polyp recurrence, recovery of sense of smell, and less steroid usage, with cross-desensitization and tolerance to all COX-1 inhibitors while maintained on daily ASA.</p>
+    </aside>
+
+    <div class="reveal" data-q="A patient with asthma, nasal polyps, and bronchospasm after ibuprofen asks whether celecoxib (a COX-2 inhibitor) is safe, and how aspirin desensitization works long term. What is the answer — and what happens if they stop daily aspirin?">
+      <p>Patients with <strong>AERD</strong> have universal intolerance to <strong>COX-1</strong> inhibitors (such as ibuprofen and aspirin) but <strong>tolerate COX-2 inhibitors</strong>. After ASA DD (with intranasal ketorolac or oral aspirin), &gt;70% improve in asthma, polyp recurrence, sense of smell, and steroid usage — with cross-desensitization to all COX-1 inhibitors <strong>while maintained on daily ASA</strong>. Stopping daily aspirin (a pause of ≥2 half-lives) loses the temporary desensitized state, requiring repeat DD.</p>
+    </div>
+
+    <h3>OTHER DRUGS</h3>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Cyclical · Pregnancy Impact</span>
+        <h4>Progestogen hypersensitivity (PH)</h4>
+        <p>Symptoms of progestogen hypersensitivity (PH) are cyclical and include type I and delayed phenotypes. PH can lead to miscarriage, and oral and vaginal DD protocols have resulted in viable pregnancies.</p>
+      </div>
+      <div class="card">
+        <span class="tag">IV Formulations</span>
+        <h4>Iron formulations</h4>
+        <p>Reactions to iron formulations include type I, CRR, mixed, and delayed phenotypes that are responsive to DD.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Delayed Rash</span>
+        <h4>Allopurinol</h4>
+        <p>Allopurinol-induced delayed rashes respond to PO and IV DD protocols.</p>
+      </div>
+      <div class="card">
+        <span class="tag">PO · IV · SC</span>
+        <h4>Corticosteroids, glatiramer acetate &amp; vaccines</h4>
+        <p>Corticosteroids, glatiramer acetate, vaccines, and other medication DDs have been reported with doubling multistep PO, IV, and SC protocols.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="impact">
+    <h2>Impact</h2>
+    <aside class="callout key">
+      <p class="callout-title">Why expanding DD access matters</p>
+      <p>Discontinuing drugs inducing allergic symptoms affects patients for whom second-line therapies may not be available, are more expensive, or do not provide similar therapeutic benefits. DD protocols allow for the safe reintroduction of first-line therapies, and their use should be extended to all patients in need.</p>
+    </aside>
+    <div class="reveal" data-q="Before ordering desensitization for an allergic patient needing a first-line drug, what four bedside checkpoints from Figure 365-3 should you verify?">
+      <p>Verify (1) <strong>Indication/phenotype:</strong> type I IgE/non-IgE, CRR, mixed, or benign delayed type IV; (2) <strong>No contraindication:</strong> rule out SCARS (SJS/TEN/DRESS/AGEP), organ-specific toxicity, cytopenias (e.g., OIIT), serum sickness, vasculitis, Kounis syndrome, and takotsubo cardiomyopathy; (3) <strong>Risk factors for severe BTRs:</strong> pregnancy, pulmonary/cardiac disease, β-blockers/ACE inhibitors, prior severe reaction; and (4) <strong>Established drug-formulation protocol</strong> (3-bag 12-step vs 4-bag 16-step vs oral/SC/topical variants).</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Adnan A, Acharya S: Multistep IgE mast cell desensitization is a dose- and time-dependent process partially regulated by SHIP-1. J Immunol 210:709, 2023.</li>
+      <li>Castells M et al: Penicillin allergy. N Engl J Med 381:2338, 2019.</li>
+      <li>Dhopeshwarkar N: Drug-induced anaphylaxis documented in electronic health records. J Allergy Clin Immunol Pract 7:103, 2019.</li>
+      <li>Isabwe GAC: Hypersensitivity reactions to therapeutic monoclonal antibodies: Phenotypes and endotypes. J Allergy Clin Immunol 142:159, 2018.</li>
+      <li>Sloane D: Safety, costs, and efficacy of rapid drug desensitizations to chemotherapy and monoclonal antibodies. J Allergy Clin Immunol Pract 4:497, 2016.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 365 · Desensitization">
+      [
+        {"q": "What percentage of the world’s population engaged in health care claims to have a penicillin allergy?", "a": "10–20%, and unconfirmed low-risk labels should be evaluated for delabeling via single-dose oral challenge."},
+        {"q": "How do acute (immediate) and delayed drug hypersensitivity reactions differ in timing?", "a": "Acute reactions occur during or within 1–6 h of drug exposure; delayed reactions occur 6 h to several days or weeks after exposure."},
+        {"q": "How are drug hypersensitivity severity grades 1, 2, and 3 defined?", "a": "Grade 1 (mild) affects one organ; grade 2 (moderate) affects two or more organs; grade 3 (severe) is associated with changes in vital signs."},
+        {"q": "Name three mechanisms of IgE-independent type I hypersensitivity reactions (which occur at first exposure).", "a": "Complement activation, COX-1 inhibition, and direct MRGPRX2 receptor activation (e.g., by quinolones, vancomycin, icatibant, THIQ-motif general anesthetics, and basic compounds)."},
+        {"q": "What serum tryptase thresholds and timing confirm mast cell activation in type I and mixed reactions?", "a": "A level &gt;11.4 ng/mL or &gt;baseline × 1.6 obtained within 30 min to 4 h of initial symptoms."},
+        {"q": "What is hereditary alpha tryptasemia (HαT), and what baseline tryptase threshold flags it?", "a": "An autosomal dominant trait in 4–6% of Caucasian populations caused by <i>TPSAB1</i> gene duplications on chromosome 16; flagged by baseline tryptase ≥7.5 ng/mL and modulates anaphylaxis severity."},
+        {"q": "Which clinical features and biomarker define a cytokine release reaction (CRR)?", "a": "Fever, chills, back/chest/pelvic pain, headache, oxygen desaturation, and hyper- or hypotension, paired with a transient elevation of serum IL-6."},
+        {"q": "Which biomarker pattern distinguishes a mixed hypersensitivity reaction from isolated type I or CRR?", "a": "Both serum tryptase and IL-6 are elevated, reflecting combined type I and CRR clinical features."},
+        {"q": "Which delayed type IV reaction is eligible for DD, and which are strict contraindications?", "a": "Benign maculopapular rashes without systemic symptoms are eligible; SCARS (SJS, TEN, DRESS, AGEP), type II, type III, vasculitis, and single-organ toxicity are contraindications."},
+        {"q": "Why can skin testing (ST) yield a false-negative result after a true drug reaction?", "a": "Mediator depletion immediately after severe anaphylaxis can produce a false-negative ST, and longer elapsed time since the initial reaction lowers the likelihood of a positive ST."},
+        {"q": "Which two drugs have no reported cases of anaphylaxis in ST-negative patients?", "a": "Penicillin and carboplatin."},
+        {"q": "What advantage does the basophil activation test (BAT) offer over direct skin testing?", "a": "BAT challenges basophils in vitro with the culprit drug, avoiding the small anaphylaxis risk of direct skin testing."},
+        {"q": "For which reaction types are patch testing, LTTs, and HLA genotyping used?", "a": "Patch testing evaluates delayed type IV reactions (high specificity, low sensitivity); LTTs help identify drugs causing SCARS; HLA genotyping detects SCARS risk (e.g., abacavir, anticonvulsants, allopurinol, vancomycin)."},
+        {"q": "What cellular mechanism underpins IgE-mediated rapid drug desensitization?", "a": "Rapid incremental low doses recruit phosphatases to IgE receptors on mast cells and basophils, blocking signal transduction and mediator release at target dose with transient positive-to-negative ST conversion."},
+        {"q": "Compare the 3-bag 12-step and 4-bag 16-step BWH desensitization protocols.", "a": "3-bag 12-step uses 1/100, 1/10, and full-dose bags over 5.7 h (standard). 4-bag 16-step adds a 1/1000 starting bag over 6.7 h for severe initial reactions and comorbidities."},
+        {"q": "How do one-bag protocols perform differently in type I reactions versus CRRs?", "a": "In type I reactions, one-bag protocols produce mixed outcomes with more epinephrine use and failure to complete in highly sensitized patients; in CRRs, multistep one-bag protocols have been successful."},
+        {"q": "How long does the desensitized state last, and when must DD be repeated?", "a": "It is temporary and must be repeated at each exposure or after a pause ≥2 drug half-lives, unless maintained by continuous exposure (e.g., antibiotics, daily aspirin/COX-1 inhibitors)."},
+        {"q": "What role do corticosteroids and omalizumab play as DD premedications/adjuvants?", "a": "Steroids do not protect against anaphylaxis. Omalizumab (anti-IgE monoclonal antibody) serves as an adjuvant in highly sensitized patients with severe IgE-mediated type I reactions."},
+        {"q": "What are the reported BTR rate, completion rate, and mortality across DD protocols?", "a": "BTRs occur in 10–30% (typically mild), 99% of protocols reach completion, and no DD-attributable deaths have been reported."},
+        {"q": "Which two anaphylaxis-related cardiac conditions are contraindications for DD?", "a": "Kounis syndrome and takotsubo cardiomyopathy (Fig. 365-3)."},
+        {"q": "How does <i>BRCA</i> mutation status affect platinum sensitization, and what complication precludes oxaliplatin DD?", "a": "Platinum IgE sensitization typically requires ≥6 exposures, but fewer in <i>BRCA</i> mutation carriers. Oxaliplatin-induced immune-mediated thrombocytopenia (OIIT) with bleeding precludes further DD."},
+        {"q": "Why does cetuximab cause first-exposure anaphylaxis in certain patients?", "a": "Preexisting IgE acquired through tick bite sensitization targets galactose-alpha-1-3-galactose, a nonhuman carbohydrate in the Fab chain of cetuximab."},
+        {"q": "What outcomes did the 2020 AAAAI report find for aspirin desensitization in &gt;900 AERD patients?", "a": "More than 70% had improved asthma, no polyp recurrence, recovered smell, and reduced steroid use — with cross-desensitization to all COX-1 inhibitors while maintained on daily ASA (COX-2 inhibitors are already tolerated)."},
+        {"q": "What is progestogen hypersensitivity (PH), and why is DD clinically important in PH?", "a": "PH causes cyclical type I and delayed reactions and can lead to miscarriage; oral and vaginal DD protocols have resulted in viable pregnancies."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 365 · Desensitization">
+      [
+        {
+          "q": "A 42-year-old man develops acute flushing, pruritus, hives, and hypotension during his very first infusion of vancomycin. Serum tryptase drawn 90 min later is 18.2 ng/mL (baseline 5.0 ng/mL). Which mechanism and phenotype best explain this reaction?",
+          "options": [
+            "IgE-dependent type I reaction requiring prior hidden antibiotic exposure",
+            "Cytokine release reaction (CRR) mediated solely by IL-6",
+            "IgE-independent type I reaction mediated by direct MRGPRX2 receptor activation",
+            "Delayed type III immune complex reaction triggered by vancomycin"
+          ],
+          "answer": 2,
+          "explain": "Vancomycin, quinolones, icatibant, THIQ-motif general anesthetics, and basic compounds cause first-exposure IgE-independent type I reactions via MRGPRX2 activation, with elevated tryptase (&gt;11.4 ng/mL and &gt;baseline × 1.6). IgE-dependent type I reactions typically require repeated exposures, CRRs show isolated IL-6 elevation with fever/chills/pain, and type III reactions are delayed."
+        },
+        {
+          "q": "A woman evaluated after severe perioperative anaphylaxis has a baseline serum tryptase of 8.6 ng/mL drawn 6 weeks after recovery. What genetic trait should this baseline prompt you to consider?",
+          "options": [
+            "Hereditary alpha tryptasemia (HαT) from <i>TPSAB1</i> gene duplications on chromosome 16",
+            "Isolated IgE deficiency predisposing to non-IgE complement activation",
+            "X-linked mast cell phosphatase deficiency preventing desensitization",
+            "HLA-linked susceptibility specific to SJS–TEN and DRESS"
+          ],
+          "answer": 0,
+          "explain": "A baseline tryptase ≥7.5 ng/mL may reflect <i>TPSAB1</i> tryptase gene duplications on chromosome 16 — hereditary alpha tryptasemia (HαT), an autosomal dominant trait in 4–6% of Caucasian populations that modulates anaphylaxis severity. The chapter does not link elevated baseline tryptase to IgE deficiency, mast cell phosphatase deficiency, or SJS–TEN/DRESS HLA haplotypes (which confer drug-specific SCARS risk, such as with abacavir, anticonvulsants, allopurinol, or vancomycin)."
+        },
+        {
+          "q": "A healthy 28-year-old woman reports an unconfirmed childhood rash labeled as “penicillin allergy” and is stratified as low risk. What is the most appropriate approach described in this chapter?",
+          "options": [
+            "Lifelong avoidance using second-line antibiotics",
+            "Routine 3-bag, 12-step IV penicillin desensitization before any future dose",
+            "High-dose corticosteroid premedication prior to full-dose IV penicillin",
+            "Delabeling evaluation using a single-dose oral challenge"
+          ],
+          "answer": 3,
+          "explain": "Unconfirmed allergy labels should be delabeled, and single-dose oral challenges are safe in low-risk children and adults for penicillin allergy. Routine avoidance increases costs and lowers efficacy; desensitization is reserved for confirmed or high-risk allergy; and steroids do not protect against anaphylaxis."
+        },
+        {
+          "q": "A patient experiences anaphylaxis to carboplatin and undergoes skin testing (ST) shortly afterward, which is negative. Why should clinicians be cautious interpreting that negative result?",
+          "options": [
+            "ST cannot detect IgE sensitization to platinum agents under any circumstance",
+            "Severe anaphylactic reactions can deplete mast cell mediators and cause a false-negative ST",
+            "Negative ST proves the patient had a type II cytotoxic reaction instead",
+            "Carboplatin ST turns permanently negative once baseline tryptase exceeds 7.5 ng/mL"
+          ],
+          "answer": 1,
+          "explain": "ST is positive in &gt;85% of patients with recent platinum reactions, and anaphylaxis to penicillin or carboplatin has not been reported in truly ST-negative patients — however, severe anaphylactic reactions can deplete mediators and induce false-negative ST (and long elapsed intervals also reduce ST sensitivity)."
+        },
+        {
+          "q": "A patient with severe anaphylaxis to carboplatin completes a 3-bag, 12-step desensitization uneventfully and returns 3 weeks later for the next cycle. What is the correct plan and mechanistic reason?",
+          "options": [
+            "Repeat desensitization, because DD temporarily recruits phosphatases to IgE receptors and protection fades after ≥2 drug half-lives",
+            "Administer a regular infusion with high-dose corticosteroids, because ST conversion is permanent",
+            "Skip DD permanently, because uneventful DD induces sustained immune tolerance to platins",
+            "Switch to a 1-bag, 4-step protocol to achieve permanent IgE depletion"
+          ],
+          "answer": 0,
+          "explain": "IgE-mediated DD is temporary: incremental low doses recruit phosphatases to IgE receptors, transiently converting ST from positive to negative, but tolerance is not sustained and DD must be repeated after a pause ≥2 half-lives. Steroids do not protect against anaphylaxis, and 1-bag protocols perform worse in type I reactions."
+        },
+        {
+          "q": "A highly sensitized patient with prior grade 3 anaphylaxis and multiple comorbidities requires IV desensitization for a type I IgE-mediated allergy. Which protocol is most appropriate?",
+          "options": [
+            "A 1-bag protocol with steroid premedication alone",
+            "Standard infusion slowed over 2 h with acetaminophen",
+            "A 4-bag, 16-step protocol starting with a 1/1000 dilution bag (6.7 h)",
+            "Avoidance of all doubling steps in favor of a single test bolus"
+          ],
+          "answer": 2,
+          "explain": "Four-bag, 16-step protocols starting at a 1/1000 dilution (6.7 h in Fig. 365-2) are used for patients with severe initial reactions and comorbidities. One-bag protocols for type I reactions show mixed outcomes with increased epinephrine use and inability to complete treatment in highly sensitized patients."
+        },
+        {
+          "q": "A 61-year-old man with marginal zone lymphoma (Fig. 365-2B) reacts on his 8th rituximab exposure (tryptase 10.2 ng/mL [baseline 6.1], IL-6 &gt;3,000 pg/mL, positive ID ST). During step 12 of his 3-bag, 12-step DD, he develops flushing, chills, restlessness, and fever of 102.4°F. Which phenotype and management are correct?",
+          "options": [
+            "Isolated type I reaction; abandon rituximab permanently and start second-line therapy",
+            "Mixed phenotype (type I + CRR); treat BTR symptomatically (fluids, acetaminophen, meperidine, diphenhydramine, famotidine) and complete remaining steps",
+            "Type IV SCARS reaction; start systemic steroids and contraindicate future DD",
+            "Isolated CRR; ignore fever and double the infusion rate immediately"
+          ],
+          "answer": 1,
+          "explain": "Both tryptase (elevated vs baseline 6.1 × 1.6 = 9.76 ng/mL) and IL-6 (&gt;3,000 pg/mL) rose, confirming a mixed phenotype. BTRs occur in 10–30% of DD protocols and do not stop completion in 99%; Vignette 1 treated the BTR with normal saline 250 mL/h, acetaminophen 650 mg, meperidine 25 mg IV, diphenhydramine 25 mg, and famotidine 20 mg, then completed the remaining steps."
+        },
+        {
+          "q": "Which of the following clinical presentations is an absolute contraindication to drug desensitization?",
+          "options": [
+            "Grade 3 IgE-mediated carboplatin anaphylaxis with tryptase 52 ng/mL",
+            "Benign delayed maculopapular rash to trimethoprim-sulfamethoxazole without systemic symptoms",
+            "Aspirin-exacerbated respiratory disease with bronchospasm and nasal polyps",
+            "Takotsubo cardiomyopathy or Kounis syndrome resulting from drug-induced anaphylaxis"
+          ],
+          "answer": 3,
+          "explain": "Kounis syndrome and takotsubo cardiomyopathy from drug-induced anaphylaxis are contraindications to DD (along with SCARS, type II/III reactions, vasculitis, and single-organ toxicity). Severe type I anaphylaxis, benign maculopapular type IV rashes, and AERD are all established indications for DD."
+        },
+        {
+          "q": "What key clinical observation regarding carboplatin allergy and desensitization is supported by the chapter’s studies?",
+          "options": [
+            "<i>BRCA</i> mutation carriers sensitize after fewer exposures, and carboplatin DD showed a 5-year life expectancy advantage in ovarian cancer patients compared to nonallergic patients",
+            "Carboplatin ST positivity predicts anaphylaxis in less than 10% of reexposed patients",
+            "Carboplatin DD carries markedly higher costs than regular infusions and requires ICU admission in most cases",
+            "Sensitization to carboplatin typically occurs on the very first infusion without prior exposure"
+          ],
+          "answer": 0,
+          "explain": "Platinum IgE sensitization typically needs ≥6 exposures (fewer in <i>BRCA</i> carriers). In a prospective cohort, 7/7 ST-positive women reexposed developed anaphylaxis; in the 2016 study (370 patients, 2,177 DDs, mostly outpatient), carboplatin DD had 20% mild BTRs, nonsuperior costs, and a 5-year life expectancy advantage in ovarian cancer compared to nonallergic patients."
+        },
+        {
+          "q": "A patient receiving oxaliplatin desensitization switches from a type I reaction to a CRR/mixed phenotype with rising IL-6, and later develops acute bleeding with oxaliplatin-induced immune-mediated thrombocytopenia (OIIT). How should management change?",
+          "options": [
+            "Add omalizumab and switch to a 4-bag, 16-step oxaliplatin protocol",
+            "Give high-dose corticosteroid premedication before continuing oxaliplatin DD",
+            "Permanently discontinue oxaliplatin DD because OIIT with bleeding precludes further desensitization",
+            "Repeat the oxaliplatin skin patch test before giving the next cycle"
+          ],
+          "answer": 2,
+          "explain": "Although oxaliplatin often switches from type I to CRR/mixed phenotypes with elevated IL-6 during DD, OIIT with bleeding is a rare immune cytopenia complication that strictly precludes further DD (Fig. 365-3)."
+        },
+        {
+          "q": "A patient develops anaphylaxis during their very first infusion of cetuximab. What specific target and sensitization route explain this reaction?",
+          "options": [
+            "Polysorbate 80 excipient sensitization from prior oral medications",
+            "Preexisting IgE to galactose-alpha-1-3-galactose on the cetuximab Fab chain acquired through tick bite sensitization",
+            "Cremophor-mediated complement activation causing isolated IL-6 release",
+            "CD8+ T-cell activation producing a DRESS-like delayed reaction"
+          ],
+          "answer": 1,
+          "explain": "Cetuximab-induced anaphylaxis is caused by preexisting IgE against galactose-alpha-1-3-galactose — a nonhuman carbohydrate in the Fab chain — acquired through tick bite sensitization. Cremophor and polysorbate 80 explain lipid-excipient reactions to taxanes, not cetuximab."
+        },
+        {
+          "q": "A patient with asthma, recurrent nasal polyps, and bronchospasm after ibuprofen asks about alternative analgesics and long-term management with aspirin desensitization (AERD). Which statement is accurate?",
+          "options": [
+            "Patients with AERD must avoid both COX-1 and COX-2 inhibitors lifelong",
+            "Intranasal ketorolac or oral ASA desensitization produces permanent tolerance even after stopping daily ASA",
+            "AERD is mediated solely by IgE sensitization to aspirin and shows &lt;20% symptom improvement after DD",
+            "Patients with AERD tolerate COX-2 inhibitors, and &gt;70% improve on daily ASA after DD with cross-desensitization to all COX-1 inhibitors while maintained on daily ASA"
+          ],
+          "answer": 3,
+          "explain": "AERD patients have universal COX-1 intolerance but tolerate COX-2 inhibitors. The 2020 AAAAI Work Group Report (&gt;900 patients, 14 series using intranasal ketorolac or oral ASA) found &gt;70% improvement in asthma, polyp recurrence, smell recovery, and steroid use, with cross-desensitization to all COX-1 inhibitors maintained only while continuing daily ASA."
+        }
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

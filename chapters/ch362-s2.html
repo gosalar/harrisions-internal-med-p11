@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 362 · Primary Immunodeficiencies of the Adaptive Immune System — Part 11</title>
+<meta name="description" content="Adaptive primary immunodeficiencies: T-cell effector pathways, SCID mechanisms, functional and syndromic T-cell defects, B-cell antibody deficiencies, and immunoglobulin replacement.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch362-s2.js"></script>
+<style>
+#w-tcell-pathway .tp-meta { margin: 8px 0 0; font-size: 0.92rem; line-height: 1.5; color: var(--ink-soft); }
+#w-tcell-pathway svg.w-svg { max-width: 320px; width: 100%; display: block; margin: 0 auto; }
+#w-tcell-pathway .tp-meta strong { color: var(--ink); }
+#w-tcell-pathway .tp-node:focus-visible .tp-box { outline: 2px solid var(--accent); outline-offset: 2px; }
+#w-scid-classifier .sc-group, #w-bcell-sorter .sc-group { margin-top: 10px; }
+#w-scid-classifier .sc-label, #w-bcell-sorter .sc-label, #w-ig-replacement .sc-label { display: block; font-family: var(--font-mono); font-size: 0.72rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); margin-bottom: 6px; }
+#w-scid-classifier .sc-results { display: grid; gap: 10px; }
+#w-scid-classifier .sc-match, #w-bcell-sorter .sc-match { border: 1px solid var(--line); border-left: 3px solid var(--line-strong); padding: 10px 12px; background: var(--surface); border-radius: var(--radius); margin-bottom: 8px; }
+#w-scid-classifier .sc-match.top, #w-bcell-sorter .sc-match.top { border-color: var(--accent); border-left: 3px solid var(--accent); background: var(--accent-soft); }
+#w-scid-classifier .sc-match-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; align-items: baseline; }
+#w-scid-classifier .sc-pattern { font-family: var(--font-mono); font-size: 0.74rem; font-weight: 600; color: var(--accent); }
+#w-scid-classifier .sc-share { font-family: var(--font-mono); font-size: 0.7rem; color: var(--muted); }
+#w-tcell-differential .td-list { display: grid; gap: 8px; max-height: 460px; overflow-y: auto; padding-right: 2px; }
+#w-tcell-differential .td-row { border: 1px solid var(--line); border-left: 3px solid var(--accent); background: var(--surface); padding: 10px 12px; border-radius: var(--radius); min-width: 0; }
+#w-tcell-differential .td-row-top { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; align-items: baseline; margin-bottom: 4px; }
+#w-tcell-differential .td-gene { font-family: var(--font-mono); font-size: 0.74rem; color: var(--accent); background: var(--accent-soft); padding: 2px 6px; border-radius: var(--radius); overflow-wrap: anywhere; }
+#w-tcell-differential .td-act { margin-top: 4px; color: var(--ink-soft); }
+#w-tcell-pathway, #w-scid-classifier, #w-tcell-differential, #w-bcell-sorter, #w-ig-replacement { min-width: 0; }
+#w-tcell-pathway .w-grid > *, #w-scid-classifier .w-grid > *, #w-bcell-sorter .w-grid > *, #w-ig-replacement .w-grid > * { min-width: 0; }
+@media (prefers-reduced-motion: reduce) {
+  #w-tcell-pathway .tp-box, #w-tcell-pathway .tp-edge { transition: none; }
+}
+</style>
+</head>
+<body data-root=".." data-ch="362" data-section="ch362-s2">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 362</span>
+      <span class="sep">/</span>
+      <span>Page 2 of 3</span>
+    </p>
+    <h1>Primary Immunodeficiencies of the Adaptive Immune System</h1>
+    <div class="folio-meta">
+      <span>Primary Immune Deficiency Diseases</span>
+      <span>Alain Fischer</span>
+      <span>40 min read</span>
+      <span>3 figures</span>
+    </div>
+    <p class="folio-lede">T- and B-cell primary immunodeficiencies span neonatal emergencies such as SCID—where early recognition, live-vaccine avoidance, and curative HSCT determine survival—to adult-onset humoral disorders like CVID and IgA deficiency that cause bronchiectasis, autoimmunity, and lymphoma. Pairing lymphocyte subset phenotyping, antibody levels, and clinical red flags lets you localize the developmental block and start safe, infection-guided replacement or referral before irreversible end-organ damage develops.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Map CD4<sup>+</sup> effector lineages (T<sub>FH</sub>, T<sub>H</sub>1, T<sub>H</sub>2, T<sub>H</sub>17, T<sub>reg</sub>), CD8<sup>+</sup> T<sub>c</sub>, and limited-TCR subsets to their signature cytokines, target microbes, and related PIDs.</li>
+        <li>Classify SCID by T/B/NK phenotype and underlying mechanism while identifying diagnostic traps such as maternal T-cell engraftment and live-vaccine injury.</li>
+        <li>Distinguish functional, DNA-repair, hyper-IgE, immuno-osseous, CD40L/CD40, and cytoskeletal (WAS) T-cell PIDs from key clinical, cytogenetic, and laboratory clues.</li>
+        <li>Differentiate B-cell deficiencies—agammaglobulinemia, HIGM, CVID, selective IgA/IgG2 deficiency, and polysaccharide non-responsiveness—using B-cell counts, serum Igs, and vaccine testing.</li>
+        <li>Plan infection-guided IV or subcutaneous immunoglobulin replacement and prevent anaphylactic reactions in completely IgA-deficient patients.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>B-cell PIDs account for 60–70% of all cases and T-cell PIDs for ~20%; T-cell defects carry a far worse prognosis and demand early intervention.</li>
+        <li>Five intrinsic mechanisms drive SCID (cytokine signaling, purine metabolism, V(D)J recombination, pre-TCR/TCR signaling, and adenylate kinase 2 / RAC-2 reticular dysgenesis); TREC newborn screening enables cure before infection.</li>
+        <li>Combined defects such as CD40L/CD40 deficiency disrupt both class-switch recombination and innate defense against <i>P. jirovecii</i>, <i>Cryptosporidium</i>, and <i>T. gondii</i>, warranting HSCT evaluation.</li>
+        <li>Transplacental maternal IgG delays infection onset in B-cell PIDs until ~6 months; untreated maternal hypogammaglobulinemia leaves even a genetically normal newborn exposed from birth.</li>
+        <li>Immunoglobulin replacement (IgG t<sub>1/2</sub> = 21–28 days) is guided by infections rather than lab values alone, and requires IgA-free preparations when complete IgA deficiency coexists with residual antibody production.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="t-lymphocyte-deficiencies-table-362-1" data-toc="T-Cell Deficiencies">
+    <h2>T Lymphocyte Deficiencies (Table 362-1, Figs. 362-2 and 362-3)</h2>
+    <p>Given the central role of T lymphocytes in adaptive immune responses (<a href="ch360-s1.html">Chap. 360</a>), PIDs involving T cells generally have severe pathologic consequences; this explains the poor overall prognosis and the need for early diagnosis and the early intervention with appropriate therapy. Several differentiation pathways of T-cell effectors have been described, one or all of which may be affected by a given PID (Fig. 362-2). T-cell deficiencies account for ~20% of all cases of PID.</p>
+
+    <div class="stats" aria-label="Key T-cell PID figures">
+      <div class="stat"><span class="n">~20%</span><span class="l">Share of all PIDs</span></div>
+      <div class="stat"><span class="n">1 : 50,000</span><span class="l">SCID live-birth incidence</span></div>
+      <div class="stat"><span class="n">3–6 mo</span><span class="l">Typical SCID onset</span></div>
+      <div class="stat"><span class="n">&gt;90%</span><span class="l">SCID with lymphocytopenia</span></div>
+    </div>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Germinal Center</span>
+        <h4>Follicular Helper CD4<sup>+</sup> T Cells</h4>
+        <p>Follicular helper CD4<sup>+</sup> T cells in germinal centers are required for T-dependent antibody production, including the generation of Ig class-switched, high-affinity antibodies.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Macrophage Help</span>
+        <h4>CD4<sup>+</sup> T<sub>H</sub>1 Cells</h4>
+        <p>CD4<sup>+</sup> T<sub>H</sub>1 cells provide cytokine-dependent (mostly IFN-γ-dependent) help to macrophages for intracellular killing of various microorganisms, including mycobacteria and <i>Salmonella</i>.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Anti-Helminth</span>
+        <h4>CD4<sup>+</sup> T<sub>H</sub>2 Cells</h4>
+        <p>CD4<sup>+</sup> T<sub>H</sub>2 cells produce IL-4, IL-5, and IL-13 and thus recruit and activate eosinophils and other cells required to fight helminth infections.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Barrier Neutrophils</span>
+        <h4>CD4<sup>+</sup> T<sub>H</sub>17 Cells</h4>
+        <p>CD4<sup>+</sup> T<sub>H</sub>17 cells produce IL-17 and IL-22 cytokines that recruit neutrophils to the skin and lungs to fight bacterial and fungal infections.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Cytotoxicity</span>
+        <h4>Cytotoxic CD8<sup>+</sup> T Cells</h4>
+        <p>Cytotoxic CD8<sup>+</sup> T cells can kill infected cells, notably in the context of viral infections.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Tolerance Brake</span>
+        <h4>Regulatory T Cells</h4>
+        <p>Lastly, naturally occurring or induced regulatory T cells are essential for controlling inflammation (notably reactivity to commensal bacteria in the gut) and autoimmunity.</p>
+      </div>
+    </div>
+
+    <aside class="callout note">
+      <p class="callout-title">Opportunistic Pattern &amp; Limited-TCR Subsets</p>
+      <p>In addition, certain T-cell deficiencies predispose affected individuals to <i>Pneumocystis jirovecii</i> lung infections early in life and to chronic gut/biliary duct/liver infections by <i>Cryptosporidium</i> and related genera later on in life. The role of other T-cell subsets with limited T-cell receptor (TCR) diversity (such as γδTCR T cells or natural killer T [NKT] cells) in PIDs is less well known; however, these subsets can be defective in certain PIDs, and this finding can sometimes contribute to the diagnosis (e.g., NKT-cell deficiency in X-linked proliferative syndrome [XLP]).</p>
+    </aside>
+
+    <div class="widget" id="w-tcell-pathway">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Pathway Explorer</span>
+        <h4>T-Cell Effector Lineage &amp; PID Fault Map</h4>
+      </div>
+      <div class="w-body"><!-- populated by ch362-s2.js --></div>
+    </div>
+
+    <figure class="fig" id="fig-362-2">
+      <img src="../assets/img/ch362/fig362-2.png" alt="Pathway diagram showing HSC leading to Myeloid and CLP, with CLP branching to NK cells, B cells, and precursors entering the Thymus oval. Inside the Thymus oval, the middle precursor branches upward to γδ, and the rightmost precursor branches to CD8 (leading through an unlabeled cell to Tc), CD4 (leading to Th and Treg), and downward to NKT. Th branches to TH1, TH2, TH17, and TFh. Labels at right read γIFN, etc... (γδ, TH1), Cytotoxicity / γIFN, TNF, etc... (Tc), IL4, etc... (TH2), IL21, etc... (TFh), IL10, TGFβ, etc... (Treg), and IL4, cytotoxicity / γIFN, etc... (NKT). Solid and broken vertical bars cross branches next to labeled colored boxes, ovals, and text: SCID, LAT (unboxed), ZAP70 (on both CD8 and CD4 branches), TAP, MHCII, Orai1 and STIM1 (both on both CD8 and CD4 branches), HLH, MSMD, RORC, STAT3, DOCK 8 (green oval), CMC (IL17, IL17F, IL17RA, IL17RC, STAT1 gof) (peach oval), CD40L / SAP / ICOS, IPEX (Foxp3) / CD25 / STAT5b, and XLP (SAP)." width="954" height="789">
+      <figcaption><b>Figure 362-2</b> T-cell differentiation, effector pathways, and related primary immunodeficiencies (PIDs). Hematopoietic stem cells (HSCs) differentiate into common lymphoid progenitors (CLPs), which, in turn, give rise to the T-cell precursors that migrate to the thymus. The development of CD4<sup>+</sup> and CD8<sup>+</sup> T cells is shown. Known T-cell effector pathways are indicated, that is, γδ cells, cytotoxic T cells (T<sub>c</sub>), T<sub>H</sub>1, T<sub>H</sub>2, T<sub>H</sub>17, T<sub>Fh</sub> (follicular helper) CD4 effector T cells, regulatory T cells (T<sub>reg</sub>), and natural killer T cells (NKTs); abbreviations for PIDs are contained in boxes. Vertical bars indicate a complete deficiency; broken bars a partial deficiency. DOCK8, autosomal recessive form of hyper-IgE syndrome; HLH, hematopoietic lymphohistiocytosis; IL17F, IL17RA, STAT1 (gof: gain of function), CMC (chronic mucocutaneous candidiasis), CD40L, ICOS, SAP deficiencies; IPEX, immunodysregulation polyendocrinopathy enteropathy X-linked syndrome; LAT, linker for activation of T cells; MHCII, major histocompatibility complex class II deficiency; MSMD, Mendelian susceptibility to mycobacterial disease; Orai1, STIM1 deficiencies; RORC, RAR related orphan receptor C; SCID, severe combined immunodeficiency; STAT3, autosomal dominant form of hyper-IgE syndrome; TAP, TAP1 and TAP2 deficiencies; XLP, X-linked proliferative syndromes; ZAP70, zeta-associated protein deficiency.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Follow the arrows left to right from HSC → CLP → Thymus → mature effector lineages. <strong>Solid vertical bars</strong> mark a complete developmental block, whereas <strong>broken vertical bars</strong> mark a partial block. Notice how upstream thymic defects (SCID, ZAP70, Orai1/STIM1) impair broad T-cell output, while distal bars isolate single effector arms (e.g., T<sub>H</sub>17 in STAT3/CMC, T<sub>reg</sub> in IPEX, or T<sub>Fh</sub> in CD40L/SAP/ICOS).</p>
+      </aside>
+    </figure>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The Figure 362-2 caption prints <span class="book-as-printed">HLH, hematopoietic lymphohistiocytosis</span>; the standard term is <strong>hemophagocytic lymphohistiocytosis</strong>.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/16937360/">Henter JI et al., HLH-2004, Pediatr Blood Cancer, 2007</a>
+    </aside>
+
+    <figure class="fig" id="fig-362-3">
+      <img src="../assets/img/ch362/fig362-3.png" alt="Pathway diagram of HSC (with a curved loopback arrow) leading to Myeloid compartment (purple box along the arrow) and CLP, which branches via precursor cells to NK, CD8 and CD4 (passing through the shaded Thymus rectangle), and B. Five vertical bars (some with dashed segments) sit adjacent to purple boxes: Cell survival / Adenylate kinase 2 (bottom; dashed upper segment, solid lower segment); Prevention of cell apoptosis / DNA replication (purine metabolism) / ADA (top left; solid bar across NK, T, and B branches); γc cytokine-dependent signal / γc, JAK-3, IL7Rα (top right; solid upper segment, dashed lower segment to the thymic precursor); Pre TCR/TCR signalling / CD45, CD3δ, ε, ζ (middle right; solid bar inside the Thymus rectangle before CD8/CD4 branching); and V(D)J recombination / Rag-1/-2, Artemis, DNA PKcs, DNA L4, Cernunnos (lower right; solid bar across the thymic stage and B-cell precursor branch)." width="1015" height="707">
+      <figcaption><b>Figure 362-3</b> T-cell differentiation and severe combined immunodeficiencies (SCIDs). The vertical bars indicate the five mechanisms currently known to lead to SCID. The names of deficient proteins are indicated in the boxes adjacent to the vertical bars. A broken line means that deficiency is partial or involves only some of the indicated immunodeficiencies. ADA, adenosine deaminase deficiency; CLPs, common lymphoid progenitors; DNAL4, DNA ligase 4; HSCs, hematopoietic stem cells; NKs, natural killer cells; TCR, T-cell receptor.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Read the <strong>five vertical bars</strong> as anatomical signatures in blood lymphocyte subsets (T, B, NK): the <em>ADA</em> bar crosses NK, T, and B branches (T<sup>−</sup>B<sup>−</sup>NK<sup>−</sup>); the <em>γ<sub>c</sub>/JAK-3/IL7Rα</em> bar is solid across NK and T (dashed because IL-7Rα spares NK cells); <em>Pre-TCR/TCR signaling</em> blocks only inside the thymus (T<sup>−</sup>B<sup>+</sup>NK<sup>+</sup>); <em>V(D)J recombination</em> crosses both T and B branches (T<sup>−</sup>B<sup>−</sup>NK<sup>+</sup>); and <em>Adenylate kinase 2</em> also cuts the myeloid compartment (neutropenia).</p>
+      </aside>
+    </figure>
+
+    <div class="reveal" data-q="A child has normal peripheral B-cell counts and intact bone marrow precursors, yet fails to make class-switched IgG and IgA after immunization. Which T-cell lineage listed above explains this humoral failure?">
+      <p><strong>Follicular helper CD4<sup>+</sup> T cells (T<sub>FH</sub>)</strong> in germinal centers provide the T-dependent help (including CD40L and ICOS signals shown in Fig. 362-2) needed for class-switch recombination and high-affinity antibody generation. Disrupting T<sub>FH</sub> function produces profound hypogammaglobulinemia even when B cells themselves are intrinsically normal.</p>
+    </div>
+    <h3>Severe Combined Immunodeficiencies</h3>
+    <p>SCIDs constitute a group of rare PIDs characterized by a profound block in T-cell development and thus the complete absence of these cells. The developmental block is always the consequence of an intrinsic deficiency. The incidence of SCID is estimated to be 1 in 50,000 live births. Given the severity of the T-cell deficiency, clinical consequences occur early in life (usually within 3–6 months of birth).</p>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Presentation · 3–6 mo</span>
+        <h4>Early-Life Infections &amp; Clues</h4>
+        <p>The most frequent clinical manifestations are recurrent oral candidiasis, failure to thrive, and protracted diarrhea and/or acute interstitial pneumonitis caused by <i>P. jirovecii</i> (although the latter can also be observed in the first year of life in children with B-cell deficiencies). Severe viral infections or invasive bacterial infections can also occur.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Diagnostic Workup</span>
+        <h4>Clinical &amp; Laboratory Signals</h4>
+        <p>A diagnosis of SCID can be suspected based on the patient’s clinical history and, possibly, a family history of deaths in very young children (suggestive of either X-linked or recessive inheritance). Lymphocytopenia is strongly suggestive of SCID in &gt;90% of cases (Table 362-2). The absence of a thymic shadow on a chest x-ray can also be suggestive of SCID. An accurate diagnosis relies on precise determination of the number of circulating T, B, and NK lymphocytes and their subsets. Inheritance pattern analysis and lymphocyte phenotyping can discriminate between various forms of SCID and provide guidance in the choice of accurate molecular diagnostic tests (see below). To date, five distinct causative mechanisms for SCID (Fig. 362-3) have been identified.</p>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Live Vaccines &amp; Maternal T-Cell Engraftment</p>
+      <p>Patients may also experience complications related to infections caused by live vaccines (notably <i>Rotavirus</i> causing protracted diarrhea or bacille Calmette-Guérin [BCG]) that may lead not only to local and regional infection but also to disseminated infection manifested by fever, splenomegaly, and skin and lytic bone lesions. A scaly skin eruption can be observed in a context of maternal T-cell engraftment (see below). T-cell lymphopenia may be masked in some patients by the presence of maternal T cells (derived from maternal-fetal blood transfers) that cannot be eliminated. Although counts are usually low (&lt;500/μL of blood), higher maternal T-cell counts may, under some circumstances, initially mask the presence of SCID. Thus, screening for maternal cells by using adequate genetic markers should be performed whenever necessary.</p>
+    </aside>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Newborn Screening · TREC Assay</p>
+      <p>T-cell quantification of receptor excision circles (TREC) by using the Guthrie card is a reliable diagnostic test for newborn screening. It is now operational in the United States and several other countries worldwide. Its more widespread use will lead to the provision of therapy (see below) to uninfected patients resulting in a maximal chance of cure.</p>
+    </aside>
+
+    <p class="w-note">Explore each of the five causative SCID mechanisms below by selecting a tab:</p>
+    <div class="tabs">
+      <div class="tab" data-label="1. Cytokine Signaling (30–40%)">
+        <p><b>SEVERE COMBINED IMMUNODEFICIENCY CAUSED BY A CYTOKINE-SIGNALING DEFICIENCY</b> The most frequent SCID phenotype (accounting for 30–40% of all cases) is the absence of both T and NK cells. This outcome results from a deficiency in either the common γ chain (γ<sub>c</sub>) receptor that is shared by several cytokine receptors (the IL-2, -4, -7, -9, -15, and -21 receptors) or Jak-associated kinase (JAK) 3 that binds to the cytoplasmic portion of the γ<sub>c</sub> chain receptor and induces signal transduction following cytokine binding. The former form of SCID (γ<sub>c</sub> deficiency) has an X-linked inheritance mode, while the second is autosomal recessive. A lack of the IL-7Rα chain (which, together with γ<sub>c</sub>, forms the IL-7 receptor) induces a selective T-cell deficiency.</p>
+      </div>
+      <div class="tab" data-label="2. Purine Metabolism (10–20%)">
+        <p><b>PURINE METABOLISM DEFICIENCY</b> Ten to 20% of SCID patients exhibit a deficiency in adenosine deaminase (ADA), an enzyme of purine metabolism that deaminates adenosine (ado) and deoxyadenosine (dAdo). An ADA deficiency results in the accumulation of ado and dAdo metabolites that induce premature cell death of lymphocyte progenitors. The condition results in the absence of B and NK lymphocytes as well as T cells. The clinical expression of complete ADA deficiency typically occurs very early in life. Since ADA is a ubiquitous enzyme, its deficiency can also cause bone dysplasia with abnormal costochondral junctions and metaphyses (found in 50% of cases) and neurologic defects. The very rare purine nucleoside phosphorylase (PNP) deficiency causes a profound although incomplete T-cell deficiency that is often associated with severe neurologic impairments.</p>
+      </div>
+      <div class="tab" data-label="3. V(D)J Rearrangement (20–30%)">
+        <p><b>DEFECTIVE REARRANGEMENTS OF T- AND B-CELL RECEPTORS</b> A series of SCID conditions are characterized by a selective deficiency in T and B lymphocytes with autosomal recessive inheritance. These conditions account for 20–30% of SCID cases and result from mutations in genes encoding proteins that mediate the recombination of V(D)J gene elements in T- and B-cell antigen receptor genes (required for the generation of diversity in antigen recognition). The main deficiencies involve RAG1, RAG2, DNA-dependent protein kinase, and Artemis. A less severe (albeit variable) immunologic phenotype can result from other deficiencies in the same pathway, that is, DNA ligase 4 and Cernunnos deficiencies. Given that these latter factors are involved in DNA repair, these deficiencies may also cause developmental defects.</p>
+      </div>
+      <div class="tab" data-label="4. Pre-TCR / TCR Signaling">
+        <p><b>DEFECTIVE (PRE-)T-CELL RECEPTOR SIGNALING IN THE THYMUS</b> A selective T-cell defect can be caused by a series of rare deficiencies in molecules involved in signaling via the pre-TCR or the TCR. These include deficiencies in CD3 subunits associated with the (pre-)TCR (i.e., CD3δ, ε, and ζ) and CD45.</p>
+      </div>
+      <div class="tab" data-label="5. Reticular Dysgenesis">
+        <p><b>RETICULAR DYSGENESIS</b> Reticular dysgenesis is an extremely rare form of SCID that causes T and NK deficiencies with severe neutropenia and sensorineural deafness. It results from an adenylate kinase 2 deficiency. RAC-2 gain of function can cause the same immunologic phenotype.</p>
+      </div>
+    </div>
+
+    <div class="widget" id="w-scid-classifier">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Classifier</span>
+        <h4>SCID Immunophenotype &amp; Mechanism Classifier</h4>
+      </div>
+      <div class="w-body"><!-- populated by ch362-s2.js --></div>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">SCID Management &amp; Curative Options</p>
+      <p>Patients with SCID require appropriate care with aggressive anti-infective therapies, immunoglobulin replacement, and (when necessary) parenteral nutrition support. In most cases, curative treatment relies on HSCT. Today, HSCT provides a very high curative potential for SCID patients who are otherwise in reasonably good condition. Gene therapy has been found to be successful for cases of X-linked SCID (γ<sub>c</sub> deficiency), SCID caused by an ADA deficiency, and SCID caused by Artemis deficiency. Lastly, a third option for the treatment of ADA deficiency consists of enzyme substitution with a pegylated enzyme.</p>
+    </aside>
+
+    <div class="reveal" data-q="A 2-month-old boy presents with persistent oral thrush, scaly rash, fever, splenomegaly, lytic bone lesions after newborn BCG vaccination, and an absent thymic shadow. Flow cytometry shows T cells at 1,100/μL. Does this exclude SCID?">
+      <p><strong>No—do not exclude SCID.</strong> Circulating <strong>maternal T cells</strong> (from maternal-fetal blood transfer) can persist and mask T-cell lymphopenia, producing a scaly skin eruption (graft-versus-host-like rash) and deceptively high T-cell counts (typically &lt;500/μL, though sometimes higher). Screen for maternal cells using genetic markers before ruling out SCID, and note that disseminated BCG infection strongly points to a profound T-cell defect.</p>
+    </div>
+
+    <h3>Thymic Defects</h3>
+    <p>A profound T-cell defect can also result from faulty development of the thymus, as is most often observed in rare cases of DiGeorge’s syndrome—a relatively common condition leading to a constellation of developmental defects.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">~1% Complete</span>
+        <h4>DiGeorge’s Syndrome</h4>
+        <p>In ~1% of such cases, the thymus is completely absent, leading to virtually no mature T cells. However, expansion of oligoclonal T cells can occur and is associated with skin lesions. Diagnosis (using immunofluorescence in situ hybridization) is based on the identification of a hemizygous deletion in the long arm of chromosome 22. To recover the capability for T-cell differentiation, these cases require a thymic graft.</p>
+      </div>
+      <div class="card">
+        <span class="tag">CHD7</span>
+        <h4>CHARGE Syndrome</h4>
+        <p>CHARGE (coloboma of the eye, heart anomaly, choanal atresia, retardation, genital, and ear anomalies) syndrome (CHD7 deficiency) is a less frequent cause of impaired thymus development.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Very Rare</span>
+        <h4>“Nude” Defect</h4>
+        <p>Lastly, the very rare “nude” defect is characterized by the absence of both hair and the thymus.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Unlike classic intrinsic SCID (treated by HSCT), why do complete DiGeorge’s syndrome cases require a thymic graft?">
+      <p>In complete DiGeorge’s syndrome, hematopoietic precursors are normal, but the <strong>thymic stroma/organ itself is absent</strong> (hemizygous deletion on the long arm of chromosome 22). Transplanting new bone marrow stem cells cannot restore T-cell differentiation without a thymic microenvironment to educate them—hence the need for a <strong>thymic graft</strong>.</p>
+    </div>
+
+    <h3>Omenn Syndrome</h3>
+    <div class="compare">
+      <div>
+        <h4>Signature Phenotype &amp; Labs</h4>
+        <p><i>Omenn syndrome</i> consists of a subset of T-cell deficiencies that present with a unique phenotype, including early-onset erythroderma, alopecia, hepatosplenomegaly, and failure to thrive. These patients usually display T-cell lymphocytosis, eosinophilia, and low B-cell counts. It has been found that the T cells of these patients exhibit a low TCR heterogeneity.</p>
+      </div>
+      <div>
+        <h4>Genetics &amp; Urgent Care</h4>
+        <p>This peculiar syndrome is the consequence of hypomorphic mutations in genes usually associated with SCID, that is, <i>RAG1</i>, <i>RAG2</i>, or (less frequently) <i>ARTEMIS</i> or <i>IL-7Rα</i>. The impaired homeostasis of differentiating T cells thus causes this immune system–associated disease. These patients are very fragile, requiring simultaneous anti-infective therapy, nutritional support, and immunosuppression. HSCT provides a curative approach.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="How can a <i>RAG1</i> mutation produce T-cell <em>lymphocytosis</em> (Omenn syndrome) instead of absent T cells (classic SCID)?">
+      <p>Classic SCID reflects a complete block in V(D)J rearrangement, leaving no T or B cells. In Omenn syndrome, the mutation is <strong>hypomorphic</strong> (partial residual activity), allowing a small pool of differentiating T cells with <strong>low TCR heterogeneity</strong> to expand in an unregulated manner—driving T-cell lymphocytosis, eosinophilia, erythroderma, alopecia, and hepatosplenomegaly alongside low B-cell counts.</p>
+    </div>
+
+    <h3>Functional T-Cell Defects (Fig. 362-2)</h3>
+    <p>A subset of T-cell PIDs with autosomal inheritance is characterized by partially preserved T-cell differentiation but defective activation resulting in abnormal effector function. There are many causes of these defects, but all lead to susceptibility to viral and opportunistic infections, chronic diarrhea, and failure to thrive, with onset during childhood often associated with autoimmune manifestations. Careful phenotyping and <i>in vitro</i> functional assays are required to identify these diseases, the best characterized of which are the following.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="ZAP70">
+        <p><b>ZETA-ASSOCIATED PROTEIN 70 (ZAP70) DEFICIENCY</b> Zeta-associated protein 70 (ZAP70) is recruited to the TCR following antigen recognition. A ZAP70 deficiency leads typically to an almost complete absence of CD8<sup>+</sup> T cells; CD4<sup>+</sup> T cells are present but cannot be activated <i>in vitro</i> by TCR stimulation.</p>
+      </div>
+      <div class="tab" data-label="ORAI1 / STIM-1">
+        <p><b>CALCIUM SIGNALING DEFECTS</b> A small number of patients have been reported who exhibit a profound defect in <i>in vitro</i> T- and B-cell activation as a result of defective antigen receptor-mediated Ca<sup>2+</sup> influx. This defect is caused by a mutation in the calcium channel gene (<i>ORAI1</i>) or its activator (<i>STIM-1</i>). It is noteworthy that these patients are also prone to autoimmune manifestations (blood cytopenias) and exhibit a nonprogressive muscle disease.</p>
+      </div>
+      <div class="tab" data-label="HLA Class II">
+        <p><b>HUMAN LEUKOCYTE ANTIGEN (HLA) CLASS II DEFICIENCY</b> Defective expression of HLA class II molecules is the hallmark of a group of four recessive genetic defects, all of which affect molecules (RFX5, RFXAP, RFXANK, and CIITA) involved in the transactivation of the genes coding for HLA class II. As a result, low but variable CD4<sup>+</sup> T-cell counts are observed in addition to defective antigen-specific T- and B-cell responses. These patients are particularly susceptible to herpesvirus, adenovirus, and enterovirus infections and chronic gut/liver <i>Cryptosporidium</i> infections.</p>
+      </div>
+      <div class="tab" data-label="HLA Class I">
+        <p><b>HLA CLASS I DEFICIENCY</b> Defective expression of molecules involved in antigen presentation by HLA class I molecules (i.e., TAP-1, TAP-2, and tapasin) leads to reduced CD8<sup>+</sup> T-cell counts, loss of HLA class I antigen expression, and a particular phenotype consisting of chronic obstructive pulmonary disease and severe vasculitis.</p>
+      </div>
+      <div class="tab" data-label="Other Defects">
+        <p><b>OTHER DEFECTS</b> A variety of other T-cell PIDs have been described, some of which are associated with a precise molecular defect (e.g., IL-2-inducible T-cell kinase [ITK] deficiency; CD27, CD70, IL-21, and IL-21 receptor deficiencies; CARD11 deficiency; MALT1 deficiency; BCL10 deficiency; DOCK8 deficiency, DOCK2 deficiency; RORC deficiency; RLTPR deficiency, IKAROS deficiency). These conditions are also characterized by profound vulnerability to infections, such as severe Epstein-Barr virus (EBV)–induced B-cell proliferation and autoimmune disorders. Milder phenotypes are associated with CD8 and CD3γ deficiencies. Combined immunodeficiency associated with anhidrotic ectodermic dysplasia is the consequence of defects in the NF-κB signaling pathway (X-linked IKKγ deficiency and gain-of-function IKbα). Other deficiencies of the NF-κB complex component also lead to combined immunodeficiency.</p>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>The book prints <span class="book-as-printed">IKbα</span>; the protein name is <strong>IκBα</strong> (encoded by <em>NFKBIA</em>).</p>
+          <a class="source" href="https://www.ncbi.nlm.nih.gov/gene/4792">NFKBIA (NCBI Gene 4792), National Library of Medicine</a>
+        </aside>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Prognosis &amp; Conditioning in Functional T-Cell Defects</p>
+      <p>HSCT is indicated for most of these diseases, although the prognosis is worse than in SCID because many patients are chronically infected at the time of diagnosis. Fairly aggressive immunosuppression and myeloablation may be necessary to achieve engraftment of allogeneic stem cells.</p>
+    </aside>
+
+    <div class="reveal" data-q="A child has low CD8<sup>+</sup> T cells and normal CD4<sup>+</sup> counts, yet CD4<sup>+</sup> cells fail to activate on <i>in vitro</i> TCR stimulation. Compare this pattern with HLA class I deficiency and HLA class II deficiency.">
+      <p><strong>ZAP70 deficiency</strong> shows almost absent CD8<sup>+</sup> T cells plus non-functional CD4<sup>+</sup> T cells <i>in vitro</i>. <strong>HLA class I deficiency</strong> (TAP-1, TAP-2, tapasin) also lowers CD8<sup>+</sup> counts, but presents with lost HLA class I expression, COPD, and severe vasculitis. <strong>HLA class II deficiency</strong> (RFX5, RFXAP, RFXANK, CIITA) lowers CD4<sup>+</sup> counts and predisposes to herpesvirus/adenovirus/enterovirus and chronic gut/liver <i>Cryptosporidium</i>.</p>
+    </div>
+    <h3>T-Cell Primary Immunodeficiencies with DNA Repair Defects</h3>
+    <p>This is a group of PIDs characterized by a combination of T- and B-cell defects of variable intensity, together with a number of nonimmunologic features resulting from DNA fragility.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Ataxia-Telangiectasia">
+        <p>The autosomal recessive disorder <i>ataxia-telangiectasia</i> (AT) is the most frequently encountered condition in this group. It has an incidence of 1:40,000 live births and causes B-cell defects (low IgA, IgG2 deficiency, and low antibody production), which often require immunoglobulin replacement. AT is associated with a progressive T-cell immunodeficiency. As the name suggests, the hallmark features of AT are telangiectasia and cerebellar ataxia. The latter manifestations may not be detectable before the age of 3–4 years, so that AT should be considered in young children with IgA deficiency and recurrent and problematic infections. Diagnosis is based on a cytogenetic analysis showing excessive chromosomal rearrangements (mostly affecting chromosomes 7 and 14) in lymphocytes. AT is caused by a mutation in the gene encoding the ATM protein—a kinase that plays an important role in the detection and repair of DNA lesions (or cell death if the lesions are too numerous) by triggering several different pathways. Overall, AT is a progressive disease that carries a very high risk of lymphoma, leukemia, and (during adulthood) carcinomas. A variant of AT (“AT-like disease”) is caused by mutation in the <i>MRE11</i> gene.</p>
+      </div>
+      <div class="tab" data-label="Nijmegen Breakage">
+        <p><i>Nijmegen breakage syndrome</i> (NBS) is a less common condition that also results from chromosome instability (with the same cytogenetic abnormalities as in AT). NBS is characterized by a severe T- and B-cell combined immune deficiency with autosomal recessive inheritance. Individuals with NBS exhibit microcephaly and a bird-like face but have neither ataxia nor telangiectasia. The risk of malignancies is very high. NBS results from a deficiency in nibrin (NBSI, a protein associated with MRE11 and Rad50 that is involved in checking DNA lesions) caused by hypomorphic mutations.</p>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>The book prints <span class="book-as-printed">NBSI</span> (letter I); the classic protein symbol is <strong>NBS1</strong> (official HGNC gene symbol <em>NBN</em>).</p>
+          <a class="source" href="https://www.ncbi.nlm.nih.gov/gene/4683">NBN (NCBI Gene 4683), National Library of Medicine</a>
+        </aside>
+      </div>
+      <div class="tab" data-label="Dyskeratosis Congenita">
+        <p>Severe forms of <i>dyskeratosis congenita</i> (also known as Hoyeraal-Hreidarsson syndrome) combine a progressive immunodeficiency that can also include an absence of B and NK lymphocytes, progressive bone marrow failure, microcephaly, in utero growth retardation, and gastrointestinal disease. The disease can be X-linked or, more rarely, autosomal recessive. It is caused by the mutation of genes encoding telomere maintenance proteins, including dyskerin (DKC1).</p>
+      </div>
+      <div class="tab" data-label="ICF Syndrome">
+        <p>Finally, <i>immunodeficiency with centromeric and facial anomalies</i> (ICF) is a complex syndrome of autosomal recessive inheritance that variably combines a mild T-cell immune deficiency with a more severe B-cell immune deficiency, coarse face, digestive disease, and mild intellectual disability. A diagnostic feature is the detection by cytogenetic analysis of multiradial aspects in multiple chromosomes (most frequently 1, 9, and 16) corresponding to an abnormal DNA structure secondary to defective DNA methylation. It is the consequence of a deficiency in most cases in the DNA methyltransferase DNMT3B, ZBTB24, CDCA7, or HELLS.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A 2-year-old boy has low IgA, low IgG2, and recurrent sinopulmonary infections, with a normal neurologic exam. Which DNA-repair PID must remain on the differential, and what test confirms it?">
+      <p><strong>Ataxia-telangiectasia (AT)</strong> must be considered because cerebellar ataxia and telangiectasia may not appear until <strong>3–4 years of age</strong>. Cytogenetic analysis demonstrating excessive chromosomal rearrangements—mostly involving <strong>chromosomes 7 and 14</strong>—supports the diagnosis (distinct from the multiradial defects on chromosomes 1, 9, and 16 seen in ICF syndrome).</p>
+    </div>
+
+    <h3>T-Cell Primary Immunodeficiencies with Hyper-IgE</h3>
+    <p>Several T-cell PIDs are associated with elevated serum IgE levels (as in Omenn syndrome).</p>
+    <div class="compare">
+      <div>
+        <h4><i>DOCK8</i> Deficiency (AR Hyper-IgE)</h4>
+        <p>A condition sometimes referred to as <i>autosomal recessive hyper-IgE syndrome</i> is notably characterized by recurrent bacterial infections in the skin and respiratory tract and severe skin and mucosal infections by pox viruses and human papillomaviruses, together with severe allergic manifestations. T and B lymphocyte counts are low. Mutations in the <i>DOCK8</i> gene have been found in many of these patients. This condition is an indication for HSCT.</p>
+      </div>
+      <div>
+        <h4>Tyk-2 Deficiency (Very Rare AR)</h4>
+        <p>A very rare, related condition with autosomal recessive inheritance that causes a similar susceptibility to infection with various microbes (see above), including mycobacteria, reportedly results from a deficiency in Tyk-2, a JAK family kinase involved in the signaling of many different cytokine receptors.</p>
+      </div>
+    </div>
+
+    <h3>Autosomal Dominant Hyper-IgE Syndrome</h3>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Clinical Triad &amp; Skeleton</span>
+        <h4>Infections &amp; Nonimmune Features</h4>
+        <p>This unique condition, the <i>autosomal dominant hyper-IgE syndrome</i>, is usually diagnosed by the combination of recurrent skin and lung infections that can be complicated by pneumatoceles. Infections are caused by pyogenic bacteria and fungi. Several other manifestations characterize hyper-IgE syndrome, including facial dysmorphy, defective loss of primary teeth, hyperextensibility, scoliosis, and osteoporosis. Elevated serum IgE levels are typical of this syndrome.</p>
+      </div>
+      <div class="card">
+        <span class="tag">STAT3 · IL-6 / IL-21</span>
+        <h4>Mechanism, Prophylaxis &amp; Mimic</h4>
+        <p>Defective T<sub>H</sub>17 effector responses have been shown to account at least in part for the specific patterns of susceptibility to particular microbes. This condition is caused by a heterozygous (dominant) mutation in the gene encoding the transcription factor STAT3 that is required in a number of signaling pathways following binding of cytokine to cytokine receptors (such as that of IL-6 and the IL-6 receptor). It also results in partially defective antibody production because of defective IL-21 receptor signaling. Hence, immunoglobulin substitution can be considered as prophylaxis of bacterial infections.</p>
+        <p>Most recently, a recessive condition that mimics immunologic aspects of hyper-IgE syndrome has been ascribed to ZNF341 deficiency.</p>
+      </div>
+    </div>
+
+    <h3>Cartilage Hair Hypoplasia</h3>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">AR · <i>RMRP</i></span>
+        <h4>Cartilage Hair Hypoplasia (CHH)</h4>
+        <p>The autosomal recessive <i>cartilage hair hypoplasia</i> (CHH) disease is characterized by short-limb dwarfism, metaphyseal dysostosis, and sparse hair, together with a combined T- and B-cell PID of extremely variable intensity (ranging from quasi-SCID to no clinically significant immune defects). The condition can predispose to erythroblastopenia, autoimmunity, and tumors. It is caused by mutations in the <i>RMRP</i> gene for a noncoding ribosome-associated RNA.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Related Immuno-Osseous</span>
+        <h4>Schimke &amp; MOPD1</h4>
+        <p>Schimke immuno-osseous dysplasia is another autosomal recessive condition variably associating combined immunodeficiency, bone disease, and more importantly severe nephropathy. Other extremely rare immuno-osseous dysplasias with combined immunodeficiency have been reported, notably the MOPD1 deficiency.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Three children present with severe infections and distinct nonimmune clues: (A) severe pox/HPV skin disease and high IgE; (B) lung pneumatoceles, retained primary teeth, and high IgE; (C) short-limb dwarfism, metaphyseal dysostosis, sparse hair, and erythroblastopenia. Match each to its gene.">
+      <p><strong>(A) <i>DOCK8</i> deficiency</strong> (AR hyper-IgE; low T and B counts; indication for HSCT). <strong>(B) <i>STAT3</i> deficiency</strong> (AD hyper-IgE; defective IL-6/T<sub>H</sub>17 and IL-21R signaling; AR mimic: ZNF341). <strong>(C) <i>RMRP</i> deficiency</strong> (cartilage hair hypoplasia; noncoding ribosome-associated RNA; note Schimke immuno-osseous dysplasia adds severe nephropathy).</p>
+    </div>
+
+    <h3>CD40 Ligand and CD40 Deficiencies</h3>
+    <p><i>Hyper-IgM syndrome</i> (HIGM) is a well-known PID that was previously classified as a B-cell immune deficiency (see Fig. 362-4 and below). It results from defective immunoglobulin class switch recombination (CSR) in germinal centers and leads to profound deficiency in production of IgG, IgA, and IgE (although IgM production is maintained). Approximately half of HIGM sufferers are also prone to opportunistic infections, for example, interstitial pneumonitis caused by <i>P. jirovecii</i> (in young children), protracted diarrhea and cholangitis caused by <i>Cryptosporidium</i>, and infection of the brain with <i>Toxoplasma gondii</i>.</p>
+    <aside class="callout key">
+      <p class="callout-title">Combined Defect · Action Mandate</p>
+      <p>In the majority of cases, this condition has an X-linked inheritance and is caused by a deficiency in CD40 ligand (L). CD40L induces signaling events in B cells that are necessary for both CSR and adequate activation of other CD40-expressing cells that are involved in innate immune responses against the above-mentioned microorganisms. More rarely, the condition is caused by a deficiency in CD40 itself. The poorer prognosis of CD40L and CD40 deficiencies (relative to most other HIGM conditions) implies that (1) thorough investigations have to be performed in all cases of HIGM and (2) potentially curative HSCT should be discussed on a case-by-case basis for this group of patients.</p>
+    </aside>
+
+    <div class="reveal" data-q="Why must every patient with a hyper-IgM pattern (low IgG/IgA/IgE, maintained IgM) undergo thorough investigation for CD40L and CD40 deficiencies rather than assuming an isolated B-cell defect?">
+      <p>CD40L (X-linked) and CD40 (rarer) deficiencies impair not only germinal-center CSR in B cells but also activation of CD40-expressing innate cells—putting roughly half of patients at risk for <i>P. jirovecii</i> pneumonitis, <i>Cryptosporidium</i> diarrhea/cholangitis, and brain <i>T. gondii</i>. Their poorer prognosis relative to most other HIGM conditions requires excluding them in every HIGM case and discussing potentially curative HSCT on a case-by-case basis.</p>
+    </div>
+
+    <h3>Wiskott-Aldrich Syndrome</h3>
+    <div class="stats" aria-label="Wiskott-Aldrich syndrome highlights">
+      <div class="stat"><span class="n">~1 : 200,000</span><span class="l">Live-birth incidence</span></div>
+      <div class="stat"><span class="n">X-linked</span><span class="l"><i>WASP</i> gene (AR: WIP)</span></div>
+      <div class="stat"><span class="n">Micro-platelets</span><span class="l">Typical smear clue</span></div>
+      <div class="stat"><span class="n">No spleen removal</span><span class="l">Splenectomy contraindicated</span></div>
+    </div>
+
+    <p>WAS is a complex, recessive, X-linked disease with an incidence of ~1 in 200,000 live births. It is caused by mutations in the <i>WASP</i> gene that affect not only T lymphocytes but also the other lymphocyte subsets, dendritic cells, and platelets. WAS is typically characterized by the following clinical manifestations: recurrent bacterial infections, eczema, and bleeding caused by thrombocytopenia. However, these manifestations are highly variable—mostly as a consequence of the many different <i>WASP</i> mutations that have been observed.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Null Mutations (Classic Severe WAS)</h4>
+        <p>Null mutations predispose affected individuals to invasive and bronchopulmonary infections, viral infections, severe eczema, and autoimmune manifestations. The latter include autoantibody-mediated blood cytopenia, glomerulonephritis, skin and visceral vasculitis (including brain vasculitis), erythema nodosum, and arthritis. Another possible consequence of WAS is lymphoma, which may be virally induced (e.g., by EBV or Kaposi’s sarcoma–associated herpesvirus). Thrombocytopenia can be severe and compounded by the peripheral destruction of platelets associated with autoimmune disorders.</p>
+      </div>
+      <div>
+        <h4>Hypomorphic Mutations (Milder / XLT)</h4>
+        <p>Hypomorphic mutations usually lead to milder outcomes that are generally limited to thrombocytopenia. It is noteworthy that even patients with “isolated” X-linked thrombocytopenia can develop severe autoimmune disease and/or lymphoma later in life.</p>
+      </div>
+    </div>
+
+    <aside class="callout def">
+      <p class="callout-title">Workup, Immunofluorescence &amp; Actin Cytoskeleton</p>
+      <p>The immunologic workup is not very informative; there can be a relative CD8<sup>+</sup> T-cell deficiency, frequently accompanied by low serum IgM levels and decreased antigen-specific antibody responses. A typical feature is reduced-sized platelets on a blood smear. Diagnosis is based on intracellular immunofluorescence analysis of WAS protein (WASp) expression in blood cells. WASp regulates the actin cytoskeleton and thus plays an important role in many lymphocyte functions, including cell adhesion and migration and the formation of synapses between antigen-presenting and target cells. Predisposition to autoimmune disorders is in part related to defective regulatory T cells.</p>
+    </aside>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Treatment &amp; Splenectomy Contraindication</p>
+      <p>The treatment of WAS should match the severity of disease expression. Prophylactic antibiotics, immunoglobulin G (IgG) supplementation, and careful topical treatment of eczema are indicated. Although splenectomy improves platelet count in a majority of cases, this intervention is associated with a significant risk of infection and is thus contraindicated (both before and after HSCT). Allogeneic HSCT is curative, with excellent results overall. Gene therapy trials have been performed with success. A similar condition has been reported in a few cases with a deficiency in the Wiskott-Aldrich interacting protein (WIP) with autosomal recessive inheritance.</p>
+    </aside>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Liver VOD</span>
+        <h4><i>Sp110</i> Deficiency</h4>
+        <p>A few other complex PIDs are worth mentioning. <i>Sp110</i> deficiency causes a T-cell PID with liver venoocclusive disease and hypogammaglobulinemia.</p>
+      </div>
+      <div class="card">
+        <span class="tag">T<sub>H</sub>17 / Fungal Axis</span>
+        <h4>Chronic Mucocutaneous Candidiasis (CMC) &amp; CARD9</h4>
+        <p><i>Chronic mucocutaneous candidiasis</i> (CMC) is a heterogeneous disease, considering the different inheritance patterns that have been observed. In some cases, chronic candidiasis is associated with late-onset bronchopulmonary infections, bronchiectasis, and brain aneurysms. Moderate forms of CMC are related to autoimmunity and AIRE deficiency (see below). In this setting, predisposition to <i>Candida</i> infection is associated with the detection of autoantibodies to T<sub>H</sub>17 cytokines. Recently, deficiencies in IL-17A, IL-17F, and IL-17 receptor A and C and in the associated protein Act1, and above all, gain-of-function mutations in <i>STAT1</i> have been found to be associated with CMC. In all cases, CMC is related to defective T<sub>H</sub>17 function. Innate immunodeficiency in CARD9 also predisposes to chronic invasive fungal infection.</p>
+      </div>
+    </div>
+
+    <div class="widget" id="w-tcell-differential">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Differential &amp; Quiz</span>
+        <h4>Syndromic &amp; Functional T-Cell PID Sorter</h4>
+      </div>
+      <div class="w-body"><!-- populated by ch362-s2.js --></div>
+    </div>
+
+    <div class="reveal" data-q="A 4-year-old boy with WAS has persistent bleeding and platelets of 22,000/μL. A colleague suggests splenectomy to raise the count before HSCT. How do you respond?">
+      <p><strong>Do not perform splenectomy.</strong> Although splenectomy raises the platelet count in most patients with WAS, it carries a significant risk of severe infection and is <strong>contraindicated both before and after HSCT</strong>. Manage bleeding/infection risk according to severity (prophylactic antibiotics, IgG supplementation, eczema care) and pursue curative allogeneic HSCT.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="b-lymphocyte-deficiencies-table-362-1" data-toc="B-Cell Deficiencies">
+    <h2>B Lymphocyte Deficiencies (Table 362-1, Fig. 362-4)</h2>
+    <p>Deficiencies that predominantly affect B lymphocytes are the most frequent PIDs and account for 60–70% of all cases. B lymphocytes make antibodies.</p>
+
+    <div class="stats" aria-label="Key B-cell PID figures">
+      <div class="stat"><span class="n">60–70%</span><span class="l">Share of all PIDs</span></div>
+      <div class="stat"><span class="n">&gt;6 mo</span><span class="l">Typical infection onset</span></div>
+      <div class="stat"><span class="n">1 : 20,000</span><span class="l">CVID prevalence</span></div>
+      <div class="stat"><span class="n">1 : 600</span><span class="l">IgA deficiency prevalence</span></div>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <span class="tag">IgM</span>
+        <h4>Pentameric Vascular &amp; Mucosal</h4>
+        <p>Pentameric IgMs are found in the vascular compartment and are also secreted at mucosal surfaces.</p>
+      </div>
+      <div class="card">
+        <span class="tag">IgG</span>
+        <h4>Extravascular Protection</h4>
+        <p>IgG antibodies diffuse freely into extravascular spaces.</p>
+      </div>
+      <div class="card">
+        <span class="tag">IgA</span>
+        <h4>Mucosal Barrier</h4>
+        <p>Whereas IgG acts mainly in extravascular spaces, IgA antibodies are produced and secreted predominantly from mucosa-associated lymphoid tissues.</p>
+      </div>
+    </div>
+
+    <p>Although Ig isotypes have distinct effector functions, including Fc receptor–mediated and (indirectly) C<sub>3</sub> receptor–dependent phagocytosis of microorganisms, they share the ability to recognize and neutralize a given pathogen. Defective antibody production therefore allows the establishment of invasive, pyogenic bacterial infections as well as recurrent sinus and pulmonary infections (mostly caused by <i>S. pneumoniae</i>, <i>Haemophilus influenzae</i>, <i>Moraxella catarrhalis</i>, and, less frequently, gram-negative bacteria). If left untreated, recurrent bronchial infections lead to bronchiectasis and, ultimately, cor pulmonale and death. Parasitic infections such as caused by <i>Giardia lamblia</i> and bacterial infections caused by <i>Helicobacter</i> and <i>Campylobacter</i> of the gut are also observed. A complete lack of antibody production (namely agammaglobulinemia) can also predispose affected individuals to severe, chronic, disseminated enteroviral or astrovirus infections causing meningoencephalitis, hepatitis, and a dermatomyositis-like disease. Other enteric viruses can also cause persistent hepatitis.</p>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Transplacental Maternal IgG Window</p>
+      <p>Even with the most profound of B-cell deficiencies, infections rarely occur before the age of 6 months; this is because of transient protection provided by the transplacental passage of immunoglobulins during the last trimester of pregnancy. Conversely, a genetically nonimmunodeficient child born to a mother with hypogammaglobulinemia is, in the absence of maternal Ig substitution, usually prone to severe bacterial infections in utero and for several months after birth.</p>
+    </aside>
+
+    <p>Diagnosis of B-cell PIDs relies on the determination of serum Ig levels (Table 362-2). Determination of antibody production following immunization with tetanus toxoid vaccine or nonconjugated pneumococcal polysaccharide antigens can also help diagnose more subtle deficiencies. Another useful test is B-cell phenotype determination in switched μ−δ− CD27+ and nonswitched memory B cells (μ+δ+ CD27+). In agammaglobulinemic patients, examination of bone marrow B-cell precursors (Fig. 362-4) can help obtain a precise diagnosis and guide the choice of genetic tests.</p>
+
+    <figure class="fig" id="fig-362-4">
+      <img src="../assets/img/ch362/fig362-4.png" alt="Pathway diagram spanning Bone marrow, Blood, and Lymphoid organs showing cells labeled HSC, CLP, proB (CD19, CD34), preB (pre BCR), Immature B (surface IgM), and B (surface IgM, IgD) in Blood. In Lymphoid organs, the upper branch leads through a vertical bar to Plasmocyte (and via a curved arrow beneath a gray DNA Pol ε box to Memory B [CD27 IgM]), with arrows from Plasmocyte to Memory B (CD27 IgM) and horizontally through a vertical bar to IgM. The lower branch passes through a vertical bar labeled CSR / SHM to B, which splits into Memory B (CD27 IgG or IgA(+)) and Plasmocyte with arrows to IgG, IgA, and IgE (above a purple IgA deficiency box). Purple boxes label three PIDs above gray lists of genes/proteins: Agammaglobulinemia (μ heavy chain, λ5, CD79a, CD79b, BLNK, BTK, P85α, E47, Ikaros), Hyper IgM syndrome (CD40L, CD40, IKKγ, AID, UNG, PMS2), and CVID (ICOS, TACI, BAFFR, CD19, CD20, CD81, CD20, Tweak, PLCγ2, P13KCD, PI3KR1)." width="1214" height="846">
+      <figcaption><b>Figure 362-4</b> B-cell differentiation and related primary immunodeficiencies (PIDs). Hematopoietic stem cells (HSCs) differentiate into common lymphoid progenitors (CLPs), which give rise to pre-B cells. The B-cell differentiation pathway goes through the pre–B-cell stage (expression of the μ heavy chain and surrogate light chain), the immature B-cell stage (expression of surface IgM), and the mature B-cell stage (expression of surface IgM and IgD). The main phenotypic characteristics of these cells are indicated. In lymphoid organs, B cells can differentiate into plasma cells and produce IgM or undergo (in germinal centers) Ig class switch recombination (CSR) and somatic mutation of the variable region of V genes (SHM) that enable selection of high-affinity antibodies. These B cells produce antibodies of various isotypes and generate memory B cells. PIDs are indicated in the purple boxes. CVID, common variable immunodeficiency.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Move across three anatomic compartments: <strong>Bone marrow</strong> (early blocks → <em>Agammaglobulinemia</em>, absent blood B cells), <strong>Blood</strong> (surface IgM<sup>+</sup>/IgD<sup>+</sup> mature B cells), and <strong>Lymphoid organs</strong> (germinal center <em>CSR / SHM</em> blocks → <em>Hyper IgM syndrome</em> with preserved IgM, or downstream plasma/memory maturation defects → <em>CVID</em> and <em>IgA deficiency</em>).</p>
+      </aside>
+    </figure>
+
+    <div class="reveal" data-q="A genetically normal newborn develops severe bacterial sepsis in the first month of life. His mother has untreated hypogammaglobulinemia. Why did transplacental IgG fail to protect this infant, unlike an infant with XLA?">
+      <p>An infant with XLA born to a healthy mother receives protective maternal IgG across the placenta during the third trimester, deferring infections until after ~6 months of age. By contrast, a genetically nonimmunodeficient child born to a mother with untreated hypogammaglobulinemia receives little or no maternal IgG and is vulnerable to severe bacterial infections <strong>in utero and for several months after birth</strong>.</p>
+    </div>
+
+    <h3>Agammaglobulinemia</h3>
+    <p>Agammaglobulinemia is characterized by a profound defect in B-cell development (&lt;1% of the normal B-cell blood count). In most patients, very low residual Ig isotypes can be detected in the serum.</p>
+
+    <div class="hbars" aria-label="Genetic etiology split of agammaglobulinemia">
+      <div class="hbar"><span class="lab"><i>BTK</i> mutation (X-linked, XLA)</span><span class="track"><span class="fill" style="--v:85%"></span><span class="val">85%</span></span></div>
+      <div class="hbar"><span class="lab">Pre-B-cell receptor pathway genes</span><span class="track"><span class="fill" style="--v:10%"></span><span class="val">~10%</span></span></div>
+      <div class="hbar"><span class="lab">Unknown defect</span><span class="track"><span class="fill" style="--v:5%"></span><span class="val">5%</span></span></div>
+    </div>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">85% · X-linked</span>
+        <h4><i>BTK</i> Deficiency (XLA)</h4>
+        <p>In 85% of cases, agammaglobulinemia is caused by a mutation in the <i>BTK</i> gene that is located on the X chromosome. The <i>BTK</i> gene product is a kinase that participates in (pre) B-cell receptor signaling. When the kinase is defective, there is a block (albeit a leaky one) at the pre-B to B-cell stage (Fig. 362-4). Detection of <i>BTK</i> by intracellular immunofluorescence of monocytes, and lack thereof in patients with X-linked agammaglobulinemia (XLA), is a useful diagnostic test. Not all of the mutations in <i>BTK</i> result in agammaglobulinemia, since some patients have a milder form of hypogammaglobulinemia and low but detectable B-cell counts. These cases should not be confused with common variable immunodeficiency (CVID; see below).</p>
+      </div>
+      <div class="card">
+        <span class="tag">~10% · Pre-BCR &amp; Mimics</span>
+        <h4>Other Causes &amp; Treatment</h4>
+        <p>About 10% of agammaglobulinemia cases are caused by alterations in genes encoding elements of the pre-B-cell receptor, i.e., the μ heavy chain, the λ5 surrogate light chain, Igα or Igβ, the scaffold protein BLNK, the p85α subunit of phosphatidylinositol 3 phosphate kinase (P13K), the E47, and the Ikaros transcription factors. In 5% of cases, the defect is unknown. It is noteworthy that agammaglobulinemia can be observed in patients with ICF syndrome, despite the presence of normal peripheral B-cell counts. Lastly, agammaglobulinemia can be a manifestation of a myelodysplastic syndrome (associated or not with neutropenia). Treatment of agammaglobulinemic patients is based on immunoglobulin replacement (see below). HSCT is considered in special cases. Profound hypogammaglobulinemia is also observed in adults, in association with thymoma.</p>
+      </div>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">P13K</span> (numeral 1); the standard abbreviation for phosphatidylinositol 3-kinase is <strong>PI3K</strong> (p85α regulatory subunit gene <em>PIK3R1</em>).</p>
+      <a class="source" href="https://www.ncbi.nlm.nih.gov/gene/5295">PIK3R1 (NCBI Gene 5295), National Library of Medicine</a>
+    </aside>
+
+    <h3>Hyper-IgM (HIGM) Syndromes</h3>
+    <p><i>HIGM</i> is a rare B-cell PID characterized by defective Ig CSR. It results in very low serum levels of IgG and IgA and elevated or normal serum IgM levels. The clinical severity is similar to that seen in agammaglobulinemia, although chronic lung disease and sinusitis are less frequent and enteroviral infections are uncommon.</p>
+    <div class="compare">
+      <div>
+        <h4>Combined T- and B-Cell HIGM</h4>
+        <p>As discussed above, a diagnosis of HIGM involves screening for an X-linked CD40L deficiency and an autosomal recessive CD40 deficiency, which affect both B and T cells.</p>
+      </div>
+      <div>
+        <h4>Isolated B-Cell HIGM &amp; Secondary Causes</h4>
+        <p>In 50% of cases affecting only B cells, these isolated HIGM syndromes result from mutations in the gene encoding activation-induced deaminase, the protein that induces CSR in B-cell germinal centers. These patients usually have enlarged lymphoid organs. In the other 50% of cases, the etiology is unknown (except for rare UNG and PMS2 deficiencies). Furthermore, IgM-mediated autoimmunity and lymphomas can occur in HIGM syndrome. It is noteworthy that HIGM can result from fetal rubella syndrome or can be a predominant immunologic feature of other PIDs, such as the immunodeficiency associated with ectodermic anhydrotic hypoplasia X-linked NEMO deficiency and the combined T- and B-cell PIDs caused by DNA repair defects such as AT and Cernunnos deficiency.</p>
+      </div>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">ectodermic anhydrotic hypoplasia</span>; the standard term for X-linked NEMO (<em>IKBKG</em>) deficiency is <strong>anhidrotic ectodermal dysplasia</strong> with immunodeficiency.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/22517901/">Kawai T et al., Blood, 2012</a>
+    </aside>
+
+    <div class="reveal" data-q="Two children have low IgG, low IgA, and high IgM. Child A has enlarged tonsils/lymph nodes and bacterial sinopulmonary infections only; Child B had <i>P. jirovecii</i> pneumonia and <i>Cryptosporidium</i> diarrhea. Which defects fit Child A vs Child B?">
+      <p><strong>Child A fits isolated B-cell HIGM (most commonly activation-induced deaminase [AID] deficiency)</strong>, characterized by enlarged lymphoid organs and bacterial infections without severe opportunistic disease. <strong>Child B fits combined CD40L (X-linked) or CD40 (AR) deficiency</strong>, where impaired activation of CD40-expressing innate cells predisposes to <i>P. jirovecii</i>, <i>Cryptosporidium</i>, and <i>T. gondii</i>—warranting consideration of curative HSCT.</p>
+    </div>
+
+    <h3>Common Variable Immunodeficiency</h3>
+    <p>CVID is an ill-defined condition characterized by low serum levels of one or more Ig isotypes. Its prevalence is estimated to be 1 in 20,000. The condition is recognized predominantly in adults, although clinical manifestations can occur earlier in life. Hypogammaglobulinemia is associated with at least partially defective antibody production in response to vaccine antigens. B lymphocyte counts are often normal but can be low. Besides infections, CVID patients may develop lymphoproliferation (splenomegaly), granulomatous lesions, colitis, antibody-mediated autoimmune disease, and lymphomas that define disease prognosis. A family history is found in 10% of cases. A clear-cut dominant inheritance pattern is found in some families, whereas recessive inheritance is observed more rarely. In most cases, no molecular cause can be identified.</p>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Receptors &amp; Susceptibility</span>
+        <h4>ICOS, TACI, BAFFR &amp; NFkB1</h4>
+        <p>A small number of patients in Germany were found to carry mutations in the ICOS gene encoding a T-cell membrane protein that contributes to B-cell activation and survival. In 10% of patients with CVID, monoallelic or biallelic mutations of the gene encoding TACI (a member of the tumor necrosis factor [TNF] receptor family that is expressed on B cells) have been found. In fact, heterozygous TACI mutations correspond to a genetic susceptibility factor, since similar heterozygous mutations are found in 1% of controls. NFkB1 transcription factor mutations have been found in a small fraction of patients with CVID. The B-cell activating factor (BAFF) receptor was found to be defective in a kindred with CVID, although not all individuals carrying the mutation have CVID.</p>
+      </div>
+      <div class="card">
+        <span class="tag">PI3K &amp; B-Cell Coreceptors</span>
+        <h4><i>PIK3CD</i>, <i>PI3KR1</i> &amp; CD19/20/21/81</h4>
+        <p>A group of patients with hypogammaglobulinemia and lymphoproliferation was shown to exhibit dominant gain-of-function mutations in the <i>PIK3CD</i> gene encoding the p110δ form of P13 kinase or in the <i>PI3KR1</i> gene encoding the regulatory p85α subunit of PI3 kinase. Rare cases of hypogammaglobulinemia were found to be associated with CD19, CD20, CD21, and CD81 deficiencies. These patients have B cells that can be identified by typing for other B-cell markers.</p>
+      </div>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">P13 kinase</span> and <span class="book-as-printed">PI3KR1</span> (and Fig. 362-4 prints <span class="book-as-printed">P13KCD</span>, <span class="book-as-printed">PI3KR1</span>, and <span class="book-as-printed">CD20</span> twice instead of CD21); the enzyme is <strong>PI3 kinase (PI3K)</strong> and the official gene symbols are <strong><em>PIK3CD</em></strong> (p110δ) and <strong><em>PIK3R1</em></strong> (p85α).</p>
+      <a class="source" href="https://www.ncbi.nlm.nih.gov/gene/5293">PIK3CD (NCBI Gene 5293), National Library of Medicine</a>
+    </aside>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Diagnosis of Exclusion &amp; WHIM Mimic</p>
+      <p>A diagnosis of CVID should be made after excluding the presence of hypomorphic mutations associated with agammaglobulinemia or more subtle T-cell defects; this is particularly the case in children. It is possible that many cases of CVID result from a constellation of factors, rather than a single genetic defect. Hypogammaglobulinemia can be associated with neutropenia and lymphopenia in the WHIM syndrome caused by a dominant gain-of-function mutation of <i>CXCR4</i>, resulting in cell retention in the bone marrow.</p>
+    </aside>
+
+    <h3>Selective Ig Isotype Deficiencies</h3>
+    <aside class="callout key">
+      <p class="callout-title">The IgA Deficiency ↔ CVID Spectrum (1 in 600)</p>
+      <p><i>IgA deficiency</i> and CVID represent polar ends of a clinical spectrum due to the same underlying gene defect(s) in a large subset of these patients. IgA deficiency is the most common PID; it can be found in 1 in every 600 individuals. It is asymptomatic in most cases; however, individuals may present with increased numbers of acute and chronic respiratory infections that may lead to bronchiectasis. In addition, over their lifetime, these patients experience an increased susceptibility to drug allergies, atopic disorders, and autoimmune diseases. Symptomatic IgA deficiency is probably related to CVID, since it can be found in relatives of patients with CVID. Furthermore, IgA deficiency may progress to CVID. It is thus important to assess serum Ig levels in IgA-deficient patients (especially when infections occur frequently) in order to detect changes that should prompt the initiation of immunoglobulin replacement.</p>
+    </aside>
+    <p>Selective IgG2 (+G4) deficiency (which in some cases may be associated with IgA deficiency) can also result in recurrent sinopulmonary infections and should thus be specifically sought in this clinical setting. These conditions are ill-defined and often transient during childhood. A pathophysiologic explanation has not been found.</p>
+
+    <h3>Selective Antibody Deficiency to Polysaccharide Antigens</h3>
+    <p>Some patients with normal serum Ig levels are prone to <i>S. pneumoniae</i> and <i>H. influenzae</i> infections of the respiratory tract. Defective production of antibodies against polysaccharide antigens (such as those in the <i>S. pneumoniae</i> cell wall) can be observed and is probably causative. This condition may correspond to a defect in marginal zone B cells, a B-cell subpopulation involved in T-independent antibody responses.</p>
+
+    <div class="widget" id="w-bcell-sorter">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Diagnostic Interpreter</span>
+        <h4>B-Cell Humoral PID Pattern Matcher</h4>
+      </div>
+      <div class="w-body"><!-- populated by ch362-s2.js --></div>
+    </div>
+
+    <h3>Immunoglobulin Replacement</h3>
+    <p>IgG antibodies have a half-life of 21–28 days. Thus, injection of plasma-derived polyclonal IgG containing a myriad of high-affinity antibodies can provide protection against disease-causing microorganisms in patients with defective IgG antibody production. This form of therapy should not be based on laboratory data alone (i.e., IgG and/or antibody deficiency) but should be guided by the occurrence or not of infections; otherwise, patients might be subjected to unjustified IgG infusions.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Intravenous (IV) Route</h4>
+        <p>Immunoglobulin replacement can be performed by IV or subcutaneous routes. In the former case, injections have to be repeated every 3–4 weeks, with a residual target level above 800 mg/mL in patients who had very low IgG levels prior to therapy.</p>
+      </div>
+      <div>
+        <h4>Subcutaneous (SC) Route &amp; Hyaluronidase</h4>
+        <p>Subcutaneous injections are typically performed once a week, although the frequency can be adjusted on a case-by-case basis. New preparations containing hyaluronidase allow reduced frequency of injection by increasing volume injected. A trough level above 800 mg/mL is desirable.</p>
+      </div>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">above 800 mg/mL</span> (twice); this is a 100-fold unit error and should read <strong>above 800 mg/dL</strong> (8 g/L).</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12919639/">Cunningham-Rundles C, Ann Allergy Asthma Immunol, 2026</a>
+    </aside>
+
+    <p>Whatever the mode of administration, the main goal is to reduce the frequency of the respiratory tract infections and prevent chronic lung and sinus disease. The two routes appear to be equally safe and efficacious, and so the choice should be left to the preference of the patient. In patients with chronic lung disease, chest physical therapy with good pulmonary toilet and the use of antibiotics, notably azithromycin, are also needed.</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Anti-IgA Anaphylaxis &amp; Lifelong Adherence</p>
+      <p>Immunoglobulin replacement is well tolerated by most patients, although the selection of the best-tolerated Ig preparation may be necessary in certain cases. Since IgG preparations contain a small proportion of IgAs, caution should be taken in patients with residual antibody production capacity and a complete IgA deficiency, as these subjects may develop anti-IgA antibodies that can trigger anaphylactic shock. These patients should be treated with IgA-free IgG preparations. Immunoglobulin replacement is a lifelong therapy; its rationale and procedures have to be fully understood and mastered by the patient and their family in order to guarantee the strict observance required for efficacy.</p>
+    </aside>
+
+    <div class="widget" id="w-ig-replacement">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Kinetics &amp; Safety</span>
+        <h4>IgG Half-Life Curve &amp; Replacement Safety Planner</h4>
+      </div>
+      <div class="w-body"><!-- populated by ch362-s2.js --></div>
+    </div>
+
+    <div class="reveal" data-q="Why is anaphylaxis to trace IgA inside polyclonal IgG products a specific concern in patients with complete IgA deficiency who retain <em>residual antibody production capacity</em>?">
+      <p>Generating <strong>anti-IgA antibodies</strong> requires intact humoral machinery capable of mounting an immune response against the foreign IgA molecule present in trace amounts in standard IgG preparations. Patients with complete IgA deficiency plus residual antibody production capacity can form those anti-IgA antibodies and suffer anaphylactic shock—requiring <strong>IgA-free IgG preparations</strong>.</p>
+    </div>
+
+    <div class="flip-section" style="margin-top:26px;">
+      <h4>Quick Distinction Flip Cards (Tap or Click to Reveal)</h4>
+      <div class="flip-grid">
+        <div class="flip"><div class="front">AT vs ICF Cytogenetics</div><div class="back">AT (and NBS): rearrangements mainly on chr <strong>7 &amp; 14</strong>. ICF (<em>DNMT3B</em>): multiradial figures mainly on chr <strong>1, 9, &amp; 16</strong>.</div></div>
+        <div class="flip"><div class="front">AD vs AR Hyper-IgE</div><div class="back">AD (<em>STAT3</em>): pneumatoceles, retained primary teeth, scoliosis, osteoporosis. AR (<em>DOCK8</em>): pox/HPV viral skin infections, low T &amp; B cells, HSCT.</div></div>
+        <div class="flip"><div class="front">Tetanus vs Unconjugated Pneumococcal</div><div class="back">Protein vaccine (tetanus) tests T-dependent immunity; unconjugated polysaccharide tests T-independent <strong>marginal zone B cells</strong>.</div></div>
+        <div class="flip"><div class="front">Switched vs Nonswitched Memory B</div><div class="back">Switched memory B: <strong>μ<sup>−</sup>δ<sup>−</sup> CD27<sup>+</sup></strong>. Nonswitched memory B: <strong>μ<sup>+</sup>δ<sup>+</sup> CD27<sup>+</sup></strong>.</div></div>
+        <div class="flip"><div class="front">XLA vs ICF B-Cell Count</div><div class="back">XLA (85% <em>BTK</em>): <strong>&lt;1%</strong> blood B cells. ICF syndrome can present with agammaglobulinemia despite <strong>normal</strong> peripheral B-cell counts.</div></div>
+        <div class="flip"><div class="front">SCID vs Complete DiGeorge Cure</div><div class="back">Intrinsic SCID: curative <strong>HSCT</strong> (plus gene therapy / peg-ADA in selected subtypes). Complete DiGeorge (chr 22 del): <strong>thymic graft</strong>.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 362 · Adaptive PIDs">[
+        {"q": "Roughly what fraction of all primary immunodeficiencies involve T lymphocytes versus predominantly B lymphocytes?", "a": "T-cell deficiencies account for ~20% of all PIDs; predominantly B-cell deficiencies are most frequent at 60–70%."},
+        {"q": "Which CD4<sup>+</sup> T-cell effector subset secretes IL-17 and IL-22 to recruit neutrophils to skin and lungs?", "a": "CD4<sup>+</sup> T<sub>H</sub>17 cells, which defend against bacterial and fungal infections; loss of T<sub>H</sub>17 immunity drives AD hyper-IgE (<em>STAT3</em>) and CMC."},
+        {"q": "Which two classic opportunistic pathogens are tied to certain T-cell deficiencies early versus later in life?", "a": "<em>Pneumocystis jirovecii</em> lung infections early in life, and chronic gut, biliary duct, or liver <em>Cryptosporidium</em> (and related genera) infections later in life."},
+        {"q": "What is the estimated live-birth incidence of SCID, and when do symptoms usually appear?", "a": "Approximately 1 in 50,000 live births, with clinical manifestations typically presenting within 3–6 months of birth."},
+        {"q": "Why can a normal or mildly low T-cell count fail to rule out SCID?", "a": "Maternal T cells transferred during pregnancy cannot be eliminated and can mask T-cell lymphopenia (usually &lt;500/μL, sometimes higher), often causing a scaly skin eruption."},
+        {"q": "Which newborn screening assay detects SCID on a Guthrie card before infection occurs?", "a": "Quantification of T-cell receptor excision circles (TREC)."},
+        {"q": "Which SCID mechanism is most common (30–40% of cases), and what is its lymphocyte phenotype?", "a": "Cytokine-signaling deficiency (X-linked γ<sub>c</sub> or AR JAK3), producing absent T and NK cells with B cells present. Isolated IL-7Rα deficiency causes a selective T-cell deficiency."},
+        {"q": "Which nonimmunologic findings occur in adenosine deaminase (ADA) deficiency (10–20% of SCID)?", "a": "Bone dysplasia with abnormal costochondral junctions and metaphyses (50% of cases) and neurologic defects, alongside absent T, B, and NK cells."},
+        {"q": "Which genes mediate V(D)J recombination defects (20–30% of SCID; T<sup>−</sup>B<sup>−</sup>NK<sup>+</sup>)?", "a": "Mainly <em>RAG1</em>, <em>RAG2</em>, DNA-dependent protein kinase, and Artemis; DNA ligase 4 and Cernunnos cause variable phenotypes with developmental defects."},
+        {"q": "What defines reticular dysgenesis, and which molecular lesions cause it?", "a": "An extremely rare SCID with T and NK deficiencies, severe neutropenia, and sensorineural deafness, caused by adenylate kinase 2 deficiency (or RAC-2 gain of function)."},
+        {"q": "For which three SCID genotypes has gene therapy succeeded?", "a": "X-linked SCID (γ<sub>c</sub> deficiency), ADA deficiency (which also has pegylated enzyme substitution), and Artemis deficiency."},
+        {"q": "How do you diagnose and cure complete DiGeorge’s syndrome (~1% of DiGeorge cases)?", "a": "Diagnose by FISH showing a hemizygous deletion on the long arm of chromosome 22; cure requires a <strong>thymic graft</strong> rather than HSCT."},
+        {"q": "List the classic clinical and laboratory hallmarks of Omenn syndrome.", "a": "Early-onset erythroderma, alopecia, hepatosplenomegaly, and failure to thrive, with T-cell lymphocytosis, low TCR heterogeneity, eosinophilia, and low B-cell counts (hypomorphic <em>RAG1/RAG2</em>, <em>ARTEMIS</em>, or <em>IL-7Rα</em>)."},
+        {"q": "How does ZAP70 deficiency appear on lymphocyte phenotyping and <em>in vitro</em> testing?", "a": "Almost complete absence of CD8<sup>+</sup> T cells; CD4<sup>+</sup> T cells are present in blood but fail to activate <em>in vitro</em> upon TCR stimulation."},
+        {"q": "What extra-immune triad distinguishes calcium signaling defects (<em>ORAI1</em> / <em>STIM-1</em>)?", "a": "Defective T- and B-cell activation <em>in vitro</em>, autoimmune blood cytopenias, and a nonprogressive muscle disease."},
+        {"q": "Name the four transactivators mutated in HLA class II deficiency and the clinical hallmark of HLA class I deficiency.", "a": "HLA class II: <em>RFX5</em>, <em>RFXAP</em>, <em>RFXANK</em>, and <em>CIITA</em> (low CD4<sup>+</sup>, viral &amp; <em>Cryptosporidium</em> infections). HLA class I (TAP-1/2, tapasin): low CD8<sup>+</sup>, COPD, and severe vasculitis."},
+        {"q": "Contrast the cytogenetic findings of ataxia-telangiectasia (and NBS) versus ICF syndrome.", "a": "AT and NBS show excessive rearrangements mainly affecting chromosomes 7 and 14; ICF (<em>DNMT3B</em>, <em>ZBTB24</em>, <em>CDCA7</em>, <em>HELLS</em>) shows multiradial figures mainly on chromosomes 1, 9, and 16."},
+        {"q": "Which clinical clues distinguish AD hyper-IgE (<em>STAT3</em>) from AR hyper-IgE (<em>DOCK8</em>)?", "a": "<em>STAT3</em> causes pneumatoceles, facial dysmorphy, retained primary teeth, hyperextensibility, scoliosis, and osteoporosis. <em>DOCK8</em> causes severe pox virus/HPV skin infections, allergy, low T and B cells, and warrants HSCT."},
+        {"q": "What gene and phenotype define cartilage hair hypoplasia (CHH)?", "a": "AR mutations in the noncoding ribosome-associated RNA gene <em>RMRP</em> causing short-limb dwarfism, metaphyseal dysostosis, sparse hair, variable T/B immunodeficiency, erythroblastopenia, autoimmunity, and tumors."},
+        {"q": "Why do CD40L and CD40 deficiencies carry a poorer prognosis than isolated B-cell HIGM?", "a": "Beyond defective CSR, they impair activation of CD40-expressing innate cells, causing opportunistic infections (<em>P. jirovecii</em>, <em>Cryptosporidium</em> cholangitis, brain <em>T. gondii</em>), so HSCT should be considered."},
+        {"q": "What blood smear clue, diagnostic assay, and surgical contraindication define Wiskott-Aldrich syndrome?", "a": "Reduced-sized platelets (microthrombocytopenia), intracellular immunofluorescence for WASp expression, and strict contraindication to splenectomy both before and after HSCT."},
+        {"q": "Why does chronic mucocutaneous candidiasis (CMC) arise in AIRE deficiency as well as IL-17 / <em>STAT1</em> GOF defects?", "a": "All impair T<sub>H</sub>17 function—AIRE deficiency via autoantibodies against T<sub>H</sub>17 cytokines, and the others via direct IL-17A/F/RA/RC, Act1, or gain-of-function <em>STAT1</em> mutations."},
+        {"q": "Which unique viral complication threatens patients with complete agammaglobulinemia?", "a": "Severe, chronic, disseminated enteroviral or astrovirus infections causing meningoencephalitis, hepatitis, and a dermatomyositis-like disease."},
+        {"q": "What is the typical genetic breakdown of agammaglobulinemia, and how is XLA confirmed rapidly?", "a": "85% X-linked <em>BTK</em> (leaky pre-B to B block), ~10% pre-BCR pathway genes (μ heavy chain, λ5, Igα/β, BLNK, p85α, E47, Ikaros), 5% unknown. Confirm XLA via absent intracellular BTK staining in monocytes."},
+        {"q": "Which isolated B-cell HIGM defect accounts for 50% of B-cell-only cases and enlarges lymphoid organs?", "a": "Activation-induced deaminase (AID) deficiency, which disrupts germinal center CSR (the remaining 50% are mostly unknown except rare UNG and PMS2 defects)."},
+        {"q": "What is the prevalence of CVID, and which noninfectious complications define its prognosis?", "a": "Estimated at 1 in 20,000; prognosis is defined by lymphoproliferation (splenomegaly), granulomatous lesions, colitis, antibody-mediated autoimmune disease, and lymphomas."},
+        {"q": "Which is the most common PID, and why should serum Ig levels be monitored if infections recur?", "a": "Selective IgA deficiency (1 in 600). It sits on a clinical spectrum with CVID and can progress to CVID, warranting initiation of immunoglobulin replacement."},
+        {"q": "What defines the half-life of IgG and the dosing frequency of IV versus standard SC replacement?", "a": "IgG half-life is 21–28 days. IV IgG is infused every 3–4 weeks; standard SC IgG is infused once weekly (less frequently when formulated with hyaluronidase)."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 362 · Adaptive PIDs">[
+        {"q": "A 4-month-old boy presents with oral thrush, chronic diarrhea, and bilateral interstitial pneumonia after a rotavirus vaccine. Chest X-ray lacks a thymic shadow. Flow cytometry shows T cells 1,050/μL, B cells normal, NK cells low, and he has a scaly skin eruption. What is the best next diagnostic step?", "options": ["Reassure that a normal T-cell count rules out SCID and evaluate for cystic fibrosis", "Screen circulating T cells for maternal engraftment using genetic markers and evaluate for X-linked γ<sub>c</sub> SCID", "Order bone marrow biopsy solely for acute leukemia and repeat rotavirus vaccination", "Diagnose selective IgA deficiency and start oral azithromycin alone"], "answer": 1, "explain": "Maternal-fetal transfer of T cells can mask T-cell lymphopenia in SCID (sometimes exceeding 500/μL) and produce a scaly rash; combined with absent thymic shadow, low NK cells, and live-vaccine complications, genetic testing for maternal chimerism is essential. Reassurance would fatally delay HSCT, and repeating a live vaccine is dangerous."},
+        {"q": "A newborn screened by TREC assay has T<sup>−</sup>B<sup>−</sup>NK<sup>−</sup> SCID, costochondral flaring with metaphyseal abnormalities on X-ray, and progressive hypotonia. Which therapy option is uniquely available for this exact enzyme defect?", "options": ["Thymic graft", "Splenectomy", "Enzyme substitution with pegylated ADA (in addition to HSCT or gene therapy)", "High-dose intravenous anti-IgA prophylaxis"], "answer": 2, "explain": "ADA deficiency (10–20% of SCID) abolishes T, B, and NK cells and causes costochondral/metaphyseal bone dysplasia (50%) and neurologic defects; pegylated enzyme substitution is a unique third option alongside HSCT and gene therapy. A thymic graft treats complete DiGeorge’s syndrome, not intrinsic purine toxicity."},
+        {"q": "An infant with severe combined immunodeficiency has absent T and NK cells, profound neutropenia, and failed newborn hearing screening (sensorineural deafness). Which defect explains this phenotype?", "options": ["Adenylate kinase 2 deficiency (reticular dysgenesis) or RAC-2 gain of function", "IL-7Rα deficiency", "ZAP70 deficiency", "<em>RAG1</em> hypomorphic mutation"], "answer": 0, "explain": "Reticular dysgenesis uniquely combines T and NK loss with severe neutropenia (myeloid involvement) and sensorineural deafness due to adenylate kinase 2 deficiency (or RAC-2 gain of function). IL-7Rα causes selective T-cell loss with preserved NK cells and neutrophils; ZAP70 spares CD4<sup>+</sup> counts."},
+        {"q": "A 6-week-old neonate presents with diffuse erythroderma, alopecia, hepatosplenomegaly, eosinophilia, low B cells, and elevated T cells of restricted TCR heterogeneity. What is the underlying mechanism and required acute stabilization?", "options": ["Complete chromosome 22q deletion requiring immediate thymic graft alone", "Null <em>BTK</em> mutation requiring isolated weekly subcutaneous IgG", "Complete <em>ORAI1</em> defect managed by calcium infusion", "Hypomorphic SCID-gene mutation (e.g., <em>RAG1/RAG2</em>) requiring simultaneous anti-infectives, nutrition, and immunosuppression prior to HSCT"], "answer": 3, "explain": "This triad defines Omenn syndrome, caused by hypomorphic mutations in <em>RAG1</em>, <em>RAG2</em>, or less often <em>ARTEMIS</em> or <em>IL-7Rα</em>. Unregulated oligoclonal T cells drive severe inflammation, so fragile patients need immunosuppression alongside anti-infectives and nutrition as a bridge to curative HSCT."},
+        {"q": "A 10-year-old boy with chronic obstructive pulmonary disease and severe cutaneous vasculitis has markedly reduced CD8<sup>+</sup> T cells and absent cell-surface HLA class I expression. Which molecular group is affected?", "options": ["RFX5, RFXAP, RFXANK, or CIITA", "TAP-1, TAP-2, or tapasin", "<em>ORAI1</em> or <em>STIM-1</em>", "<em>STAT3</em> or <em>ZNF341</em>"], "answer": 1, "explain": "Defects in TAP-1, TAP-2, or tapasin impair HLA class I antigen presentation, reducing CD8<sup>+</sup> counts and producing a signature phenotype of COPD and severe vasculitis. RFX5/RFXAP/RFXANK/CIITA cause HLA class II deficiency (low CD4<sup>+</sup>, viral and <em>Cryptosporidium</em> infections)."},
+        {"q": "A 2-year-old boy has recurrent sinopulmonary infections, low serum IgA, and IgG2 deficiency. His neurological examination and conjunctivae are currently normal. Why should ataxia-telangiectasia still be considered?", "options": ["Cerebellar ataxia and telangiectasia may not appear until ages 3–4 years; lymphocyte cytogenetics can detect chr 7 and 14 rearrangements", "AT presents with congenital microcephaly and multiradial figures on chromosomes 1, 9, and 16", "AT causes isolated X-linked thrombocytopenia with small platelets", "AT requires early splenectomy to prevent lymphoma"], "answer": 0, "explain": "In AT (1:40,000), neurologic ataxia and telangiectasia may not be detectable before 3–4 years of age, making early IgA/IgG2 deficiency an important clue; cytogenetic rearrangements of chromosomes 7 and 14 confirm it. Multiradial figures on chromosomes 1, 9, and 16 characterize ICF syndrome, and microcephaly without ataxia fits NBS."},
+        {"q": "A 7-year-old boy has recurrent staphylococcal skin abscesses, lung pneumatoceles, coarse facial features, retained primary teeth, and scoliosis, with markedly elevated IgE. Which signaling pathway explains his fungal/bacterial susceptibility and partial antibody defect?", "options": ["<em>DOCK8</em> cytoskeletal defect causing severe HPV/pox virus susceptibility", "Defective <em>RMRP</em> noncoding RNA impairing bone and cartilage growth", "Heterozygous <em>STAT3</em> mutation impairing IL-6/T<sub>H</sub>17 and IL-21R signaling", "<em>BTK</em> mutation blocking the pre-B to B-cell transition"], "answer": 2, "explain": "Autosomal dominant hyper-IgE syndrome stems from heterozygous <em>STAT3</em> mutations disrupting IL-6-dependent T<sub>H</sub>17 differentiation (driving bacterial/fungal infections and pneumatoceles) and IL-21R signaling (partially impairing antibody production, so Ig prophylaxis may be considered). <em>DOCK8</em> lacks the skeletal/dental triad and emphasizes severe cutaneous viral infections."},
+        {"q": "A 5-year-old boy with X-linked Wiskott-Aldrich syndrome (eczema, recurrent otitis/pneumonia, micro-platelets of 18,000/μL) is evaluated before HSCT. Which intervention is explicitly contraindicated?", "options": ["Prophylactic antibiotics", "IgG supplementation", "Topical eczema therapy", "Splenectomy (both before and after HSCT)"], "answer": 3, "explain": "Although splenectomy raises platelet counts in most WAS patients, it imposes a serious infection risk and is contraindicated both before and after HSCT. Antibiotics, IgG supplementation, and topical eczema care match supportive management pending curative HSCT."},
+        {"q": "A 3-month-old boy whose mother has untreated CVID is admitted with invasive <em>S. pneumoniae</em> bacteremia. Genetic testing of the infant reveals no PID mutation. What explains his early severe infection?", "options": ["Absence of third-trimester transplacental maternal IgG leaves even a genetically normal newborn unprotected for months", "Infants with intact B cells cannot produce pentameric IgM until age 2", "Transplacental maternal IgG normally causes anaphylaxis against pneumococcus", "Untreated maternal CVID transmits X-linked <em>BTK</em> mutations vertically across the placenta"], "answer": 0, "explain": "Passive transplacental IgG transfer in the last trimester normally protects even agammaglobulinemic infants for ~6 months; conversely, a genetically nonimmunodeficient child born to an untreated hypogammaglobulinemic mother lacks that protection and is prone to severe bacterial infections in utero and for months after birth."},
+        {"q": "A 9-month-old boy presents with recurrent pneumonia, &lt;1% peripheral B cells, and nearly absent IgG, IgA, and IgM. Which finding most directly confirms the cause of ~85% of agammaglobulinemia cases?", "options": ["Multiradial chromosomes 1, 9, and 16 on lymphocyte karyotype", "Absent intracellular BTK expression in monocytes by immunofluorescence", "Elevated serum IgM with enlarged germinal centers", "Failed unconjugated pneumococcal response with normal total IgG"], "answer": 1, "explain": "<em>BTK</em> mutations (XLA) account for 85% of agammaglobulinemia; absent BTK protein on intracellular immunofluorescence of monocytes is a direct diagnostic test. Normal peripheral B cells with agammaglobulinemia can occur in ICF syndrome (chr 1, 9, 16), not XLA."},
+        {"q": "A 14-year-old boy presents with recurrent bacterial sinopulmonary infections, markedly enlarged tonsils and cervical lymph nodes, very low IgG and IgA, and elevated IgM, with no history of opportunistic infections. Which defect is most likely?", "options": ["X-linked CD40L deficiency", "X-linked <em>BTK</em> deficiency", "Activation-induced deaminase (AID) deficiency", "Selective IgA deficiency"], "answer": 2, "explain": "AID deficiency accounts for 50% of isolated B-cell HIGM syndromes, disrupts CSR in germinal centers, and characteristically presents with enlarged lymphoid organs without the opportunistic infections (<em>P. jirovecii</em>, <em>Cryptosporidium</em>, <em>T. gondii</em>) typical of CD40L/CD40 defects. <em>BTK</em> deficiency produces low IgM and absent B cells."},
+        {"q": "A 31-year-old woman is diagnosed with CVID (1 in 20,000) after recurrent pneumonias and poor vaccine responses. Her brother has asymptomatic selective IgA deficiency. Which point about CVID genetics and prognosis is accurate?", "options": ["A heterozygous TACI mutation guarantees severe CVID with 100% penetrance", "CVID affects only adults and never requires exclusion of hypomorphic <em>BTK</em> or T-cell defects", "<em>CXCR4</em> gain-of-function explains most sporadic CVID cases", "Heterozygous TACI mutations occur in 10% of CVID patients and 1% of controls (susceptibility factor); noninfectious complications such as lymphoma, autoimmunity, colitis, and granulomas define prognosis"], "answer": 3, "explain": "Heterozygous TACI mutations behave as a susceptibility factor (found in 10% of CVID vs 1% of controls), and noninfectious complications (splenomegaly, granulomas, colitis, autoimmunity, lymphoma) define CVID prognosis. <em>CXCR4</em> GOF causes WHIM syndrome (with neutropenia/lymphopenia), not most CVID cases."},
+        {"q": "An adult with frequent <em>S. pneumoniae</em> and <em>H. influenzae</em> bronchitis has completely normal total serum IgG, IgA, IgM, and IgG subclasses. Which diagnostic test and cellular defect best explain this presentation?", "options": ["Unconjugated pneumococcal polysaccharide vaccine response; possible marginal zone B-cell defect", "Bone marrow FISH for chr 22q deletion; thymic aplasia", "Intracellular WASp immunofluorescence; actin cytoskeleton defect", "T-cell receptor excision circles (TREC); V(D)J recombination failure"], "answer": 0, "explain": "Selective antibody deficiency to polysaccharide antigens presents with normal serum Ig levels but impaired responses to T-independent polysaccharide vaccines (e.g., unconjugated <em>S. pneumoniae</em> cell wall), likely reflecting a defect in marginal zone B cells. Tetanus toxoid assesses T-dependent responses instead."},
+        {"q": "A patient with complete IgA deficiency, detectable IgG with residual antibody production capacity, and recurrent severe respiratory tract infections requires IgG replacement. Which strategy ensures both efficacy and safety?", "options": ["Withhold IgG indefinitely because IgA deficiency is never symptomatic", "Choose IV q3–4 weeks or weekly SC (patient preference), use IgA-free IgG preparations to prevent anti-IgA anaphylaxis, and add pulmonary toilet plus azithromycin if chronic lung disease is present", "Administer standard polyclonal IVIG rapidly every 3 months since IgG half-life is 90 days", "Start standard IVIG based purely on low lab IgG levels even if the patient has zero infections"], "answer": 1, "explain": "Because IgG half-life is 21–28 days, IV (q3–4 wk) or SC (weekly; less often with hyaluronidase) routes are equally effective and chosen by patient preference. Patients with complete IgA deficiency plus residual antibody production capacity risk anti-IgA anaphylactic shock from trace IgA in standard products, requiring IgA-free IgG. Replacement must be infection-guided, not lab-only."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

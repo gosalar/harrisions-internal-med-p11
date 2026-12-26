@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 370 · CLINICAL COURSE — Part 11</title>
+<meta name="description" content="Natural history, mortality, treat-to-target DMARD/biologic/JAK therapy, Table 370-2 pharmacology, ACR/EULAR remission criteria, surgery, pregnancy, elderly, and global challenges in rheumatoid arthritis.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+  #w-dmard-explorer .dmard-dl {
+    display: grid;
+    grid-template-columns: minmax(120px, 165px) minmax(0, 1fr);
+    gap: 8px 16px;
+    margin: 0;
+    padding-top: 8px;
+    border-top: 1px solid var(--line);
+    font-size: 14.5px;
+    line-height: 1.48;
+  }
+  #w-dmard-explorer .dmard-dl dt {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    padding-top: 3px;
+  }
+  #w-dmard-explorer .dmard-dl dd {
+    margin: 0;
+    color: var(--ink);
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  @media (max-width: 520px) {
+    #w-dmard-explorer .dmard-dl {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 2px;
+    }
+    #w-dmard-explorer .dmard-dl dd {
+      padding-bottom: 8px;
+      margin-bottom: 6px;
+      border-bottom: 1px solid var(--line);
+    }
+    #w-dmard-explorer .dmard-dl dd:last-child {
+      border-bottom: 0;
+      padding-bottom: 0;
+      margin-bottom: 0;
+    }
+  }
+  #w-remission-sdai .sd-checks {
+    display: grid;
+    gap: 6px;
+    margin: 10px 0 0;
+  }
+  #w-remission-sdai .sd-item {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+    padding: 6px 10px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    font-size: 14px;
+    line-height: 1.4;
+    color: var(--ink);
+  }
+  #w-remission-sdai .sd-item span {
+    flex: none;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    padding: 1px 6px;
+    border: 1px solid currentColor;
+    border-radius: var(--radius);
+  }
+  #w-remission-sdai .sd-item.ok {
+    background: var(--good-soft);
+    border-color: var(--good);
+  }
+  #w-remission-sdai .sd-item.ok span {
+    color: var(--good);
+  }
+  #w-remission-sdai .sd-item.no {
+    background: var(--bad-soft);
+    border-color: var(--bad);
+    border-style: dashed;
+  }
+  #w-remission-sdai .sd-item.no span {
+    color: var(--bad);
+  }
+  #w-t2t-cases .t2t-opts {
+    display: grid;
+    gap: 8px;
+  }
+  #w-t2t-cases .t2t-opt {
+    width: 100%;
+    justify-content: flex-start;
+    text-align: left;
+    padding: 10px 14px;
+    line-height: 1.42;
+    white-space: normal;
+  }
+  #w-t2t-cases .t2t-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 12px;
+  }
+</style>
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch370-s3.js"></script>
+</head>
+<body data-root=".." data-ch="370" data-section="ch370-s3">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 370</span>
+      <span class="sep">/</span>
+      <span>Page 3 of 3</span>
+    </p>
+    <h1>CLINICAL COURSE</h1>
+    <div class="folio-meta">
+      <span>Rheumatoid Arthritis</span>
+      <span>Ankoor Shah, E. William St. Clair</span>
+      <span>40 min read</span>
+      <span>2 figures</span>
+      <span>2 tables</span>
+    </div>
+    <p class="folio-lede">Early inflammatory burden dictates whether rheumatoid arthritis evolves toward reversible symptoms or irreversible structural deformity and doubled mortality. Mastering DMARD pharmacology, safety screening, treat-to-target escalation, and population-specific adjustments lets the internist suppress disease early while preventing iatrogenic infection and organ toxicity.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Distinguish inflammation-driven reversible disability from cumulative structural damage across the natural history of RA.</li>
+        <li>Differentiate trial-response indices (ACR 20/50/70) from continuous clinic tools (DAS, SDAI, CDAI, RAPID3) and apply Table 370-3 remission cutoffs.</li>
+        <li>Select and monitor conventional, biologic, and targeted synthetic DMARDs (Table 370-2), matching contraindications such as LTBI, hepatitis B, heart failure, diverticulitis, ILD, and thrombosis risk.</li>
+        <li>Execute a treat-to-target escalation pathway—including switching after methotrexate or anti-TNF failure and tapering without complete drug withdrawal.</li>
+        <li>Adapt RA care across pregnancy, older adults with reduced renal function, surgical candidacy, and resource-limited global settings.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>Up to 10% undergo spontaneous remission within 6 months, but most follow a persistent waxing-and-waning progressive course that doubles overall mortality (−7 yr men, −3 yr women).</li>
+        <li>Methotrexate (weekly, with folic acid) is the anchor DMARD of first choice; hydroxychloroquine does not slow radiographic progression, whereas oral triple therapy (HCQ + SSZ + MTX) and MTX + biologic are proven step-ups.</li>
+        <li>Safety screening matches mechanism: TB screening before anti-TNF/abatacept/anakinra/IL-6R/JAKi; HBV/HCV before MTX, leflunomide, and rituximab; avoid anti-TNF in class III/IV CHF, anti-IL-6R in diverticulitis/recent ulcer, and note thrombosis/MACE/malignancy risk with tofacitinib.</li>
+        <li>Treat-to-target aims for low disease activity or ACR/EULAR remission (all four Boolean items ≤1, or SDAI ≤3.3 in Table 370-3); complete DMARD withdrawal in established disease almost always relapses.</li>
+        <li>Up to 75% improve during pregnancy and flare postpartum; MTX and leflunomide are teratogenic and contraindicated, whereas HCQ and sulfasalazine are safest; Fc-containing anti-TNF agents are generally stopped in the third trimester (certolizumab pegol may continue throughout per 2020 ACR guidelines).</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="clinical-course" data-toc="Clinical Course">
+    <h2>Clinical Course</h2>
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Two Faces of RA Progression</p>
+      <p>The natural history of RA is heterogeneous, yet two mechanisms govern long-term outcomes: <strong>early reversible inflammation</strong> (active synovitis/effusion, as on ultrasound) and <strong>late irreversible structural damage</strong> (erosion, cartilage loss, and subluxation, as on hand radiographs).</p>
+    </aside>
+
+    <div class="fig-row">
+      <figure class="fig" id="fig-370-5">
+        <img src="../assets/img/ch370/fig370-5.png" alt="Radiograph of a right hand (marked &quot;R&quot; at upper left, with a partially cropped marker below it) showing the distal radius and ulna, carpal bones, metacarpals, and phalanges; the thumb is visibly angulated at the first metacarpophalangeal joint. Three horizontal solid arrows point left from the right side of the image: a red arrow at the fourth proximal interphalangeal joint, a green arrow at the fifth metacarpophalangeal joint, and a yellow arrow at the carpal bones of the wrist." width="537" height="668">
+        <figcaption><b>Figure 370-5</b> X-ray of the right hand demonstrating features of advanced rheumatoid arthritis. This x-ray is notable for carpal crowding of the wrist (yellow arrow), loss of joint space and subluxation of the fifth metacarpophalangeal joint (green arrow), and an erosion of the fourth proximal interphalangeal joint (red arrow).</figcaption>
+        <aside class="callout note fig-explain">
+          <p class="callout-title">How to read it</p>
+          <p>Read from wrist distally: the yellow arrow marks narrowed intercarpal spaces (carpal crowding), the green arrow shows fifth MCP joint-space loss with subluxation, and the red arrow points to a fourth PIP erosion—all markers of irreversible damage. Note the thumb angulation at the first MCP as well.</p>
+        </aside>
+      </figure>
+      <figure class="fig" id="fig-370-6">
+        <img src="../assets/img/ch370/fig370-6.png" alt="Grayscale ultrasound image showing bright bony contours labeled &quot;Head of metacarpal&quot; (left-center) and &quot;Proximal phalanx&quot; (right) flanking a joint cleft, with a white, black-outlined arrow pointing down and left from the label &quot;Effusion&quot; to a thin dark (anechoic) band above the metacarpal head and extending toward the joint space." width="705" height="539">
+        <figcaption><b>Figure 370-6</b> Ultrasound demonstrating an effusion (arrow) within the metacarpophalangeal joint. (Courtesy of Dr. Ryan Jessee.)</figcaption>
+        <aside class="callout note fig-explain">
+          <p class="callout-title">How to read it</p>
+          <p>Bright (hyperechoic) curved lines mark the cortical bone of the metacarpal head (left) and proximal phalanx (right). The thin dark (anechoic) cleft under the arrow represents joint fluid (effusion)—an acute, potentially reversible inflammatory finding.</p>
+        </aside>
+      </figure>
+    </div>
+
+    <div class="stats" aria-label="Key prognosis statistics">
+      <div class="stat"><span class="n">≤10%</span><span class="l">Spontaneous remission within 6 months (especially seronegative)</span></div>
+      <div class="stat"><span class="n">&gt;50%</span><span class="l">Unable to work 10 years after onset (previous studies)</span></div>
+      <div class="stat"><span class="n">2×</span><span class="l">Overall mortality rate vs. general population</span></div>
+      <div class="stat"><span class="n">7 yr / 3 yr</span><span class="l">Median life expectancy shortened (men / women)</span></div>
+    </div>
+
+    <h3>Four Patterns of Natural History</h3>
+    <p>The natural history of RA is complex and affected by a number of factors including age of onset, gender, genotype, phenotype (i.e., extraarticular manifestations or variants of RA), and comorbid conditions, which make for a truly heterogeneous disease.</p>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Up to 10%</span>
+        <h4>Spontaneous Remission</h4>
+        <p>It is important to realize that as many as 10% of patients with inflammatory arthritis fulfilling ACR classification criteria for RA will undergo a spontaneous remission within 6 months (particularly seronegative patients).</p>
+      </div>
+      <div class="card">
+        <span class="tag">Vast Majority</span>
+        <h4>Persistent &amp; Progressive</h4>
+        <p>However, the vast majority of patients will exhibit a pattern of persistent and progressive disease activity that waxes and wanes in intensity over time.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Minority</span>
+        <h4>Intermittent Explosive Attacks</h4>
+        <p>A minority of patients will show intermittent and recurrent explosive attacks of inflammatory arthritis interspersed with periods of disease quiescence.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Unfortunate Few</span>
+        <h4>Aggressive Erosive Course</h4>
+        <p>Finally, an aggressive form of RA may occur in an unfortunate few with inexorable progression of severe erosive joint disease, although this highly destructive course is less common in the modern treatment era.</p>
+      </div>
+    </div>
+
+    <h3>Disability &amp; Mortality</h3>
+    <p>Disability, as measured by the <dfn data-tip="Health Assessment Questionnaire: a standardized self-administered index of functional disability in RA.">Health Assessment Questionnaire (HAQ)</dfn>, shows gradual worsening over time in the face of poorly controlled disease activity and disease progression. Disability may result from both a disease activity–related component and a joint damage–related component.</p>
+    <div class="compare">
+      <div>
+        <h4>Early Disease · Activity-Related</h4>
+        <p>A disease activity–related component that is potentially reversible with therapy. Early in the course of disease, the extent of joint inflammation is the primary determinant of disability.</p>
+      </div>
+      <div>
+        <h4>Later Disease · Damage-Related</h4>
+        <p>A joint damage–related component owing to the cumulative and largely irreversible effects of soft tissue, cartilage, and bone breakdown. In the later stages of disease, the amount of joint damage is the dominant contributing factor.</p>
+      </div>
+    </div>
+    <p>Previous studies have shown that more than one-half of patients with RA are unable to work 10 years after the onset of their disease; however, increased employability and less work absenteeism have been reported recently with the use of newer therapies and earlier treatment intervention.</p>
+
+    <div class="widget" id="w-haq-trajectory">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>RA Disability Component &amp; Course Explorer</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Conceptual visual of the two-component HAQ disability model described in this section (illustrative qualitative schematic; Harrison’s does not assign numeric percentages to each stage).</p>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Mortality Risk &amp; Predictors of Shortened Survival</p>
+      <p>The overall mortality rate in RA is two times greater than in the general population. In particular, patients are at significantly increased risk for death due to respiratory illness, cardiovascular disease, and infection. Median life expectancy is shortened by an average of 7 years for men and 3 years for women compared with control populations. Patients at higher risk for shortened survival are those with systemic extraarticular involvement, low functional capacity, low socioeconomic status, low education, and chronic prednisone use.</p>
+    </aside>
+
+    <div class="reveal" data-q="A patient with 12-year seropositive RA has normal ESR/CRP and no swollen joints on ultrasound, yet reports severe HAQ difficulty opening jars and walking. Why—and will escalating to a new biologic reverse it?">
+      <p><strong>Probably not.</strong> In late-stage RA, the <strong>joint damage–related component</strong> (cumulative, largely irreversible soft tissue, cartilage, and bone breakdown—as seen in Figure 370-5) dominates disability. Biologics suppress reversible inflammatory activity (dominant early in disease, Figure 370-6) but cannot rebuild lost cartilage or reverse fixed subluxation; assistive devices, physical therapy, or surgical arthroplasty/arthrodesis become the primary tools.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="treatment" data-toc="Treatment">
+    <h2>Treatment</h2>
+    <h3>Rheumatoid Arthritis</h3>
+    <p>The amount of clinical disease activity in patients with RA reflects the overall burden of inflammation and is the variable that most influences treatment decisions. Joint inflammation is the main driver of joint damage and is the most important cause of functional disability in the early stages of disease. Several composite indices have been developed to assess clinical disease activity:</p>
+    <div class="compare">
+      <div>
+        <h4>Trial Endpoint · Dichotomous</h4>
+        <p>The ACR 20, 50, and 70 improvement criteria (which correspond to a 20, 50, and 70% improvement, respectively, in joint counts, physician/patient assessment of disease severity, pain scale, serum levels of acute-phase reactants [ESR or CRP], and a functional assessment of disability using a self-administered patient questionnaire) are a composite index with a dichotomous response variable. The ACR improvement criteria are commonly used in clinical trials as an endpoint for comparing the proportion of responders between treatment groups.</p>
+      </div>
+      <div>
+        <h4>Clinical Practice · Continuous</h4>
+        <p>In contrast, the Disease Activity Score (DAS), Simplified Disease Activity Index (SDAI), the Clinical Disease Activity Index (CDAI), and the Routine Assessment of Patient Index Data 3 (RAPID3) are continuous measures of disease activity that are used in clinical practice for tracking disease status and documenting treatment response.</p>
+      </div>
+    </div>
+    <aside class="callout note">
+      <p class="callout-title">Emerging Concept · “Preclinical RA”</p>
+      <p>The identification of genetic and environmental risk factors as well as the presence of autoantibodies creates a phenotype of a person who may be at higher risk for development of RA, or “preclinical RA.” Several trials have enrolled patients meeting a definition of preclinical RA in an attempt to prevent development of disease with disease-modifying therapies approved for the treatment of RA. While some of these disease-modifying therapies may delay the development of RA compared to a placebo, no strategy has yet been successful in preventing disease.</p>
+    </aside>
+    <p>Several developments during the past two decades have changed the therapeutic landscape in RA:</p>
+    <ol class="steps">
+      <li><b>Methotrexate as first-choice DMARD</b>The emergence of methotrexate as the disease-modifying antirheumatic drug (DMARD) of first choice for the treatment of early RA.</li>
+      <li><b>Targeted biologic therapies</b>The development of novel highly efficacious biologicals that can be used alone or in combination with methotrexate.</li>
+      <li><b>Combination DMARD superiority</b>The proven superiority of combination DMARD regimens over methotrexate alone.</li>
+    </ol>
+    <p>The medications used for the treatment of RA may be divided into broad categories: nonsteroidal anti-inflammatory drugs (NSAIDs); glucocorticoids, such as prednisone and methylprednisolone; conventional DMARDs; and biologic DMARDs (Table 370-2). Although disease for some patients with RA is managed adequately with a single DMARD, such as methotrexate, it calls in most cases for the use of a combination DMARD regimen that may vary in its components over the treatment course depending on fluctuations in disease activity, loss of treatment efficacy, and emergence of drug-related toxicities and comorbidities.</p>
+
+    <h3>NSAIDS</h3>
+    <p>NSAIDs were formerly viewed as the core of RA therapy, but they are now considered to be adjunctive agents for management of symptoms uncontrolled by other measures. NSAIDs exhibit both analgesic and anti-inflammatory properties. The anti-inflammatory effects of NSAIDs derive from their ability to nonselectively inhibit cyclooxygenase (COX)-1 and COX-2. Although the results of clinical trials suggest that NSAIDs are roughly equivalent in their efficacy, experience suggests that some individuals may preferentially respond to a particular NSAID.</p>
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Chronic NSAID Toxicity</p>
+      <p>Chronic use should be minimized due to the possibility of side effects, particularly gastritis and peptic ulcer disease and kidney injury.</p>
+    </aside>
+
+    <h3>GLUCOCORTICOIDS</h3>
+    <p>Glucocorticoids may serve in several ways to control disease activity in RA:</p>
+    <div class="cards two">
+      <div class="card"><span class="tag">Bridge Therapy</span><h4>Rapid Early Control</h4><p>First, they may be administered in low to moderate doses to achieve rapid disease control before the onset of fully effective DMARD therapy, which often takes several weeks or even months.</p></div>
+      <div class="card"><span class="tag">Acute Flare</span><h4>1- to 2-Week Burst</h4><p>Second, a 1- to 2-week burst of glucocorticoids may be prescribed for the management of acute disease flares, with dose and duration guided by the severity of the exacerbation.</p></div>
+      <div class="card"><span class="tag">Chronic Low Dose</span><h4>5–10 mg/d Prednisone</h4><p>Chronic administration of low doses (5–10 mg/d) of prednisone (or its equivalent) may also be warranted to control disease activity in patients with an inadequate response to DMARD therapy. As much as possible, chronic glucocorticoid therapy should be avoided in favor of finding an effective DMARD regimen that adequately controls the disease. Best practices minimize chronic use of low-dose prednisone therapy owing to the risk of osteoporosis and other long-term complications; however, the use of chronic prednisone therapy is unavoidable in some cases.</p></div>
+      <div class="card"><span class="tag">Severe / Localized</span><h4>High-Dose &amp; Intraarticular</h4><p>High-dose glucocorticoids may be necessary for the treatment of severe extraarticular manifestations of RA, such as ILD. Finally, if a patient exhibits one or a few actively inflamed joints, the clinician may consider intraarticular injection of an intermediate-acting glucocorticoid such as triamcinolone acetonide. This approach may allow for rapid control of inflammation in a limited number of affected joints. Caution must be exercised to appropriately exclude joint infection as it often mimics a monoarticular RA flare.</p></div>
+    </div>
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Osteoporosis &amp; GI Prophylaxis</p>
+      <p>Osteoporosis ranks as an important long-term complication of chronic prednisone use. Based on a patient’s risk factors, including total prednisone dosage, length of treatment, gender, race, and bone density, treatment with an oral (e.g., alendronate, risedronate) or parenteral (e.g., zoledronic acid) bisphosphonate may be appropriate for primary prevention of glucocorticoid-induced osteoporosis. Other agents, including denosumab and teriparatide, have also been approved for the treatment of steroid-induced osteoporosis and may be indicated in certain cases. Although prednisone use is known to increase the risk of peptic ulcer disease, especially with concomitant NSAIDs, no evidence-based guidelines recommend routine co-administration of proton pump inhibitors for gastrointestinal ulcer prophylaxis.</p>
+    </aside>
+
+    <h3>DMARDS</h3>
+    <p>DMARDs are so named because of their ability to slow or prevent structural progression of RA. The conventional DMARDs include hydroxychloroquine, sulfasalazine, methotrexate, and leflunomide; they exhibit a delayed onset of action of ~6–12 weeks or longer.</p>
+    <div class="tabs">
+      <div class="tab" data-label="Methotrexate">
+        <p>Methotrexate is the DMARD of choice for the treatment of RA and is the anchor drug for most combination therapies. It was approved for the treatment of RA in 1988 and remains a benchmark for comparison with the newer disease-modifying therapies. At the dosages used for the treatment of RA, methotrexate has been shown to stimulate adenosine release from cells, producing an anti-inflammatory effect. Methotrexate is administered weekly by the oral or subcutaneous route. Folic acid is taken as co-therapy to mitigate some of methotrexate’s side effects.</p>
+      </div>
+      <div class="tab" data-label="Leflunomide">
+        <p>The clinical efficacy of leflunomide, an inhibitor of pyrimidine synthesis, appears similar to that of methotrexate; it has been shown in well-designed trials to be effective for the treatment of RA as monotherapy or in combination with methotrexate and other DMARDs.</p>
+      </div>
+      <div class="tab" data-label="Hydroxychloroquine">
+        <p>Although similar to the other DMARDs in its slow onset of action, hydroxychloroquine has not been shown to delay radiographic progression of disease and thus is not considered to be a true DMARD. In clinical practice, hydroxychloroquine is generally used for treatment of early, mild disease or as adjunctive therapy in combination with other DMARDs. It is prescribed at a dosage of 5 mg/kg of body weight or less to decrease the risk of retinal toxicity.</p>
+      </div>
+      <div class="tab" data-label="Sulfasalazine &amp; Triple">
+        <p>Sulfasalazine has been shown in randomized, controlled trials to reduce joint inflammation and radiographic progression of disease. A regimen termed oral triple therapy, which is comprised of hydroxychloroquine, sulfasalazine, and methotrexate, is an effective combination regimen often used in patients with an inadequate response to treatment with methotrexate alone.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A colleague states that hydroxychloroquine monotherapy reliably halts radiographic erosions in moderate RA, and prescribes 400 mg/d to a 52 kg patient. Spot the two errors.">
+      <p><strong>Error 1 (Efficacy):</strong> Hydroxychloroquine has <strong>not</strong> been shown to delay radiographic progression of disease and thus is not considered a true DMARD; it is reserved for early, mild disease or adjunctive combinations such as oral triple therapy. <strong>Error 2 (Dosing):</strong> To reduce retinal toxicity, dosing must be <strong>≤5 mg/kg</strong> of body weight—at 52 kg, the cap is ≤260 mg/d, well below 400 mg/d.</p>
+    </div>
+
+    <h3>BIOLOGICALS</h3>
+    <p>Biologic DMARDs have revolutionized the treatment of RA over the past two decades (Table 370-2). They are protein therapeutics designed to target cytokines and cell-surface molecules. The TNF inhibitors were the first biologicals approved for the treatment of RA, but several others have come to market since their introduction in 1999. Additionally, biosimilars are agents that have been designed with the same active properties as the licensed biopharmaceutical product. Several of these biosimilars have been studied for the treatment of RA and demonstrate a similar efficacy and side-effect profile to the reference biological.</p>
+    <div class="table-block" id="table-370-2">
+      <p class="table-cap"><span class="t-label">Table 370-2</span><span class="t-title">DMARDs Used for the Treatment of Rheumatoid Arthritis</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th>DRUG</th>
+      <th>DOSAGE</th>
+      <th>SERIOUS TOXICITIES</th>
+      <th>OTHER COMMON SIDE EFFECTS</th>
+      <th>INITIAL EVALUATION</th>
+      <th>MONITORING</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Hydroxychloroquine</td>
+      <td>200–400 mg/d orally (≤5 mg/kg)</td>
+      <td>Irreversible retinal damage<br>Cardiotoxicity<br>Blood dyscrasia</td>
+      <td>Nausea<br>Diarrhea<br>Headache<br>Rash</td>
+      <td>Eye examination if &gt;40 years old or prior ocular disease</td>
+      <td>Optical coherence tomography and visual field testing every 12 months</td>
+      </tr>
+      <tr>
+      <td>Sulfasalazine</td>
+      <td>Initial: 500 mg orally twice daily<br>Maintenance: 1000–1500 mg twice daily</td>
+      <td>Granulocytopenia<br>Hemolytic anemia (with G6PD deficiency)</td>
+      <td>Nausea<br>Diarrhea<br>Headache</td>
+      <td>CBC, LFTs<br>G6PD level</td>
+      <td>CBC every 2–4 weeks for first 3 months, then every 3 months</td>
+      </tr>
+      <tr>
+      <td>Methotrexate</td>
+      <td>10–25 mg/week orally or SQ<br>Folic acid 1 mg/d to reduce toxicities</td>
+      <td>Hepatotoxicity<br>Myelosuppression<br>Infection<br>Interstitial pneumonitis<br>Pregnancy category X</td>
+      <td>Nausea<br>Diarrhea<br>Stomatitis/mouth ulcers<br>Alopecia<br>Fatigue</td>
+      <td>CBC, LFTs<br>Viral hepatitis panel<sup>a</sup><br>Chest x-ray</td>
+      <td>CBC, creatinine, LFTs every 2–3 months</td>
+      </tr>
+      <tr>
+      <td>Leflunomide</td>
+      <td>10–20 mg/d</td>
+      <td>Hepatotoxicity<br>Myelosuppression<br>Infection<br>Pregnancy category X</td>
+      <td>Alopecia<br>Diarrhea</td>
+      <td>CBC, LFTs<br>Viral hepatitis panel<sup>a</sup></td>
+      <td>CBC, creatinine, LFTs every 2–3 months</td>
+      </tr>
+      <tr>
+      <td rowspan="5">TNF-α inhibitors</td>
+      <td>Infliximab: 3 mg/kg IV at weeks 0, 2, 6, then every 8 weeks. May increase dose up to 10 mg/kg every 4 weeks</td>
+      <td>↑ Risk bacterial, fungal infections<br>Reactivation of latent tuberculosis<br>↑ Lymphoma risk (controversial)<br>Drug-induced lupus<br>Neurologic deficits</td>
+      <td>Infusion reaction<br>↑ LFTs</td>
+      <td>Tuberculosis screening<sup>b</sup></td>
+      <td>LFTs periodically</td>
+      </tr>
+      <tr>
+      <td>Etanercept: 50 mg SQ weekly, or 25 mg SQ biweekly</td>
+      <td>As above</td>
+      <td>Injection site reaction</td>
+      <td>Tuberculosis screening</td>
+      <td>Monitor for injection site reactions</td>
+      </tr>
+      <tr>
+      <td>Adalimumab: 40 mg SQ every other week</td>
+      <td>As above</td>
+      <td>Injection site reaction</td>
+      <td>Tuberculosis screening</td>
+      <td>Monitor for injection site reactions</td>
+      </tr>
+      <tr>
+      <td>Golimumab: 50 mg SQ monthly</td>
+      <td>As above</td>
+      <td>Injection site reaction</td>
+      <td>Tuberculosis screening</td>
+      <td>Monitor for injection site reactions</td>
+      </tr>
+      <tr>
+      <td>Certolizumab: 400 mg SQ weeks 0, 2, 4, then 200 mg every other week</td>
+      <td>As above</td>
+      <td>Injection site reaction</td>
+      <td>Tuberculosis screening</td>
+      <td>Monitor for injection site reactions</td>
+      </tr>
+      <tr>
+      <td>Abatacept</td>
+      <td>Weight based:<br>&lt;60 kg: 500 mg<br>60–100 kg: 750 mg<br>&gt;100 kg: 1000 mg<br>IV dose at weeks 0, 2, and 4, and then every 4 weeks<br>OR<br>125 mg SQ weekly</td>
+      <td>↑ Risk bacterial, viral infections</td>
+      <td>Headache<br>Nausea</td>
+      <td>Tuberculosis screening</td>
+      <td>Monitor for infusion reactions</td>
+      </tr>
+      <tr>
+      <td>Anakinra</td>
+      <td>100 mg SQ daily</td>
+      <td>↑ Risk bacterial, viral infections<br>Reactivation of latent tuberculosis<br>Neutropenia</td>
+      <td>Injection site reaction<br>Headache</td>
+      <td>Tuberculosis screening<br>CBC with differential</td>
+      <td>CBC every month for 3 months, then every 4 months for 1 year<br>Monitor for injection site reactions</td>
+      </tr>
+      <tr>
+      <td>Rituximab</td>
+      <td>1000 mg IV × 2, days 0 and 14<br>May repeat course every 24 weeks or more<br>Premedicate with methylprednisolone 100 mg to decrease infusion reaction</td>
+      <td>↑ Risk bacterial, viral infections<br>Infusion reaction<br>Cytopenia<br>Hepatitis B reactivation</td>
+      <td>Rash<br>Fever</td>
+      <td>CBC<br>Viral hepatitis panel<sup>a</sup></td>
+      <td>CBC at regular intervals</td>
+      </tr>
+      <tr>
+      <td>Interleukin-6 inhibitors</td>
+      <td>Tocilizumab:<br>4–8 mg/kg IV monthly<br>OR<br>162 mg SQ every other week (&lt;100 kg weight)<br>162 mg SQ every week (≥100 kg weight)<br>Sarilumab:<br>200 mg SQ every other week</td>
+      <td>Risk of infection<br>Infusion reaction<br>LFT elevation<br>Dyslipidemia<br>Cytopenias</td>
+      <td></td>
+      <td>Tuberculosis screening</td>
+      <td>CBC and LFTs at regular intervals</td>
+      </tr>
+      <tr>
+      <td>JAK inhibitors</td>
+      <td>Tofacitinib:<br>5 mg orally twice daily<br>OR<br>11 mg orally daily<br>Upadacitinib:<br>15 mg orally daily<br>Baricitinib:<br>2 mg orally daily</td>
+      <td>Risk of infection<br>LFT elevation<br>Dyslipidemia<br>Neutropenia<br>Thrombosis</td>
+      <td>Upper respiratory tract infections<br>Diarrhea<br>Headache<br>Nasopharyngitis</td>
+      <td>Tuberculosis screening</td>
+      <td>CBC, LFTs, and lipids at regular intervals</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note"><sup>a</sup>Viral hepatitis panel: hepatitis B surface antigen, hepatitis C viral antibody. <sup>b</sup>Tuberculosis screening can be performed using a Mantoux tuberculin skin test or blood interferon-gamma release assay. Abbreviations: CBC, complete blood count; DMARDs, disease-modifying antirheumatic drugs; G6PD, glucose-6-phosphate dehydrogenase; IV, intravenous; LFTs, liver function tests; JAK, Janus kinase; SQ, subcutaneous.</p>
+    </div>
+
+    <aside class="beyond" data-kind="correction" data-date="2025-11" data-label="Correction · 2025">
+      <p>For hydroxychloroquine, Table 370-2 prints <span class="book-as-printed">Eye examination if &gt;40 years old or prior ocular disease</span> and <span class="book-as-printed">Optical coherence tomography and visual field testing every 12 months</span>; American Academy of Ophthalmology (AAO) guidelines advise a baseline exam soon after starting therapy for all patients regardless of age (fundus, OCT, and wide-pattern FAF per the 2025 revision) and allow deferring annual screening during the first 5 years if there are no significant risk factors (visual fields and mfERG are secondary confirmatory tests).</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/41232611/">AAO Recommendations on Screening for Hydroxychloroquine Retinopathy (2025 Revision), Ophthalmology 2026;133:439–450 (online Nov 2025)</a>
+    </aside>
+
+    <aside class="beyond" data-kind="correction" data-date="2015-06" data-label="Correction · 2015">
+      <p>For methotrexate and leflunomide, Table 370-2 prints <span class="book-as-printed">Pregnancy category X</span>; effective June 30, 2015, the FDA Pregnancy and Lactation Labeling Rule (PLLR) removed pregnancy letter categories A, B, C, D, and X from human prescription drug labeling, replacing them with narrative risk summaries in Section 8.1 (both drugs remain contraindicated in pregnancy due to teratogenicity).</p>
+      <a class="source" href="https://www.federalregister.gov/documents/2014/12/04/2014-28241/content-and-format-of-labeling-for-human-prescription-drug-and-biological-products-requirements-for">FDA Final Rule: Pregnancy and Lactation Labeling (79 FR 72064), effective June 30, 2015</a>
+    </aside>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>Table 370-2 prints <span class="book-as-printed">Etanercept: 50 mg SQ weekly, or 25 mg SQ biweekly</span>; current FDA-approved adult RA dosing is 50 mg weekly (clinical trials used 25 mg SC <strong>twice weekly</strong>, whereas “biweekly” ambiguously suggests every 2 weeks).</p>
+      <a class="source" href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=a002b40c-097d-47a5-957f-7a7b1807af7f">ENBREL (etanercept) prescribing information, Section 2.3, DailyMed/NLM (updated Oct 2024)</a>
+    </aside>
+
+    <div class="widget" id="w-dmard-explorer">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Filter</span>
+        <h4>DMARD Mechanism, Screening &amp; Safety Explorer</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Interactive lookup built strictly from Table 370-2 and the pharmacology text of this section.</p>
+      </div>
+    </div>
+
+    <h4>Anti-TNF Agents</h4>
+    <p>The development of TNF inhibitors was originally spurred by the experimental finding that TNF-α is a critical upstream mediator of joint inflammation. Five original “innovator” TNF inhibitors with various molecular designs have been approved for the treatment of RA. Three of these products are anti-TNF monoclonal antibodies: infliximab, a chimeric (part mouse and human) monoclonal antibody; and adalimumab and golimumab, humanized monoclonal antibodies. Certolizumab pegol, a fourth product, is a pegylated Fab′ fragment of a humanized monoclonal antibody, while the other, etanercept, is a soluble fusion protein consisting of the TNF receptor 2 in covalent linkage with the Fc portion of IgG1. All of these TNF inhibitors have been shown in randomized controlled clinical trials to reduce the signs and symptoms of RA, slow radiographic progression of joint damage, and improve physical function and quality of life. Anti-TNF drugs may be used alone or in combination with background methotrexate therapy. Patients with RA who have an inadequate response to methotrexate therapy are often treated with a TNF inhibitor, usually in combination with methotrexate.</p>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">adalimumab and golimumab, humanized monoclonal antibodies</span>; FDA prescribing information classifies both as fully human IgG1 monoclonal antibodies (adalimumab via phage display; golimumab via genetically engineered mice, both with human-derived variable and constant regions). Certolizumab pegol is the humanized Fab′ fragment.</p>
+      <a class="source" href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=608d4f0d-b19f-46d3-749a-7159aa5f933d">HUMIRA (adalimumab) label, DailyMed/NLM</a> · <a class="source" href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f86cb4a7-c358-4136-ae57-b32bda9bba00">SIMPONI (golimumab) label, DailyMed/NLM</a>
+    </aside>
+    <div class="cards">
+      <div class="card"><span class="tag">Chimeric mAb</span><h4>Infliximab</h4><p>Part mouse and human monoclonal antibody; IV dosing (weeks 0, 2, 6, then q8w).</p></div>
+      <div class="card"><span class="tag">Human IgG1 mAbs</span><h4>Adalimumab &amp; Golimumab</h4><p>SQ monoclonal antibodies (adalimumab q2w; golimumab monthly). Book prints “humanized”; see correction above.</p></div>
+      <div class="card"><span class="tag">Pegylated Fab′</span><h4>Certolizumab pegol</h4><p>Pegylated Fab′ fragment of a humanized monoclonal antibody; SQ.</p></div>
+      <div class="card"><span class="tag">Receptor–Fc Fusion</span><h4>Etanercept</h4><p>Soluble fusion protein: TNF receptor 2 linked to the Fc portion of IgG1; SQ.</p></div>
+    </div>
+    <aside class="callout pitfall">
+      <p class="callout-title">Contraindications &amp; Mandatory Pre-Treatment Screening</p>
+      <p>Anti-TNF agents should be avoided in patients with active infection or a history of hypersensitivity to these agents and are contraindicated in patients with chronic hepatitis B infection or class III/IV congestive heart failure. A major concern is the increased risk for infection, including serious bacterial infections, opportunistic fungal infection, and reactivation of latent tuberculosis infection (LTBI). For this reason, all patients are screened for LTBI according to national guidelines with either an intradermal injection of purified protein derivative (PPD) or an IFN-γ release assay prior to starting anti-TNF therapy (Chap. 183). If positive, treatment for LTBI is given for at least 1 month prior to starting anti-TNF therapy.</p>
+    </aside>
+
+    <h4>Anakinra</h4>
+    <p>Anakinra is the recombinant form of the naturally occurring IL-1 receptor antagonist. Anakinra has seen limited use for the treatment of RA because other biologic DMARDs have seen greater efficacy in practice.</p>
+
+    <h4>Abatacept</h4>
+    <p>Abatacept is a soluble fusion protein consisting of the extracellular domain of human CTLA-4 linked to the modified portion of human IgG. It inhibits the co-stimulation of T cells by blocking CD28-CD80/86 interactions and may also inhibit the function of antigen-presenting cells by reverse signaling through CD80 and CD86. Abatacept has been shown in clinical trials to reduce disease activity, slow radiographic progression of damage, and improve functional disability. Most patients receive abatacept in combination with a conventional DMARD. Abatacept therapy has been associated with an increased risk of infection and can inhibit a vaccine response.</p>
+
+    <h4>Rituximab</h4>
+    <p>Rituximab is a chimeric monoclonal antibody directed against CD20, a cell-surface molecule expressed by most mature B lymphocytes. It works by depleting B cells, which, in turn, leads to a reduction in the inflammatory response by unknown mechanisms. These mechanisms may include a reduction in autoantibodies, inhibition of T-cell activation, and alteration of cytokine production. Rituximab has been approved for the treatment of refractory RA (failure of treatment with a TNF-α inhibitor) in combination with methotrexate and has been shown to be more effective for patients with seropositive than seronegative disease.</p>
+    <aside class="callout warn">
+      <p class="callout-title">Key Toxicities · PML &amp; Blunted Vaccination</p>
+      <p>Its administration has been associated with mild to moderate infusion reactions, as well as an increased risk of infection. Notably, there have been rare isolated reports of a potentially lethal brain disorder, progressive multifocal leukoencephalopathy (PML), in association with rituximab therapy, although the absolute risk of this complication appears to be very low in patients with RA (~1:25,000). Most of these cases have occurred on a background of previous or current exposure to other potent immunosuppressive drugs. Studies in recent years have also demonstrated that rituximab significantly inhibits a vaccine response (e.g., response to SARS-CoV-2 vaccination).</p>
+    </aside>
+
+    <h4>Anti-IL-6 Receptor Agents</h4>
+    <p>IL-6 is a proinflammatory cytokine implicated in the pathogenesis of RA, with effects on both joint inflammation and damage. IL-6 binding to its receptor activates intracellular signaling pathways that affect the acute-phase response, cytokine production, and osteoclast activation. Tocilizumab and sarilumab are both monoclonal antibodies directed against the membrane and soluble forms of the IL-6 receptor. Clinical trials attest to the clinical efficacy of these therapies for RA, both as monotherapy and in combination with methotrexate and other conventional DMARDs.</p>
+    <aside class="callout pitfall">
+      <p class="callout-title">Safety Alerts · Cytopenias, Lipids &amp; GI Perforation</p>
+      <p>Anti-IL-6 receptor agents have been associated with an increased risk of infection, neutropenia, and thrombocytopenia; the hematologic abnormalities appear to be reversible upon stopping the drug. In addition, this agent has been shown to increase LDL cholesterol. However, it is not known if this effect on lipid levels increases the risk for atherosclerotic disease. Anti-IL-6 receptor agents have also been associated with an increased rate of gastrointestinal perforation and should be avoided if possible in patients with a history of diverticulitis and a recent gastric or duodenal ulcer.</p>
+    </aside>
+
+    <details class="more">
+      <summary>Quick recall: Match biologic molecular designs <span class="hint">tap to open flip cards</span></summary>
+      <div class="body">
+        <div class="flip-grid">
+          <div class="flip"><div class="front">Soluble TNFR2–IgG1 Fc fusion</div><div class="back"><strong>Etanercept</strong> — 50 mg SQ weekly (book also prints “25 mg SQ biweekly”; adult RA label is 50 mg weekly, trial option 25 mg twice weekly).</div></div>
+          <div class="flip"><div class="front">Pegylated anti-TNF Fab′</div><div class="back"><strong>Certolizumab pegol</strong> — 400 mg SQ weeks 0, 2, 4, then 200 mg q2w.</div></div>
+          <div class="flip"><div class="front">CTLA-4–Ig fusion protein</div><div class="back"><strong>Abatacept</strong> — blocks CD28–CD80/86 T-cell co-stimulation.</div></div>
+          <div class="flip"><div class="front">Chimeric anti-CD20 mAb</div><div class="back"><strong>Rituximab</strong> — depletes mature B cells; more effective in seropositive RA.</div></div>
+          <div class="flip"><div class="front">Anti-IL-6R mAbs</div><div class="back"><strong>Tocilizumab &amp; sarilumab</strong> — avoid in diverticulitis or recent ulcer.</div></div>
+          <div class="flip"><div class="front">Recombinant IL-1Ra</div><div class="back"><strong>Anakinra</strong> — 100 mg SQ daily; limited RA use due to lower relative efficacy.</div></div>
+        </div>
+      </div>
+    </details>
+
+    <h3>TARGETED SYNTHETIC DMARDs</h3>
+    <p>Because treatment with conventional DMARDs and/or biologic therapies may not result in optimal disease control, other therapeutic strategies have been investigated to fill this gap. The so-called targeted synthetic DMARDs have been designed to target intracellular signaling pathways, which transduce the positive signals from cell-surface receptors activated by cytokines and other inflammatory mediators. They have an advantage over biologics in their oral formulation.</p>
+
+    <h4>JAK Inhibitors</h4>
+    <p>Although several different kinases have been evaluated as potential treatment targets, only inhibitors of the JAKs have demonstrated safety and efficacy for the treatment of RA. The JAK family comprises four members (JAK1, JAK2, JAK3, and tyrosine kinase 2 [Tyk2]) and link a host of extracellular cytokine receptors with their intracellular signaling domains. They form homodimeric and heterodimeric duplexes that mediate signaling of the receptors for the common γ-chain-related cytokines IL-2, -4, -7, -9, -15, and -21, as well as IFN-γ, IL-6, IL-12, IL-23, IL-10, the type I IFNs, and the hemopoietic cytokines and growth factors. Many of these cytokines play critical roles in promoting T- and B-cell activation as well as chronic inflammation in RA.</p>
+    <div class="cards">
+      <div class="card"><span class="tag">JAK1 / JAK3</span><h4>Tofacitinib</h4><p>Potent JAK1 and JAK3 inhibitor with minor inhibitory effects on JAK2 and Tyk2. Oral: 5 mg twice daily or 11 mg daily.</p></div>
+      <div class="card"><span class="tag">JAK1 / JAK2</span><h4>Baricitinib</h4><p>JAK1 and JAK2 inhibitor with moderate inhibition of Tyk2 and minimal inhibition of JAK3. Oral: 2 mg daily.</p></div>
+      <div class="card"><span class="tag">Selective JAK1</span><h4>Upadacitinib</h4><p>Predominately selective inhibitor of JAK1. Oral: 15 mg daily.</p></div>
+    </div>
+    <p>Each of the JAK inhibitors can be used as monotherapy or in combination with methotrexate. However, they are associated with an increased risk of infections, including bacterial infections and herpes zoster. Other possible side effects of these agents include elevated liver transaminases, neutropenia, increased cholesterol levels, hypertension, and elevations in serum creatinine.</p>
+    <aside class="callout pitfall">
+      <p class="callout-title">Class Safety Warning · Thrombosis, MACE &amp; Malignancy</p>
+      <p>Recent studies have also found an increased risk of thrombosis, major adverse cardiovascular events, and malignancies in patients taking tofacitinib compared with TNF inhibitors, with the highest of these risks in the elderly.</p>
+    </aside>
+
+    <div class="reveal" data-q="Three RA patients need a biologic or targeted synthetic DMARD after MTX failure: (A) NYHA class III CHF, (B) prior complicated diverticulitis, (C) positive QuantiFERON-TB Gold without symptoms. Match each to the specific precaution or contraindication.">
+      <p><strong>(A) Class III CHF:</strong> Avoid <strong>anti-TNF agents</strong> (contraindicated in class III/IV CHF and chronic hepatitis B). <strong>(B) Prior diverticulitis:</strong> Avoid <strong>anti-IL-6 receptor agents</strong> (tocilizumab, sarilumab) due to increased gastrointestinal perforation risk. <strong>(C) Latent TB:</strong> Screen before anti-TNF, abatacept, anakinra, IL-6R, and JAK inhibitors; if positive, treat LTBI for <strong>at least 1 month</strong> prior to starting anti-TNF therapy.</p>
+    </div>
+
+    <h3>TREATMENT OF EXTRAARTICULAR MANIFESTATIONS</h3>
+    <p>In general, treatment of the underlying RA favorably modifies its extraarticular manifestations, and observational studies suggest aggressive management of early disease can potentially prevent their occurrence in established disease.</p>
+    <aside class="callout pitfall">
+      <p class="callout-title">The RA-ILD Treatment Paradox</p>
+      <p>The treatment of patients with RA-ILD, however, can be particularly challenging because some of the DMARDs used for the treatment of RA are also associated with pulmonary toxicity, such as methotrexate and leflunomide. RA-ILD is often treated with high doses of corticosteroids and adjunctive immunosuppressive agents, such as azathioprine, mycophenolate mofetil, or rituximab.</p>
+    </aside>
+
+    <div class="reveal" data-q="Why is methotrexate both a cornerstone RA therapy and a complicating agent when interstitial lung disease (ILD) develops?">
+      <p>Because methotrexate (and leflunomide) can cause <strong>drug-associated pulmonary toxicity / interstitial pneumonitis</strong>, clinicians face the challenge of treating underlying RA-ILD without worsening pneumonitis from the DMARD itself. Active RA-ILD is often managed instead with <strong>high doses of corticosteroids</strong> plus adjunctive immunosuppressives such as <strong>azathioprine, mycophenolate mofetil, or rituximab</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="approach-to-the-patient" data-toc="Approach">
+    <h2>Approach to the Patient</h2>
+    <h3>Rheumatoid Arthritis</h3>
+    <p>The treatment of RA adheres to the following principles and goals—a considerable amount of evidence supports this intensive treatment approach, termed “treat to target,” with a target of achieving low disease activity or remission:</p>
+    <ol class="steps">
+      <li><b>Early, aggressive therapy</b>To prevent joint damage and disability.</li>
+      <li><b>Frequent DMARD modification</b>To achieve treatment goals with utilization of combination therapy where appropriate.</li>
+      <li><b>Individualized regimens</b>Individualization of DMARD therapy in an attempt to maximize response and minimize side effects.</li>
+      <li><b>Minimal long-term glucocorticoids</b>Minimal use of long-term glucocorticoid therapy.</li>
+      <li><b>Target remission or low disease activity</b>Achieving, whenever possible, low disease activity or clinical remission.</li>
+    </ol>
+
+    <div class="tabs">
+      <div class="tab" data-label="Initial &amp; Step-Up">
+        <p>As mentioned earlier, methotrexate is the DMARD of first choice for initial treatment of moderate to severe RA. Failure to achieve adequate improvement with methotrexate therapy calls for a change in DMARD therapy, usually a transition to an effective combination regimen. Effective combinations include methotrexate, sulfasalazine, and hydroxychloroquine (oral triple therapy); methotrexate and leflunomide; and methotrexate plus a biological. The combination of methotrexate and an anti-TNF agent, for example, has been shown in randomized controlled trials to be superior to methotrexate alone, not only for reducing signs and symptoms of disease but also for retarding the progression of structural joint damage. Predicting which patients are at higher risk for developing radiologic joint damage is imprecise at best, although some factors such as an elevated serum level of acute-phase reactants, high burden of joint inflammation, and the presence of erosive disease are associated with increased likelihood of developing structural injury.</p>
+      </div>
+      <div class="tab" data-label="2021 ACR Guideline">
+        <p>In 2021, the ACR updated their guidelines for the treatment of RA. These recommendations do not make a distinction between the treatment of patients with early (&lt;6 months of disease duration) or established disease and highlight the use of a treat-to-target approach and the need to switch or add therapies for worsening or persistent moderate/high disease activity. For example, in patients with early RA who have persistent moderate/high disease activity despite DMARD monotherapy, providers should consider escalation to combination DMARD therapy or switching to an anti-TNF +/– methotrexate or a non-TNF biologic +/– methotrexate. Since a more intensive initial approach (e.g., combination DMARD therapy) has been shown to produce superior long-term outcomes compared with starting methotrexate alone, the usual approach is to begin with methotrexate and, in the absence of an adequate therapeutic response, rapidly step up (e.g., after 3–6 months) to a combination of conventional DMARDs or add an anti-TNF or non-TNF biological agent.</p>
+      </div>
+      <div class="tab" data-label="Anti-TNF Failure">
+        <p>Some patients may not respond to an anti-TNF drug or may be intolerant of its side effects. Initial responders to an anti-TNF agent who later experience worsening of their condition may benefit from switching to another anti-TNF agent or an alternative biological with a different mechanism of action. Indeed, some studies suggest that switching to an alternative biological such as abatacept is more effective than switching to another anti-TNF drug. Unacceptable toxicity from an anti-TNF agent may also call for switching to another biological or targeted synthetic DMARD with a different mechanism of action or a conventional DMARD regimen.</p>
+      </div>
+      <div class="tab" data-label="Oral Triple Therapy">
+        <p>Studies have also shown that oral triple therapy (hydroxychloroquine, methotrexate, and sulfasalazine) may be used effectively for the treatment of early RA. Treatment may be initiated with methotrexate alone and, lacking an adequate treatment response, followed within 6 months by a step-up to oral triple therapy.</p>
+      </div>
+    </div>
+
+    <div class="widget" id="w-t2t-cases">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Case Walkthrough</span>
+        <h4>Choose the Next Step: 5 Bedside Scenarios</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Apply the 2021 ACR treat-to-target framework, biologic switching, tapering, pregnancy, and elderly dosing rules from this section.</p>
+      </div>
+    </div>
+
+    <p>A clinical state defined as low disease activity or remission is the optimal goal of therapy, although most patients never achieve complete remission despite every effort to achieve it. Composite indices, such as the Disease Activity Score-28 (DAS-28), are useful for classifying states of low disease activity and remission; however, they are imperfect tools due to the limitations of the clinical joint examination in which low-grade synovitis may escape detection. Complete remission has been stringently defined as the total absence of all articular and extraarticular inflammation and immunologic activity related to RA. However, evidence for this state can be difficult to demonstrate in clinical practice. In an effort to standardize and simplify the definition of remission for clinical trials, the ACR and EULAR developed two provisional operational definitions of remission in RA (Table 370-3). A patient may be considered in remission if the patient (1) meets all the clinical and laboratory criteria listed in Table 370-3 or (2) has a composite SDAI score of &lt;3.3. The SDAI is calculated by taking the sum of a tender joint and swollen joint count (using 28 joints), patient global assessment (0–10 scale), physician global assessment (0–10 scale), and CRP (in mg/dL). This definition of remission does not consider the possibility of subclinical synovitis or that damage alone may produce a tender or swollen joint. Ignoring the semantics of these definitions, the aforementioned remission criteria are nonetheless useful for setting a level of disease control that will likely result in minimal or no progression of structural damage and disability.</p>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The body prose prints <span class="book-as-printed">a composite SDAI score of &lt;3.3</span>; it should read <strong>≤3.3</strong>, matching Table 370-3 on the same page and the original ACR/EULAR provisional remission definition.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/21294106/">Felson DT et al., Arthritis Rheum 2011;63(3):573–586 (PubMed)</a>
+    </aside>
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Tapering vs. Complete Withdrawal</p>
+      <p>With an early, aggressive approach to treatment, a significant number of patients who reach remission may have a reduction in treatment without an increased risk of flare or loss of remission. However, complete withdrawal of DMARD therapy during established disease almost invariably leads to a relapse.</p>
+    </aside>
+    <div class="table-block" id="table-370-3">
+      <p class="table-cap"><span class="t-label">Table 370-3</span><span class="t-title">ACR/EULAR Provisional Definition of Remission in Rheumatoid Arthritis</span></p>
+      <table class="data">
+      <tbody>
+      <tr>
+      <td>At any time point, patient must satisfy all of the following:</td>
+      </tr>
+      <tr>
+      <td style="padding-left:1.5em;">Tender joint count ≤1</td>
+      </tr>
+      <tr>
+      <td style="padding-left:1.5em;">Swollen joint count ≤1</td>
+      </tr>
+      <tr>
+      <td style="padding-left:1.5em;">C-reactive protein ≤1 mg/dL</td>
+      </tr>
+      <tr>
+      <td style="padding-left:1.5em;">Patient global assessment ≤1 (on a 0–10 scale)</td>
+      </tr>
+      <tr>
+      <td>OR</td>
+      </tr>
+      <tr>
+      <td>At any time point, patient must have a Simplified Disease Activity Index score of ≤3.3</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: ACR, American College of Rheumatology; EULAR, European League Against Rheumatism. Source: Reproduced with permission from DT Felson et al; American College of Rheumatology/European League Against Rheumatism provisional definition of remission in rheumatoid arthritis for clinical trials. Arthritis Rheum 63:573, 2011.</p>
+    </div>
+
+    <div class="widget" id="w-remission-sdai">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Calculator</span>
+        <h4>ACR/EULAR Remission &amp; SDAI Calculator</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Implements both definitions from Table 370-3 and the SDAI sum formula printed in this section.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient with established RA has 0 swollen joints, 0 tender joints, and a CRP of 0.3 mg/dL, but rates Patient Global Assessment 3/10 because of chronic painful joint damage. Do they meet ACR/EULAR Boolean remission? What limitation of Table 370-3 does this expose?">
+      <p><strong>No.</strong> Boolean remission requires <em>all four</em> criteria to be ≤1—a Patient Global Assessment of 3/10 fails the threshold even if the SDAI score (0 + 0 + 3 + 0 + 0.3 = 3.3) sits right on the Table 370-3 cutoff (≤3.3). This illustrates two caveats noted in the text: the definition does not separate pain/swelling from <strong>damage alone</strong> versus active inflammation, and clinical exams can miss <strong>subclinical synovitis</strong>.</p>
+    </div>
+
+    <h3>PHYSICAL ACTIVITY AND ASSISTIVE DEVICES</h3>
+    <p>In principle, all patients with RA should receive a prescription for exercise and physical activity. The ACR has developed guidelines for integrative interventions to accompany disease-modifying therapy and includes evidence-based recommendations for diet and exercise. Dynamic strength training, community-based comprehensive physical therapy, and physical-activity coaching (emphasizing achieving 150 min of moderate-to-vigorous physical activity per week) have all been shown to improve muscle strength and perceived health status, as well as improve DAS-28 scores and inflammatory markers.</p>
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Orthotics vs. Wrist Splints</p>
+      <p>Foot orthotics for painful valgus deformity decrease foot pain and may reduce disability and functional limitations. Judicious use of wrist splints can also decrease pain; however, their benefits may be offset by decreased dexterity and variably curb grip strength.</p>
+    </aside>
+
+    <h3>SURGERY</h3>
+    <p>Surgical procedures may improve pain and disability in RA with varying degrees of reported long-term success—most notably for the hands, wrists, and feet.</p>
+    <div class="cards two">
+      <div class="card"><span class="tag">Large Joints</span><h4>Knee, Hip, Shoulder, Elbow</h4><p>For large joints, such as the knee, hip, shoulder, or elbow, the preferred option for advanced joint disease may be total joint arthroplasty.</p></div>
+      <div class="card"><span class="tag">Small Hand · MCP</span><h4>Silicone Implants</h4><p>A few surgical options exist for dealing with the smaller hand joints. Silicone implants are the most common prosthetic for MCP arthroplasty and are generally implanted in patients with severe decreased arc of motion, marked flexion contractures, MCP joint pain with radiographic abnormalities, and severe ulnar drift.</p></div>
+      <div class="card"><span class="tag">Wrist</span><h4>Arthrodesis or Arthroplasty</h4><p>Arthrodesis and total wrist arthroplasty are reserved for patients with severe disease who have substantial pain and functional impairment.</p></div>
+      <div class="card"><span class="tag">Foot</span><h4>Forefoot &amp; Hindfoot</h4><p>Numerous surgical options exist for correction of hallux valgus in the forefoot, including arthrodesis and arthroplasty, as well as primarily arthrodesis for refractory hindfoot pain.</p></div>
+    </div>
+
+    <h3>OTHER MANAGEMENT CONSIDERATIONS</h3>
+    <h4>Pregnancy</h4>
+    <p>Up to 75% of female RA patients will note overall improvement in symptoms during pregnancy but they will often flare shortly after delivery. Active inflammatory disease is associated with worse pregnancy outcomes, and thus, controlling disease activity remains a priority.</p>
+    <div class="tabs">
+      <div class="tab" data-label="Safest Options">
+        <p>Flares during pregnancy are generally treated with low doses of prednisone. Hydroxychloroquine and sulfasalazine are probably the safest DMARDs to use during pregnancy.</p>
+      </div>
+      <div class="tab" data-label="Anti-TNF Agents">
+        <p>Although anti-TNF agents are generally accepted to be safe in this setting, current guidelines call for anti-TNF drugs to be discontinued during the third trimester of pregnancy.</p>
+      </div>
+      <div class="tab" data-label="Contraindicated / Stop">
+        <p>Methotrexate and leflunomide therapy are contraindicated during pregnancy due to their teratogenicity in animals and humans. The experience with other biologic agents, such as abatacept, anti-IL-6 receptor antibodies, rituximab, and JAK inhibitors has been insufficient to make specific recommendations for their use during pregnancy and are discontinued at conception.</p>
+      </div>
+    </div>
+    <aside class="beyond" data-kind="correction" data-date="2020-02" data-label="Correction · 2020">
+      <p>The book prints <span class="book-as-printed">current guidelines call for anti-TNF drugs to be discontinued during the third trimester of pregnancy</span>; since 2020, the ACR Reproductive Health Guideline distinguishes <strong>certolizumab pegol</strong> (strongly recommended to continue throughout pregnancy due to minimal placental transfer lacking an Fc region) from Fc-containing TNF inhibitors (infliximab, etanercept, adalimumab, golimumab), which are conditionally recommended to continue prior to and during pregnancy with discontinuation advised in the third trimester.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/32090480/">2020 ACR Guideline for the Management of Reproductive Health in Rheumatic and Musculoskeletal Diseases, Arthritis Rheumatol 2020;72:529–556 (PubMed)</a>
+    </aside>
+
+    <h4>Elderly Patients</h4>
+    <p>RA presents in up to one-third of patients after the age of 60; however, older individuals may receive less aggressive treatment due to concerns about increased risks of drug toxicity. Studies suggest that conventional DMARDs and biological agents are equally effective and safe in younger and older patients (with the possible exception of JAK inhibitors).</p>
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Renal Clearance in Older Adults</p>
+      <p>Due to comorbidities, many elderly patients have an increased risk of infection. Aging also leads to a gradual decline in renal function that may raise the risk for side effects from NSAIDs and some DMARDS, such as methotrexate. Renal function must be taken into consideration before prescribing methotrexate, which is mostly cleared by the kidneys. To reduce the risks of side effects, methotrexate doses may need to be adjusted downward for the drop in renal function that usually comes with the seventh and eighth decades of life.</p>
+    </aside>
+
+    <div class="reveal" data-q="A 32-year-old woman with RA improves markedly during her second trimester on hydroxychloroquine alone, then presents 6 weeks after delivery with acute symmetric MCP and wrist swelling. What explains this pattern, and what are the safest management options if she wishes to resume DMARDs?">
+      <p>This is the classic obstetric pattern: <strong>up to 75%</strong> of women improve during pregnancy and <strong>often flare shortly after delivery</strong>. Low-dose <strong>prednisone</strong> manages acute flares safely; <strong>hydroxychloroquine</strong> and <strong>sulfasalazine</strong> remain the safest DMARDs during pregnancy (and while the book broadly states anti-TNF agents stop in the third trimester, the 2020 ACR guideline strongly recommends continuing certolizumab pegol throughout pregnancy due to minimal placental transfer). Methotrexate and leflunomide are strictly contraindicated during pregnancy due to teratogenicity; abatacept, anti-IL-6R agents, rituximab, and JAK inhibitors are discontinued at conception.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="global-challenges" data-toc="Global Challenges">
+    <h2>Global Challenges</h2>
+    <p>Developing countries are finding an increase in the incidence of noncommunicable, chronic diseases such as diabetes, cardiovascular disease, and RA in the face of ongoing poverty, rampant infectious disease, and poor access to modern health care facilities. In these areas, patients tend to have a greater delay in diagnosis and limited access to specialists and, thus, greater disease activity and disability at presentation.</p>
+    <div class="compare">
+      <div>
+        <h4>Infection &amp; Access Barriers</h4>
+        <p>In addition, infection risk remains a significant issue for the treatment of RA in developing countries because of the immunosuppression associated with the use of glucocorticoids and most DMARDs. For example, in some developing countries, patients undergoing treatment for RA have a substantial increase in the incidence of tuberculosis, which demands the implementation of far more comprehensive screening practices and liberal use of isoniazid prophylaxis than in developed countries. The increased prevalence of hepatitis B and C, as well as human immunodeficiency virus (HIV), in these developing countries also poses challenges. Reactivation of viral hepatitis has been observed in association with some of the DMARDs, such as rituximab. Also, reduced access to antiretroviral therapy may limit the control of HIV infection and therefore the choice of DMARD therapies.</p>
+      </div>
+      <div>
+        <h4>Pragmatic Early Treatment</h4>
+        <p>Despite these challenges, one should attempt to initiate early treatment of RA in the developing countries with the resources at hand. Hydroxychloroquine, sulfasalazine, and methotrexate are all reasonably accessible throughout the world where they can be used as both monotherapy and in combination with other drugs. The availability of biological agents is increasing in the developed countries as well as in other areas around the world, although their use is limited by high cost; national protocols restrict their use, and concerns remain about the risk for opportunistic infections.</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="In a region with high endemic tuberculosis, hepatitis B/C, and limited antiretroviral access, how do screening and DMARD choices shift compared with high-income settings?">
+      <p>Comprehensive <strong>TB screening with liberal isoniazid prophylaxis</strong> becomes essential because immunosuppression markedly raises TB incidence. Viral hepatitis (HBV/HCV) prevalence requires vigilance against <strong>reactivation</strong> (notably with rituximab), and uncontrolled HIV due to limited ART constrains DMARD selection. Meanwhile, globally accessible conventional DMARDs—<strong>hydroxychloroquine, sulfasalazine, and methotrexate</strong>—remain the backbone of early monotherapy or combination care when biologics are restricted by cost, protocols, and opportunistic infection risk.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="summary" data-toc="Summary">
+    <h2>Summary</h2>
+    <p>Improved understanding of the pathogenesis of RA and its treatment has dramatically revolutionized the management of this disease. The outcomes of patients with RA are vastly superior to those of the prebiologic modifier era; more patients than in years past are able to avoid significant disability and continue working, albeit with some job modifications. The need for early and aggressive treatment of RA as well as frequent follow-up visits for monitoring of drug therapy has implications for our health care system. Primary care physicians and rheumatologists must be prepared to work together as a team to implement a treat-to-target approach with the goal of reaching remission or low disease activity. In many settings, rheumatologists have reengineered their practice in a way that places high priority on consultations for any new patient with early inflammatory arthritis.</p>
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Multidisciplinary Co-Management</p>
+      <p>The therapeutic regimens for RA are becoming increasingly complex with the rapidly expanding armamentarium. Patients receiving these therapies must be carefully monitored by both the primary care physician and the rheumatologist to minimize the risk of side effects and identify quickly any complications of chronic immunosuppression. Also, prevention and treatment of RA-associated conditions such as ischemic heart disease and osteoporosis will likely benefit from a team approach owing to the value of multidisciplinary care.</p>
+    </aside>
+    <p>Research will continue to search for new therapies with superior efficacy and safety profiles and investigate treatment strategies that can bring the disease under control more rapidly and nearer to remission. However, prevention and cure of RA will likely require new breakthroughs in our understanding of disease pathogenesis. Several prevention trials in RA are currently underway and focus on a variety of prevention strategies in individuals who have serologic and/or clinical features at higher risk than the general population for developing RA. Equally important is the identification of predictive biomarkers in RA that will enable a personalized approach to DMARD therapy, a foreseeable goal in the future that will take advantage of the advances in technology and scientific understanding of the disease.</p>
+    <div class="reveal" data-q="Beyond monitoring joint counts, which two major RA-associated conditions and safety tasks require active collaboration between the primary care physician and rheumatologist?">
+      <p>First, ongoing <strong>drug-toxicity surveillance</strong> and rapid detection of complications from chronic immunosuppression (e.g., CBC, LFTs, creatinine, lipids, infections). Second, prevention and treatment of RA-associated comorbidities—specifically <strong>ischemic heart disease</strong> and <strong>osteoporosis</strong>—through multidisciplinary team care.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading" data-toc="Further Reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">7 references</span></summary>
+      <div class="body">
+        <ul>
+          <li>Aletaha D, Smolen JS: Diagnosis and management of rheumatoid arthritis: A review. JAMA 320:1360, 2018.</li>
+          <li>Catrina AI et al: Mechanisms leading from systemic autoimmunity to joint-specific disease in rheumatoid arthritis. Nat Rev Rheumatol 13:79, 2017.</li>
+          <li>Erickson AR et al: Clinical features of rheumatoid arthritis, in Kelley and Firestein’s Textbook of Rheumatology, 10th ed. Firestein GS et al (eds). Philadelphia, Elsevier, 2017, pp 1167–1186.</li>
+          <li>Fraenkel L et al: 2021 American College of Rheumatology guideline for the treatment of rheumatoid arthritis. Arthritis Rheumatol 73:1108, 2021.</li>
+          <li>Gravallese EM, Firestein GS: Rheumatoid arthritis: Common origins, divergent mechanisms. N Engl J Med 388:529, 2023.</li>
+          <li>Karimi J et al: Genetic implications in the pathogenesis of rheumatoid arthritis; an updated review. Gene 702:8, 2019.</li>
+          <li>Moreland LW et al: A randomized comparative effectiveness study of oral triple therapy versus methotrexate plus etanercept in early aggressive rheumatoid arthritis: The Treatment of Early Aggressive Rheumatoid Arthritis Trial. Arthritis Rheum 64:2824, 2012.</li>
+        </ul>
+      </div>
+    </details>
+    <h3>Videos</h3>
+    <ul>
+      <li>VIDEO 370-1 Transverse view of 2nd MCP demonstrating synovial hypertrophy with abnormal power doppler signal (yellow) consistent with synovitis. Synovial proliferation is displacing the overlying extensor tendon of the digit above the joint space. This view demonstrates small erosions of the dorsal metacarpal head. (Courtesy of Dr. Philip Chu.)</li>
+      <li>VIDEO 370-2 Longitudinal dorsal view of the 2nd MCP demonstrating synovial hypertrophy with abnormal power doppler signal (yellow) consistent with synovitis. (Courtesy of Dr. Philip Chu.)</li>
+      <li>VIDEO 370-3 Transverse view of 2nd MCP demonstrating synovial hypertrophy and intrasynovial effusion with abnormal power doppler signal (yellow) consistent with synovitis. Fluid and synovial proliferation is displacing the overlying extensor tendon of the digit above the joint space. (Courtesy of Dr. Philip Chu.)</li>
+    </ul>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 370 · CLINICAL COURSE">[
+        {"q": "What percentage of patients fulfilling ACR criteria for RA may undergo spontaneous remission within 6 months, and which subgroup is most common?", "a": "As many as 10% undergo spontaneous remission within 6 months, particularly seronegative patients."},
+        {"q": "Contrast the primary determinant of HAQ disability in early versus late RA.", "a": "Early in disease, reversible joint inflammation (disease activity) dominates disability; later in disease, largely irreversible joint damage (soft tissue, cartilage, and bone breakdown) dominates."},
+        {"q": "How does RA affect overall mortality and median life expectancy compared with the general population?", "a": "Overall mortality is 2× higher (driven by respiratory illness, cardiovascular disease, and infection), shortening median life expectancy by an average of 7 years in men and 3 years in women."},
+        {"q": "List the five predictors of shortened survival in RA.", "a": "Systemic extraarticular involvement, low functional capacity, low socioeconomic status, low education, and chronic prednisone use."},
+        {"q": "How do ACR 20/50/70 improvement criteria differ from DAS, SDAI, CDAI, and RAPID3?", "a": "ACR 20/50/70 are dichotomous responder indices used mainly in clinical trials, whereas DAS, SDAI, CDAI, and RAPID3 are continuous measures used in clinical practice to track disease status and response."},
+        {"q": "Have prevention trials in “preclinical RA” prevented disease onset?", "a": "No. While some DMARDs may delay the development of RA compared with placebo, no strategy has yet succeeded in preventing disease."},
+        {"q": "What are the five clinical roles of glucocorticoids in RA?", "a": "Bridge therapy before DMARD onset, 1- to 2-week bursts for acute flares, chronic low-dose (5–10 mg/d prednisone) if inadequate DMARD response, high-dose therapy for severe extraarticular disease (e.g., ILD), and intraarticular triamcinolone acetonide for one or a few actively inflamed joints (after excluding infection)."},
+        {"q": "What are the oral/parenteral bone-protection options for chronic glucocorticoid-induced osteoporosis?", "a": "Oral bisphosphonates (alendronate, risedronate), parenteral bisphosphonate (zoledronic acid), as well as denosumab and teriparatide in certain cases."},
+        {"q": "How does methotrexate exert its anti-inflammatory effect at RA dosages, and what co-therapy reduces toxicities?", "a": "It stimulates adenosine release from cells. Folic acid (1 mg/d per Table 370-2) is taken as co-therapy to mitigate side effects."},
+        {"q": "What is the mechanism of action of leflunomide, and its daily dosage?", "a": "Leflunomide inhibits pyrimidine synthesis; dosage is 10–20 mg/d (Table 370-2), with hepatotoxicity, myelosuppression, infection, and pregnancy category X listed (note: FDA replaced letter categories with PLLR narratives in 2015, though leflunomide remains contraindicated in pregnancy)."},
+        {"q": "Why is hydroxychloroquine not considered a true DMARD, and what weight-based cap protects the retina?", "a": "It has not been shown to delay radiographic progression. Dosing is ≤5 mg/kg (200–400 mg/d orally) to decrease irreversible retinal damage. Table 370-2 prints annual OCT/visual fields (and eye exam if &gt;40 yr), whereas AAO guidelines advise a baseline exam for all patients and allow deferring annual OCT/FAF for the first 5 years without risk factors."},
+        {"q": "Which three drugs compose oral triple therapy for RA?", "a": "Hydroxychloroquine, sulfasalazine, and methotrexate."},
+        {"q": "What baseline labs and monitoring schedule are required for sulfasalazine (Table 370-2)?", "a": "Initial: CBC, LFTs, and G6PD level (risk of hemolytic anemia in G6PD deficiency). Monitoring: CBC every 2–4 weeks for the first 3 months, then every 3 months."},
+        {"q": "Classify the molecular designs of all five original anti-TNF agents.", "a": "Infliximab: chimeric mAb; adalimumab &amp; golimumab: human IgG1 mAbs (book prints “humanized”; see correction); certolizumab pegol: pegylated humanized Fab′ fragment; etanercept: soluble TNFR2–IgG1 Fc fusion protein."},
+        {"q": "State the absolute contraindications and LTBI management rule for anti-TNF therapy.", "a": "Contraindicated in chronic hepatitis B and class III/IV CHF (avoid in active infection/hypersensitivity). Screen with PPD or IGRA; if LTBI is positive, treat for at least 1 month before starting anti-TNF therapy."},
+        {"q": "How does abatacept block T-cell activation, and what vaccination caveat applies?", "a": "It is a CTLA-4–Ig fusion protein blocking CD28–CD80/86 co-stimulation (and possibly reverse signaling through CD80/86). It increases infection risk and can inhibit vaccine responses."},
+        {"q": "Which RA subgroup responds best to rituximab, and what is its approximate PML risk?", "a": "Approved for TNF-failure refractory RA with MTX, rituximab is more effective in seropositive than seronegative disease. PML risk in RA is ~1:25,000; rituximab also significantly blunts vaccine responses (e.g., SARS-CoV-2)."},
+        {"q": "Name the two anti-IL-6 receptor mAbs and their unique gastrointestinal contraindication/caution.", "a": "Tocilizumab and sarilumab. Both carry increased risk of GI perforation and should be avoided if possible in patients with a history of diverticulitis or recent gastric/duodenal ulcer."},
+        {"q": "Compare the JAK isoform selectivity of tofacitinib, baricitinib, and upadacitinib.", "a": "Tofacitinib: potent JAK1/JAK3 (minor JAK2/Tyk2); baricitinib: JAK1/JAK2 (moderate Tyk2, minimal JAK3); upadacitinib: predominantly selective JAK1."},
+        {"q": "Which serious cardiovascular, clotting, and neoplastic risks are linked to tofacitinib vs. TNF inhibitors?", "a": "Increased thrombosis, major adverse cardiovascular events (MACE), and malignancies—highest in elderly patients—alongside bacterial infections and herpes zoster."},
+        {"q": "Why is treating RA-ILD challenging, and which immunosuppressives are often used?", "a": "Both methotrexate and leflunomide are linked to pulmonary toxicity. RA-ILD is often treated with high-dose corticosteroids plus azathioprine, mycophenolate mofetil, or rituximab."},
+        {"q": "Give the ACR/EULAR Boolean definition of remission (Table 370-3).", "a": "Patient must satisfy ALL four at any time point: tender joint count ≤1, swollen joint count ≤1, CRP ≤1 mg/dL, and patient global assessment ≤1 (on a 0–10 scale)."},
+        {"q": "How is the Simplified Disease Activity Index (SDAI) calculated, and what is Table 370-3’s remission threshold?", "a": "Sum of tender joint count (28) + swollen joint count (28) + patient global (0–10) + physician global (0–10) + CRP (mg/dL). Table 370-3 and Felson et al. 2011 define remission as SDAI ≤3.3 (body prose prints &lt;3.3)."},
+        {"q": "Can DMARDs be completely stopped once an established RA patient attains remission?", "a": "No. Dose reduction may succeed without increased flare risk after early aggressive control, but complete withdrawal in established disease almost invariably leads to relapse."},
+        {"q": "What weekly physical activity target is emphasized in integrative RA care, and what is the trade-off of wrist splints?", "a": "150 minutes of moderate-to-vigorous physical activity per week (plus strength training/PT). Wrist splints decrease pain but can reduce dexterity and variably curb grip strength."},
+        {"q": "List the indications for silicone MCP joint arthroplasty in RA.", "a": "Severe decreased arc of motion, marked flexion contractures, MCP joint pain with radiographic abnormalities, and severe ulnar drift."},
+        {"q": "Summarize RA medication safety in pregnancy.", "a": "Up to 75% improve during pregnancy and flare postpartum. Safest: low-dose prednisone (flares), HCQ, SSZ. Anti-TNF: Fc-containing agents generally stopped in 3rd trimester (certolizumab pegol strongly recommended to continue throughout per 2020 ACR guideline). Contraindicated: MTX, leflunomide. Stop at conception: abatacept, IL-6R, rituximab, JAKi."},
+        {"q": "How often does RA present after age 60, and what organ-function adjustment is essential for methotrexate?", "a": "Up to one-third present after age 60. Because methotrexate is largely renally cleared, assess renal function and adjust doses downward in the seventh and eighth decades (and note NSAID renal risk)."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 370 · CLINICAL COURSE">[
+        {"q": "A 48-year-old man with 14 years of poorly controlled seropositive RA now has normal CRP, minimal synovitis on ultrasound, and a hand x-ray resembling Figure 370-5 (carpal crowding, 5th MCP subluxation, 4th PIP erosion). His HAQ score remains severely impaired. Which statement best explains his disability?", "options": ["His disability is dominated by irreversible joint damage rather than active inflammation", "Switching from oral to subcutaneous methotrexate will restore lost joint space", "He falls into the 10% spontaneous remission subgroup", "Only acute-phase reactants determine disability in late-stage RA"], "answer": 0, "explain": "In late-stage RA, cumulative, largely irreversible damage to soft tissue, cartilage, and bone dominates HAQ disability, whereas active joint inflammation drives disability early in disease. Escalating DMARDs alone cannot reverse subluxation or carpal crowding; rehabilitation, assistive devices, or surgery are needed."},
+        {"q": "Which patient profile carries the highest risk for shortened survival in rheumatoid arthritis?", "options": ["Seronegative oligoarthritis achieving remission within 6 months", "Mild early RA controlled on hydroxychloroquine alone", "Systemic extraarticular involvement, low functional capacity, and chronic prednisone use", "Well-controlled RA on methotrexate plus dynamic strength training"], "answer": 2, "explain": "RA doubles overall mortality (−7 yr men, −3 yr women), primarily from respiratory disease, cardiovascular disease, and infection. Higher mortality risk tracks with systemic extraarticular involvement, low functional capacity, low socioeconomic status, low education, and chronic prednisone use."},
+        {"q": "A clinical trial compares the fraction of patients achieving ≥50% improvement in joint counts, global assessments, pain, ESR/CRP, and disability, whereas a clinic tracks a patient’s continuous numeric score over time. Which pairing matches trial vs. clinic tools?", "options": ["SDAI for dichotomous trial endpoint; ACR 50 for continuous clinic tracking", "ACR 50 for dichotomous trial endpoint; SDAI/CDAI/DAS/RAPID3 for continuous clinic tracking", "HAQ alone for both trial response and radiographic scoring", "ESR alone for both trial endpoint and remission classification"], "answer": 1, "explain": "ACR 20, 50, and 70 criteria are dichotomous responder endpoints commonly used in clinical trials. DAS, SDAI, CDAI, and RAPID3 are continuous measures used in clinical practice to track disease status and treatment response."},
+        {"q": "A 55-year-old woman with moderate RA is starting methotrexate 15 mg weekly plus folic acid 1 mg/d. Which baseline evaluation is specified in Table 370-2 before starting methotrexate?", "options": ["G6PD level and baseline OCT visual fields", "CBC, LFTs, viral hepatitis panel (HBsAg, anti-HCV), and chest x-ray", "TB screening and fasting lipid panel only", "Serum urate and HLA-B27 typing"], "answer": 1, "explain": "Table 370-2 lists CBC, LFTs, viral hepatitis panel (HBsAg, HCV antibody), and chest x-ray as initial evaluation for methotrexate (monitoring CBC, creatinine, and LFTs every 2–3 months). G6PD is for sulfasalazine, and OCT/visual fields are for hydroxychloroquine."},
+        {"q": "A 61-year-old man with RA develops a single hot, swollen right knee despite otherwise quiescent disease. You consider an intraarticular triamcinolone acetonide injection. What must be done first?", "options": ["Double his oral prednisone to 20 mg/d for 2 weeks before injecting", "Start an oral bisphosphonate immediately", "Exclude joint infection, because septic arthritis often mimics a monoarticular RA flare", "Check serum uric acid and switch to hydroxychloroquine"], "answer": 2, "explain": "Intraarticular intermediate-acting glucocorticoids (such as triamcinolone acetonide) rapidly control one or a few actively inflamed RA joints, but joint infection must be excluded first because it frequently mimics a monoarticular flare. Oral steroids or bisphosphonates do not address suspected septic arthritis."},
+        {"q": "A 42-year-old woman with RA fails methotrexate monotherapy after 4 months. She has a history of NYHA class III congestive heart failure and chronic hepatitis B surface antigen positivity. Which biologic class is specifically contraindicated?", "options": ["Anti-TNF-α agents", "Hydroxychloroquine", "Sulfasalazine", "Low-dose intraarticular triamcinolone"], "answer": 0, "explain": "Anti-TNF agents are contraindicated in chronic hepatitis B infection and NYHA class III/IV congestive heart failure, and carry serious risks of bacterial, fungal, and latent TB reactivation. Note that rituximab also carries hepatitis B reactivation risk and requires viral hepatitis screening."},
+        {"q": "A 58-year-old man starting infliximab has a positive IFN-γ release assay (IGRA) for latent tuberculosis without symptoms or radiographic infiltrate. What is the minimum duration of LTBI treatment before initiating anti-TNF therapy?", "options": ["None required if chest x-ray is normal", "At least 1 week", "At least 1 month", "Complete 9 months before first infusion"], "answer": 2, "explain": "Prior to anti-TNF therapy, patients undergo PPD or IGRA screening for LTBI; if positive, LTBI treatment is given for at least 1 month prior to starting anti-TNF therapy. Delaying indefinitely without treating or omitting prophylaxis risks fulminant TB reactivation."},
+        {"q": "Which biologic DMARD is approved for TNF-inhibitor–refractory RA with methotrexate, works better in seropositive disease, carries a ~1:25,000 PML risk, and strongly blunts SARS-CoV-2 vaccination response?", "options": ["Anakinra", "Etanercept", "Sarilumab", "Rituximab"], "answer": 3, "explain": "Rituximab is a chimeric anti-CD20 mAb that depletes B cells, is approved after TNF-inhibitor failure in combination with methotrexate, performs better in seropositive than seronegative RA, carries a rare PML risk (~1:25,000), and significantly inhibits vaccine responses. Anakinra is IL-1Ra; etanercept is TNFR2-Fc; sarilumab is anti-IL-6R."},
+        {"q": "A 66-year-old woman with diverticulosis and a history of complicated diverticulitis requires escalation after failing methotrexate and an anti-TNF agent. Which agent should be avoided if possible due to gastrointestinal perforation risk?", "options": ["Abatacept", "Tocilizumab", "Sulfasalazine", "Hydroxychloroquine"], "answer": 1, "explain": "Anti-IL-6 receptor agents (tocilizumab and sarilumab) are associated with an increased risk of gastrointestinal perforation and should be avoided if possible in patients with prior diverticulitis or a recent gastric/duodenal ulcer. Abatacept (CTLA-4–Ig) lacks this specific GI perforation warning."},
+        {"q": "A 71-year-old man with cardiovascular risk factors asks to switch from an injectable TNF inhibitor to an oral JAK inhibitor. What comparative safety finding from recent studies must be discussed regarding tofacitinib versus TNF inhibitors?", "options": ["Higher risk of thrombosis, major adverse cardiovascular events, and malignancies—highest in the elderly", "Lower risk of herpes zoster and bacterial infection", "Complete absence of lipid or transaminase changes", "Superior efficacy without needing any TB screening"], "answer": 0, "explain": "Compared with TNF inhibitors, tofacitinib carries an increased risk of thrombosis, MACE, and malignancies (highest in elderly patients). JAK inhibitors also increase herpes zoster/bacterial infections, LFTs, lipids, hypertension, and creatinine, and require TB screening."},
+        {"q": "A 63-year-old woman with established RA develops progressive exertional dyspnea and dry cough diagnosed as RA-ILD. Why is management particularly challenging, and which regimens are commonly chosen?", "options": ["NSAIDs reverse pulmonary fibrosis while methotrexate is universally safe", "Methotrexate and leflunomide themselves carry pulmonary toxicity; high-dose corticosteroids plus azathioprine, mycophenolate mofetil, or rituximab are often used", "Hydroxychloroquine is the sole proven antifibrotic DMARD for RA-ILD", "Etanercept plus low-dose aspirin cures established RA-ILD"], "answer": 1, "explain": "Both methotrexate and leflunomide are associated with pulmonary toxicity, complicating therapy when RA-ILD is present. RA-ILD is frequently treated with high-dose corticosteroids plus adjunctive immunosuppressive agents such as azathioprine, mycophenolate mofetil, or rituximab."},
+        {"q": "A patient in clinic has 1 tender joint, 0 swollen joints, CRP 0.8 mg/dL, patient global assessment 1/10, and physician global assessment 1/10. What is the SDAI score and ACR/EULAR remission status per Table 370-3?", "options": ["SDAI 1.8; fails Boolean remission because TJC is 1", "SDAI 2.8; fails Table 370-3 because CRP is above 0.5", "SDAI 3.8; meets Boolean remission (all ≤1) and meets Table 370-3 SDAI ≤3.3", "SDAI 3.8; meets Boolean remission (all four ≤1), though SDAI exceeds 3.3"], "answer": 3, "explain": "SDAI = TJC (1) + SJC (0) + PGA (1) + MDGA (1) + CRP (0.8) = 3.8. Even though SDAI >3.3, the patient satisfies ALL FOUR Boolean criteria (TJC ≤1, SJC ≤1, CRP ≤1 mg/dL, PGA ≤1), so they meet the ACR/EULAR provisional definition of remission (Boolean OR SDAI ≤3.3)."},
+        {"q": "A 28-year-old woman with active RA on methotrexate and adalimumab plans to conceive in 3 months. Which medication counseling matches the textbook?", "options": ["Continue methotrexate through conception because low weekly doses are nonteratogenic", "Discontinue methotrexate (teratogenic); HCQ/SSZ are safest, and anti-TNF agents are generally accepted but discontinued in the third trimester", "Switch from adalimumab to leflunomide or baricitinib at conception", "Expect permanent remission after delivery so all monitoring can cease postpartum"], "answer": 1, "explain": "Methotrexate and leflunomide are contraindicated during pregnancy due to teratogenicity. Up to 75% improve in pregnancy but flare postpartum. Hydroxychloroquine and sulfasalazine are safest; low-dose prednisone treats flares; Fc-containing anti-TNF agents such as adalimumab are generally accepted until third-trimester discontinuation (2020 ACR guideline strongly recommends continuing certolizumab pegol throughout pregnancy due to minimal placental transfer); abatacept, anti-IL-6R, rituximab, and JAKi are discontinued at conception."},
+        {"q": "A 76-year-old woman with new-onset RA and declining renal function (typical of the eighth decade) is evaluated for DMARD initiation. What approach best reflects Harrison’s guidance?", "options": ["Withhold all DMARDs because conventional agents are ineffective past age 60", "Use full-dose methotrexate plus chronic NSAIDs without checking creatinine", "Treat appropriately (conventional DMARDs and biologics show similar efficacy/safety in older adults, possibly excluding JAKi), while adjusting methotrexate downward for reduced renal clearance", "Prescribe tofacitinib as the safest first-line option for elderly patients with comorbidities"], "answer": 2, "explain": "Up to one-third of RA presents after age 60. Older adults risk undertreatment, yet conventional DMARDs and biologics perform similarly to younger patients (with the possible exception of JAK inhibitors). Because methotrexate is largely renally cleared, renal function must guide downward dose adjustment, and declining renal function also heightens NSAID toxicity."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

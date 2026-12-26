@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 383 · TREATMENT — Part 11</title>
+<meta name="description" content="Evidence-based osteoarthritis management: physical unloading, exercise adherence, malalignment correction, NSAID and intraarticular safety, and surgical triage.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+#w-load-selector .w-svg-wrap,
+#w-nsaid-selector .rx-flags,
+#w-surgery-triage .case-bar {
+  min-width: 0;
+}
+#w-load-selector .w-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin-top: 10px;
+}
+#w-load-selector .w-svg text {
+  font-family: var(--font-body);
+  fill: var(--ink);
+}
+#w-load-selector .w-svg .svg-sub {
+  font-family: var(--font-mono);
+  fill: var(--muted);
+}
+#w-load-selector .w-kv {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+  font-size: 14.5px;
+  line-height: 1.48;
+}
+#w-load-selector .w-kv div {
+  padding-top: 8px;
+  border-top: 1px dashed var(--line);
+}
+#w-load-selector .w-kv strong {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 2px;
+}
+#w-nsaid-selector .rx-flags {
+  display: grid;
+  gap: 8px;
+  margin-top: 10px;
+}
+#w-nsaid-selector .rx-flag {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--info);
+  background: var(--info-soft);
+  border-radius: var(--radius);
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--ink);
+}
+#w-nsaid-selector .rx-flag strong {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+#w-nsaid-selector .rx-flag.warn {
+  border-color: var(--warn);
+  background: var(--warn-soft);
+}
+#w-nsaid-selector .rx-flag.bad {
+  border-color: var(--bad);
+  background: var(--bad-soft);
+}
+#w-nsaid-selector .rx-flag.good {
+  border-color: var(--good);
+  background: var(--good-soft);
+}
+#w-nsaid-selector .rx-flag.neutral {
+  border-color: var(--line-strong);
+  background: var(--surface-2);
+}
+#w-nsaid-selector .rx-dose {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  color: var(--accent);
+  margin: 4px 0 6px;
+}
+#w-nsaid-selector .w-group-label {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 12px 0 6px;
+  display: block;
+}
+#w-nsaid-selector .w-group-label:first-child {
+  margin-top: 0;
+}
+#w-surgery-triage .case-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 14px;
+}
+#w-surgery-triage .case-stem {
+  padding: 12px 14px;
+  border: 1px solid var(--line-strong);
+  border-left: 4px solid var(--info);
+  background: var(--info-soft);
+  margin-bottom: 12px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+#w-surgery-triage .case-stem small {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--info);
+  margin-bottom: 4px;
+}
+#w-surgery-triage .case-opts {
+  display: grid;
+  gap: 8px;
+}
+#w-surgery-triage .case-opts button {
+  text-align: left;
+  padding: 10px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  background: var(--bg);
+  color: var(--ink);
+  font-size: 14.5px;
+  line-height: 1.42;
+  cursor: pointer;
+}
+#w-surgery-triage .case-opts button:hover:not(:disabled) {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+#w-surgery-triage .case-opts button[aria-pressed="true"].is-right {
+  border-color: var(--good);
+  background: var(--good-soft);
+  color: var(--ink);
+}
+#w-surgery-triage .case-opts button[aria-pressed="true"].is-wrong {
+  border-color: var(--bad);
+  background: var(--bad-soft);
+  color: var(--ink);
+}
+#w-surgery-triage .case-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-top: 12px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--muted);
+}
+</style>
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch383-s2.js"></script>
+</head>
+<body data-root=".." data-ch="383" data-section="ch383-s2">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 383</span>
+      <span class="sep">/</span>
+      <span>Page 2 of 2</span>
+    </p>
+    <h1>TREATMENT</h1>
+    <div class="folio-meta">
+      <span>Osteoarthritis</span>
+      <span>David T. Felson, Tuhina Neogi</span>
+      <span>20 min read</span>
+      <span>1 table</span>
+    </div>
+    <p class="folio-lede">Effective osteoarthritis care rests on altering mechanical load across the joint—through weight loss, strengthening, unloading aids, and malalignment strategies—while pairing drugs strictly for symptom relief around gastrointestinal, cardiovascular, and renal risk. Knowing which procedures truly outperform sham therapy prevents unnecessary arthroscopies and ensures timely referral for joint arthroplasty before severe deconditioning limits recovery.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Design a multimodality physical regimen that unloads osteoarthritic joints, reverses disuse and arthrogenous weakness, and anticipates long-term adherence drop-off.</li>
+        <li>Match knee malalignment patterns (varus–valgus versus patellofemoral tilt) and hand or hip OA to braces, splints, canes, or alternative adjuncts.</li>
+        <li>Select oral, topical, and intraarticular pharmacotherapy from Table 383-1 while accounting for GI bleeding risk, aspirin timing, cardiovascular events, and stage 3–5 chronic kidney disease.</li>
+        <li>Differentiate therapies with guideline-backed benefit (exercise, NSAIDs, duloxetine, intraarticular glucocorticoids) from interventions with weak, variable, or negative evidence (opioids, hyaluronans, glucosamine/chondroitin, PRP/stem cells).</li>
+        <li>Distinguish ineffective arthroscopic procedures from realignment surgery and appropriately timed total hip or knee arthroplasty.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>Because OA is mechanically driven, physical modalities—activity modification, weight loss, muscle strengthening, and joint unloading—are the mainstay; no drug alters the disease process itself.</li>
+        <li>Exercise reduces pain and disability in knee and hip OA, but long-term adherence falls below 50% at 1 year without active reinforcement and attention to prior exercise habits.</li>
+        <li>Oral NSAIDs yield ~30% greater pain relief than high-dose acetaminophen, yet topical NSAIDs (for superficial joints—knees and hands, not hips) slash systemic exposure; oral NSAIDs should not be used in stage 3–5 renal disease.</li>
+        <li>Contextual (placebo) effects account for 50% or more of OA treatment response and are stronger with injections than with pills, underscoring idiosyncratic, trial-and-error prescribing.</li>
+        <li>Arthroscopic debridement, lavage, and meniscectomy match sham surgery for pain and locking; total hip (almost all achieve pain elimination) and total knee (~80%) arthroplasty succeed best before severe muscle weakness develops.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="treatment" data-toc="Treatment">
+    <h2>Treatment</h2>
+
+    <h3 data-toc="Overview">Osteoarthritis</h3>
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Dual Goals of OA Care</p>
+      <p>The goals of the treatment of OA are to <strong>alleviate pain</strong> and <strong>minimize loss of physical function</strong>. To the extent that pain and loss of function are consequences of inflammation, of weakness across the joint, and of laxity and instability, the treatment of OA involves addressing each of these impairments. Comprehensive therapy consists of a multimodality approach including physical modalities and pharmacologic elements.</p>
+    </aside>
+
+    <p>Foundational to OA management is patient education and self-management strategies. Match intensity of intervention to symptom burden:</p>
+
+    <div class="compare">
+      <div>
+        <h4>Mild &amp; Intermittent Symptoms</h4>
+        <p>Patients with mild and intermittent symptoms may need only symptomatic management and/or treatments aimed at weight loss, physical activity, exercise, and self-management strategies.</p>
+      </div>
+      <div>
+        <h4>Ongoing, Disabling Pain</h4>
+        <p>Patients with ongoing, disabling pain are likely to need both physical modalities and pharmacotherapy.</p>
+      </div>
+    </div>
+
+    <p>Treatments for knee OA have been more completely evaluated than those for hip and hand OA or for disease in other joints. Thus, although the principles of treatment are identical for OA in all joints, we shall focus below on the treatment of knee OA, noting specific recommendations for disease in other joints, especially when they differ from those for the knee.</p>
+
+    <h3 data-toc="Physical Modalities">Physical Management Modalities</h3>
+    <p>Because OA is a mechanically driven disease, the mainstay of treatment involves altering loading across the painful joint and improving the function of joint protectors, so they can better distribute load across the joint. Ways of lessening focal load across the joint include:</p>
+
+    <ol class="steps">
+      <li><b>Avoid painful overloading activities</b>Avoiding painful activities as these are usually activities that overload the joint.</li>
+      <li><b>Strengthen muscles bridging the joint</b>Improving the strength and conditioning of muscles that bridge the joint to optimize their function.</li>
+      <li><b>Unload or redistribute force</b>Unloading the joint, either by redistributing load within the joint with a brace or a splint or by unloading the joint during weight bearing with a cane or a crutch.</li>
+    </ol>
+
+    <div class="tabs">
+      <div class="tab" data-label="Activity Modification">
+        <p>The simplest treatment for many patients is to avoid activities that precipitate pain. For example, for the middle-aged patient whose long-distance running brings on symptoms of knee OA, a less demanding form of weight-bearing activity may alleviate all symptoms. For an older person whose daily walks up and down hills bring on knee pain, routing these away from hills might eliminate symptoms.</p>
+      </div>
+      <div class="tab" data-label="Weight Loss">
+        <p>Weight loss is a central strategy for those who are overweight or obese, particularly for knee OA. Each pound of weight loss has a multiplier effect, unloading both knees and hips and probably relieving pain in those joints. Depending on how much weight loss occurs, bariatric surgery and drugs that cause weight loss such as glucagon-like peptide 1 receptor agonists (GLP1R agonists) often reduce pain and may slow structural disease progression.</p>
+      </div>
+      <div class="tab" data-label="Splints &amp; Walking Aids">
+        <p>In hand joints affected by OA, splinting, by limiting motion, often minimizes pain for patients with involvement especially in the base of the thumb. Weight-bearing joints such as knees and hips can be unloaded by using a cane in the hand opposite the affected joint for partial weight bearing. A physical therapist can help teach the patient how to use the cane optimally, including ensuring that its height is optimal for unloading. Crutches or walkers can serve a similar beneficial function.</p>
+      </div>
+    </div>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Contralateral Cane Rule</p>
+      <p>Always place the cane in the hand <strong>opposite</strong> the painful knee or hip for partial weight bearing. Refer to a physical therapist to teach optimal cane use and ensure optimal height for unloading.</p>
+    </aside>
+
+    <h4>Exercise</h4>
+    <p>Osteoarthritic pain in knees or hips during weight bearing results in lack of activity and poor mobility, and because OA is so common, the inactivity that results increases the risk of cardiovascular disease and obesity. Aerobic capacity is poor in most elders with symptomatic knee OA, worse than others of the same age.</p>
+
+    <p>Weakness in muscles that bridge osteoarthritic joints is multifactorial in etiology:</p>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Factor 01 · Aging</span>
+        <h4>Age-Related Decline</h4>
+        <p>First, there is a decline in strength with age.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Factor 02 · Inactivity</span>
+        <h4>Disuse Atrophy</h4>
+        <p>Second, with limited mobility comes disuse muscle atrophy.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Factor 03 · Biomechanics</span>
+        <h4>Altered Gait</h4>
+        <p>Third, patients with painful knee or hip OA alter their gait to lessen loading across the affected joint, and this further diminishes muscle use.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Factor 04 · Reflex</span>
+        <h4>Arthrogenous Inhibition</h4>
+        <p>Fourth, <dfn data-tip="A nerve afferent feedback loop from a swollen, stretched joint capsule that reflexively inhibits muscles bridging the joint, preventing maximal voluntary strength.">“arthrogenous inhibition”</dfn> may occur, whereby contraction of muscles bridging the joint is inhibited by a nerve afferent feedback loop emanating in a swollen and stretched joint capsule; this prevents attainment of voluntary maximal strength.</p>
+      </div>
+    </div>
+
+    <p>Because adequate muscle strength and conditioning are critical to joint protection, weakness in a muscle that bridges a diseased joint makes the joint more susceptible to further damage and pain. The degree of weakness correlates strongly with the severity of joint pain and the degree of physical limitation. One of the cardinal elements of the treatment of OA is to improve the functioning of muscles surrounding the joint.</p>
+
+    <p>Trials in knee and hip OA have shown that exercise lessens pain and improves physical function. Treatment guidelines strongly recommend exercise for knee and hip OA with no hierarchy regarding type of exercise due to lack of sufficient head-to-head data.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Recommended &amp; Tolerated">
+        <ul>
+          <li>Most effective exercise regimens consist of aerobic and/or resistance training, the latter of which focuses on strengthening muscles across the joint.</li>
+          <li>Exercises are likely to be effective especially if they train muscles for the activities a person performs daily.</li>
+          <li>Low-impact exercises, including water aerobics and water resistance training, are often better tolerated by patients than exercises involving impact loading, such as running or treadmill exercises.</li>
+          <li>The exercise regimen needs to be individualized to optimize effectiveness, and patients should be referred to an exercise class or a therapist who can create an individualized regimen.</li>
+          <li>In addition to conventional exercise regimens, tai chi may be effective for knee OA.</li>
+        </ul>
+      </div>
+      <div class="tab" data-label="Cautions &amp; Limitations">
+        <ul>
+          <li>Activities that increase pain in the joint should be avoided.</li>
+          <li>Range-of-motion exercises, which do not strengthen muscles, and isometric exercises that strengthen muscles, but not through range of motion, are unlikely to be effective by themselves.</li>
+          <li>Evidence suggests that high-intensity strengthening is no more effective in reducing knee pain than less aggressive strengthening regimens.</li>
+          <li>However, there is no strong evidence that patients with hand OA benefit from therapeutic exercise.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="stats" aria-label="Exercise adherence benchmarks in knee OA trials">
+      <div class="stat"><span class="n">1/3 to &gt;1/2</span><span class="l">stopped exercising by 6 months in knee OA trials</span></div>
+      <div class="stat"><span class="n">&lt;50%</span><span class="l">continued regular exercise at 1 year</span></div>
+      <div class="stat"><span class="n">Prior habit</span><span class="l">strongest predictor: previous personal history of successful exercise</span></div>
+    </div>
+
+    <p>Adherence over the long term is the major challenge to an exercise prescription. In trials involving patients with knee OA who were engaged in exercise treatment, from a third to over half of patients stopped exercising by 6 months. Less than 50% continued regular exercise at 1 year. The strongest predictor of a patient’s continued exercise is a previous personal history of successful exercise. Physicians should reinforce the exercise prescription at each clinic visit, help the patient recognize barriers to ongoing exercise, and identify convenient times for exercise to be done routinely. Mobile health and wearable technologies are increasingly being used to encourage adherence to exercise. The combination of exercise with calorie restriction and weight loss is especially effective in lessening pain.</p>
+
+    <div class="reveal" data-q="A 64-year-old woman with knee OA says she avoids strengthening because her knee feels swollen and weak, and asks to do gentle seated range-of-motion stretches alone. Why is that plan insufficient, and what mechanism contributes to her weakness?">
+      <p><strong>Four mechanisms weaken muscles bridging an osteoarthritic joint:</strong> age-related decline, disuse atrophy, altered gait, and <em>arthrogenous inhibition</em> (a nerve afferent feedback loop from a swollen, stretched joint capsule blocking maximal voluntary contraction). Range-of-motion exercises do not strengthen muscles, and isometric exercises do not strengthen through a range of motion—so neither is likely to be effective alone. Low-impact aerobic and/or less aggressive resistance training tailored to daily activities (including water aerobics/resistance or tai chi), paired with calorie restriction if overweight, is better tolerated and no less effective than high-intensity strengthening.</p>
+    </div>
+
+    <h4>Correction of Malalignment</h4>
+    <p>Malalignment in the frontal plane (varus-valgus) markedly increases the stress across the joint, which can lead to progression of disease and to pain and disability (Fig. 383-5). Correcting varus-valgus malalignment, either surgically or with bracing, may relieve pain in persons whose knees are malaligned, though correcting malalignment is often challenging.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Varus–Valgus Knee">
+        <p>Fitted braces that straighten varus knees by putting valgus stress across the knee can be effective. Unfortunately, many patients are unwilling to wear a realigning knee brace; in addition, in patients with obese legs, braces may slip with usage and lose their realigning effect. Braces are indicated for willing patients who can learn to put them on correctly and on whom they do not slip. Shoes modified with rubber hemispheres on the sole that alter alignment of the proximal knee have shown efficacy in trials especially if worn for brief periods daily over several months.</p>
+      </div>
+      <div class="tab" data-label="Patellofemoral Compartment">
+        <p>Pain from the patellofemoral compartment of the knee can be caused by tilting of the patella or patellar malalignment with the patella riding laterally in the femoral trochlear groove. Using a patellar brace to realign the patella, or tape to pull the patella back into the trochlear sulcus or reduce its tilt, can lessen patellofemoral pain. However, patients may find it difficult to apply tape, with skin irritation common, and, like realigning braces, patellar braces may slip.</p>
+      </div>
+      <div class="tab" data-label="Sleeves &amp; Adjuncts">
+        <p>Although their effect on malalignment is questionable, neoprene sleeves pulled up to cover the knee lessen pain and are easy to use and popular among patients. The explanation for their therapeutic effect on pain is unclear.</p>
+        <p>In patients with knee OA, acupuncture produces modest pain relief compared to placebo needles and may be an adjunctive treatment, though placebo effect is likely high. In patients with refractory joint pain from OA, radiofrequency ablation of the nerves innervating the joint has been shown to provide prolonged pain relief, although long-term safety is unknown.</p>
+      </div>
+    </div>
+
+    <div class="widget" id="w-load-selector">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Biomechanics</span>
+        <h4>OA Physical Modality &amp; Joint Unloading Matcher</h4>
+      </div>
+      <div class="w-body">
+        <div class="w-grid">
+          <div>
+            <div class="w-choices" role="group" aria-label="Primary affected joint and pattern">
+              <button type="button" data-joint="varus" aria-pressed="true">Knee: varus malalignment</button>
+              <button type="button" data-joint="pf" aria-pressed="false">Knee: patellofemoral tilt</button>
+              <button type="button" data-joint="knee-obese" aria-pressed="false">Knee: general / overweight</button>
+              <button type="button" data-joint="hip" aria-pressed="false">Hip OA</button>
+              <button type="button" data-joint="hand" aria-pressed="false">Hand: thumb base</button>
+            </div>
+            <div style="margin-top:10px;">
+              <label class="w-check"><input type="checkbox" id="ls-slip"><span>Obese legs / braces slip or poorly tolerated</span></label>
+              <label class="w-check"><input type="checkbox" id="ls-skin"><span>Skin irritation or difficulty applying tape</span></label>
+              <label class="w-check"><input type="checkbox" id="ls-habit"><span>Previous personal history of successful exercise</span></label>
+              <label class="w-check"><input type="checkbox" id="ls-ref"><span>Refractory joint pain despite standard care</span></label>
+            </div>
+          </div>
+          <div class="w-out" aria-live="polite">
+            <div class="w-big" id="ls-title">Valgus-Stress Unloading Plan</div>
+            <div class="meter"><i id="ls-bar" style="width:45%"></i></div>
+            <p class="w-note" id="ls-adherence">Adherence note loading…</p>
+            <div class="w-kv" id="ls-details"></div>
+            <div class="w-svg-wrap">
+              <svg class="w-svg" id="ls-svg" viewBox="0 0 360 150" role="img" aria-label="Biomechanical unloading schematic"></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="When prescribing a realigning valgus-stress knee brace for varus knee OA, which two practical factors commonly defeat it—and what easier options remain?">
+      <p><strong>Patient unwillingness</strong> to wear the brace and <strong>brace slippage</strong> (especially in patients with obese legs, which causes loss of realigning effect). Alternative approaches include <strong>shoes modified with rubber hemispheres</strong> on the sole (shown efficacious in trials when worn briefly daily over several months), easy-to-use <strong>neoprene knee sleeves</strong> (unclear mechanism, popular pain relief), contralateral cane unloading, and weight loss.</p>
+    </div>
+    <h3 data-toc="Pharmacotherapy">Pharmacotherapy</h3>
+    <p>Although approaches involving physical modalities constitute its mainstay, pharmacotherapy serves an important adjunctive role in OA treatment for symptom management. Available drugs are administered using oral, topical, and intraarticular routes. To date, there are no available drugs that alter the disease process itself.</p>
+    <div class="table-block" id="table-383-1">
+      <p class="table-cap"><span class="t-label">Table 383-1</span><span class="t-title">Pharmacologic Treatment for Osteoarthritis</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th scope="col">TREATMENT</th>
+      <th scope="col">MAXIMAL DOSAGE</th>
+      <th scope="col">COMMENTS</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td><strong>Oral NSAIDs and COX-2 inhibitors</strong></td>
+      <td></td>
+      <td rowspan="5">Take with food. Increased risk of myocardial infarction and stroke for some NSAIDs. High rates of gastrointestinal side effects, including ulcers and bleeding. Patients at high risk for gastrointestinal side effects should also take either a proton pump inhibitor or misoprostol.<sup>a</sup> There is an increase in gastrointestinal side effects or bleeding when taken with acetylsalicylic acid. Can also cause edema and renal insufficiency.</td>
+      </tr>
+      <tr>
+      <td style="padding-left:1.5em"><i>Naproxen</i></td>
+      <td>375–500 mg bid</td>
+      </tr>
+      <tr>
+      <td style="padding-left:1.5em"><i>Salsalate</i></td>
+      <td>1500 mg bid</td>
+      </tr>
+      <tr>
+      <td style="padding-left:1.5em"><i>Ibuprofen</i></td>
+      <td>600–800 mg qid/tid</td>
+      </tr>
+      <tr>
+      <td style="padding-left:1.5em"><i>Celecoxib</i></td>
+      <td>100–200 mg qd</td>
+      </tr>
+      <tr>
+      <td>Acetaminophen</td>
+      <td>Up to 2 g/d</td>
+      <td>Of limited efficacy; conditionally recommended.</td>
+      </tr>
+      <tr>
+      <td>Opiates</td>
+      <td></td>
+      <td>Common side effects include dizziness, sedation, nausea, vomiting, dry mouth, constipation, urinary retention, and pruritus. Addiction risk. Less efficacious than oral NSAIDs.</td>
+      </tr>
+      <tr>
+      <td><strong>Topical NSAIDs</strong></td>
+      <td></td>
+      <td>Rub onto hands/knees. Few systemic side effects.</td>
+      </tr>
+      <tr>
+      <td>Diclofenac Na 1% gel</td>
+      <td>4 g qid</td>
+      <td>Skin irritation common.</td>
+      </tr>
+      <tr>
+      <td>Capsaicin</td>
+      <td>0.025–0.075% cream tid/qid</td>
+      <td>Can irritate mucous membranes.</td>
+      </tr>
+      <tr>
+      <td><strong>Intraarticular injections</strong></td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td style="padding-left:1.5em">Steroids</td>
+      <td>Various</td>
+      <td></td>
+      </tr>
+      <tr>
+      <td style="padding-left:1.5em">Hyaluronans</td>
+      <td>Varies from 3 to 5 weekly injections</td>
+      <td>Mild to moderate pain at injection site. Controversy exists regarding efficacy.</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note"><sup>a</sup>Patients at high risk include those with previous gastrointestinal events, persons ≥60 years, and persons taking glucocorticoids. Trials have shown the efficacy of proton pump inhibitors and misoprostol in the prevention of ulcers and bleeding. Misoprostol is associated with a high rate of diarrhea and cramping; therefore, proton pump inhibitors are more widely used to reduce NSAID-related gastrointestinal symptoms. <i>Abbreviations:</i> COX-2, cyclooxygenase-2; NSAIDs, nonsteroidal anti-inflammatory drugs. <i>Source:</i> From DT Felson: Osteoarthritis of the Knee. N Engl J Med 354:841, 2006. Copyright © 2006 Massachusetts Medical Society. Reprinted with permission from Massachusetts Medical Society.</p>
+    </div>
+    <h4>Acetaminophen, Nonsteroidal Anti-Inflammatory Drugs (NSAIDs), and Cyclooxygenase-2 (COX-2) Inhibitors</h4>
+    <p>The treatment effect of acetaminophen (paracetamol) in OA is small and not considered clinically meaningful (Table 383-1). However, for a minority of patients, it is adequate to control symptoms, in which case more toxic drugs such as oral NSAIDs can be avoided.</p>
+
+    <aside class="callout evidence">
+      <p class="callout-title">Evidence Note · NSAIDs vs Acetaminophen</p>
+      <p>NSAIDs are the most popular drugs to treat osteoarthritic pain. They can be administered either topically or orally. In clinical trials, oral NSAIDs produce <strong>~30% greater improvement in pain</strong> than high-dose acetaminophen. Response to NSAIDs varies greatly across patients. Occasional patients treated with NSAIDs experience dramatic pain relief, whereas others experience little improvement.</p>
+    </aside>
+
+    <p>Initially, NSAIDs should be administered topically or taken orally on an “as-needed” basis because side effects are less frequent with low intermittent doses. For those with mild symptoms, topical NSAIDs may be sufficient to reduce pain. If topicals or occasional oral medication use is insufficiently effective, then daily treatment may be indicated, with an anti-inflammatory dose selected (Table 383-1).</p>
+
+    <div class="compare">
+      <div>
+        <h4>Topical NSAIDs (Superficial Joints Only)</h4>
+        <ul>
+          <li>Plasma concentrations are an <strong>order of magnitude lower</strong> than the same amount of drug administered orally.</li>
+          <li>When administered topically over a superficial joint (<strong>knees, hands, but not hips</strong>), the drug can be found in joint tissues such as the synovium and cartilage.</li>
+          <li>Generally slightly less efficacious than oral agents, but have far fewer gastrointestinal (GI) and systemic side effects.</li>
+          <li>Often cause local skin irritation where applied, inducing redness, burning, or itching (see Table 383-1).</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Oral NSAIDs (Moderate to Severe Pain)</h4>
+        <ul>
+          <li>Often effective in reducing moderate or severe joint pain, but have substantial and frequent side effects.</li>
+          <li>Most common is upper GI toxicity, including dyspepsia, nausea, bloating, GI bleeding, and ulcer disease.</li>
+          <li>Certain oral agents including celecoxib and nabumetone are safer to the stomach than others.</li>
+          <li>Major NSAID-related GI side effects can occur in patients who do not complain of upper GI symptoms.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Risk 01 · GI &amp; Aspirin</span>
+        <h4>Gastroprotection &amp; Timing</h4>
+        <p>Patients should be reminded to take low-dose aspirin and ibuprofen or naproxen at <strong>different times during the day</strong> to avoid a drug interaction. High-risk patients (previous GI events, age ≥60 years, or taking glucocorticoids; see Table 383-1 footnote) require a PPI or misoprostol.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Risk 02 · Cardiovascular</span>
+        <h4>Events &amp; Drug Selection</h4>
+        <p>Because of the increased rates of cardiovascular events associated with conventional NSAIDs such as diclofenac, many of these drugs are not appropriate long-term treatment choices for older persons with OA, especially those at high risk of heart disease or stroke. The American Heart Association has identified COX-2 inhibitors as putting patients at high risk, although low doses of celecoxib (≤200 mg/d) are not associated with an elevation of risk. Naproxen is a safe NSAID from a cardiovascular perspective, but it does have GI toxicity.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Risk 03 · Renal &amp; BP</span>
+        <h4>Hemodynamics &amp; CKD</h4>
+        <p>There are other common side effects of NSAIDs, including the tendency to develop edema because of prostaglandin inhibition of afferent blood supply to glomeruli in the kidneys and, for similar reasons, a predilection toward reversible renal insufficiency. Blood pressure may increase modestly in some NSAID-treated patients. <strong>Oral NSAIDs should not be used in patients with stage 3, 4, or 5 renal disease.</strong></p>
+      </div>
+    </div>
+
+    <div class="widget" id="w-nsaid-selector">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Prescribing Safety</span>
+        <h4>OA Pharmacotherapy Safety &amp; Route Decision Lab</h4>
+      </div>
+      <div class="w-body">
+        <div class="w-grid">
+          <div>
+            <span class="w-group-label">1. Joint &amp; Symptom Scenario</span>
+            <div class="w-choices" role="group" aria-label="Joint and symptom scenario">
+              <button type="button" data-sc="mild-sup" aria-pressed="true">Mild superficial (hand/knee)</button>
+              <button type="button" data-sc="mod-sup" aria-pressed="false">Moderate–severe (hand/knee)</button>
+              <button type="button" data-sc="hip" aria-pressed="false">Deep joint (hip OA)</button>
+              <button type="button" data-sc="flare" aria-pressed="false">Acute synovitis flare</button>
+              <button type="button" data-sc="widespread" aria-pressed="false">Widespread pain / NSAID failure</button>
+            </div>
+            <span class="w-group-label">2. Patient Risk Factors</span>
+            <label class="w-check"><input type="checkbox" id="rx-age60"><span>Age ≥60 years</span></label>
+            <label class="w-check"><input type="checkbox" id="rx-gi"><span>Previous GI event (ulcer / bleed)</span></label>
+            <label class="w-check"><input type="checkbox" id="rx-steroid"><span>Concurrent glucocorticoids</span></label>
+            <label class="w-check"><input type="checkbox" id="rx-asa"><span>Taking low-dose aspirin (acetylsalicylic acid)</span></label>
+            <label class="w-check"><input type="checkbox" id="rx-cv"><span>High CV risk (heart disease or stroke)</span></label>
+            <label class="w-check"><input type="checkbox" id="rx-ckd"><span>CKD stage 3, 4, or 5</span></label>
+            <label class="w-check"><input type="checkbox" id="rx-obese"><span>Overweight / obese (knee OA)</span></label>
+          </div>
+          <div class="w-out" aria-live="polite">
+            <div class="w-big" id="rx-title">Topical NSAID First-Line</div>
+            <div class="rx-dose" id="rx-dose">Diclofenac Na 1% gel · max 4 g qid</div>
+            <p class="w-note" id="rx-summary">Loading safety profile…</p>
+            <div class="rx-flags" id="rx-flags"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A 68-year-old man with hip OA, prior peptic ulcer, stage 3 CKD, and daily low-dose aspirin asks whether he should switch to topical diclofenac gel OR oral naproxen plus omeprazole. Why are BOTH choices flawed?">
+      <p><strong>Oral naproxen should not be used</strong> because oral NSAIDs should not be used in patients with <strong>stage 3, 4, or 5 renal disease</strong> (even though naproxen is CV-safe and a PPI mitigates GI ulcer risk from age ≥60, prior GI event, and aspirin). <strong>Topical diclofenac gel penetrates superficial joints (knees, hands) but not hips</strong>—making it ineffective for deep hip OA. Alternatives to discuss include nonpharmacologic unloading (weight loss, contralateral cane, low-impact exercise), cautious acetaminophen (up to 2 g/d per Table 383-1, though limited efficacy), intraarticular glucocorticoid for acute flares, or duloxetine if NSAIDs are ineffective (especially with widespread pain).</p>
+    </div>
+
+    <h4>Intraarticular Injections: Glucocorticoids, Hyaluronic Acid, and Other Products</h4>
+    <p>Because synovial inflammation is likely to be a major cause of pain in patients with OA, local anti-inflammatory treatments administered intraarticularly may be effective in ameliorating pain for up to 3 months.</p>
+
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Acute Flares · Variable</span>
+        <h4>Glucocorticoid Injections</h4>
+        <p>Glucocorticoid injections provide such efficacy, but response is variable, with some patients having little relief of pain, whereas most experience pain relief lasting up to several months. Synovitis, a major cause of joint pain in OA, may abate after an injection, and this correlates with the reduction in knee pain severity. Glucocorticoid injections are useful to get patients over acute flares of pain. Repeated injections may cause minor amounts of cartilage loss, but these do not appear to increase risk of disease progression, worsening pain, functional limitations, or the need for surgery.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Controversial Efficacy</span>
+        <h4>Hyaluronic Acid</h4>
+        <p>Hyaluronic acid injections can be given for treatment of symptoms in knee and hip OA, but most evidence suggests they have little efficacy versus placebo (Table 383-1).</p>
+      </div>
+      <div class="card">
+        <span class="tag">Unstandardized Biologics</span>
+        <h4>Stem Cells &amp; PRP</h4>
+        <p>Few rigorous studies of intraarticular stem cell therapy and platelet-rich plasma (PRP) have been conducted to date. Further, the composition of the injected biologic materials reflecting stem cells or PRP has not been standardized, making it challenging to compare across studies due to variability in formulation.</p>
+      </div>
+    </div>
+
+    <h4>Other Classes of Drugs and Nutraceuticals</h4>
+    <div class="tabs">
+      <div class="tab" data-label="Opioids &amp; Duloxetine">
+        <p>Opioids have only modest short-term efficacy in treating pain in hip or knee OA without evidence of long-term benefit and, given concerns about opioid dependency, should be avoided. If NSAIDs are ineffective, one option is the use of duloxetine, which is U.S. Food and Drug Administration approved for OA. Duloxetine may be particularly efficacious when knee pain is part of a syndrome of widespread pain.</p>
+      </div>
+      <div class="tab" data-label="DMARDs, Biologics &amp; GLP1R">
+        <p>Biologic agents and disease-modifying agents used for rheumatoid arthritis have been tested for OA, but trials have mostly been negative. Notable exceptions are two randomized trials for hand OA, one of 6 weeks of prednisolone and the other of 6 months of methotrexate. Both trials demonstrated reductions in hand pain compared with placebo. In a large randomized trial, GLP1R agonists reduced knee pain in obese patients.</p>
+      </div>
+      <div class="tab" data-label="Nutraceuticals">
+        <p>Recent guidelines recommend against the use of glucosamine or chondroitin for OA. Large publicly supported trials have failed to show that, compared with placebo, these compounds relieve pain in persons with disease. Curcumin has anti-inflammatory effects and may alleviate pain in OA.</p>
+      </div>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Individual Response &amp; Contextual Effects</p>
+      <p>Optimal pharmacologic therapy for OA is often achieved by trial and error, with each patient having idiosyncratic responses to specific treatments. Placebo (or contextual) effects may account for <strong>50% or more</strong> of treatment effects in OA, and certain modes of treatment delivery including intraarticular injections have greater contextual effects than others such as pills. When medical therapies have failed and the patient has an unacceptable reduction in their quality of life and ongoing pain and disability, then at least for knee and hip OA, total joint arthroplasty is indicated.</p>
+    </aside>
+
+    <div class="reveal" data-q="A patient with chronic knee OA insists an annual hyaluronic acid injection worked miracles last year, despite guideline skepticism. How do Harrison’s findings explain both her experience and the trial data?">
+      <p>Most evidence shows hyaluronic acid has little specific efficacy over placebo, <strong>yet placebo (contextual) effects account for 50% or more of OA treatment effects</strong>—and procedural routes like intraarticular injections generate larger contextual effects than oral pills. Individual responses to OA therapies are also highly idiosyncratic.</p>
+    </div>
+
+    <div class="flip-grid">
+      <div class="flip"><div class="front">Naproxen vs Diclofenac</div><div class="back">Naproxen is safe from a cardiovascular perspective (though GI-toxic); diclofenac carries increased CV event rates and is poor for long-term use in high-risk older patients.</div></div>
+      <div class="flip"><div class="front">Celecoxib ≤200 mg/d</div><div class="back">Safer to the stomach than conventional NSAIDs; while the AHA flags COX-2 inhibitors as high CV risk, low-dose celecoxib (≤200 mg/d) is not associated with elevated risk.</div></div>
+      <div class="flip"><div class="front">Hand OA RCT Exceptions</div><div class="back">Most RA biologics/DMARDs fail in OA, except two positive hand OA trials: 6 weeks of prednisolone and 6 months of methotrexate reduced hand pain vs placebo.</div></div>
+      <div class="flip"><div class="front">Glucosamine / Chondroitin</div><div class="back">Guidelines recommend against both: large publicly supported trials showed no pain relief compared with placebo. Curcumin has anti-inflammatory effects and may alleviate pain.</div></div>
+    </div>
+
+    <h3 data-toc="Surgery">Surgery</h3>
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Ineffective Arthroscopic Procedures</p>
+      <p>Based on data from randomized trials, the efficacy of <strong>arthroscopic debridement and lavage</strong> in persons with OA is <strong>no greater than that of sham surgery</strong> for relief of pain or disability. Further, if a meniscal tear is present, as is often the case in persons with knee OA, trials have shown that <strong>arthroscopic meniscectomies</strong> do not relieve knee pain or improve function long-term, nor do they reduce catching or locking symptoms.</p>
+    </aside>
+
+    <div class="compare">
+      <div>
+        <h4>Realignment Surgery (Isolated Medial Knee OA)</h4>
+        <p>For patients with knee OA isolated to the medial compartment, operations to realign the knee to lessen medial loading can relieve pain:</p>
+        <ul>
+          <li><strong>High tibial osteotomy</strong>, in which the tibia is broken just below the tibial plateau and realigned to load the lateral, nondiseased compartment.</li>
+          <li><strong>Unicompartmental replacement</strong> with realignment.</li>
+          <li>Each surgery may provide the patient with years of pain relief before a total knee replacement is required.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Total Knee &amp; Total Hip Arthroplasty</h4>
+        <p>Indicated when knee or hip OA has failed nonsurgical treatments with limitations of pain or function compromising quality of life, in patients with reasonable expectations and readiness for surgery:</p>
+        <ul>
+          <li><strong>Pain elimination:</strong> almost all patients getting a hip replacement, versus <strong>~80%</strong> undergoing knee replacement.</li>
+          <li><strong>Failure rate:</strong> loosening or infection for both is <strong>~1% per year</strong>, with higher rates in obese patients.</li>
+          <li><strong>Center volume:</strong> greater chance of surgical success where <strong>at least 25 such operations</strong> are performed yearly or with surgeons performing multiple operations annually.</li>
+          <li><strong>Critical timing:</strong> waiting for years until substantial functional decline and considerable muscle weakness can prevent postoperative recovery to levels achieved by earlier surgery.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="stats" aria-label="Total joint arthroplasty outcomes">
+      <div class="stat"><span class="n">Almost all</span><span class="l">hip replacement patients achieve pain elimination</span></div>
+      <div class="stat"><span class="n">~80%</span><span class="l">knee replacement patients achieve pain elimination</span></div>
+      <div class="stat"><span class="n">~1% / yr</span><span class="l">failure rate (loosening or infection); higher in obesity</span></div>
+      <div class="stat"><span class="n">≥25 / yr</span><span class="l">center operation volume linked to higher success</span></div>
+    </div>
+
+    <h4>Cartilage Regeneration</h4>
+    <p>Chondrocyte transplantation has not been found to be efficacious in OA, perhaps because OA includes pathology of joint mechanics, which is not corrected by chondrocyte transplants. Similarly, abrasion arthroplasty (chondroplasty) has not been well studied for efficacy in OA, but it produces fibrocartilage in place of damaged hyaline cartilage.</p>
+    <aside class="callout note">
+      <p class="callout-title">Biologic Window · Why Timing Matters</p>
+      <p>Both surgical attempts to regenerate and reconstitute articular cartilage are more likely to be efficacious <strong>early in disease</strong> when joint malalignment and many of the other noncartilage abnormalities that characterize OA have not yet developed.</p>
+    </aside>
+
+    <div class="widget" id="w-surgery-triage">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Case Walkthrough</span>
+        <h4>Surgical &amp; Procedural Decision Triage</h4>
+      </div>
+      <div class="w-body">
+        <div class="case-bar" role="group" aria-label="Select patient case"></div>
+        <div class="case-stem" id="st-stem"></div>
+        <div class="case-opts" id="st-opts" role="group" aria-label="Surgical or procedural options"></div>
+        <div class="w-feedback" id="st-feedback" hidden aria-live="polite"></div>
+        <div class="case-meta">
+          <span id="st-progress">Case 1 of 4</span>
+          <span id="st-score">Score: 0 / 0</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A 71-year-old patient with severe hip OA wants to postpone total hip arthroplasty until she can “barely walk across the room.” Why should you counsel against waiting that long?">
+      <p><strong>Timing of joint replacement is critical:</strong> if a patient suffers for many years until functional status declines substantially with considerable muscle weakness, <strong>postoperative functional status may not improve to the level achieved by patients operated on earlier</strong> in their disease course. Total hip arthroplasty eliminates pain in almost all patients, with ~1% per year failure (higher in obesity) and better outcomes at centers performing ≥25 operations per year.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>De Roover A et al: Fundamentals of osteoarthritis: Inflammatory mediators in osteoarthritis. Osteoarthritis Cart 31:1303, 2023.</li>
+      <li>Katz JN et al: Diagnosis and treatment of hip and knee osteoarthritis: A review. JAMA 325:568, 2021.</li>
+      <li>Kolasinski SL et al: 2019 American College of Rheumatology/Arthritis Foundation guideline for the management of osteoarthritis of the hand, hip, and knee. Arthritis Rheumatol 72:220, 2020.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 383 · Treatment">[
+        {"q": "What are the two primary goals of osteoarthritis treatment?", "a": "To alleviate pain and minimize loss of physical function by addressing inflammation, muscle weakness across the joint, and laxity/instability."},
+        {"q": "What are the three core ways to lessen focal load across an osteoarthritic joint?", "a": "1) Avoid painful overloading activities, 2) strengthen and condition muscles bridging the joint, and 3) unload the joint with a brace/splint or a cane/crutch."},
+        {"q": "In which hand should a patient hold a cane to unload a painful knee or hip?", "a": "The hand <strong>opposite</strong> the affected joint, adjusted to optimal height (ideally taught by a physical therapist)."},
+        {"q": "Which four mechanisms cause weakness in muscles bridging an osteoarthritic joint?", "a": "Age-related strength decline, disuse atrophy from limited mobility, altered gait reducing muscle use, and arthrogenous inhibition."},
+        {"q": "Define arthrogenous inhibition in OA.", "a": "A nerve afferent feedback loop from a swollen, stretched joint capsule that reflexively inhibits contraction of bridging muscles, preventing maximal voluntary strength."},
+        {"q": "Which two exercise types are unlikely to be effective by themselves in knee or hip OA?", "a": "Range-of-motion exercises (do not strengthen muscles) and isometric exercises (strengthen muscles, but not through a range of motion)."},
+        {"q": "How do low-intensity and high-intensity strengthening compare for knee OA pain?", "a": "High-intensity strengthening is no more effective in reducing knee pain than less aggressive strengthening regimens; low-impact options (aquatic, tai chi) are often better tolerated."},
+        {"q": "Does therapeutic exercise have strong evidence of benefit in hand OA?", "a": "No. Unlike knee and hip OA, there is no strong evidence that patients with hand OA benefit from therapeutic exercise; splinting often helps the thumb base."},
+        {"q": "What are the 6-month and 1-year exercise adherence rates in knee OA trials, and the strongest predictor of continuing?", "a": "One-third to over half stop by 6 months, and &lt;50% continue regularly at 1 year. The strongest predictor of continued exercise is a previous personal history of successful exercise."},
+        {"q": "Why do realigning valgus-stress knee braces often fail in clinical practice?", "a": "Many patients are unwilling to wear them, and in patients with obese legs, braces may slip with usage and lose their realigning effect."},
+        {"q": "How do rubber-hemisphere shoes and neoprene sleeves compare for knee OA?", "a": "Shoes modified with rubber hemispheres show trial efficacy when worn briefly daily over months; neoprene sleeves lessen pain and are easy to use and popular, though their malalignment effect and mechanism are unclear."},
+        {"q": "Which joints benefit from topical NSAIDs, and how do systemic levels compare with oral dosing?", "a": "Superficial joints (knees and hands, <strong>not hips</strong>). Plasma concentrations are an order of magnitude lower than equivalent oral doses, with far fewer GI/systemic effects but common local skin irritation."},
+        {"q": "How much more pain improvement do oral NSAIDs produce compared with high-dose acetaminophen in trials?", "a": "Approximately 30% greater improvement in pain (acetaminophen’s effect is small and not considered clinically meaningful, though adequate for a minority of patients)."},
+        {"q": "Who is at high risk for NSAID-related GI toxicity (Table 383-1 footnote), and why is a PPI preferred over misoprostol?", "a": "Patients with previous GI events, age ≥60 years, or concurrent glucocorticoids. Both PPIs and misoprostol prevent ulcers/bleeding, but misoprostol causes high rates of diarrhea and cramping."},
+        {"q": "Compare the cardiovascular and GI profiles of naproxen, diclofenac, and low-dose celecoxib.", "a": "Naproxen is CV-safe but GI-toxic; diclofenac raises CV events and is not an appropriate long-term choice in high-risk older adults; celecoxib (≤200 mg/d) is safer to the stomach and not linked to elevated CV risk (despite AHA warnings on COX-2 inhibitors)."},
+        {"q": "In which stages of chronic kidney disease should oral NSAIDs not be used?", "a": "Stage 3, 4, or 5 renal disease. Prostaglandin inhibition of afferent glomerular blood flow causes edema, reversible renal insufficiency, and modest BP rise."},
+        {"q": "How long do intraarticular glucocorticoid injections last, and do repeat injections accelerate progression?", "a": "Up to 3 months (variable response), helping acute flares as synovitis abates. Repeated injections may cause minor cartilage loss without appearing to increase disease progression, pain, limitations, or surgery need."},
+        {"q": "Which two rheumatoid arthritis drugs showed positive randomized trials specifically for hand OA?", "a": "A 6-week trial of prednisolone and a 6-month trial of methotrexate both reduced hand pain compared with placebo (whereas most RA biologics/DMARDs failed in OA)."},
+        {"q": "What percentage of OA treatment effects may be explained by placebo/contextual effects?", "a": "50% or more—and procedural modes of delivery such as intraarticular injections produce greater contextual effects than oral pills."},
+        {"q": "Compare pain elimination after total hip versus total knee arthroplasty, plus annual failure rate and center volume.", "a": "Almost all total hip patients achieve pain elimination versus ~80% of total knee patients. Failure (loosening/infection) is ~1% per year (higher in obesity); success is higher at centers doing ≥25 operations per year."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 383 · Treatment">[
+        {"q": "A 67-year-old man with right hip OA wants to reduce weight-bearing pain during daily errands. Which walking-aid instruction is most accurate?", "options": ["Hold a cane in the right hand to brace the painful side directly", "Use a walker exclusively, since canes do not meaningfully unload hips", "Hold a cane in the left (contralateral) hand with height fitted by a physical therapist", "Avoid walking aids altogether because they trigger permanent arthrogenous inhibition"], "answer": 2, "explain": "Weight-bearing knees and hips are unloaded by holding a cane in the hand <strong>opposite</strong> (contralateral to) the affected joint, with a physical therapist ensuring optimal height and use. Holding the cane on the same side fails to unload the joint effectively, and canes, crutches, and walkers all serve similar beneficial roles."},
+        {"q": "A 62-year-old woman with swollen knee OA struggles to generate full quadriceps force during testing despite intact motor nerves. Which mechanism described in OA directly causes this capsule-mediated inhibition?", "options": ["Arthrogenous inhibition via an afferent loop from a swollen, stretched joint capsule", "Early-onset disuse muscle atrophy resulting strictly from high-intensity strengthening", "Voluntary pain avoidance causing isolated loss of passive range-of-motion flexibility", "Structural loss of lateral joint space leading to rapid muscle necrosis"], "answer": 0, "explain": "Arthrogenous inhibition occurs when a nerve afferent feedback loop emanating from a swollen and stretched joint capsule inhibits contraction of bridging muscles, preventing voluntary maximal strength. Disuse atrophy stems from limited mobility rather than high-intensity exercise, and flexibility loss or muscle necrosis do not describe this reflex loop."},
+        {"q": "A 70-year-old woman with bilateral knee OA and hand OA wants to minimize gastrointestinal exposure. Why might topical diclofenac Na 1% gel (up to 4 g qid) be effective for her knees and hands, yet unsuitable for deep hip OA?", "options": ["Topical NSAIDs reach plasma levels equal to oral doses but bypass gastric acid exposure entirely", "Topical diclofenac penetrates deep hip cartilage equally well, but causes systemic ulcers above age 60", "Topical NSAIDs remain strictly on the skin surface and never enter synovium or articular cartilage", "Topical NSAIDs yield order-of-magnitude lower plasma levels and reach joint tissues only in superficial joints (knees, hands), not hips"], "answer": 3, "explain": "Topical NSAIDs produce plasma concentrations an order of magnitude lower than oral dosing and have far fewer systemic/GI effects (local skin irritation is common). However, drug penetrates synovium and cartilage only over superficial joints—knees and hands—and not deep joints like the hip."},
+        {"q": "A 66-year-old man with moderate knee OA, prior myocardial infarction, and normal renal function takes low-dose aspirin daily. He failed topical diclofenac. Which oral NSAID plan best reflects cardiovascular, GI, and interaction guidance?", "options": ["Diclofenac taken simultaneously with morning aspirin and no routine gastroprotection", "Naproxen with a PPI (preferred over misoprostol), timed separately from low-dose aspirin", "High-dose celecoxib 400 mg daily without gastroprotection because COX-2 inhibitors avoid bleeding", "Oral ibuprofen added to concurrent prednisone without a PPI or misoprostol"], "answer": 1, "explain": "Naproxen is safe from a cardiovascular perspective (unlike diclofenac, which raises CV events, or high-dose COX-2 regimens). Because he is ≥60 years and taking aspirin, he needs GI prophylaxis—a PPI is preferred over misoprostol because misoprostol causes high rates of diarrhea and cramping—and aspirin must be taken at a different time of day from naproxen or ibuprofen to avoid drug interaction."},
+        {"q": "A 72-year-old woman with knee OA has chronic kidney disease stage 3b (eGFR 38 mL/min/1.73 m²) and mild hypertension. Which recommendation applies directly to oral NSAIDs in her case?", "options": ["Use ibuprofen 800 mg tid because renal insufficiency occurs only at stage 5 CKD", "Do not use oral NSAIDs in patients with stage 3, 4, or 5 renal disease", "Switch to naproxen, which carries no afferent glomerular, edema, or blood pressure effects", "Combine two low-dose oral NSAIDs to preserve prostaglandin-mediated glomerular blood flow"], "answer": 1, "explain": "Prostaglandin inhibition reduces afferent glomerular blood supply, causing edema, reversible renal insufficiency, and modest BP elevation. Oral NSAIDs should <strong>not</strong> be used in patients with stage 3, 4, or 5 renal disease; naproxen’s CV safety advantage does not exempt it from renal risk."},
+        {"q": "A patient with painful knee OA and an acute inflammatory flare asks whether repeated intraarticular glucocorticoid injections will destroy his joint and force earlier knee replacement. Which statement best reflects Harrison’s text?", "options": ["Intraarticular glucocorticoids are disease-modifying agents that halt structural cartilage loss permanently", "Glucocorticoid injections abate synovitis reliably in all patients but last less than 48 hours", "Hyaluronic acid injections clearly outperform both glucocorticoids and placebo in knee OA trials", "Repeated injections may cause minor cartilage loss, without appearing to increase progression, pain, limitations, or surgery need"], "answer": 3, "explain": "Intraarticular glucocorticoids abate synovitis and relieve acute flares for up to 3 months (with variable response). Repeated injections may cause minor cartilage loss without appearing to increase risk of progression, worsening pain, functional limitation, or need for surgery. No drug is disease-modifying, and most evidence shows hyaluronic acid has little efficacy vs placebo."},
+        {"q": "A 59-year-old woman has refractory painful hand OA. Most RA biologics and DMARDs have failed in OA trials, but which two agents demonstrated hand-pain reduction versus placebo in randomized trials?", "options": ["Prednisolone (6 weeks) and methotrexate (6 months)", "Etanercept and sulfasalazine", "Glucosamine and chondroitin", "Infliximab and hydroxychloroquine"], "answer": 0, "explain": "Although trials of RA biologics and DMARDs in OA have mostly been negative, two notable randomized trials in hand OA—6 weeks of prednisolone and 6 months of methotrexate—reduced hand pain compared with placebo. Large publicly supported trials of glucosamine and chondroitin failed to beat placebo."},
+        {"q": "A 56-year-old patient with knee OA as part of a widespread pain syndrome has not improved on topical or oral NSAIDs. Which pharmacologic step is preferred over chronic opioids?", "options": ["Initiate long-term oxycodone because opioids outperform oral NSAIDs in hip and knee OA", "Start chondroitin sulfate plus glucosamine per recent guidelines for widespread OA pain", "Trial duloxetine, which is FDA approved for OA and helpful with widespread pain", "Administer unstandardized intraarticular stem cell injections as first-line rescue therapy"], "answer": 2, "explain": "Duloxetine is FDA approved for OA and may be particularly efficacious when knee pain is part of widespread pain. Opioids are actually <strong>less</strong> efficacious than oral NSAIDs, offer only modest short-term benefit without long-term gain, and should be avoided due to dependency risk. Guidelines recommend against glucosamine/chondroitin, and stem cells/PRP lack standardization and rigorous trials."},
+        {"q": "A 60-year-old man with knee OA has MRI showing a medial meniscal tear and complains of occasional catching. He asks for arthroscopic meniscectomy and lavage. What should you tell him?", "options": ["Arthroscopic lavage and debridement outperform sham surgery and offer durable structural cartilage preservation", "Debridement and lavage match sham surgery; meniscectomy fails to improve pain, function, or catching/locking long-term", "Meniscectomy matches sham for dull pain, yet reliably cures mechanical catching and locking symptoms", "Abrasion arthroplasty (chondroplasty) restores normal hyaline cartilage even in severely malaligned knees"], "answer": 1, "explain": "Randomized trials show arthroscopic debridement and lavage are no better than sham surgery for pain or disability, and arthroscopic meniscectomy does not relieve pain/function long-term or reduce catching/locking. Abrasion arthroplasty produces fibrocartilage (not hyaline) and is not well studied in OA."},
+        {"q": "A 68-year-old patient with end-stage knee OA involving all three compartments wants to delay total knee arthroplasty (TKA) until she can no longer leave the house. How should you counsel her on outcomes and timing?", "options": ["Delaying surgery until severe muscle weakness develops maximizes implant longevity with full recovery", "TKA eliminates pain in almost all patients, whereas hip replacement helps only ~80%", "High tibial osteotomy is preferred over TKA for diffuse tricompartmental end-stage knee OA", "Waiting until severe weakness develops may cap recovery; TKA eliminates pain in ~80% (~1%/yr failure)"], "answer": 3, "explain": "Timing is critical: waiting until substantial functional decline and considerable muscle weakness occur can prevent postoperative recovery to levels achieved by earlier surgery. Total hip replacement eliminates pain in almost all patients, whereas total knee eliminates pain in ~80%; annual failure from loosening or infection is ~1% (higher in obesity), and success is greater in centers performing ≥25 operations/year. High tibial osteotomy targets isolated medial-compartment OA, not diffuse tricompartmental disease."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

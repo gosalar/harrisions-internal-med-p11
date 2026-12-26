@@ -1,0 +1,625 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 368 · DRUG-INDUCED LUPUS — Part 11</title>
+<meta name="description" content="Drug-induced lupus, pregnancy and reproductive health in SLE, neonatal lupus, treat-to-target outcomes (LLDAS and DORIS), and long-term organ damage.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+  #w-dil-triage .dil-grid,
+  #w-pregnancy-rx .rx-grid,
+  #w-t2t-damage .t2t-grid {
+    display: grid;
+    gap: 14px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  @media (min-width: 720px) {
+    #w-dil-triage .dil-grid,
+    #w-pregnancy-rx .rx-grid,
+    #w-t2t-damage .t2t-grid {
+      grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+      align-items: start;
+    }
+  }
+  #w-dil-triage .dil-mode-bar,
+  #w-pregnancy-rx .rx-mode-bar,
+  #w-t2t-damage .t2t-mode-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+  #w-dil-triage .dil-list,
+  #w-pregnancy-rx .rx-list {
+    display: grid;
+    gap: 8px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  #w-dil-triage .dil-drug,
+  #w-pregnancy-rx .rx-item {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    padding: 10px 12px;
+    border-radius: var(--radius);
+    min-width: 0;
+  }
+  #w-dil-triage .dil-drug strong,
+  #w-pregnancy-rx .rx-item strong {
+    display: block;
+    font-size: 14.5px;
+    color: var(--ink);
+    margin-bottom: 2px;
+  }
+  #w-dil-triage .dil-drug span,
+  #w-pregnancy-rx .rx-item span {
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    line-height: 1.45;
+  }
+  #w-dil-triage .dil-tag,
+  #w-pregnancy-rx .rx-tag,
+  #w-t2t-damage .t2t-tag {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 2px 6px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    margin-bottom: 4px;
+    color: var(--ink);
+    background: var(--surface-2);
+  }
+  #w-dil-triage .dil-tag.hi {
+    border-color: var(--bad);
+    background: var(--bad-soft);
+    color: var(--bad);
+  }
+  #w-pregnancy-rx .rx-tag.safe {
+    border-color: var(--good);
+    background: var(--good-soft);
+    color: var(--good);
+  }
+  #w-pregnancy-rx .rx-tag.cond {
+    border-color: var(--warn);
+    background: var(--warn-soft);
+    color: var(--warn);
+  }
+  #w-pregnancy-rx .rx-tag.avoid {
+    border-color: var(--bad);
+    background: var(--bad-soft);
+    color: var(--bad);
+  }
+  #w-pregnancy-rx .rx-btn-grid {
+    display: grid;
+    gap: 6px;
+    grid-template-columns: repeat(auto-fill, minmax(132px, 1fr));
+    margin-bottom: 12px;
+  }
+  #w-pregnancy-rx .rx-btn-grid button {
+    min-height: 44px;
+    padding: 6px 10px;
+    text-align: left;
+    border: 1px solid var(--line-strong);
+    background: var(--bg);
+    color: var(--ink);
+    border-radius: var(--radius);
+    font-size: 13.5px;
+    font-weight: 600;
+    cursor: pointer;
+    line-height: 1.25;
+  }
+  #w-pregnancy-rx .rx-btn-grid button:hover {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  #w-pregnancy-rx .rx-btn-grid button[aria-pressed="true"] {
+    background: var(--accent);
+    color: var(--on-accent);
+    border-color: var(--accent);
+  }
+  #w-pregnancy-rx .rx-plan-list {
+    margin: 8px 0 0;
+    padding-left: 1.2em;
+    font-size: 14px;
+    line-height: 1.5;
+  }
+  #w-pregnancy-rx .rx-plan-list li {
+    margin-bottom: 5px;
+  }
+  #w-t2t-damage .t2t-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    border-top: 2px solid var(--ink);
+    border-bottom: 2px solid var(--ink);
+  }
+  #w-t2t-damage .t2t-table th,
+  #w-t2t-damage .t2t-table td {
+    padding: 8px 10px;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  #w-t2t-damage .t2t-table th {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    background: var(--surface-2);
+    color: var(--ink);
+  }
+  #w-t2t-damage .t2t-table tr.is-active td,
+  #w-t2t-damage .t2t-table tr.is-active th {
+    background: var(--accent-soft);
+  }
+  #w-t2t-damage .t2t-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+  }
+  #w-t2t-damage .t2t-pill {
+    font-size: 13px;
+    padding: 3px 8px;
+    border: 1px solid var(--line-strong);
+    background: var(--bg);
+    color: var(--ink);
+    border-radius: var(--radius);
+  }
+  #w-t2t-damage .t2t-pill.warn {
+    border-color: var(--warn);
+    background: var(--warn-soft);
+    color: var(--warn);
+  }
+  #w-t2t-damage .t2t-pill.bad {
+    border-color: var(--bad);
+    background: var(--bad-soft);
+    color: var(--bad);
+  }
+  #w-t2t-damage .t2t-table-wrap {
+    overflow-x: auto;
+    min-width: 0;
+  }
+  #w-dil-triage [hidden],
+  #w-pregnancy-rx [hidden],
+  #w-t2t-damage [hidden] {
+    display: none;
+  }
+</style>
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch368-s2.js"></script>
+</head>
+<body data-root=".." data-ch="368" data-section="ch368-s2">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 368</span>
+      <span class="sep">/</span>
+      <span>Page 2 of 2</span>
+    </p>
+    <h1>DRUG-INDUCED LUPUS</h1>
+    <div class="folio-meta">
+      <span>Systemic Lupus Erythematosus</span>
+      <span>Chelsey J.F. Smith, Paul J. Hoover, Kenneth Kalunian</span>
+      <span>10 min read</span>
+    </div>
+    <p class="folio-lede">Recognizing drug-induced lupus prevents unnecessary long-term immunosuppression, while structured reproductive counseling protects both mother and fetus in systemic lupus erythematosus (SLE). Beyond acute flares, treat-to-target remission strategies and strict surveillance of glucocorticoid toxicity, atherosclerosis, and malignancy define modern long-term outcomes.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Distinguish drug-induced lupus (DIL) from idiopathic SLE by culprit exposure, clinical severity, autoantibody pattern, and response to drug withdrawal.</li>
+        <li>Identify major pharmacologic triggers of DIL, including highest-risk antiarrhythmic, antihypertensive, antimicrobial, CNS, and biologic agents.</li>
+        <li>Select safe contraception and pregnancy-compatible medications for women with SLE, and recognize high-risk maternal and neonatal lupus scenarios.</li>
+        <li>Compare validated SLE clinical trial instruments and treat-to-target endpoints (LLDAS and DORIS) anchored on SLEDAI-2K.</li>
+        <li>Anticipate irreversible organ damage linked to glucocorticoids, accelerated atherosclerosis, and malignancy across the long-term course of SLE.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li><strong>DIL (~6–12% of lupus cases)</strong> typically spares the kidneys and brain, carries homogeneous ANA and antihistone antibodies (75%), and resolves within several weeks after stopping the culprit drug.</li>
+        <li><strong>Estrogen avoidance &amp; pregnancy safety:</strong> Avoid estrogen in antiphospholipid antibody–positive or moderate-to-severe/active SLE; maintain HCQ as the standard of care in all SLE pregnancies and switch teratogens before conception.</li>
+        <li><strong>Neonatal lupus</strong> stems from transplacental SS-A (Ro) antibodies; high-titer Ro warrants fetal echocardiography, and HCQ significantly reduces recurrent congenital heart block.</li>
+        <li><strong>Treat-to-target (LLDAS / DORIS):</strong> Both rely on SLEDAI-2K and minimal steroids; sustained LLDAS for 2 or more years (printed as “2 more years” in the book) is associated with significantly less overall damage.</li>
+        <li><strong>Damage is preventable:</strong> Even 5 mg/d of prednisone or equivalent accrues irreversible damage independently of disease activity, and accelerated atherosclerosis is a major cause of death after 5 years.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="drug-induced-lupus" data-toc="Drug-induced Lupus">
+    <h2>Drug-induced Lupus</h2>
+    <p>Drug-induced lupus (DIL) is an autoimmune phenomenon in which a positive ANA and clinical features of SLE arise from a drug exposure. Unlike idiopathic SLE, DIL tends to be less severe, rarely involving kidneys or brain, and symptoms typically resolve within several weeks after discontinuation of the offending agent.</p>
+
+    <div class="stats" aria-label="Drug-induced lupus key figures">
+      <div class="stat"><span class="n">~6–12%</span><span class="l">Share of all lupus cases</span></div>
+      <div class="stat"><span class="n">&gt;100</span><span class="l">Potential trigger drugs identified</span></div>
+      <div class="stat"><span class="n">30%</span><span class="l">Highest risk (procainamide)</span></div>
+      <div class="stat"><span class="n">75%</span><span class="l">Histone antibody positive in DIL</span></div>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Classic Clinical Pattern</p>
+      <p>DIL accounts for ~6–12% of all lupus cases. Symptoms may include fever, rash, arthralgia, myalgia, and serositis. Antihistone antibodies are commonly associated with DIL, with dsDNA antibodies occurring less frequently.</p>
+    </aside>
+
+    <h3>Trigger Medications (&gt;100 Identified Since 1954)</h3>
+    <p>The first agent identified to cause lupus symptoms was hydralazine in 1954. Over the years, &gt;100 drugs have been identified as potential triggers for DIL. The highest incidence of DIL occurs with the antiarrhythmic procainamide, with risk reported to be as high as 30%. Explore each trigger group below:</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Cardiac &amp; Vascular">
+        <p><strong>Highest incidence:</strong> the antiarrhythmic procainamide, with risk reported to be as high as 30%.</p>
+        <p>Other substances associated with DIL include the antihypertensives hydralazine and methyldopa; other antiarrhythmics; several ACE inhibitors and beta blockers; and the diuretic hydrochlorothiazide.</p>
+      </div>
+      <div class="tab" data-label="Antibiotics &amp; Antirheumatic">
+        <p>Associated antibiotics including minocycline, isoniazid, rifampin, and nitrofurantoin; and the antirheumatic drug sulfasalazine.</p>
+      </div>
+      <div class="tab" data-label="CNS &amp; Endocrine / GI">
+        <p>Anticonvulsants such as phenytoin and carbamazepine; antipsychotics including chlorpromazine and lithium; the antithyroid propylthiouracil; proton pump inhibitors; NSAIDs; and oral contraceptives.</p>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>The book prints <span class="book-as-printed">antipsychotics including chlorpromazine and lithium</span>; lithium is a mood-stabilizing agent indicated for bipolar I disorder, not an antipsychotic.</p>
+          <a class="source" href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=01c4facd-ed79-4078-ba33-2044de372d0f">Lithium Carbonate FDA Prescribing Information, DailyMed, 2026</a>
+        </aside>
+      </div>
+      <div class="tab" data-label="Biologic Agents">
+        <p>Biologic agents include antitumor necrosis factor α medications, particularly infliximab and etanercept, and IFN-α.</p>
+      </div>
+    </div>
+
+    <h3>Diagnostic Pitfalls &amp; Resolution After Withdrawal</h3>
+    <p>Diagnosis can be difficult, as DIL symptoms may start weeks to several months after drug initiation. Furthermore, skin biopsy may be indistinguishable from SLE, and laboratory characteristics including histone antibody may be seen in the majority of SLE cases.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Features Supporting DIL</h4>
+        <ul>
+          <li>Exposure to a known trigger weeks to several months prior</li>
+          <li>Symptoms: fever, rash, arthralgia, myalgia, serositis; rarely involving kidneys or brain</li>
+          <li>ANA pattern most commonly homogeneous; histone positive in 75% of DIL cases</li>
+          <li>dsDNA antibodies occurring less frequently; other SLE autoantibodies rarely seen</li>
+          <li>Cytopenias may be present but are typically mild</li>
+          <li>Symptoms typically resolve within several weeks after discontinuation</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Features Overlapping With / Favoring SLE</h4>
+        <ul>
+          <li>Renal or central nervous system involvement (rare in DIL)</li>
+          <li>Skin biopsy may be indistinguishable from SLE</li>
+          <li>Histone antibody may be seen in the majority of SLE cases</li>
+          <li>Presence of other autoantibodies may help distinguish SLE from DIL (as these are rarely seen in DIL)</li>
+          <li>Persists without resolution after medication discontinuation</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Asymptomatic Drug-Induced ANA</p>
+      <p>The ANA test typically appears before symptoms, although many of the same medications will induce a positive ANA in patients who never develop symptoms. If DIL is suspected, these laboratory tests should help to inform the clinical picture to decide if medication discontinuation is appropriate. If symptoms resolve after medication discontinuation, this helps to confirm a diagnosis of DIL.</p>
+    </aside>
+
+    <div class="widget" id="w-dil-triage">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>DIL Offending-Drug Explorer &amp; Bedside Differentiator</h4>
+      </div>
+      <div class="w-body"><!-- filled by ch368-s2.js --></div>
+    </div>
+
+    <div class="reveal" data-q="A 68-year-old man started procainamide 3 months ago and develops a newly positive homogeneous ANA on routine testing—but has no fever, rash, arthralgia, myalgia, or serositis. Should you diagnose DIL? Why or why not?">
+      <p><strong>No.</strong> Although procainamide carries the highest reported DIL risk (as high as 30%) and ANA typically appears before symptoms, many DIL-associated medications induce a positive ANA in patients who <strong>never develop symptoms</strong>. Laboratory tests should inform the clinical picture rather than trigger automatic withdrawal or diagnosis in the absence of clinical features of SLE; true DIL also tends to resolve within several weeks after discontinuation.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pregnancy-and-reproductive-health" data-toc="Pregnancy &amp; Reproductive Health">
+    <h2>Pregnancy and Reproductive Health</h2>
+    <p>Reproductive planning spans fertility preservation, thrombosis-safe contraception, preconception medication switching, high-risk obstetric monitoring, and neonatal lupus surveillance.</p>
+
+    <h3>FERTILITY</h3>
+    <p>Lupus activity can affect the menstrual and ovulation cycle. Lower measures of ovarian reserve are seen in SLE patients compared to healthy controls.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Disease &amp; Comorbidities</span>
+        <h4>Higher Infertility Risk</h4>
+        <p>Women with SLE have a higher risk for infertility if they have active disease, comorbidities such as APS or nephritis, and prior exposure to treatments such as cyclophosphamide.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Gonadotoxic Therapy</span>
+        <h4>Cyclophosphamide Effects</h4>
+        <p>Cyclophosphamide use may lead to amenorrhea, ovarian insufficiency, and early menopause.</p>
+      </div>
+    </div>
+
+    <h3>CONTRACEPTION/HORMONE REPLACEMENT</h3>
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Universal Counseling</p>
+      <p>Contraception and family planning should be discussed with all women of reproductive age with SLE.</p>
+    </aside>
+    <div class="compare">
+      <div>
+        <h4>Avoid Estrogen Compounds</h4>
+        <ul>
+          <li>SLE patients with antiphospholipid antibodies and those with moderate-to-severe or active lupus should avoid estrogen compounds due to increased risk for thromboembolism.</li>
+          <li>Estrogen compounds as a part of postmenopausal hormone replacement therapy should similarly be avoided in the presence of antiphospholipid antibodies.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Safe Options in SLE</h4>
+        <ul>
+          <li>Progestin-only contraceptive options such as the levonorgestrel intrauterine device or etonogestrel implant may be used safely in women with SLE.</li>
+          <li>Emergency contraception may also be used safely in women with SLE.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A 34-year-old woman with quiescent SLE and positive antiphospholipid antibodies asks for combined oral contraceptives now—and asks whether estrogen postmenopausal hormone replacement therapy will be safe later. How should you advise her?">
+      <p><strong>Avoid estrogen in both settings.</strong> Even when lupus is quiescent, the presence of antiphospholipid antibodies requires avoiding estrogen compounds (both combined contraceptives and postmenopausal hormone replacement therapy) due to increased risk for thromboembolism. Offer progestin-only options such as the levonorgestrel intrauterine device or etonogestrel implant; emergency contraception is also safe.</p>
+    </div>
+
+    <h3>PREGNANCY</h3>
+    <p>SLE pregnancies are high risk. Disease activity in pregnancy is unpredictable, and the disease can flare during any trimester. Active disease at time of conception is associated with more flares during pregnancy. HCQ reduces the risk of flares during pregnancy and postpartum.</p>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Maternal &amp; Fetal Complications</span>
+        <h4>Higher Risk for Adverse Pregnancy Outcomes</h4>
+        <p>Women with SLE are at a higher risk for adverse pregnancy outcomes including pregnancy loss, preterm birth, preeclampsia and pregnancy-induced hypertension, intrauterine growth restriction, cesarean section, and maternal death. Flaring or active disease increases the risk for these adverse outcomes.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Risk Modifiers</span>
+        <h4>Factors Associated With Worse Outcomes</h4>
+        <p>The presence of maternal hypertension, use of glucocorticoids during pregnancy, maternal renal disease, discontinuation of HCQ, non-White ethnicity, and lupus anticoagulant positivity are all associated with worse pregnancy outcomes.</p>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Highest Risk for Maternal Death</p>
+      <p>SLE patients at the highest risk for maternal death are those with <strong>pulmonary arterial hypertension</strong>, <strong>prior arterial thrombosis</strong>, and <strong>severe end-organ damage</strong>, and these patients should strongly consider avoiding pregnancy.</p>
+    </aside>
+
+    <p>Outcomes are generally favorable for women with SLE with mild-to-moderate disease activity on pregnancy-compatible medications. Tap each tab below to compare drug compatibility during pregnancy:</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Safe &amp; Standard">
+        <ul>
+          <li><strong>Low-dose aspirin</strong> is used during pregnancy for preeclampsia prevention.</li>
+          <li><strong>HCQ</strong> is safe and the standard of care for all SLE pregnancies.</li>
+          <li><strong>Azathioprine and tacrolimus</strong> may be used safely in pregnancy for more severe disease and/or renal disease.</li>
+        </ul>
+      </div>
+      <div class="tab" data-label="Conditional / Taper">
+        <ul>
+          <li><strong>Rituximab</strong> should be discontinued at conception but may be used during pregnancy in organ-threatening disease.</li>
+          <li><strong>Prednisone</strong> may be used for disease flares and can suppress disease activity, but the dose should be tapered to the lowest effective dose by adding pregnancy-compatible immunosuppressant medications.</li>
+        </ul>
+      </div>
+      <div class="tab" data-label="Avoid · Teratogenic">
+        <ul>
+          <li><strong>MMF and methotrexate</strong> are teratogenic and should be avoided.</li>
+          <li><strong>Warfarin</strong> is teratogenic; low-molecular-weight heparin is used in SLE pregnancies with APS or prior pregnancy morbidity.</li>
+        </ul>
+      </div>
+      <div class="tab" data-label="Avoid · Limited Data">
+        <ul>
+          <li><strong>Belimumab, anifrolumab, and voclosporin</strong> should currently be avoided due to lack of safety data.</li>
+          <li>Patients who get pregnant on these medications may be switched to <strong>azathioprine or tacrolimus</strong>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="widget" id="w-pregnancy-rx">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Pregnancy Medication Compatibility &amp; Risk Screener</h4>
+      </div>
+      <div class="w-body"><!-- filled by ch368-s2.js --></div>
+    </div>
+
+    <h3>NEONATAL LUPUS</h3>
+    <p>SS-A (Ro) antibodies may cross the placenta into the fetal circulation and put the infant at risk for neonatal lupus.</p>
+    <ol class="steps">
+      <li><b>Transplacental antibody transfer</b>SS-A (Ro) antibodies cross into the fetal circulation, creating risk for neonatal lupus.</li>
+      <li><b>Clinical spectrum</b>Neonatal lupus can consist of a transient cutaneous rash or lab abnormalities that present after birth or, less commonly, congenital heart block that presents in utero.</li>
+      <li><b>Prenatal screening</b>The presence of Ro antibodies, particularly in high titer, should prompt referral to high-risk obstetricians who can perform fetal echocardiography to screen for congenital heart block.</li>
+      <li><b>Detection &amp; intervention</b>The use of fluorinated steroids may be considered if first- or second-degree heart block is detected.</li>
+    </ol>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Preventing Recurrent Heart Block</p>
+      <p>The use of HCQ in pregnancy significantly reduces the risk of congenital heart block in women who have had a prior fetus with congenital heart block.</p>
+    </aside>
+
+    <aside class="callout case">
+      <p class="callout-title">Applied Bedside Scenario · Preconception Check</p>
+      <p>A 28-year-old woman with lupus nephritis and APS (prior pregnancy morbidity) presents for preconception counseling. She takes HCQ, MMF, belimumab, and warfarin, and has high-titer SS-A (Ro) antibodies from a previous pregnancy complicated by congenital heart block. Decide what to stop, what to keep, what to start, and which prenatal monitoring to arrange before opening the answer.</p>
+    </aside>
+
+    <div class="reveal" data-q="Which medication changes and fetal monitoring steps are indicated for the scenario above?">
+      <ul>
+        <li><strong>Stop teratogens:</strong> avoid <strong>MMF</strong> and <strong>warfarin</strong>; switch anticoagulation to <strong>low-molecular-weight heparin</strong> for APS/prior pregnancy morbidity.</li>
+        <li><strong>Stop drugs lacking safety data:</strong> avoid <strong>belimumab</strong>; switch to pregnancy-compatible <strong>azathioprine or tacrolimus</strong> for more severe/renal disease.</li>
+        <li><strong>Continue &amp; add protection:</strong> maintain <strong>HCQ</strong> (standard of care; reduces flares during pregnancy/postpartum and significantly reduces recurrent congenital heart block) and add <strong>low-dose aspirin</strong> for preeclampsia prevention.</li>
+        <li><strong>High-risk OB referral:</strong> high-titer <strong>SS-A (Ro)</strong> warrants <strong>fetal echocardiography</strong> to screen for congenital heart block (fluorinated steroids may be considered if first- or second-degree block is detected).</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="sec" id="outcomes" data-toc="Outcomes">
+    <h2>Outcomes</h2>
+    <p>Measuring SLE outcomes both in clinical trials and in clinical practice is complex given the multisystem nature of the disease. Various aspects of disease require unique treatment approaches and often at differing rates, which makes measuring response challenging. Modern SLE treatment outcomes include improvement in inflammatory type 1 and chronic type 2 symptoms, quality of life, and the prevention of frailty and damage.</p>
+
+    <p>New drugs and interventions are constantly being explored as potential treatments for SLE in clinical trials. Goals of clinical trials for novel therapies include improved disease activity and acceptable safety. Long-term extension studies focus on long-term safety and maintenance of improved disease activity.</p>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Composite Trial Indices</span>
+        <h4>SRI &amp; BICLA</h4>
+        <p>The Systemic Lupus Erythematosus Responder Index (SRI) and the British Isles Lupus Assessment Group (BILAG)-based Composite Lupus Assessment (BICLA) are validated instruments for use in clinical trials.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Organ-Specific &amp; PRO Tools</span>
+        <h4>CLASI, Quality of Life &amp; Fatigue</h4>
+        <p>The Cutaneous Lupus Disease Area and Severity Index (CLASI) is also utilized specifically for trials involving cutaneous lupus. Several instruments are utilized in clinical trials to assess quality of life and fatigue, although few are specific to SLE.</p>
+      </div>
+    </div>
+
+    <h3>TREAT-TO-TARGET APPROACHES</h3>
+    <p>Treat-to-target goals for clinical trials and clinical practice have been developed and validated, including the definition of a lupus low disease activity state (LLDAS) and remission (DORIS). Both LLDAS and DORIS remission scoring utilize the SLEDAI-2K instrument, a validated instrument that measures SLE disease activity.</p>
+
+    <div class="compare">
+      <div>
+        <h4>LLDAS (Low Disease Activity State)</h4>
+        <ul>
+          <li>Low disease activity on SLEDAI-2K</li>
+          <li>Minimal use of steroids and stable use of antimalarials, immunosuppressants, and/or biologics</li>
+          <li>Low levels of disease activity as assessed by the evaluating physician</li>
+          <li>Attainable in up to <strong>80%</strong> of patients; sustained LLDAS for <strong>2 more years</strong> is associated with significantly less overall damage</li>
+        </ul>
+      </div>
+      <div>
+        <h4>DORIS (Remission)</h4>
+        <ul>
+          <li>No disease activity on SLEDAI-2K</li>
+          <li>Minimal use of steroids and stable use of antimalarials, immunosuppressants, and/or biologics</li>
+          <li>No evidence of disease activity as assessed by the evaluating physician</li>
+          <li>Stricter target compared with LLDAS</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">sustained LLDAS for 2 more years</span>; this appears to omit “or” and should read <strong>2 or more years</strong> (≥24 months), consistent with cohort data showing that ≥24 months of sustained LLDAS ensures higher specificity for damage-free progression.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/38233103/">Pitsigavdaki S et al., Ann Rheum Dis, 2024</a>
+    </aside>
+
+    <div class="stats" aria-label="Treat-to-target and damage benchmarks">
+      <div class="stat"><span class="n">Up to 80%</span><span class="l">Patients attaining LLDAS</span></div>
+      <div class="stat"><span class="n">≥2 yrs</span><span class="l">Sustained LLDAS (book: “2 more years”)</span></div>
+      <div class="stat"><span class="n">5 mg</span><span class="l">Prednisone eq. tied to damage accrual</span></div>
+      <div class="stat"><span class="n">&gt;5 yrs</span><span class="l">Atherosclerosis: major cause of death</span></div>
+    </div>
+
+    <div class="reveal" data-q="A patient on stable HCQ and minimal steroids has low disease activity on SLEDAI-2K and low physician-assessed disease activity. Does this meet LLDAS, DORIS remission, or neither?">
+      <p><strong>LLDAS, not DORIS remission.</strong> Both LLDAS and DORIS remission use SLEDAI-2K, minimal steroids, and stable antimalarials, immunosuppressants, and/or biologics. However, LLDAS permits <strong>low disease activity</strong> and <strong>low physician-assessed levels of activity</strong>, whereas DORIS remission requires <strong>no disease activity</strong> and <strong>no evidence of disease activity</strong> on physician assessment.</p>
+    </div>
+
+    <h3>DAMAGE</h3>
+    <p>Organ or structural damage occurs in SLE due to the use of medications to treat the disease or because of persistent disease activity. Use of glucocorticoids is associated with the development of irreversible organ damage that is independent of disease activity.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Glucocorticoid Damage">
+        <p><strong>Most common complications observed:</strong> cataracts, osteoporosis-associated fractures, avascular necrosis, and diabetes mellitus.</p>
+        <p>Development of damage accrues in a dose-dependent manner, but even low doses of <strong>5 mg of prednisone or equivalent</strong> appear to be associated with damage accrual.</p>
+      </div>
+      <div class="tab" data-label="Accelerated Atherosclerosis">
+        <p>Accelerated atherosclerosis is a major cause of death after 5 years of SLE disease duration. Increased myocardial infarction and cerebrovascular event rates are due to both traditional cardiovascular risk factors and nontraditional factors including presence of antiphospholipid antibodies, increased disease activity, low C3 levels, high glucocorticoid dose, and high homocysteine and leptin levels.</p>
+        <p>Statin use has been demonstrated to reduce all-cause mortality in SLE patients with renal transplantation.</p>
+      </div>
+      <div class="tab" data-label="Malignancy Risk">
+        <p>Studies of malignancy rates in SLE have been inconsistent; however, recent meta-analyses suggest an increased risk of overall cancer and cancer-related death in SLE patients.</p>
+        <p>Seventeen site-specific cancers noted include digestive cancers (esophagus, colon, anus, hepatobiliary, liver, and pancreas), hematologic cancers (lymphoma, Hodgkin’s lymphoma, non-Hodgkin’s lymphoma, leukemia, and multiple myeloma), and cancer involving lung, larynx, cervix, vagina/vulva, kidney, bladder, skin, and thyroid.</p>
+      </div>
+    </div>
+
+    <div class="widget" id="w-t2t-damage">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Treat-to-Target &amp; Long-Term Damage Explorer</h4>
+      </div>
+      <div class="w-body"><!-- filled by ch368-s2.js --></div>
+    </div>
+
+    <h3>Instrument &amp; Target Flip Cards</h3>
+    <div class="flip-grid">
+      <div class="flip"><div class="front">SRI</div><div class="back">Systemic Lupus Erythematosus Responder Index — validated composite outcome instrument for clinical trials.</div></div>
+      <div class="flip"><div class="front">BICLA</div><div class="back">British Isles Lupus Assessment Group (BILAG)-based Composite Lupus Assessment — validated clinical trial instrument.</div></div>
+      <div class="flip"><div class="front">CLASI</div><div class="back">Cutaneous Lupus Disease Area and Severity Index — used specifically for trials involving cutaneous lupus.</div></div>
+      <div class="flip"><div class="front">SLEDAI-2K</div><div class="back">Validated instrument measuring SLE disease activity; used in both LLDAS and DORIS remission scoring.</div></div>
+    </div>
+
+    <div class="reveal" data-q="A patient has achieved minimal lupus symptoms on prednisone 5 mg daily for 4 years. Why does continuing even this low steroid dose remain clinically concerning for long-term outcomes?">
+      <p>Glucocorticoids cause <strong>irreversible organ damage independent of disease activity</strong>—most commonly cataracts, osteoporosis-associated fractures, avascular necrosis, and diabetes mellitus. Damage accrues dose-dependently, and <strong>even low doses of 5 mg of prednisone or equivalent</strong> appear to be associated with damage accrual; high glucocorticoid dose is also a nontraditional contributor to accelerated atherosclerosis.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading" data-toc="Further Reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+        <ul>
+          <li>Aringer M et al: 2019 European League Against Rheumatism/American College of Rheumatology classification for systemic lupus erythematosus. Ann Rheum Dis 78:1151, 2019.</li>
+          <li>Aringer M et al: A glimpse into the future of systemic lupus erythematosus. Ther Adv Musculoskelet Dis 14:1759720X221086719, 2022.</li>
+          <li>Barber MRW et al: Global epidemiology of systemic lupus erythematosus. Nat Rev Rheumatol 17: 515, 2021.</li>
+          <li>Fanouriakis A et al: EULAR recommendations for the management of systemic lupus erythematosus: 2023 update. Ann Rheum Dis 83:15, 2024.</li>
+          <li>Izmirly PM et al: Prevalence of systemic lupus erythematosus in the United States: Estimates from a meta-analysis of the centers for Disease Control and Prevention National Lupus Registries. Arthritis Rheumatol 73:991, 2021.</li>
+          <li>Morand EF et al: Advances in the management of systemic lupus erythematosus. BMJ 383:e073980, 2023.</li>
+          <li>Petri M et al: Derivation and validation of Systemic Lupus International Collaborating Clinics classification criteria for systemic lupus erythematosus. Arthritis Rheum 64:2677, 2012.</li>
+          <li>Pisetsky DS et al: A novel system to categorize the symptoms of systemic lupus erythematosus. Arthritis Care Res (Hoboken) 71:735, 2019.</li>
+          <li>Shumilova A, Vital EM: Musculoskeletal manifestations of systemic lupus erythematosus. Best Pract Res Clin Rheumatol 22:101859, 2023.</li>
+          <li>Vale ECSD, Garcia LC: Cutaneous lupus erythematosus: A review of etiopathogenic, clinical, diagnostic and therapeutic aspects. An Bras Dermatol 98:355, 2023.</li>
+        </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 368 · DRUG-INDUCED LUPUS">[
+        {"q": "What percentage of all lupus cases are accounted for by drug-induced lupus (DIL)?", "a": "Approximately 6–12% of all lupus cases."},
+        {"q": "Which drug was the first identified to cause lupus symptoms, and in what year?", "a": "Hydralazine, identified in 1954."},
+        {"q": "Which medication carries the highest reported incidence of DIL, and how high is the risk?", "a": "The antiarrhythmic procainamide, with reported risk as high as 30%."},
+        {"q": "Which biologic agents are associated with DIL?", "a": "Antitumor necrosis factor α medications (particularly infliximab and etanercept) and IFN-α."},
+        {"q": "What is the most common ANA staining pattern and antihistone antibody frequency in DIL?", "a": "A homogeneous ANA pattern, with histone antibodies positive in 75% of DIL cases."},
+        {"q": "How do dsDNA antibodies and renal/CNS involvement differ between DIL and idiopathic SLE?", "a": "DIL tends to be less severe, rarely involves the kidneys or brain, and has dsDNA and other SLE autoantibodies less frequently."},
+        {"q": "Does a newly positive ANA after starting a culprit medication confirm DIL by itself?", "a": "No. Many DIL-associated drugs induce a positive ANA in patients who never develop clinical symptoms; symptom resolution after discontinuation helps confirm DIL."},
+        {"q": "Why can skin biopsy and antihistone antibodies fail to distinguish DIL from SLE?", "a": "Skin biopsy may be indistinguishable from SLE, and histone antibodies may be seen in the majority of SLE cases."},
+        {"q": "Which SLE factors increase the risk of infertility?", "a": "Active disease, comorbidities such as APS or nephritis, and prior exposure to treatments such as cyclophosphamide (which may cause amenorrhea, ovarian insufficiency, and early menopause)."},
+        {"q": "Which women with SLE should avoid estrogen-containing contraceptives and postmenopausal HRT?", "a": "Avoid estrogen contraceptives in patients with antiphospholipid antibodies or moderate-to-severe/active lupus due to thromboembolism risk; avoid estrogen postmenopausal HRT in the presence of antiphospholipid antibodies."},
+        {"q": "Which contraceptive options are safe in women with SLE?", "a": "Progestin-only options such as the levonorgestrel intrauterine device or etonogestrel implant, as well as emergency contraception."},
+        {"q": "Which three conditions carry the highest risk for maternal death in SLE pregnancy?", "a": "Pulmonary arterial hypertension, prior arterial thrombosis, and severe end-organ damage; these patients should strongly consider avoiding pregnancy."},
+        {"q": "What is the role of HCQ and low-dose aspirin in SLE pregnancy?", "a": "HCQ is safe, standard of care for all SLE pregnancies, and reduces flares during pregnancy and postpartum (plus recurrent congenital heart block). Low-dose aspirin prevents preeclampsia."},
+        {"q": "Which immunosuppressants are teratogenic in pregnancy vs avoided due to lack of safety data?", "a": "MMF and methotrexate are teratogenic. Belimumab, anifrolumab, and voclosporin should be avoided due to lack of safety data and may be switched to azathioprine or tacrolimus."},
+        {"q": "How should anticoagulation be managed in SLE pregnancy with APS or prior pregnancy morbidity?", "a": "Warfarin is teratogenic and must be avoided; low-molecular-weight heparin is used instead."},
+        {"q": "How is high-titer SS-A (Ro) antibody positivity monitored in pregnancy?", "a": "Refer to high-risk obstetricians for fetal echocardiography to screen for congenital heart block; fluorinated steroids may be considered if first- or second-degree block is detected."},
+        {"q": "Name three validated clinical trial instruments used to measure SLE or cutaneous lupus outcomes.", "a": "SRI (Systemic Lupus Erythematosus Responder Index), BICLA (BILAG-based Composite Lupus Assessment), and CLASI (Cutaneous Lupus Disease Area and Severity Index)."},
+        {"q": "How do LLDAS and DORIS remission differ?", "a": "Both use SLEDAI-2K with minimal steroids and stable background therapy; LLDAS allows low disease activity and low physician-assessed activity, whereas DORIS requires no disease activity and no physician-assessed evidence of activity."},
+        {"q": "What glucocorticoid complications cause irreversible damage, and at what low dose does risk appear?", "a": "Cataracts, osteoporosis-associated fractures, avascular necrosis, and diabetes mellitus; even low doses of 5 mg of prednisone or equivalent appear to be associated with damage accrual."},
+        {"q": "Name the nontraditional cardiovascular risk factors contributing to accelerated atherosclerosis in SLE.", "a": "Antiphospholipid antibodies, increased disease activity, low C3 levels, high glucocorticoid dose, and high homocysteine and leptin levels."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 368 · DRUG-INDUCED LUPUS">[
+        {"q": "A 71-year-old man develops fever, arthralgias, pleuritic chest pain, a homogeneous ANA, and antihistone antibodies 4 months after starting procainamide. Creatinine and urinalysis are normal. Which feature most strongly supports DIL over idiopathic SLE?", "options": ["A positive skin biopsy alone", "Presence of antihistone antibodies", "Resolution of symptoms within several weeks after discontinuing procainamide", "Presence of a homogeneous ANA before symptoms appeared"], "answer": 2, "explain": "Resolution of symptoms after medication discontinuation helps confirm a diagnosis of DIL. Antihistone antibodies occur in the majority of SLE cases, skin biopsy may be indistinguishable from SLE, and ANA commonly turns positive even in asymptomatic drug-exposed patients."},
+        {"q": "Which of the following drug classes includes an agent reported to carry a DIL risk as high as 30%?", "options": ["Antiarrhythmics (procainamide)", "Antithyroids (propylthiouracil)", "Antibiotics (nitrofurantoin)", "Anticonvulsants (carbamazepine)"], "answer": 0, "explain": "Procainamide carries the highest reported incidence of DIL, up to 30%. Propylthiouracil, nitrofurantoin, and carbamazepine are recognized DIL triggers, but none surpasses procainamide's reported risk."},
+        {"q": "A 25-year-old woman with SLE, positive lupus anticoagulant, and mild cutaneous flares requests reliable contraception. Which option is most appropriate?", "options": ["Combined estrogen–progestin oral contraceptive pill", "Estrogen transdermal patch", "Postponing contraception until disease is severe", "Levonorgestrel intrauterine device"], "answer": 3, "explain": "Progestin-only options such as the levonorgestrel intrauterine device or etonogestrel implant (and emergency contraception) may be used safely in women with SLE. Estrogen compounds must be avoided in patients with antiphospholipid antibodies or moderate-to-severe/active lupus due to increased thromboembolism risk."},
+        {"q": "Which SLE patient has a profile associated with the highest risk for maternal death and should strongly consider avoiding pregnancy?", "options": ["Mild cutaneous SLE maintained on HCQ alone", "Prior arterial thrombosis with pulmonary arterial hypertension", "History of transient SS-A/Ro-related neonatal rash", "Controlled arthralgia switched from belimumab to azathioprine"], "answer": 1, "explain": "SLE patients at the highest risk for maternal death are those with pulmonary arterial hypertension, prior arterial thrombosis, and severe end-organ damage. Mild cutaneous disease on HCQ generally has favorable pregnancy outcomes."},
+        {"q": "A 30-year-old woman with lupus nephritis conceives unexpectedly while taking belimumab and HCQ. What is the most appropriate immunosuppressive adjustment?", "options": ["Stop both belimumab and HCQ immediately", "Continue belimumab because safety is confirmed", "Avoid belimumab and consider switching to azathioprine or tacrolimus while continuing HCQ", "Switch belimumab to mycophenolate mofetil"], "answer": 2, "explain": "Belimumab, anifrolumab, and voclosporin should currently be avoided due to lack of safety data and may be switched to azathioprine or tacrolimus (both safe for severe/renal disease in pregnancy). HCQ should be continued as standard of care, and MMF is teratogenic."},
+        {"q": "A pregnant patient with SLE and prior pregnancy morbidity due to APS is currently taking warfarin. Which change is indicated?", "options": ["Replace warfarin with low-molecular-weight heparin", "Continue warfarin throughout pregnancy at half dose", "Replace warfarin with methotrexate", "Replace warfarin with estrogen-containing therapy"], "answer": 0, "explain": "Warfarin is teratogenic; low-molecular-weight heparin is used in SLE pregnancies with APS or prior pregnancy morbidity. Methotrexate is teratogenic, and estrogen increases thromboembolism risk."},
+        {"q": "A woman with SLE has high-titer SS-A (Ro) antibodies and a previous child born with congenital heart block. Which combination of management steps is best supported?", "options": ["Defer fetal imaging and treat only if a postnatal cutaneous rash appears", "Initiate prophylactic low-dose warfarin starting in the first trimester", "Discontinue HCQ early in pregnancy to lower fetal conduction risk", "Refer for fetal echocardiography, maintain HCQ, and consider fluorinated steroids if 1st/2nd-degree block"], "answer": 3, "explain": "High-titer Ro antibodies prompt high-risk OB referral for fetal echocardiography. HCQ significantly reduces recurrent congenital heart block after a prior affected fetus, and fluorinated steroids may be considered for first- or second-degree heart block."},
+        {"q": "Which validated outcome instrument is specifically designed for clinical trials involving cutaneous lupus?", "options": ["SLEDAI-2K", "CLASI", "BICLA", "DORIS"], "answer": 1, "explain": "CLASI (Cutaneous Lupus Disease Area and Severity Index) is used specifically for trials involving cutaneous lupus. SRI and BICLA are general composite trial responder indices, SLEDAI-2K measures overall disease activity, and DORIS defines remission."},
+        {"q": "Which statement accurately compares LLDAS and DORIS remission?", "options": ["Both use SLEDAI-2K; LLDAS permits low activity whereas DORIS requires no activity", "DORIS relies on CLASI exclusively while LLDAS relies on BICLA scoring", "LLDAS requires discontinuing all antimalarials, immunosuppressants, and biologics", "Sustained LLDAS shows no association with reduced overall long-term damage"], "answer": 0, "explain": "Both LLDAS and DORIS utilize SLEDAI-2K with minimal steroids and stable antimalarials, immunosuppressants, and/or biologics; LLDAS allows low activity and low physician-assessed activity, whereas DORIS requires none. Sustained LLDAS for 2 or more years (printed as “2 more years” in the book) is associated with significantly less overall damage."},
+        {"q": "Which statement regarding long-term damage and mortality in SLE is true?", "options": ["Irreversible glucocorticoid damage occurs only above 20 mg/d prednisone", "Accelerated atherosclerosis occurs mainly within the first 6 months of disease", "Statin use has been shown to reduce all-cause mortality in SLE patients with renal transplantation", "Malignancy risk is definitively lower across all digestive and hematologic sites"], "answer": 2, "explain": "Statin use has been demonstrated to reduce all-cause mortality in SLE patients with renal transplantation. Even low doses of 5 mg of prednisone or equivalent appear to be associated with damage accrual, accelerated atherosclerosis is a major cause of death after 5 years of SLE, and meta-analyses suggest increased risk across overall cancer and 17 site-specific cancers including digestive and hematologic malignancies."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

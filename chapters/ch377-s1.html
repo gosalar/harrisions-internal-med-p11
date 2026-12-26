@@ -1,0 +1,1216 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 377 · Inflammatory Myopathies — Part 11</title>
+<meta name="description" content="Interactive guide to dermatomyositis, polymyositis, IMNM, antisynthetase syndrome, inclusion body myositis, autoantibodies, muscle biopsy, and immunotherapy from Harrison's 22e Chapter 377.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch377-s1.js"></script>
+<style>
+#w-subtype-classifier .sc-toolbar,
+#w-dm-msa-lab .msa-tabs,
+#w-biopsy-matcher .bm-nav,
+#w-steroid-taper-lab .st-mode,
+#w-management-walkthrough .mw-cases {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+#w-subtype-classifier .sc-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 14px;
+}
+#w-subtype-classifier .sc-chips button,
+#w-dm-msa-lab .msa-tabs button,
+#w-biopsy-matcher .bm-nav button,
+#w-steroid-taper-lab .st-mode button,
+#w-management-walkthrough .mw-cases button {
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 2px;
+  padding: 7px 12px;
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+  line-height: 1.25;
+  text-align: left;
+}
+#w-subtype-classifier .sc-chips button[aria-pressed="true"],
+#w-dm-msa-lab .msa-tabs button[aria-pressed="true"],
+#w-biopsy-matcher .bm-nav button[aria-pressed="true"],
+#w-steroid-taper-lab .st-mode button[aria-pressed="true"],
+#w-management-walkthrough .mw-cases button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-color: var(--accent);
+}
+#w-subtype-classifier .sc-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+  margin-bottom: 14px;
+}
+#w-subtype-classifier .sc-card {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 10px 12px;
+  border-radius: 2px;
+  min-width: 0;
+  cursor: pointer;
+  text-align: left;
+  color: var(--ink);
+  font: inherit;
+}
+#w-subtype-classifier .sc-card.sc-dim {
+  opacity: 0.45;
+  border-style: dashed;
+}
+#w-subtype-classifier .sc-card.sc-hit {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+}
+#w-subtype-classifier .sc-card.sc-active {
+  border: 2px solid var(--accent);
+}
+#w-subtype-classifier .sc-card-code {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--accent);
+  letter-spacing: 0.04em;
+}
+#w-subtype-classifier .sc-card-name {
+  display: block;
+  font-weight: 600;
+  font-size: 0.92rem;
+  margin-top: 2px;
+}
+#w-subtype-classifier .sc-card-tag {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-top: 4px;
+}
+#w-subtype-classifier .sc-detail {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+#w-subtype-classifier .sc-kv {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 0.92rem;
+}
+#w-subtype-classifier .sc-kv li {
+  padding: 5px 0;
+  border-bottom: 1px solid var(--line);
+}
+#w-subtype-classifier .sc-kv li:last-child { border-bottom: 0; }
+#w-dm-msa-lab .msa-panel {
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  padding: 14px;
+  border-radius: 2px;
+}
+#w-dm-msa-lab .msa-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 8px;
+  margin-bottom: 10px;
+}
+#w-dm-msa-lab .msa-name {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin: 0;
+}
+#w-dm-msa-lab .msa-prev {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--accent);
+}
+#w-dm-msa-lab .msa-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+#w-dm-msa-lab .msa-cell {
+  background: var(--surface-2);
+  padding: 9px 11px;
+  border-radius: 2px;
+  min-width: 0;
+}
+#w-dm-msa-lab .msa-cell strong {
+  display: block;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+  margin-bottom: 3px;
+}
+#w-dm-msa-lab .msa-risk-high { border-left: 3px solid var(--bad); }
+#w-dm-msa-lab .msa-risk-good { border-left: 3px solid var(--good); }
+#w-dm-msa-lab .msa-risk-warn { border-left: 3px solid var(--warn); }
+#w-biopsy-matcher .bm-stem {
+  border-left: 3px solid var(--info);
+  background: var(--info-soft);
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  color: var(--ink);
+  font-size: 0.96rem;
+}
+#w-biopsy-matcher .bm-opts,
+#w-management-walkthrough .mw-opts {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+#w-biopsy-matcher .bm-opts button,
+#w-management-walkthrough .mw-opts button {
+  text-align: left;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  padding: 10px 12px;
+  border-radius: 2px;
+  font: inherit;
+  font-size: 0.94rem;
+  line-height: 1.35;
+  cursor: pointer;
+}
+#w-biopsy-matcher .bm-opts button[aria-pressed="true"],
+#w-management-walkthrough .mw-opts button[aria-pressed="true"] {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  font-weight: 600;
+}
+#w-steroid-taper-lab .st-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+#w-steroid-taper-lab .st-readout {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 8px;
+  margin: 10px 0;
+}
+#w-steroid-taper-lab .st-kpi {
+  background: var(--surface-2);
+  padding: 8px 10px;
+  border-radius: 2px;
+  min-width: 0;
+}
+#w-steroid-taper-lab .st-kpi span {
+  display: block;
+  font-size: 0.74rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+#w-steroid-taper-lab .st-kpi b {
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  color: var(--ink);
+}
+#w-steroid-taper-lab .st-disc-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+#w-steroid-taper-lab .st-field {
+  border: 1px solid var(--line);
+  padding: 9px 10px;
+  border-radius: 2px;
+  background: var(--surface);
+  min-width: 0;
+}
+#w-steroid-taper-lab .st-field-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--ink-soft);
+  margin-bottom: 6px;
+}
+#w-steroid-taper-lab .st-pair {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+#w-steroid-taper-lab .st-pair button {
+  flex: 1 1 auto;
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 2px;
+  padding: 6px 8px;
+  font: inherit;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+#w-steroid-taper-lab .st-pair button[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-color: var(--accent);
+}
+#w-management-walkthrough .mw-vignette {
+  border-left: 3px solid var(--accent);
+  background: var(--accent-soft);
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  color: var(--ink);
+}
+#w-management-walkthrough .mw-meta {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-bottom: 6px;
+}
+</style>
+</head>
+<body data-root=".." data-ch="377" data-section="ch377-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 377</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 1</span>
+    </p>
+    <h1>Inflammatory Myopathies</h1>
+    <div class="folio-meta">
+      <span>Inflammatory Myopathies</span>
+      <span>Steven A. Greenberg, Anthony A. Amato</span>
+      <span>50 min read</span>
+      <span>8 figures</span>
+      <span>2 tables</span>
+    </div>
+    <p class="folio-lede">Inflammatory myopathies present along a spectrum from immunotherapy-responsive skin, lung, and muscle autoimmunity to steroid-refractory inclusion body myositis—and mistaking one subtype, a dystrophy, or steroid myopathy for another directly alters prognosis and exposure to toxic immunosuppression. Integrating clinical weakness pattern, myositis-specific autoantibodies, imaging, and targeted muscle biopsy lets the internist match therapy intensity to the exact disorder.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Distinguish dermatomyositis (DM), polymyositis (PM), immune-mediated necrotizing myopathy (IMNM), antisynthetase syndrome (ASyS), and inclusion body myositis (IBM) by weakness pattern, CK, autoantibodies, and biopsy.</li>
+        <li>Localize weakness systematically and decide when CK, EMG, skeletal muscle MRI, or a grade 4/5 muscle biopsy is needed—and when it is not.</li>
+        <li>Link DM myositis-specific autoantibodies (anti-Mi-2, anti-MDA5, anti-TIF1-γ, anti-NXP-2, anti-SAE) to cutaneous signs, ILD severity, and cancer risk.</li>
+        <li>Design glucocorticoid initiation, tapering, and second-line immunotherapy regimens, and differentiate myositis relapse from steroid myopathy.</li>
+        <li>Recognize and manage immune checkpoint inhibitor–associated myositis, COVID-19–associated muscle injury, and regional global variations in triggers and malignancy risk.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li><strong>Pattern beats label:</strong> Idiopathic PM without overlap is rare; atrophy and weakness of the flexor forearm muscles and quadriceps in an adult aged &gt;50 years is most likely IBM rather than PM.</li>
+        <li><strong>Autoantibodies stratify organ risk:</strong> Anti-MDA5 flags ulcerating amyopathic DM and rapidly progressive ILD; anti-TIF1-γ carries 89% specificity (70% sensitivity) for adult cancer-associated DM; anti-HMGCR IMNM does not improve when statins are discontinued.</li>
+        <li><strong>Biopsy compartments localize pathology:</strong> DM targets perimysium/perifascicular fibers (MxA, IFN-β); ASyS fragments perimysium (alkaline phosphatase, HLA-DR, IFN-γ); IMNM causes paucicellular necrosis with MAC; IBM combines CD8<sup>+</sup> endomysial invasion, rimmed vacuoles, COX-negative fibers, and p62/TDP-43 aggregates.</li>
+        <li><strong>Exam guides therapy, not CK alone:</strong> High-dose prednisone (0.75–1.5 mg/kg, up to 100 mg; typically 60 mg/d) anchors treatable IMs; IBM does not respond to immunotherapy and relies on rehabilitation and swallowing care.</li>
+        <li><strong>Special mimics matter:</strong> Checkpoint inhibitor myositis can co-occur with myocarditis and myasthenia gravis, requiring prompt drug cessation, CK/AChR evaluation, and glucocorticoids or IVIG.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="overview" data-toc="Overview">
+    <h2>Overview</h2>
+    <p><strong>Key takeaway:</strong> Five major syndromes anchor the inflammatory myopathies (IMs), and accurate classification prevents misdiagnosing IBM, hereditary dystrophies, or ASyS/IMNM as nonspecific polymyositis.</p>
+
+    <div class="stats" aria-label="Epidemiologic overview figures">
+      <div class="stat"><span class="n">≤16</span><span class="l">Incidence per 100,000 (IM grouped)</span></div>
+      <div class="stat"><span class="n">14–32</span><span class="l">Prevalence per 100,000 (grouped)</span></div>
+      <div class="stat"><span class="n">&gt;50 yr</span><span class="l">IBM is most common myopathy</span></div>
+      <div class="stat"><span class="n">5</span><span class="l">Major IM subtypes (Table 377-1)</span></div>
+    </div>
+
+    <p>This chapter focuses on the major types of inflammatory myopathies (IMs), including dermatomyositis (DM), polymyositis (PM), immune-mediated necrotizing myopathy (IMNM), antisynthetase syndrome (ASyS), and inclusion body myositis (IBM) (Table 377-1). Other IMs include those caused by infection, eosinophilic myositis, granulomatous myositis, and myositis triggered by checkpoint inhibitors.</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Inflammatory Infiltrates ≠ Primary IM</p>
+      <p>Of note, inflammatory cell infiltrates can also be occasionally seen in muscle biopsies of hereditary myopathies (e.g., muscular dystrophies, metabolic myopathies), sporadic late-onset nemaline myopathy (SLONM), and toxic myopathies.</p>
+    </aside>
+
+    <p>Epidemiologic studies suggest that the incidence of IM grouped together is up to 16 cases per 100,000 with prevalence in the range of 14–32 per 100,000. Defining the actual incidence and prevalence of the individual myositides is limited, however, by different diagnostic criteria employed in various epidemiologic studies, an increasing recognition of ASyS and IMNM, as well as the frequent misdiagnosis of IBM.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Relative Frequency &amp; Age Spectrum</h4>
+        <ul>
+          <li>Idiopathic PM without signs of an overlap syndrome is quite rare compared to DM, ASyS, IBM, and IMNM that occur in roughly similar frequencies.</li>
+          <li>DM can occur in children (juvenile DM), while IBM always occurs in adults and is the most common cause of myopathy in those aged &gt;50.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sex Predominance</h4>
+        <ul>
+          <li><strong>Female &gt; Male:</strong> DM, PM, and ASyS are more common in women.</li>
+          <li><strong>Male &gt; Female:</strong> IBM is more common in men.</li>
+          <li><em>See Table 377-1 for IMNM (M = F).</em></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Why has the true incidence and prevalence of individual inflammatory myopathies historically been difficult to establish?">
+      <p>Three obstacles distort epidemiologic counts: varying diagnostic criteria across studies, increasing recognition of ASyS and IMNM as distinct entities, and frequent misdiagnosis of IBM (often lumped into older “PM” cohorts).</p>
+    </div>
+  </section>
+
+  <section class="sec" id="diagnostic-approach-and-differential" data-toc="Approach &amp; Differential">
+    <h2>Diagnostic Approach and Differential Diagnosis</h2>
+    <p><strong>Key takeaway:</strong> Localize the lesion along the neuraxis first—history, muscle-group pattern, and skin/exam clues narrow the diagnosis before ordering CK, autoantibodies, EMG, MRI, or a muscle biopsy.</p>
+
+    <p>The approach to patients with suspected myopathy is detailed in Chap. 460. In any patient presenting with weakness, the first step is to localize the site of the lesion by history and clinical findings (Chap. 26). Weakness could be caused by a process in the cerebral hemispheres, spinal cord (Chap. 453), anterior horn cell (Chap. 448), peripheral nerve (Chaps. 457–458), neuromuscular junction (Chap. 459), or muscle (Chap. 460).</p>
+
+    <ol class="steps">
+      <li><b>Integrate history &amp; distribution</b>Past medical history, medication use, and family history, combined with a detailed clinical examination and an appreciation for the pattern of muscle involvement (e.g., what muscles are weak and atrophic or hypertrophic as well as the presence of scapular winging, early contractures, sensory abnormalities, fasciculations, or rash), help differentiate myopathies from other neuromuscular disorders and the different types of myopathies from each other (see Chap. 460).</li>
+      <li><b>Spot non-myopathic localization clues</b>For example, atrophy with fasciculations suggests a neurogenic process such as amyotrophic lateral sclerosis, fatigable weakness on examination points to a neuromuscular junction defect such as myasthenia gravis, and concomitant sensory symptoms suggest a central process such as a spinal cord disorder or a polyneuropathy.</li>
+      <li><b>Watch for muscular dystrophy mimics</b>Scapular winging, calf hypertrophy or atrophy, and early contractures before significant weakness develops would strongly suggest a muscular dystrophy, particularly if there is a positive family history.</li>
+      <li><b>Recognize bedside IM signatures</b>A heliotrope rash combined with Gottron papules (below) and dilated nailfold capillaries is diagnostic for DM. The presence of atrophy and weakness of the flexor forearm muscles and quadriceps in a person aged &gt;50 years is most likely IBM.</li>
+    </ol>
+
+    <div class="table-block" id="table-377-1">
+      <p class="table-cap"><span class="t-label">Table 377-1</span><span class="t-title">Inflammatory Myopathies: Clinical and Laboratory Features</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th scope="col">DISORDER</th>
+      <th scope="col">SEX</th>
+      <th scope="col">AGE OF ONSET</th>
+      <th scope="col">RASH</th>
+      <th scope="col">PATTERN OF WEAKNESS</th>
+      <th scope="col">LABORATORY FEATURES</th>
+      <th scope="col">MUSCLE BIOPSY</th>
+      <th scope="col">CELLULAR INFILTRATE</th>
+      <th scope="col">RESPONSE TO IS THERAPY</th>
+      <th scope="col">COMMON ASSOCIATED CONDITIONS</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <th scope="row">DM</th>
+      <td>F &gt; M</td>
+      <td>Childhood and adult</td>
+      <td>Yes</td>
+      <td>Proximal &gt; distal</td>
+      <td>Normal or increased CK (up to 50× normal or higher); various MSAs (anti-MDA5, anti-TIF1, anti-Mi-2, anti-NXP2)</td>
+      <td>Perimysial and perivascular inflammation; IFN-1 regulated proteins (MHC-1, MxA), MAC deposition on capillaries</td>
+      <td>CD4+ dendritic cells; B cells; macrophages</td>
+      <td>Yes</td>
+      <td>Myocarditis, ILD, malignancy, vasculitis, other CTDs</td>
+      </tr>
+      <tr>
+      <th scope="row">PM</th>
+      <td>F &gt; M</td>
+      <td>Adult</td>
+      <td>No</td>
+      <td>Proximal &gt; distal</td>
+      <td>Increased CK (up to 50× normal or higher)</td>
+      <td>Endomysial and perivascular inflammation; ubiquitous expression of MHC-1</td>
+      <td>CD8+ T cells; macrophages; plasma cells</td>
+      <td>Yes</td>
+      <td>Myocarditis, ILD, other CTDs</td>
+      </tr>
+      <tr>
+      <th scope="row">IMNM</th>
+      <td>M = F</td>
+      <td>Children and adults</td>
+      <td>No</td>
+      <td>Proximal &gt; distal</td>
+      <td>Elevated CK (&gt;10× normal or higher); anti-HMGCR or anti-SRP antibodies</td>
+      <td>Necrotic muscle fibers; minimal inflammatory infiltrate; MHC-I and MAC deposition on sarcolemma of scattered nonnecrotic muscle fibers</td>
+      <td>Macrophages in necrotic fibers undergoing phagocytosis</td>
+      <td>Yes</td>
+      <td>Malignancy, CTD, HMGCR antibody cases can be triggered by statin use</td>
+      </tr>
+      <tr>
+      <th scope="row">ASyS</th>
+      <td>F &gt; M</td>
+      <td>Children and adults</td>
+      <td>Sometimes</td>
+      <td>Proximal &gt; distal</td>
+      <td>Elevated CK (&gt;10× normal or higher); antisynthetase antibodies</td>
+      <td>Perimysial and perivascular inflammation; perimysial fragmentation with alkaline phosphatase staining; perimysial muscle damage with necrosis; MHC-I, HLA-DR, and MAC deposition on sarcolemma of perifascicular muscle fibers</td>
+      <td>CD4+ dendritic cells; B cells; macrophages</td>
+      <td>Yes</td>
+      <td>Nonerosive arthritis, ILD, Raynaud’s phenomenon, mechanic hands, and fever</td>
+      </tr>
+      <tr>
+      <th scope="row">IBM</th>
+      <td>M &gt; F</td>
+      <td>Older adults (&gt;50 years)</td>
+      <td>No</td>
+      <td>Proximal and distal; predilection for: finger/wrist flexors, knee extensors</td>
+      <td>Normal or mildly increased CK (usually &lt;10× normal); anti-cN-1A antibodies; large granular lymphocytes on flow cytometry and reduced CD4/CD8 ratio with increased CD8 count</td>
+      <td>Endomysial and perivascular inflammation; ubiquitous expression of MHC-1 and HLA-DR; rimmed vacuoles; p62, LC3, TDP-43 aggregates; EM: 15–18 nm tubulofilaments; ragged red and COX-negative fibers</td>
+      <td>CD8+ T cells; macrophages; plasma cells; myeloid dendritic cells; large granular lymphocytes</td>
+      <td>None or minimal</td>
+      <td>Granular lymphocytic leukemia/lymphocytosis, sarcoidosis, sicca or Sjögren’s syndrome</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: CK, creatine kinase; cN-1A, cytosolic 5′-nucleotidase 1A; CTDs, connective tissue diseases; COX, cytochrome oxidase; DM, dermatomyositis; F, female; g, immunoglobulin; IBM, inclusion body myositis; IFN-1, type 1 interferon; ILD, interstitial lung disease; IS, immunosuppressive; M, male; MAC, membrane attack complex; MDA5, melanoma differentiation antigen; MHC-1, major histocompatibility antigen 1; MSA, myositis-specific autoantibodies; NCP2, nuclear matrix protein 2 (NXP2); NM, necrotizing myopathy; PM, polymyositis; TIF1, transcriptional intermediary factor 1. Source: Reproduced with permission from AA Amato, JA Russell (eds): Neuromuscular Disorders. 2nd ed. New York: McGraw-Hill Education; 2016.</p>
+    </div>
+    <p class="table-note"><em>Editorial note on printed Table 377-1 abbreviations:</em> Four labels appear as printed in the source table (<code>g</code> for immunoglobulin/Ig; <code>MDA5</code> without “-associated gene 5”; <code>NCP2</code> for NXP2; <code>NM</code> for IMNM). Standard forms match the chapter text above.</p>
+
+    <div class="widget" id="w-subtype-classifier">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Inflammatory Myopathy Pattern Classifier &amp; Biopsy Compartment Map</h4>
+      </div>
+      <div class="w-body"><!-- built by ch377-s1.js --></div>
+    </div>
+
+    <h3>Diagnostic Testing &amp; When to Biopsy</h3>
+    <p>When the site of the lesion cannot be localized based on history and clinical examination alone, laboratory testing is required.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="CK &amp; Serology">
+        <p>Serum creatine kinase (CK) is the most sensitive laboratory marker of muscle destruction. Not all myopathies are associated with elevated CK levels, but a markedly elevated CK (e.g., &gt;2000 U/L) is almost always due to a myopathy. A slightly elevated CK can also be seen in neurogenic disorders, however. Myositis-associated and myositis-specific antibodies (MSAs) help to distinguish subtypes of IM, as discussed below.</p>
+      </div>
+      <div class="tab" data-label="EMG / NCS &amp; MRI">
+        <p>Electromyography (EMG) and nerve conductions studies (NCS) are useful in localizing the site of the lesion but are less specific in helping to determine the actual cause of a myopathy. EMG can be useful at times in guiding what muscle to biopsy, especially if muscles typically biopsied are normal on clinical examination. Imaging skeletal muscle can be helpful in assessing muscle involvement and revealing fatty replacement, atrophy, or edema within muscle or surrounding fascia.</p>
+      </div>
+      <div class="tab" data-label="Muscle Biopsy Rules">
+        <p>A muscle biopsy is often required to definitively distinguish one myopathy from another, if there is no characteristic dermatomyositis rash or myositis specific autoantibody. However, a muscle biopsy should be performed in every case of suspected PM to exclude IBM (if not clinically apparent) and other causes of myopathy. Diagnosis of IMNM is by definition based upon histologic findings but again is not needed if a patient has clinical features and anti-3-hydroxy-3-methylglutaryl-coenzyme reductase (HMGCR) or anti–signal recognition particle (SRP) antibodies. It is important to biopsy a muscle that is clinically affected but not too weak (e.g., Medical Research Council grade 4 out of 5 in strength); otherwise, one may just see end-stage muscle. A biopsy should always be coordinated with an experienced muscle histopathology laboratory.</p>
+      </div>
+    </div>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">anti-3-hydroxy-3-methylglutaryl-coenzyme reductase (HMGCR)</span>; it should read “3-hydroxy-3-methylglutaryl-coenzyme A reductase (HMGCR)” (missing the “A”).</p>
+      <a class="source" href="https://www.uniprot.org/uniprotkb/P04035/entry">UniProtKB/Swiss-Prot P04035 (HMGCR), UniProt Consortium</a>
+    </aside>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Rule · When Biopsy Is <em>Not</em> Indicated</p>
+      <p>Patients with severe muscle pain, subjective weakness, and fatigue with normal strength and function on examination are not likely to have an IM. Polymyalgia rheumatica should be considered in older individuals with an elevated erythrocyte sedimentation rate (ESR) or C-reactive protein (CRP) but normal CK and EMG. Fibromyalgia is likely in patients with a normal laboratory workup. In general, a muscle biopsy is not indicated unless there is objective weakness, an abnormal EMG, or elevated CK.</p>
+    </aside>
+
+    <div class="reveal" data-q="You want to biopsy a patient with suspected polymyositis who has MRC grade 2/5 deltoids and grade 4/5 biceps. Which muscle should you biopsy, and why should a biopsy still be done even if CK is elevated?">
+      <p>Choose the <strong>MRC grade 4/5</strong> muscle (clinically affected but not severely weak); a grade 2/5 muscle risks showing only end-stage replacement. A biopsy is still mandatory in suspected PM to exclude clinically occult IBM and other myopathies.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="specific-disorders" data-toc="Specific Disorders">
+    <h2>Specific Disorders</h2>
+    <p><strong>How to study these five disorders:</strong> Compare each subtype along four axes—<em>who gets it and how it presents</em>, <em>CK and autoantibody profile</em>, <em>muscle biopsy compartment</em>, and <em>response to immunotherapy or malignancy risk</em>.</p>
+
+    <h3>Dermatomyositis</h3>
+    <div class="stats" aria-label="Dermatomyositis quick profile">
+      <div class="stat"><span class="n">70–80%</span><span class="l">Elevated serum CK</span></div>
+      <div class="stat"><span class="n">~15%</span><span class="l">Adult cancer risk (first 2–3 yr)</span></div>
+      <div class="stat"><span class="n">~50%</span><span class="l">Perifascicular atrophy on biopsy</span></div>
+      <div class="stat"><span class="n">70–93%</span><span class="l">5-year survival (no malignancy)</span></div>
+    </div>
+
+    <h4>Clinical Features</h4>
+    <p><strong>Key takeaway:</strong> Classic DM pairs symmetric proximal weakness with signature cutaneous lesions, but muscle and skin disease may decouple by months—or present as skin-only (amyopathic) disease.</p>
+    <p>DM manifests with symmetric, proximal greater than distal weakness along with a characteristic rash that includes the heliotrope rash (erythematous discoloration of eyelids with periorbital edema), Gottron sign (erythematous rash over the extensor surfaces of joints such as the knuckles, elbows, knees, and ankles), Gottron papules (raised erythematous rash over knuckles) (Fig. 377-1), V-sign (rash on the sun-exposed anterior neck and chest), shawl sign over the back of the neck and shoulders, nail bed telangiectasias, and subcutaneous calcium deposits. The weakness and rash usually accompany one another but can be separated by several months.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Clinical Spectrum of DM</h4>
+        <p>Furthermore, beyond “classic DM” with prominent muscle and skin manifestations, there is a spectrum of involvement such that some patients have skin-predominant disease (only with a rash called amyopathic DM, or minimal muscle disease called hypomyopathic DM), while others may present mainly with weakness and little or no visible skin changes. Patients may also have myalgias, arthralgias, dysphagia, and dysarthria.</p>
+      </div>
+      <div>
+        <h4>Skin Burden, Lungs &amp; Malignancy</h4>
+        <p>Cutaneous disease activity is highly relevant in DM; in comparison to other debilitating skin diseases including cutaneous lupus erythematosus, psoriasis, and atopic dermatitis, skin symptoms in DM patients are associated with an overall reduction in life quality. Pruritus can be especially debilitating. Dyspnea can occur from ventilatory muscle weakness or intrinsic lung involvement including interstitial lung disease (ILD), bronchopneumonia, and alveolitis. Pulmonary manifestations are often associated with anti-MDA-5 antibodies or with antisynthetase antibodies; myositis associated with the ASyS is now considered a distinct disorder (discussed below). DM can present in children (juvenile DM) or in adults. There is a higher risk for malignancy in adult-onset cases, ~15% within the first 2–3 years.</p>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-377-1">
+      <img src="../assets/img/ch377/fig377-1.png" alt="Five-panel clinical photograph composite (labeled A–E): panel A shows reddish plaques and raised papules on the dorsal knuckles and finger joints, panel B shows confluent reddish plaques over an elbow, panel C shows a V-shaped erythematous rash across the anterior neck and upper chest, panel D shows a broad erythematous rash over the posterior neck, shoulders, and upper back, and panel E shows three fingertips on the left beside a magnified nail-fold view on the right with dilated reddish capillary loops." width="992" height="937">
+      <figcaption><b>Figure 377-1</b> Cutaneous manifestations of dermatomyositis. A. Macular erythema plaques (Gottron sign) and erythematous papules (Gottron papules) on extensor surface of fingers and B. elbow. C. Macular erythema plaques over anterior neck and chest (V-sign) and D. the posterior neck, shoulder, and upper back (Shawl sign). E. Nail bed changes with dilated capillaries.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Scan extensor surfaces first (panels A–B) for Gottron papules and Gottron sign, then check sun-exposed neckline distributions (C: anterior V-sign; D: posterior shawl sign), and finish at the nailfold (E) for dilated capillary loops.</p>
+      </aside>
+    </figure>
+
+    <h4>Laboratory Features</h4>
+    <p>Serum CK levels are elevated in 70–80% of patients; in 10% of those with normal CK, serum aldolase may be increased. Antinuclear antibodies can be positive but are a nonspecific finding. The myositis-specific antibodies (MSAs) that are specific for DM include anti–complex nucleosome remodeling histone deacetylase (anti-Mi-2), anti–transcription intermediary factor 1-γ (anti-TIF1-γ), anti–melanoma differentiation-associated gene 5 (anti-MDA5), anti–nuclear matrix protein 2 (anti-NXP-2), and anti–small ubiquitin-like modifier activating enzyme (anti-SAE). These antibodies are usually associated with characteristic clinical features, and recent studies suggest that they are also directly involved in the pathogenesis of DM.</p>
+
+    <div class="widget" id="w-dm-msa-lab">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>DM Myositis-Specific Autoantibody (MSA) Phenotype Explorer</h4>
+      </div>
+      <div class="w-body"><!-- built by ch377-s1.js --></div>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <span class="tag">15–20% of DM</span>
+        <h4>Anti-Mi-2</h4>
+        <p>Mi-2 antibodies are found in 15–20% of patients with DM and are typically associated with an acute onset, a florid rash, and prominent weakness but a good response to therapy and a favorable prognosis.</p>
+      </div>
+      <div class="card">
+        <span class="tag">10–20% · ≤65% CADM</span>
+        <h4>Anti-MDA5</h4>
+        <p>Anti-MDA5 antibodies are found in 10–20% of DM patients and up to 65% of patients with clinically amyopathic DM. This antibody is associated with palmar rash, severe skin ulcerations from ischemia, and rapidly progressive ILD.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Cancer Alert</span>
+        <h4>Anti-TIF1-γ (p155)</h4>
+        <p>Anti-TIF1-γ, also known as p155, antibodies are found in adult cancer-associated DM with an 89% specificity and 70% sensitivity. Thus, enhanced vigilance for underlying cancer is especially important in these patients.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Up to 17% of DM</span>
+        <h4>Anti-NXP-2</h4>
+        <p>Anti-NXP-2 antibodies are found in as many as 17% of patients with DM and are also associated with calcinosis, subcutaneous edema, distal weakness, and dysphagia, as well as with cancer.</p>
+      </div>
+      <div class="card">
+        <span class="tag">1.5–8% of DM</span>
+        <h4>Anti-SAE</h4>
+        <p>Anti-SAE antibodies are present in 1.5–8% of DM and are associated with an underlying cancer in 14–57% of patients. Most manifest with a skin rash alone, and CK is often normal, but approximately one-third of patients have elevated aldolase levels. ILD can also be seen in anti-SAE DM, but unlike anti-MDA-5 amyopathic DM, the ILD is usually mild.</p>
+      </div>
+    </div>
+
+    <aside class="callout def">
+      <p class="callout-title">EMG &amp; Skeletal Muscle MRI in DM</p>
+      <p>EMG of weak muscles shows increased insertional and spontaneous activity in the form of positive sharp waves and fibrillation potentials, or complex repetitive discharges along with early recruitment of small-amplitude, short-duration, polyphasic motor units. These findings are nonspecific and can also be seen in other myopathies. Skeletal muscle magnetic resonance imaging (MRI muscle) reveals edema in affected muscles and sometimes more specific findings of abnormalities of fascia suggesting fasciitis.</p>
+    </aside>
+
+    <h4>Histopathology and Pathogenesis</h4>
+    <p><strong>Key takeaway:</strong> Perifascicular atrophy is classic yet present in only ~50% of biopsies; MxA immunostaining is far more sensitive and points directly to type I interferon (IFN-β) toxicity.</p>
+    <p>The characteristic histopathologic abnormality on muscle biopsy is perifascicular atrophy (Fig. 377-2A); however, this finding is present in perhaps only 50% of patients. Immunohistochemical staining for myxovirus resistance protein A (MxA) is diagnostically more sensitive and highly specific (Fig. 377-2B). The inflammatory cell infiltrate is predominantly perivascular and located in the perimysium and is composed primarily of macrophages, B cells, and plasmacytoid dendritic cells. Recent studies have highlighted some variability in histologic abnormalities associated with different MSAs. Skin biopsies reveal cell-poor interface dermatitis, which is analogous to the perifascicular atrophy in that the basal layer of keratinocytes is most damaged; the inflammatory infiltrate is typically absent or minimal and, when present, is located mainly at the border zone of the dermis and epidermis.</p>
+
+    <details class="more">
+      <summary>Pathogenesis shift: why type I IFN (IFN-β) replaces the classic complement-ischemia hypothesis <span class="hint">open mechanism</span></summary>
+      <div class="body">
+        <p>The pathogenesis of DM was traditionally attributed to an antibody-mediated attack on endothelial cells, followed by complement-mediated destruction of capillaries and watershed ischemia of muscle fibers. However, subsequent studies suggest that this is not likely the case. Immunoglobulin deposition is largely absent on endothelial cells, and complement deposition may be a secondary phenomenon. There is increasing evidence that the microvasculopathy and skin and muscle damage associated with DM are primarily due to toxicity from type I interferon (IFN)–mediated pathways, most likely IFN-β. As mentioned, there is increasing evidence that the MSAs are directly pathogenic. For example, anti-Mi-2 antibodies appear to be capable of entering myonuclei and inhibiting the CHD4/NuRD complex in the nucleosome.</p>
+      </div>
+    </details>
+
+    <figure class="fig" id="fig-377-2">
+      <img src="../assets/img/ch377/fig377-2.png" alt="Two side-by-side muscle biopsy micrographs (labeled A and B): panel A (H&amp;E stain) shows muscle fascicles with thin layers of small, darker atrophic fibers along the edges bordering pale pink connective tissue (black arrows), and panel B (immunohistochemical stain with scale bar labeled 100 μm and label P58 / MxA) shows dark brown staining of peripheral myofibers decreasing toward the interior (white arrows) and along capillaries (white arrowheads)." width="1006" height="405">
+      <figcaption><b>Figure 377-2</b> Perifascicular atrophy and myxovirus resistance protein A (MxA) expression in dermatomyositis. A. Perifascicular myofibers (black arrows) bordering on disrupted perimysial connective tissue are atrophic and basophilic on hematoxylin and eosin (H&amp;E) stains. B. Perifascicular myofibers (white arrows) show intense staining for MxA protein along a gradient from superficial to deep; all capillaries show intense MxA expression (white arrowheads).</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Compare the edge of each fascicle against its interior: in A (H&amp;E), smaller darker atrophic fibers line the perimysial border (black arrows); in B, brown MxA stain intensifies from deep to superficial myofibers (white arrows) and lights up capillaries throughout (white arrowheads).</p>
+      </aside>
+    </figure>
+
+    <h4>Prognosis</h4>
+    <p>In the absence of malignancy, prognosis is generally favorable in patients with DM, with 5-year survival rates ranging from 70 to 93%. Poor prognostic features are increased age, associated ILD, cardiac disease, and late or previous inadequate treatment.</p>
+
+    <div class="reveal" data-q="Both anti-MDA5 DM and anti-SAE DM can present with prominent skin rash, normal CK, and ILD. How do their ILD severity and cancer risk differ?">
+      <p><strong>Anti-MDA5 DM</strong> (up to 65% of clinically amyopathic DM) causes palmar rash, ischemic skin ulcerations, and <strong>rapidly progressive ILD</strong>. <strong>Anti-SAE DM</strong> causes cancer in 14–57%, elevated aldolase in about one-third despite often normal CK, and <strong>usually mild ILD</strong>.</p>
+    </div>
+
+    <h3>Polymyositis</h3>
+    <aside class="callout pitfall">
+      <p class="callout-title">Key Distinction · Idiopathic PM Is Rare</p>
+      <p>PM is a diagnosis of exclusion after ruling out rash (DM), antisynthetase antibodies (ASyS), necrotizing myopathy (IMNM), IBM, overlap CTDs, and muscular dystrophies with inflammation.</p>
+    </aside>
+
+    <h4>Clinical Features</h4>
+    <p>PM is a heterogenous group of disorders that usually presents with symmetric and proximal weakness that worsens over several weeks to months. As with DM, there can be associated heart, lung, and joint involvement as well as an increased risk of cancer. Some epidemiologic studies suggest that the risk of cancer in PM is less than that in DM, but these older series likely included patients with IBM and dystrophies with inflammation who were misdiagnosed as having PM.</p>
+
+    <h4>Laboratory Features</h4>
+    <p>CK levels are always elevated in uncontrolled PM. A normal CK should alert clinicians to the possibility of IBM. EMG and skeletal muscle imaging can be abnormal, but the findings are not specific (Fig. 377-3).</p>
+
+    <figure class="fig" id="fig-377-3">
+      <img src="../assets/img/ch377/fig377-3.png" alt="Axial grayscale MRI of both thighs showing prominent bright white signal bilaterally in the anterior midline rectus femoris muscles compared with darker surrounding muscles, along with patchy bright signal in the lateral anterior and posterior compartments and thin bright rims along fascia." width="1004" height="462">
+      <figcaption><b>Figure 377-3</b> Skeletal muscle magnetic resonance imaging (MRI) with short T1 inversion recovery (STIR) imaging in polymyositis. MRI of the thigh demonstrates bright signal indicative of edema/inflammation, particularly in the rectus femoris muscle. This contrasts with MRI in inclusion body myositis in which there is more selective involvement of the vastus lateralis and medialis with relative sparing of the rectus femoris (see Fig. 377-7F and G).</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Bright white STIR signal reflects edema/inflammation. Focus on the anterior midline thigh muscle (rectus femoris): it glows brightly here in PM—the exact opposite of IBM (Fig. 377-7F–G), which spares rectus femoris while targeting vastus lateralis and medialis.</p>
+      </aside>
+    </figure>
+
+    <h4>Histopathology and Pathogenesis</h4>
+    <p>Because PM is a heterogeneous category, muscle pathology varies substantially. Most often, patients with nonspecific inflammatory cells present in perimysial more often than endomysial locations have been categorized as PM. A small minority of patients have a mononuclear inflammatory infiltrate that surrounds fibers with sarcolemmal expression of major histocompatibility complex (MHC-I) molecules (Fig. 377-4).</p>
+    <p>There is debate as to whether a true invasion of myofibers occurs in PM or rather always indicates IBM. The inflammatory infiltrate predominantly consists of CD8+ T cells and macrophages located in the endomysial, perimysial, and perivascular regions. PM is heterogeneous, and its varied forms of pathogenesis are poorly understood.</p>
+
+    <figure class="fig" id="fig-377-4">
+      <img src="../assets/img/ch377/fig377-4.png" alt="Single red-pink and purple muscle biopsy micrograph showing polygonal muscle fibers in cross-section surrounded by dense clusters of small dark purple mononuclear cells within the endomysium alongside a pale diagonal connective tissue septum." width="708" height="474">
+      <figcaption><b>Figure 377-4</b> Pathology of polymyositis. Muscle biopsy demonstrates endomysial infiltrates surrounding nonnecrotic muscle fibers.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Notice where the dark purple lymphocytes sit: tucked <em>between</em> intact pink polygonal muscle fibers inside the fascicle (endomysium), rather than clustered mainly along the outer perimysial border as in DM (Fig. 377-2).</p>
+      </aside>
+    </figure>
+
+    <h4>Prognosis</h4>
+    <p>Most patients with PM improve with immunotherapies but usually require lifelong treatment. Some retrospective studies suggest that PM does not respond as well as DM to these therapies. However, many of these older series of “PM” likely included patients who actually had IMNM, IBM, or other myopathies (including muscular dystrophies) that do not respond to immunotherapies. As in DM, poor prognostic features are cancer, increased age, lung or cardiac involvement, and late or previously inadequate treatment.</p>
+
+    <div class="reveal" data-q="Why might older retrospective series suggest that polymyositis responds less well to immunotherapy than dermatomyositis?">
+      <p>Many older “PM” cohorts likely included misclassified patients with <strong>IMNM, IBM, or muscular dystrophies with inflammation</strong>—disorders that respond poorly or not at all to standard immunotherapies—diluting the apparent response rate of true PM.</p>
+    </div>
+
+    <h3>Overlap Syndromes</h3>
+    <p>The term <i>overlap syndrome</i> is applied when an inflammatory myopathy is associated with other well-defined connective tissue diseases (CTDs) such as scleroderma, mixed connective tissue disease (MCTD), Sjögren’s syndrome, systemic lupus erythematosus (SLE), or rheumatoid arthritis. Overlap syndromes are usually responsive to immunotherapies. The exception is Sjogren’s syndrome with coexisting IBM.</p>
+
+    <div class="reveal" data-q="A patient with a known diagnosis of Sjögren’s syndrome develops progressive, steroid-refractory weakness. Why does this overlap case break the usual rule for CTD-associated myositis?">
+      <p>Although most overlap syndromes respond to immunotherapy, <strong>Sjögren’s syndrome with coexisting IBM</strong> is the notable exception—and a normal CK or finger flexor/quadriceps weakness should immediately prompt evaluation for IBM rather than escalating steroids.</p>
+    </div>
+    <h3>Immune-Mediated Necrotizing Myopathy</h3>
+    <div class="stats" aria-label="IMNM quick profile">
+      <div class="stat"><span class="n">&gt;10×</span><span class="l">Serum CK elevation (typical)</span></div>
+      <div class="stat"><span class="n">M = F</span><span class="l">Sex distribution (child &amp; adult)</span></div>
+      <div class="stat"><span class="n">2 Abs</span><span class="l">Anti-HMGCR &amp; anti-SRP</span></div>
+      <div class="stat"><span class="n">IVIG</span><span class="l">Often effective monotherapy (HMGCR)</span></div>
+    </div>
+
+    <h4>Clinical Features</h4>
+    <p>IMNM, or autoimmune necrotizing myopathy, is characterized by the acute or insidious onset of symmetric, proximal more than distal weakness. Dysphagia, dysarthria, or myalgia may occur. Patients may have an underlying CTD (usually scleroderma or MCTD) or cancer (paraneoplastic necrotizing myopathy), or the condition may be idiopathic.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Anti-HMGCR Myopathy</h4>
+        <p>There are at least two distinct forms of IMNM associated with specific autoantibodies (anti-HMGCR and anti-SRP). Anti-HMGCR myopathy can be seen in patients receiving statins, inhibitors of HMGCR, particularly in those aged &gt;50 years. However, anti-HMGCR myopathy can develop in children and young adults without a history of statin use and can mimic a limb girdle muscular dystrophy. Unlike the more common “toxic” myopathy associated with statin use, anti-HMGCR myopathy does not improve when statins are discontinued.</p>
+      </div>
+      <div>
+        <h4>Anti-SRP Myopathy</h4>
+        <p>Anti-SRP myopathies are notable for the presence of anti-SRP antibodies and a typically subacute, aggressive, and relatively refractory course.</p>
+      </div>
+    </div>
+
+    <h4>Laboratory Features</h4>
+    <p>CK levels are markedly elevated (usually &gt;10 × normal) in IMNM and are associated with titers of anti-HMGCR or anti-SRP antibodies. EMG often shows increased insertional and spontaneous activity, including myotonic discharges. Skeletal muscle imaging findings are nonspecifically abnormal.</p>
+
+    <h4>Histopathology and Pathogenesis</h4>
+    <p>Muscle biopsies reveal multifocal necrotic and regenerating muscle fibers with a paucity of inflammatory cells (Fig. 377-5). However, some patients with anti-HMGCR myopathy have endomysial, macrophage-predominant infiltrates similar to what is seen in PM. Overexpression of MHC-I and membrane attack complex (MAC) molecules may be evident on sarcolemma of nonnecrotic fibers, and MAC deposition present on capillaries.</p>
+
+    <aside class="callout evidence">
+      <p class="callout-title">Mechanistic Clue · Not Primarily Complement Driven</p>
+      <p>The pathogenesis of IMNM is not completely understood and likely varies depending on subtype. A trial of a complement inhibitor in both anti-HMGCR and anti-SRP myopathies failed to demonstrate any efficacy, so IMNM in these subtypes does not appear to be primarily complement driven. Interestingly, pathogenic biallelic variants in the <i>HMGCR</i> gene result in proximal weakness, myalgias, high CK, and dystrophic changes on skeletal muscle MRI and biopsies. Recent studies suggest that HMGCR antibodies may bind to the receptor on the sarcolemma and lead to accumulation of acetyl-CoA and subsequently an increase in lipids within muscle fibers. Recent studies also suggest that anti-SRP antibodies are directly causal to the associated IMNM.</p>
+    </aside>
+
+    <figure class="fig" id="fig-377-5">
+      <img src="../assets/img/ch377/fig377-5.png" alt="Single pink-and-purple muscle biopsy micrograph (yellow scale bar labeled 100 μm at bottom right) showing pink muscle fibers of varying sizes with scattered pale or fragmented fibers containing small dark purple cells, surrounded by largely intact fibers with sparse intervening cells elsewhere." width="708" height="534">
+      <figcaption><b>Figure 377-5</b> Pathology of immune-mediated necrotizing myopathy. Muscle biopsy demonstrates scattered necrotic fibers with inflammatory infiltrate confined to those fibers undergoing myophagocytosis along with a few regenerating fibers.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Unlike PM (Fig. 377-4), the intact pink fibers sit largely free of surrounding lymphocytes. Small dark purple nuclei cluster strictly <em>inside</em> the scattered pale, dying fibers undergoing macrophage phagocytosis (myophagocytosis).</p>
+      </aside>
+    </figure>
+
+    <h4>Prognosis</h4>
+    <p>Anti-HMGCR myopathy is often responsive to intravenous immunoglobulin (IVIG) monotherapy. However, anti-SRP myopathy and seronegative IMNM are generally much more difficult to treat, and aggressive immunotherapy is usually required. The progressive course despite immunotherapy and the marked weakness with atrophy can lead to a misdiagnosis of a limb girdle muscular dystrophy. There may be an increased incidence of cancer in patients with anti-HMGCR myopathy; thus, patients should undergo a malignancy workup.</p>
+
+    <div class="reveal" data-q="A 66-year-old man on atorvastatin presents with symmetric proximal weakness and CK 18× normal that worsens 3 months after stopping the statin. What distinguishes his diagnosis from ordinary toxic statin myopathy?">
+      <p><strong>Anti-HMGCR IMNM</strong> fails to improve after statin discontinuation and shows high titers of anti-HMGCR antibodies (often responsive to IVIG monotherapy). Ordinary “toxic” statin myopathy resolves once the drug is stopped.</p>
+    </div>
+
+    <h3>Antisynthetase Syndrome</h3>
+    <p><strong>Key takeaway:</strong> ASyS accounts for the single most common MSA family (25–35% of myositis), is driven more by IFN-γ than type I IFN, and carries a major burden of ILD without an apparent increase in malignancy risk.</p>
+
+    <h4>Clinical Features</h4>
+    <p>The presence of myositis, nonerosive arthritis, ILD, Raynaud’s phenomenon, mechanic hands, and fever associated with antibodies against aminoacyl-tRNA synthetase constitute the ASyS. Some patients have an erythematous rash, and muscle biopsies share histopathologic features of DM, which likely accounts for many of these patients being classified as having DM.</p>
+
+    <div class="acronym" aria-label="Six hallmark features of antisynthetase syndrome">
+      <div><span class="letter">M</span><div class="body"><b>Myositis</b>Symmetric proximal weakness with elevated CK; biopsy highlights perimysial damage.</div></div>
+      <div><span class="letter">A</span><div class="body"><b>Arthritis</b>Nonerosive arthritis associated with ASyS.</div></div>
+      <div><span class="letter">I</span><div class="body"><b>ILD</b>Interstitial lung disease (reduced FVC/DLCO, honeycomb CT); often drives aggressive early treatment.</div></div>
+      <div><span class="letter">R</span><div class="body"><b>Raynaud’s</b>Raynaud’s phenomenon (one of the six hallmark features of ASyS).</div></div>
+      <div><span class="letter">M</span><div class="body"><b>Mechanic hands</b>Mechanic hands (classic ASyS feature; some patients also have an erythematous rash).</div></div>
+      <div><span class="letter">F</span><div class="body"><b>Fever</b>Fever (one of the six hallmark features of ASyS).</div></div>
+    </div>
+
+    <h4>Laboratory Features</h4>
+    <p>Antibodies against aminoacyl-tRNA synthetases are the most common MSA, present in 25–35% of patients with myositis. These include anti-Jo-1 (histidyl), anti-PL-7 (threonyl), anti-PL-12 (alanyl), anti-EJ (glycyl), anti-OJ (isoleucyl), anti-KS (asparaginyl), anti-Ha (tyrosyl), anti-Zo (phenylalanyl), and other less common antibodies. The most common aminoacyl-tRNA synthetase antibody is anti-Jo-1.</p>
+
+    <div class="flip-grid" aria-label="Aminoacyl-tRNA synthetase antibody pairings">
+      <div class="flip"><div class="front">Anti-Jo-1</div><div class="back">Histidyl-tRNA synthetase (most common ASyS antibody)</div></div>
+      <div class="flip"><div class="front">Anti-PL-7</div><div class="back">Threonyl-tRNA synthetase</div></div>
+      <div class="flip"><div class="front">Anti-PL-12</div><div class="back">Alanyl-tRNA synthetase</div></div>
+      <div class="flip"><div class="front">Anti-EJ</div><div class="back">Glycyl-tRNA synthetase</div></div>
+      <div class="flip"><div class="front">Anti-OJ</div><div class="back">Isoleucyl-tRNA synthetase</div></div>
+      <div class="flip"><div class="front">Anti-KS</div><div class="back">Asparaginyl-tRNA synthetase</div></div>
+      <div class="flip"><div class="front">Anti-Ha</div><div class="back">Tyrosyl-tRNA synthetase</div></div>
+      <div class="flip"><div class="front">Anti-Zo</div><div class="back">Phenylalanyl-tRNA synthetase</div></div>
+    </div>
+
+    <p>CK is usually elevated in patients with ASyS and myositis. Those with ILD demonstrate reduced forced vital capacity and diffusion capacity on pulmonary function tests. Spiral chest computed tomography (CT) scans are best at demonstrating the honeycomb pattern of ILD. Skeletal muscle MRI and EMG show abnormalities similar to DM, PM, and IMNM.</p>
+
+    <h4>Histopathology and Pathogenesis</h4>
+    <p>Muscle biopsies demonstrate a predilection for perimysial damage including perimysial fragmentation and staining with alkaline phosphatase (Fig. 377-6), plasmacytoid dendritic cells and macrophages in the perimysium and around blood vessels, and MAC deposition on capillaries. Also similar to DM, there is perifascicular muscle fiber damage, but with ASyS, there is more perifascicular muscle fiber necrosis compared to DM, in which perifascicular atrophy is more prominent. MHC-I, MHC-II (HLA-DR), and MAC deposits on muscle fibers may be seen on sarcolemma of perifascicular muscle fibers. The HLA-DR expression on muscle fibers suggests that ASyS is more driven by gamma-IFN than type 1 IFN. Recent studies suggest that the various antibodies may be directly pathogenic by binding to specific aminoacyl-tRNA synthetases thereby impairing protein synthesis. More work needs to be done to confirm these observations.</p>
+
+    <figure class="fig" id="fig-377-6">
+      <img src="../assets/img/ch377/fig377-6.png" alt="Three-panel muscle biopsy micrograph composite (labeled A–C): panel A (top, H&amp;E stain, scale bar labeled 100.00 μm) shows pink muscle fibers separated by a wide pale fragmented connective tissue band (thick black arrow) with small atrophic fibers and nuclei at the border (thin black arrow); panel B (bottom left) shows a bright red band staining the perimysial connective tissue (black arrowhead); panel C (bottom right) shows brown ring-like membranous immunostaining around clustered peripheral muscle fibers (open black arrow)." width="1004" height="814">
+      <figcaption><b>Figure 377-6</b> Pathology of myositis with anti-Jo-1 antibodies (antisynthetase syndrome). A. Perifascicular/perimysial muscle fiber atrophy and necrosis (thin arrow) associated with perimysial connective tissue is edematous and fragmented in appearance (thick arrow), hematoxylin and eosin stain. B. The perimysial connective tissue intensely stains red with alkaline phosphatase stain (arrowhead). C. Immunostaining demonstrates deposition of membrane attack complex (MAC) deposits on the sarcolemma of nonnecrotic perifascicular muscle fibers (open arrow).</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Check all three stains together: A shows edematous, frayed perimysium (thick arrow) beside perifascicular necrosis/atrophy (thin arrow); B turns that damaged perimysium bright red on alkaline phosphatase (arrowhead); C highlights brown MAC rings on intact perifascicular sarcolemma (open arrow).</p>
+      </aside>
+    </figure>
+
+    <h4>Prognosis</h4>
+    <p>Most patients respond to treatment, although ASyS can be difficult to treat, in particular for patients with interstitial lung disease. Aggressive treatment, often with early rituximab, is warranted in such cases. There does not appear to be an increased risk of malignancy.</p>
+
+    <div class="reveal" data-q="Both DM and ASyS damage the perifascicular border. What biopsy and interferon-pathway findings tell them apart?">
+      <p><strong>ASyS</strong> shows <em>perimysial fragmentation</em> (bright red on alkaline phosphatase), more <em>perifascicular necrosis</em> than atrophy, and sarcolemmal <strong>HLA-DR (MHC-II)</strong> driven more by <strong>IFN-γ</strong>. <strong>DM</strong> favors perifascicular <em>atrophy</em> and strong <strong>MxA</strong> expression driven by type I IFN (<strong>IFN-β</strong>).</p>
+    </div>
+
+    <h3>Inclusion Body Myositis</h3>
+    <div class="stats" aria-label="Inclusion body myositis quick profile">
+      <div class="stat"><span class="n">&gt;50 yr</span><span class="l">Typical age of onset (M &gt; F)</span></div>
+      <div class="stat"><span class="n">&lt;10×</span><span class="l">CK normal or mildly elevated</span></div>
+      <div class="stat"><span class="n">20–30%</span><span class="l">Biopsies lacking rimmed vacuoles</span></div>
+      <div class="stat"><span class="n">10–15 yr</span><span class="l">Typical time to scooter/wheelchair</span></div>
+    </div>
+
+    <h4>Clinical Features</h4>
+    <p>IBM usually manifests in patients over the age of 50 years and is slightly more common in men than women. It is associated with slowly progressive weakness and muscle atrophy that has a predilection for early involvement of the wrist and finger flexors in the arms and quadriceps in the legs (Fig. 377-7). Weakness is often asymmetric. Dysphagia is common and rarely can be the presenting feature. These clinical features can help distinguish IBM from PM and other forms of myopathy. The mean duration from onset of symptoms to use of wheelchair or scooter is ~15 years. There is no known increase in risk of malignancy.</p>
+
+    <figure class="fig" id="fig-377-7">
+      <img src="../assets/img/ch377/fig377-7.png" alt="Seven-panel clinical photograph and MRI composite (labeled A–G): panels A–C show hands attempting to make fists with progressive inability to flex fingers (black arrows) while metacarpophalangeal joints remain bent in panel C; panel D shows bilateral narrowing of the ventral forearms (black arrows); panel E shows medial thigh hollowing (black arrows); panels F and G show axial grayscale thigh MRIs comparing relatively preserved anterior medial thigh muscle in F (white arrows) with pale replacement in G (white arrows)." width="1170" height="589">
+      <figcaption><b>Figure 377-7</b> Muscle manifestations of inclusion body myositis (IBM; A–C). Finger flexor weakness can be (A) subtle and multifocal (black arrows), (B) moderate, or (C) severe. Note that even with complete paralysis of deep and superficial finger flexors, metacarpophalangeal joint flexion (arrows) is often maintained due to preservation of lumbricals. D. Ventral forearm atrophy (arrows). E. Atrophy of medial thighs due to loss of vastus medialis (arrows). F. Early IBM, with relatively preserved vastus medialis (arrows), in contrast to (G) advanced IBM with marked fibrous replacement of vastus medialis (arrows).</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Ask the patient to curl fingertips into the palm (A–C): distal finger flexors fail while lumbricals keep MCP joints bent. Look next for scooped ventral forearms (D) and medial thigh hollowing (E). On thigh MRI (F→G), vastus medialis undergoes pale fibrous replacement while rectus femoris stays spared—compare directly with PM in Fig. 377-3.</p>
+      </aside>
+    </figure>
+
+    <h4>Laboratory Features</h4>
+    <p>CK levels can be normal or only slightly elevated (usually &lt;10 times normal). Antibodies targeting cytosolic 5′-nucleotidase 1A (cN-1A) are detected in the blood in a third to more than two-thirds of IBM patients and are a highly specific diagnostic biomarker for IBM among patients with myopathy. Other blood biomarkers for IBM include the presence of an abnormal population of large granular lymphocytes on flow cytometry and a reduced CD4/CD8 ratio with an increased CD8 count.</p>
+
+    <aside class="callout pearl">
+      <p class="callout-title">EMG &amp; MRI Traps in IBM</p>
+      <p>Needle EMG may demonstrate large-amplitude, long-duration motor unit potentials that can be misinterpreted as neurogenic but reflect the chronicity of the myopathy. Muscle MRI may show a predilection for involvement of the flexor digitorum profundus in the arms and the vastus medialis and lateralis muscles with sparing of the rectus femoris muscle.</p>
+    </aside>
+
+    <h4>Histopathology and Pathogenesis</h4>
+    <p>Muscle biopsies demonstrate endomysial inflammatory infiltrates predominantly composed of highly differentiated CD8+ CD57+ T cells that express killer cell lectin-like receptor G1 (KLRG1) molecules, plus macrophages, that surround and invade nonnecrotic muscle fibers expressing MHC-I and MHC-II on the sarcolemma, along with fibers with rimmed vacuoles, cytochrome oxidase (COX)–negative fibers, and inclusions on light or electron microscopy (Fig. 377-8).</p>
+
+    <div class="compare">
+      <div>
+        <h4>Key Stains When Vacuoles Are Absent</h4>
+        <p>The inclusions contain beta-sheet misfolded proteins (amyloid) but are difficult to appreciate with routine Congo red stain (they are seen on frozen but not paraffin sections). Immunostaining for p62 appears to be the most sensitive stain for detection of these inclusions. Importantly, rimmed vacuoles may not be seen in as many as 20–30% of muscle biopsies. In such cases, the presence of mitochondrial abnormalities (ragged red and COX-negative fibers) and immunostaining demonstrating p62 inclusions are helpful in distinguishing IBM from PM (aside from the clinical pattern of muscle weakness).</p>
+      </div>
+      <div>
+        <h4>TDP-43 Extrusion &amp; Neurodegeneration Link</h4>
+        <p>Immunostaining also demonstrates that TAR DNA-binding protein 43 (TDP-43), an intranuclear RNA/DNA-binding protein involved in the regulation of RNA processing, is extruded from the myonuclei in IBM. This is similar to what is found in neurons of patients with neurodegenerative disorders such as frontotemporal dementia (Chap. 443) and amyotrophic lateral sclerosis (Chap. 448).</p>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-377-8">
+      <img src="../assets/img/ch377/fig377-8.png" alt="Four-panel microscopy composite (labeled A–D): panel A (H&amp;E stain) shows pink muscle fibers containing small clear vacuoles with dark rims and a small eosinophilic inclusion (black arrow); panel B (brown enzymatic stain) shows dark brown fibers mixed with pale unstained fibers; panel C (immunohistochemical stain) shows a pale round muscle fiber with a discrete dark brown peripheral deposit (thick black arrow) and a smaller brown spot in a neighboring fiber; panel D (black-and-white electron micrograph) shows a nucleus filled with fine crisscrossing filamentous structures." width="1004" height="798">
+      <figcaption><b>Figure 377-8</b> Pathology of inclusion body myositis. A. Scattered muscle fibers with rimmed vacuoles and rare fibers with eosinophilic inclusions (arrow), hematoxylin and eosin stain. B. Cytochrome oxidase stain demonstrates an increased number of pale-staining or COX-negative muscle fibers. C. Cytoplasmic inclusions stain positive with p62 within a muscle fiber (thick arrow). D. Electromicroscopy reveals 15- to 21-nm tubulofilamentous inclusions within a myonucleus.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Check all four hallmarks across A–D: clear vacuoles with dark granular rims plus eosinophilic inclusion on H&amp;E (A), pale unstained COX-negative fibers standing out amid normal brown fibers (B), discrete dark brown cytoplasmic p62 aggregates (C), and nuclear crisscrossing 15- to 21-nm tubulofilaments on EM (D). Note: Table 377-1 prints 15–18 nm for these tubulofilaments, while this figure caption prints 15- to 21-nm.</p>
+      </aside>
+    </figure>
+
+    <details class="more">
+      <summary>Pathogenesis deep dive: autoimmune T cells, ER stress, autophagy &amp; cryptic exons <span class="hint">open mechanism</span></summary>
+      <div class="body">
+        <p>The pathogenesis of IBM is poorly understood. The prominent adaptive immune system abnormalities related to T-cell inflammation and the presence of a relatively specific autoantibody against a muscle protein indicate an autoimmune attack on muscle. The chronic and highly inflammatory environment within muscles in IBM may alter protein synthesis and degradation pathways in part via aberrant immunoproteasome expression. Additional histologic features, typically referred to as “degenerative,” include aggregation of various proteins including markers of endoplasmic reticulum (ER) stress and autophagy (e.g., p62 and LC3). Involvement of ER stress and autophagy has also been observed in other autoimmune diseases, such as primary biliary cholangitis (PBC), inflammatory bowel disease, and ankylosing spondylitis, some of which can be highly refractory to immunotherapy. As noted above, TDP-43, which is important for normal splicing of messenger RNA, is extruded from myonuclei in IBM; loss of TDP-43–mediated splicing repression likely leads to abnormal inclusion of cryptic exons in skeletal muscle and aberrant translation of muscle proteins. Whether this tissue damage results directly from a pathogenic immune response or a secondary neurodegenerative process is unclear at this time.</p>
+      </div>
+    </details>
+
+    <h4>Prognosis</h4>
+    <p>The myopathy is slowly progressive and is not typically responsive to immunotherapies. Most patients require a scooter or wheelchair within 10–15 years of onset of symptoms.</p>
+
+    <div class="widget" id="w-biopsy-matcher">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Practice</span>
+        <h4>Myositis Histopathology &amp; MRI Pattern Matcher</h4>
+      </div>
+      <div class="w-body"><!-- built by ch377-s1.js --></div>
+    </div>
+
+    <div class="reveal" data-q="A 63-year-old man has asymmetric finger flexor weakness, CK 2× normal, and a biopsy showing endomysial CD8+ T-cell inflammation with NO rimmed vacuoles. Does the absence of rimmed vacuoles rule out IBM?">
+      <p><strong>No.</strong> Rimmed vacuoles are absent in as many as <strong>20–30%</strong> of IBM muscle biopsies. Look for mitochondrial abnormalities (<strong>ragged red and COX-negative fibers</strong>), <strong>p62</strong>-positive inclusions, extruded <strong>TDP-43</strong>, anti-cN-1A antibodies, and the classic clinical/MRI pattern (spared rectus femoris, involved vastus medialis/lateralis &amp; FDP).</p>
+    </div>
+  </section>
+
+  <section class="sec" id="treatment-of-inflammatory-myopathies" data-toc="Treatment">
+    <h2>Treatment of Inflammatory Myopathies (Table 377-2)</h2>
+    <p><strong>Key takeaway:</strong> Match treatment to subtype—DM, PM, ASyS, and IMNM respond to immunotherapy anchored by high-dose glucocorticoids (with early steroid-sparing agents for severe disease or steroid risk), whereas IBM relies on rehabilitation and dysphagia care.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Treatable IMs (DM, PM, ASyS, IMNM)</h4>
+        <p>DM, PM, ASyS, and IMNM are typically responsive to immunotherapy. High-dose glucocorticoids are considered the first-line treatment. There is uncertainty regarding when to start second-line agents (e.g., methotrexate, azathioprine, mycophenolate, immunoglobulin, or rituximab). The clinician must weigh with the patient the increased risks of immunosuppression versus possible benefits (e.g., faster improvement, steroid-sparing effects, and/or avoidance of morbidities associated with long-term glucocorticoid use).</p>
+      </div>
+      <div>
+        <h4>Refractory Exceptions (IMNM &amp; IBM)</h4>
+        <p>Many patients with IMNM do not respond to prednisone alone or even prednisone plus a second-line agent in combination. Many require triple therapy with prednisone, methotrexate, and IVIG and, if this fails, rituximab. In our experience and that of others, anti-HMGCR myopathy often responds to monotherapy with IVIG.</p>
+        <p>Unfortunately, IBM does not typically respond to any known immunotherapy. The mainstay of treatment is physical and occupational therapy to improve function, and swallowing therapy (and sometimes esophageal dilation or cricopharyngeal myotomy) in those with dysphagia.</p>
+      </div>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">Authors’ Strategy · When to Add a Second-Line Agent Up Front</p>
+      <p>It is our general practice to start a second-line agent (typically methotrexate) with glucocorticoids in patients with severe weakness or other organ system involvement (e.g., myocarditis, ILD), those with increased risk of steroid complications (e.g., diabetics, osteoporosis, or postmenopausal women), and patients with IMNM who are known to have difficult-to-treat myositis. When treatment is initiated with prednisone alone, a second-line agent is added in patients who fail to significantly improve after 2–4 months of treatment or in those who cannot be tapered to a low dose of prednisone.</p>
+    </aside>
+
+    <div class="table-block" id="table-377-2">
+      <p class="table-cap"><span class="t-label">Table 377-2</span><span class="t-title">Immunotherapies for Inflammatory Myopathies</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th scope="col">THERAPY</th>
+      <th scope="col">ROUTE</th>
+      <th scope="col">DOSE</th>
+      <th scope="col">SIDE EFFECTS</th>
+      <th scope="col">MONITOR</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <th scope="row">Prednisone</th>
+      <td>Oral</td>
+      <td>0.75–1.5 mg/kg per day to start</td>
+      <td>Hypertension, fluid and weight gain, hyperglycemia, hypokalemia, cataracts, gastric irritation, osteoporosis, infection, aseptic femoral necrosis</td>
+      <td>Weight, blood pressure, serum glucose/potassium, cataract formation</td>
+      </tr>
+      <tr>
+      <th scope="row">Methylprednisolone</th>
+      <td>Intravenous</td>
+      <td>1 g in 100 mL/normal saline over 1–2 h, daily or every other day for 3–6 doses</td>
+      <td>Arrhythmia, flushing, dysgeusia, anxiety, insomnia, fluid and weight gain, hyperglycemia, hypokalemia, infection</td>
+      <td>Heart rate, blood pressure, serum glucose/potassium</td>
+      </tr>
+      <tr>
+      <th scope="row">Azathioprine</th>
+      <td>Oral</td>
+      <td>2–3 mg/kg per day; single a.m. dose</td>
+      <td>Flu-like illness, hepatotoxicity, pancreatitis, leukopenia, macrocytosis, neoplasia, infection, teratogenicity</td>
+      <td>Blood count, liver enzymes</td>
+      </tr>
+      <tr>
+      <th scope="row" rowspan="2">Methotrexate</th>
+      <td>Oral</td>
+      <td>7.5–20 mg weekly, single or divided doses; 1 day a week dosing</td>
+      <td>Hepatotoxicity, pulmonary fibrosis, infection, neoplasia, infertility, leukopenia, alopecia, gastric irritation, stomatitis, teratogenicity</td>
+      <td>Liver enzymes, blood count</td>
+      </tr>
+      <tr>
+      <td>Subcutaneously</td>
+      <td>20–50 mg weekly; 1 day a week dosing</td>
+      <td>Same as oral</td>
+      <td>Same as oral</td>
+      </tr>
+      <tr>
+      <th scope="row" rowspan="2">Cyclophosphamide</th>
+      <td>Oral</td>
+      <td>1.5–2 mg/kg per day; single a.m. dose</td>
+      <td rowspan="2">Bone marrow suppression, infertility, hemorrhagic cystitis, alopecia, infections, neoplasia, teratogenicity</td>
+      <td rowspan="2">Blood count, urinalysis</td>
+      </tr>
+      <tr>
+      <td>Intravenous</td>
+      <td>0.5–1.0 g/m² per month × 6–12 months</td>
+      </tr>
+      <tr>
+      <th scope="row">Cyclosporine</th>
+      <td>Oral</td>
+      <td>4–6 mg/kg per day, split into two daily doses</td>
+      <td>Nephrotoxicity, hypertension, infection, hepatotoxicity, hirsutism, tremor, gum hyperplasia, teratogenicity</td>
+      <td>Blood pressure, creatinine/BUN, liver enzymes, cyclosporine levels</td>
+      </tr>
+      <tr>
+      <th scope="row">Tacrolimus</th>
+      <td>Oral</td>
+      <td>0.1–0.2 mg/kg per day in two divided doses</td>
+      <td>Nephrotoxicity, hypertension, infection, hepatotoxicity, hirsutism, tremor, gum hyperplasia, teratogenicity</td>
+      <td>Blood pressure, creatinine/BUN, liver enzymes, tacrolimus levels</td>
+      </tr>
+      <tr>
+      <th scope="row">Mycophenolate mofetil</th>
+      <td>Oral</td>
+      <td>Adults (1–1.5 g BID)<br>Children (600 mg/m² per dose BID)<br>(no &gt;1 g/d in patients with renal failure)</td>
+      <td>Bone marrow suppression, hypertension, tremor, diarrhea, nausea, vomiting, headache, sinusitis, confusion, amblyopia, cough, teratogenicity, infection, neoplasia</td>
+      <td>Blood count</td>
+      </tr>
+      <tr>
+      <th scope="row">Intravenous immunoglobulin</th>
+      <td>Intravenous</td>
+      <td>2 g/kg over 2–5 days; then 1 g/kg every 4–8 weeks as needed</td>
+      <td>Hypotension, arrhythmia, diaphoresis, flushing, nephrotoxicity, headache, aseptic meningitis, anaphylaxis, stroke</td>
+      <td>Heart rate, blood pressure, creatinine/BUN</td>
+      </tr>
+      <tr>
+      <th scope="row">Rituximab</th>
+      <td>Intravenous</td>
+      <td>A course is typically 750 mg/m² (up to 1 g) and repeated in 2 weeks<br>Courses are then repeated usually every 6–18 months</td>
+      <td>Infusion reactions (as per IVIG), infection, progressive multifocal leukoencephalopathy</td>
+      <td>Some check B-cell count prior to subsequent courses (but this may not be warranted)</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: BUN, blood urea nitrogen; IVIG, intravenous immunoglobulin. Source: Reproduced with permission from AA Amato, JA Russell (eds): Neuromuscular Disorders. 2nd ed. New York: McGraw-Hill Education; 2016.</p>
+    </div>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>Table 377-2 prints <span class="book-as-printed">(no &gt;1 g/d in patients with renal failure)</span> for mycophenolate mofetil; FDA-approved prescribing information for CellCept specifies that in kidney transplant patients with severe chronic impairment of the graft (GFR &lt;25 mL/min/1.73 m²), doses should not exceed 1 g twice a day (2 g/d total), with careful monitoring.</p>
+      <a class="source" href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=37241e87-4af4-4dc3-a1aa-ea6f20d8dc40">CellCept (mycophenolate mofetil) Prescribing Information, Genentech/DailyMed, Revised 7/2026</a>
+    </aside>
+    <p class="table-note"><em>Cross-reference to chapter text:</em> Table 377-2 (reproduced from 2016) lists subcutaneous methotrexate at 20–50 mg weekly, whereas the Methotrexate prose below notes that “only rarely is a dose &gt;35 mg/week used.”</p>
+
+    <h3>General Guidelines for Use of Specific Immunotherapies</h3>
+
+    <h4>Glucocorticoids</h4>
+    <p>Treatment is initiated with prednisone (0.75–1.5 mg/kg up to 100 mg) administered as a daily morning single dose (the most common dose used in adults is 60 mg daily). In patients with severe weakness or comorbidities (e.g., ILD, myocarditis), treatment with a short course of intravenous methylprednisolone (1 g daily for 3 days) is recommended prior to starting oral glucocorticoids.</p>
+
+    <ol class="timeline" aria-label="Prednisone maintenance and tapering milestones">
+      <li><span class="when">START</span>Prednisone 0.75–1.5 mg/kg (cap 100 mg) single morning dose; consider IV methylprednisolone 1 g daily × 3 days first if severe/ILD/myocarditis.</li>
+      <li><span class="when">3–6 MO</span>Patients are generally maintained on high-dose prednisone until strength normalizes or until improvement in strength has reached a plateau (usually 3–6 months).</li>
+      <li><span class="when">TAPER 1</span>Subsequently, prednisone can be tapered by 5 mg every 2–4 weeks.</li>
+      <li><span class="when">AT 20 MG</span>Once the dose is reduced to 20 mg every day or every other day, the taper is slowed to 2.5 mg every 2–4 weeks.</li>
+      <li><span class="when">GOAL</span>The goal is to taper prednisone to ≤10 mg daily. Although most patients improve, the response may not be complete and many will require at least a small dose of prednisone or a second-line agent to have a sustained remission.</li>
+    </ol>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Treat the Exam, Not CK Alone</p>
+      <p>Serum CK levels are monitored; however, dose adjustments of prednisone and other immunotherapies are primarily based on the objective clinical examination and not the CK levels or the patients’ subjective response. When no response is noted after an adequate trial of high-dose prednisone, alternative diagnoses (e.g., IBM or an inflammatory muscular dystrophy) and a repeat muscle biopsy should be considered.</p>
+    </aside>
+
+    <div class="compare">
+      <div>
+        <h4>Steroid Myopathy</h4>
+        <p>Relapse of the myositis needs to be distinguished from steroid myopathy. Features suggesting a steroid myopathy include weakness developing while on high dosage, a normal serum CK, clinical features of steroid excess such as ecchymoses and “moon facies,” and absence of muscle membrane irritability on EMG.</p>
+      </div>
+      <div>
+        <h4>Myositis Relapse</h4>
+        <p>By contrast, patients experiencing relapses of myositis may become weaker during the prednisone taper, have increasing serum CK levels, and display abnormal spontaneous activity on EMG.</p>
+      </div>
+    </div>
+
+    <div class="widget" id="w-steroid-taper-lab">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Calculator</span>
+        <h4>Prednisone Taper Planner &amp; Relapse vs Steroid Myopathy Lab</h4>
+      </div>
+      <div class="w-body"><!-- built by ch377-s1.js --></div>
+    </div>
+
+    <h4>Intravenous Immunoglobulin</h4>
+    <aside class="callout evidence">
+      <p class="callout-title">Trial Evidence · ProDERM &amp; First-Line DM Option</p>
+      <p>IVIG is most often used in patients refractory to prednisone and at least one second-line immunosuppressive agent. However, the ProDERM Trial Group found IVIG to be effective in a randomized, controlled trial in patients with DM, leading to U.S. Food and Drug Administration (FDA) approval. Thus, IVIG can be administered as first-line therapy in DM. In addition, IVIG is effective as a monotherapy in anti-HMGCR myopathy and may be the treatment of choice. A dose of 2 g/kg is divided over 2–5 days, and repeat infusions are given at monthly intervals for at least 3 months. Subsequently, intervals can be lengthened or dosage decreased: 2 g/kg every 2 months or 1 g/kg per month.</p>
+    </aside>
+
+    <h3>Second-Line Therapies</h3>
+    <p>Switch between the four core steroid-sparing agents to compare speed of onset, dosing escalation, organ-specific preference, and toxicity monitoring.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Methotrexate">
+        <h4>Methotrexate</h4>
+        <p>Methotrexate is usually the second-line treatment of choice because most authorities believe it works faster than other agents. An oral dose of 5 or 7.5 mg/week is initiated and then gradually increased as needed up to 25 mg/week. If there is no improvement after 1 month of 25 mg/week of oral methotrexate, a switch to weekly parenteral (usually subcutaneous) methotrexate is the next step, with dose escalation by 5 mg weekly; only rarely is a dose &gt;35 mg/week used. The major side effects of methotrexate are alopecia, stomatitis, ILD, teratogenicity, oncogenicity, risk of infection, and pulmonary fibrosis, along with bone marrow, renal, and liver toxicity. Patients are concomitantly treated with folate or folinic acid.</p>
+      </div>
+      <div class="tab" data-label="Azathioprine">
+        <h4>Azathioprine</h4>
+        <p>A recommended initial dose is 50 mg/d in adults, which can be increased by 50 mg every 2 weeks up to 2–3 mg/kg per day. Approximately 12% of patients develop a systemic reaction characterized by fever, abdominal pain, nausea, vomiting, and anorexia that requires discontinuation of the drug. The major practical limitation of azathioprine is that 6–18 months of treatment are usually required before benefit can be seen. Patients can be prescreened for thiopurine methyltransferase (TPMT) deficiency that is associated with severe bone marrow toxicity from this drug.</p>
+      </div>
+      <div class="tab" data-label="Mycophenolate">
+        <h4>Mycophenolate Mofetil</h4>
+        <p>This drug inhibits the proliferation of T and B lymphocytes by blocking purine synthesis. It appears to be effective in different forms of myositis and is the second-line treatment of choice for myositis patients with ILD. The starting dose is 1.0 g twice daily and can be increased to 3 g daily in divided doses, if necessary. Mycophenolate is excreted through the kidneys; therefore, the dose should be decreased in patients with renal insufficiency. An advantage of mycophenolate compared to other immunosuppressive agents is the lack of renal or hepatic toxicity.</p>
+      </div>
+      <div class="tab" data-label="Rituximab">
+        <h4>Rituximab</h4>
+        <p>Rituximab is a monoclonal antibody directed against CD20+ B cells. A large randomized controlled trial found no benefit, but there were flaws in the study design. Most authorities feel that rituximab can be beneficial in some patients who are refractory to prednisone and at least one of the other second-line agents. The typical dosage is 750 mg/m² (up to 1 g) IV with a second infusion 2 weeks later and with repeat courses (375 mg/m² as a single infusion or with a second infusion 2 weeks apart) every 6–18 months as needed.</p>
+      </div>
+    </div>
+
+    <h4>Drugs in Clinical Trials</h4>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">DM &amp; Other IMs</span>
+        <h4>IFN-β &amp; JAK-1 Blockade</h4>
+        <p>Trials of a monoclonal antibody to block IFN-β and drugs to target downstream pathways (e.g., JAK-1) are ongoing in DM and other forms of myositis.</p>
+      </div>
+      <div class="card">
+        <span class="tag">DM, ASyS, IMNM</span>
+        <h4>FcRn &amp; CAR T-Cell Therapy</h4>
+        <p>Studies targeting the neonatal Fc receptor (FcRn) to decrease myositis-specific antibodies are underway in DM, ASyS, and IMNM, as are trials with chimeric antigen receptor (CAR) T-cell therapy.</p>
+      </div>
+      <div class="card">
+        <span class="tag">IBM Trials</span>
+        <h4>Rapamycin &amp; Anti-KLRG1</h4>
+        <p>Ongoing trials in IBM include rapamycin as well as a trial of a monoclonal antibody binding to KLRG1 to deplete highly differentiated muscle-invading T cells.</p>
+      </div>
+    </div>
+
+    <div class="widget" id="w-management-walkthrough">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Case Decisions</span>
+        <h4>Choose the Next Step: Clinical Management Walkthrough</h4>
+      </div>
+      <div class="w-body"><!-- built by ch377-s1.js --></div>
+    </div>
+
+    <div class="reveal" data-q="Compare choosing methotrexate vs mycophenolate mofetil vs azathioprine as the second-line agent: which suits ILD, which acts fastest, and which requires TPMT screening &amp; 6–18 months for full effect?">
+      <p><strong>Mycophenolate mofetil</strong> is the second-line choice for myositis with <strong>ILD</strong> (and lacks renal/hepatic toxicity, though dose-reduced in renal insufficiency). <strong>Methotrexate</strong> is generally fastest acting and first choice otherwise (co-prescribe folate/folinic acid). <strong>Azathioprine</strong> carries a ~12% systemic reaction, needs <strong>TPMT</strong> prescreening, and takes <strong>6–18 months</strong> to show benefit.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="myositis-associated-with-checkpoint" data-toc="Checkpoint Inhibitors">
+    <h2>Myositis Associated with Checkpoint Inhibitors</h2>
+    <p><strong>Key takeaway:</strong> Suspect overlap with myocarditis and myasthenia gravis whenever axial/proximal weakness and pain appear within 1–2 cycles of anti-CTLA-4, anti-PD-1, or anti-PD-L1 therapy.</p>
+
+    <p>Autoimmune neurologic complications, including inflammatory neuropathy (Chap. 458), myasthenia gravis (Chap. 459), and myositis, can occur with use of immune checkpoint inhibitors (anti-CTLA-4, anti-PD-1, and anti-PD-L1) to treat various cancers.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Clinical Red Flags &amp; Overlap Workup</h4>
+        <p>Patients with myositis often develop muscle pain and weakness (axial musculature and proximal limbs) after one or two cycles. Myocarditis can also develop. Additionally, diplopia with extraocular weakness along with dysphagia and dysarthria suggesting the co-occurrence of myasthenia gravis (MG) may be present. In such cases, an elevated CK level helps support the diagnosis of myositis, while acetylcholine receptor antibodies or decremental response on slow repetitive nerve stimulation can establish the diagnosis of MG.</p>
+      </div>
+      <div>
+        <h4>Biopsy &amp; Management</h4>
+        <p>Endomysial inflammatory cell infiltrates composed of macrophages expressing PD-L1 and CD8+ lymphocytes expressing PD-1, overexpression of MHC-I on sarcolemma of muscle fibers, and scattered necrotic and regenerating fibers can be found on muscle biopsies.</p>
+        <p>The immune checkpoint inhibitor should be discontinued, but most patients require concurrent treatment with glucocorticoids or IVIG. Patients generally improve over several months, during which time immunotherapy can be tapered. There are rare reports of patients with mild myositis who were able to be successfully re-treated with an immune checkpoint inhibitor.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient receiving anti-PD-1 therapy develops ptosis, diplopia, dysphagia, and neck/thigh weakness after cycle 2. Which two bedside/laboratory pairings separate pure myositis from concurrent MG?">
+      <p>An <strong>elevated serum CK</strong> supports myositis (and always screen for <strong>myocarditis</strong>!). <strong>Acetylcholine receptor antibodies</strong> or a <strong>decremental response on slow repetitive nerve stimulation</strong> establish coexisting myasthenia gravis.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="myositis-associated-with-covid-19" data-toc="COVID-19">
+    <h2>Myositis Associated with COVID-19 Infection</h2>
+    <p><strong>Key takeaway:</strong> Muscle pain and CK elevations are frequent in hospitalized COVID-19 patients, driven predominantly by cytokine storm rather than direct SARS-CoV-2 invasion of myofibers.</p>
+
+    <div class="stats" aria-label="COVID-19 hospitalized muscle findings">
+      <div class="stat"><span class="n">44%</span><span class="l">Muscle pain or fatigue (early series)</span></div>
+      <div class="stat"><span class="n">33%</span><span class="l">Elevated serum CK levels</span></div>
+    </div>
+
+    <p>Early series of patients hospitalized with COVID-19 report that as many as 44% of patients experience muscle pain or fatigue and 33% have elevated CK levels. Rare cases are complicated by myoglobinuria. Histopathology can demonstrate inflammatory cell infiltration and necrotic muscle fibers. In autopsy series, SARS-CoV-2 has not been demonstrated in muscle fibers, and the myositis is felt in most, if not all, to be due to cytokine storm. Whether COVID-19 infection can induce a chronic autoimmune myositis is controversial; there have been a number of reports of various types of IM, some with MSA, in patients following COVID-19 infection, but temporal associations do not equal causation.</p>
+
+    <div class="reveal" data-q="Does SARS-CoV-2 directly infect skeletal muscle fibers in most cases of COVID-19–associated myositis?">
+      <p><strong>No.</strong> In autopsy series, SARS-CoV-2 has <em>not</em> been demonstrated inside muscle fibers; muscle necrosis and inflammation are thought in most, if not all, cases to result from <strong>cytokine storm</strong>, and causal links to chronic MSA-positive autoimmune myositis remain unconfirmed.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="global-issues" data-toc="Global Issues">
+    <h2>Global Issues</h2>
+    <p><strong>Key takeaway:</strong> Environmental triggers, statin exposure patterns, viral co-infections, and regional cancer prevalence shift how IMs present and how clinicians evaluate paraneoplastic risk worldwide.</p>
+
+    <p>There is a lack of epidemiologic data with regard to the incidence and prevalence of various subtypes of IM throughout the world. Complicating the issue is disease awareness and the inability to obtain and process muscle biopsies and MSAs, particularly in less developed countries. Nevertheless, each of these disorders occurs throughout the world. The specific environmental triggers and genetic risk factors are likely variable.</p>
+
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Japan · HCV</span>
+        <h4>Hepatitis C &amp; IBM</h4>
+        <p>Interestingly, a report from Japan found that 28% of IBM patients had evidence of exposure to hepatitis C, which was much higher than seen in the Western Hemisphere and also more common than seen in PM and healthy population controls in Japan.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Endemic Regions · HIV</span>
+        <h4>HIV-Associated Myositis</h4>
+        <p>HIV-associated PM and IBM are more commonly encountered in areas endemic for HIV, and recent studies suggest most of these “PM” patients turn out to have IBM and can develop symptoms at an earlier age (e.g., in the 30s).</p>
+      </div>
+      <div class="card">
+        <span class="tag">Asia vs West · Statins</span>
+        <h4>Anti-HMGCR Trigger Variation</h4>
+        <p>Interestingly, while most cases of anti-HMGCR myopathy in North America and Europe are associated with prior statin use, the majority of such cases in Asia are not.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Tropics &amp; Cancer Screening</span>
+        <h4>Infectious &amp; Paraneoplastic Differences</h4>
+        <p>Pyomyositis and parasitic myositis are clearly more common in the tropics. The prevalence of different types of cancers varies in different parts of the world, an important consideration with respect to paraneoplastic myositis. For example, nasopharyngeal cancer is particularly common in Asia; thus, assessment for this type of cancer should be considered in the workup of patients from high-risk regions.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A 36-year-old man from an HIV-endemic region presents with finger flexor and quadriceps weakness previously labeled HIV-associated polymyositis. Why should IBM stay on the differential despite his young age?">
+      <p>Recent studies show most cases labeled HIV-associated “PM” turn out to be <strong>IBM</strong>—and in HIV-endemic populations, IBM can develop much earlier than usual (e.g., <strong>in the 30s</strong>).</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Aggarwal R et al: ProDERM Trial Group. Trial of intravenous immune globulin in dermatomyositis. N Engl J Med 387:1264, 2022.</li>
+      <li>Allenbach Y et al: Immune-mediated necrotizing myopathy: Clinical features and pathogenesis. Nat Rev Rheumatol 16:689, 2020.</li>
+      <li>Amato AA, Russell JA (eds): Neuromuscular Disorders, 2nd ed. New York, McGraw-Hill Education, 2016, pp. 827–871.</li>
+      <li>Britson KA et al: Loss of TDP-43 function and rimmed vacuoles persist after T cell depletion in a xenograft model of sporadic inclusion body myositis. Sci Transl Med 14:eabi9196, 2022.</li>
+      <li>Greenberg SA: Inclusion body myositis: clinical features and pathogenesis. Nat Rev Rheumatol 15:257, 2019.</li>
+      <li>Julien S et al: Immune-mediated necrotizing myopathy (IMNM): A story of antibodies. Antibodies (Basel) 13:12, 2024.</li>
+      <li>Mariampillai K et al: Development of a new classification system for idiopathic inflammatory myopathies based on clinical manifestations and myositis-specific autoantibodies. JAMA Neurol 75:1528, 2018.</li>
+      <li>Müller F et al: CD19 CAR T-cell therapy in autoimmune disease: A case series with follow-up. N Engl J Med 390:687, 2024.</li>
+      <li>Pinal-Fernandez I et al: Pathogenic autoantibody internalization in myositis. medRxiv [Preprint]. 17:2024.01.15.24301339, 2024.</li>
+      <li>Puwanant A et al: Clinical spectrum of neuromuscular complications after immune checkpoint inhibition. Neuromuscul Disord 29:127, 2019.</li>
+      <li>Suh J et al: Skeletal muscle and peripheral nerve histopathology in COVID-19. Neurology 97:e849, 2021.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 377 · Inflammatory Myopathies">[
+        {"q": "Which major inflammatory myopathy is the most common cause of myopathy in adults aged &gt;50 years?", "a": "Inclusion body myositis (IBM); it always occurs in adults and is more common in men than women."},
+        {"q": "What is the combined incidence and prevalence of inflammatory myopathies in epidemiologic studies?", "a": "Incidence up to 16 cases per 100,000, with prevalence ranging from 14 to 32 per 100,000."},
+        {"q": "Which bedside skin triad is diagnostic for dermatomyositis?", "a": "Heliotrope rash (eyelid erythema with periorbital edema), Gottron papules over knuckles, and dilated nailfold capillaries."},
+        {"q": "Which muscle strength grade should be chosen for a muscle biopsy?", "a": "A clinically affected muscle that is not too weak—typically MRC grade 4 out of 5—to avoid sampling end-stage muscle."},
+        {"q": "When is a muscle biopsy generally <em>not</em> indicated in patients with muscle pain and fatigue?", "a": "When there is no objective weakness, no abnormal EMG, and normal CK (consider PMR if ESR/CRP elevated, or fibromyalgia if labs are normal)."},
+        {"q": "What distinguishes amyopathic DM from hypomyopathic DM?", "a": "Amyopathic DM presents with skin rash only (no muscle disease), whereas hypomyopathic DM has minimal muscle disease."},
+        {"q": "What percentage of adult-onset DM cases carry an associated malignancy, and in what timeframe?", "a": "Approximately 15%, typically within the first 2–3 years."},
+        {"q": "If CK is normal in a patient with suspected DM, what second enzyme may be elevated and in what fraction?", "a": "Serum aldolase may be elevated in 10% of DM patients who have a normal CK."},
+        {"q": "What clinical profile is linked to anti-Mi-2 antibodies in DM?", "a": "Found in 15–20% of DM: acute onset, florid rash, and prominent weakness, yet good response to therapy and favorable prognosis."},
+        {"q": "What makes anti-MDA5 DM a high-stakes subtype?", "a": "Found in 10–20% of DM and up to 65% of clinically amyopathic DM; linked to palmar rash, ischemic skin ulcerations, and rapidly progressive ILD."},
+        {"q": "What are the specificity and sensitivity of anti-TIF1-γ (p155) for adult cancer-associated DM?", "a": "89% specificity and 70% sensitivity—prompting heightened malignancy surveillance."},
+        {"q": "Which clinical features cluster with anti-NXP-2 antibodies in DM?", "a": "Found in up to 17% of DM: calcinosis, subcutaneous edema, distal weakness, dysphagia, and malignancy."},
+        {"q": "How does anti-SAE DM differ from anti-MDA5 amyopathic DM regarding ILD and cancer?", "a": "Anti-SAE (1.5–8% of DM) often shows normal CK with elevated aldolase in ~1/3, cancer in 14–57%, and usually <em>mild</em> (not rapidly progressive) ILD."},
+        {"q": "Why is MxA immunostaining preferred over perifascicular atrophy alone in DM biopsy?", "a": "Perifascicular atrophy is seen in perhaps only 50% of patients; MxA staining is diagnostically more sensitive, highly specific, and reflects type I IFN (IFN-β) activity."},
+        {"q": "What thigh MRI STIR pattern separates polymyositis from inclusion body myositis?", "a": "PM (Fig. 377-3) shows prominent bright edema in the rectus femoris, whereas IBM selectively affects vastus medialis and lateralis while sparing rectus femoris."},
+        {"q": "Which connective tissue disease overlap is the classic exception to immunotherapy-responsive overlap myositis?", "a": "Sjögren’s syndrome with coexisting inclusion body myositis (IBM)."},
+        {"q": "How does anti-HMGCR IMNM differ clinically from ordinary toxic statin myopathy?", "a": "Anti-HMGCR IMNM does <em>not</em> improve after stopping statins, can also occur in statin-naïve children/young adults mimicking LGMD, and often responds to IVIG monotherapy."},
+        {"q": "Why did a complement inhibitor trial argue against primary complement-driven injury in IMNM?", "a": "The trial in both anti-HMGCR and anti-SRP myopathies failed to demonstrate efficacy."},
+        {"q": "Name the six hallmark clinical features of antisynthetase syndrome (ASyS).", "a": "Myositis, nonerosive arthritis, ILD, Raynaud’s phenomenon, mechanic hands, and fever (with antibodies to aminoacyl-tRNA synthetase)."},
+        {"q": "What is the most common aminoacyl-tRNA synthetase antibody, and what percentage of myositis patients carry an ASyS antibody?", "a": "Anti-Jo-1 (histidyl) is the most common; all antisynthetase antibodies together occur in 25–35% of patients with myositis."},
+        {"q": "How does ASyS muscle biopsy differ from DM biopsy in staining and interferon axis?", "a": "ASyS shows perimysial fragmentation staining red with alkaline phosphatase, more perifascicular <em>necrosis</em> than atrophy, and sarcolemmal HLA-DR suggesting IFN-γ predominance over type I IFN."},
+        {"q": "Which blood biomarker is highly specific for IBM, and what fraction of IBM patients test positive?", "a": "Anti–cytosolic 5′-nucleotidase 1A (cN-1A), detected in one-third to more than two-thirds of IBM patients (plus abnormal large granular lymphocytes and reduced CD4/CD8 ratio)."},
+        {"q": "If rimmed vacuoles are absent on biopsy (which happens in what percentage of IBM cases?), which stains confirm IBM?", "a": "Rimmed vacuoles are absent in 20–30%; look for mitochondrial changes (ragged red and COX-negative fibers) and p62-positive inclusions (plus nuclear extrusion of TDP-43)."},
+        {"q": "What is the initial prednisone dosing rule, plateau period, and tapering schedule?", "a": "Start 0.75–1.5 mg/kg/d (cap 100 mg; typically 60 mg daily) for 3–6 mo until strength normalizes or plateaus; taper by 5 mg q2–4 wk, slow to 2.5 mg q2–4 wk at 20 mg, aiming for ≤10 mg daily."},
+        {"q": "How do you distinguish steroid myopathy from a myositis relapse?", "a": "Steroid myopathy develops on high-dose steroids with normal CK, cushingoid signs, and no EMG irritability; relapse occurs during taper with rising CK and abnormal spontaneous EMG activity."},
+        {"q": "What trial led to FDA approval of IVIG in DM, and what is the dosing schedule?", "a": "The ProDERM Trial Group RCT. Give 2 g/kg divided over 2–5 days monthly for ≥3 months, then lengthen to 2 g/kg q2 mo or 1 g/kg monthly."},
+        {"q": "Which second-line agent is preferred in myositis with ILD, and for which agent can patients be prescreened for TPMT deficiency?", "a": "Mycophenolate mofetil (lack of renal/hepatic toxicity; reduce dose in renal insufficiency) is preferred for ILD. Patients starting azathioprine can be prescreened for TPMT deficiency; it causes a ~12% systemic reaction and takes 6–18 mo to act."},
+        {"q": "What concurrent autoimmune disorders must be screened in immune checkpoint inhibitor–associated myositis?", "a": "Myocarditis and myasthenia gravis (diplopia, extraocular weakness, dysphagia, dysarthria). Check CK for myositis and AChR antibodies or slow repetitive nerve stimulation for MG."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 377 · Inflammatory Myopathies">[
+        {"q": "A 58-year-old man presents with 2 years of asymmetric difficulty opening jars and climbing stairs. Exam shows deep finger flexor and quadriceps atrophy with preserved lumbrical MCP flexion. Serum CK is 3× normal. What is the single most likely diagnosis?", "options": ["Polymyositis", "Inclusion body myositis", "Immune-mediated necrotizing myopathy", "Antisynthetase syndrome"], "answer": 1, "explain": "Slowly progressive asymmetric wrist/finger flexor and quadriceps weakness in an adult &gt;50 with CK &lt;10× normal is classic for IBM (Fig. 377-7). PM and IMNM present with symmetric proximal &gt; distal weakness and much higher CK; ASyS brings ILD, mechanic hands, and nonerosive arthritis."},
+        {"q": "A 67-year-old woman with suspected polymyositis has MRC grade 2/5 deltoids and grade 4/5 biceps. Which next diagnostic step yields the highest-value pathology?", "options": ["Biopsy the grade 2/5 deltoid to capture maximal pathology", "Avoid biopsy and start prednisone 60 mg daily since CK is &gt;2000 U/L", "Biopsy the grade 4/5 biceps coordinated with an experienced muscle lab", "Treat as fibromyalgia unless ESR is elevated"], "answer": 2, "explain": "Biopsy a clinically affected but not severely weak muscle (MRC grade 4/5) to avoid end-stage fibrous replacement. Biopsy is required in every suspected PM case to exclude occult IBM and other myopathies—making empiric treatment without tissue risky."},
+        {"q": "A 49-year-old woman presents with Gottron papules, painful digital ulcerations, palmar erythema, normal CK, and rapidly worsening hypoxemia with ground-glass infiltrates. Which autoantibody is most strongly associated with this presentation?", "options": ["Anti-Mi-2", "Anti-TIF1-γ (p155)", "Anti-SAE", "Anti-MDA5"], "answer": 3, "explain": "Anti-MDA5 accounts for up to 65% of clinically amyopathic DM and drives palmar rash, ischemic skin ulcerations, and rapidly progressive ILD. Anti-SAE causes usually mild ILD; anti-Mi-2 gives florid rash with good prognosis; anti-TIF1-γ primarily signals adult malignancy risk."},
+        {"q": "A 55-year-old man is newly diagnosed with adult-onset dermatomyositis and tests positive for anti-TIF1-γ (p155). What is the key clinical implication of this antibody?", "options": ["89% specificity and 70% sensitivity for adult cancer-associated DM", "Near-complete resistance to immunotherapy requiring KLRG1 blockade", "Diagnostic exclusion of interstitial lung disease and myocarditis", "Pathognomonic association with prior statin exposure and necrosis"], "answer": 0, "explain": "Anti-TIF1-γ (p155) carries 89% specificity and 70% sensitivity for underlying cancer in adult DM, warranting heightened malignancy screening. KLRG1 depletion is an investigational trial strategy for IBM, and statin exposure links to anti-HMGCR IMNM."},
+        {"q": "On muscle biopsy of a patient with suspected dermatomyositis, H&amp;E shows no classic perifascicular atrophy. Which stain is diagnostically more sensitive and specific for DM and reflects its dominant cytokine driver?", "options": ["Alkaline phosphatase stain for perimysial fragmentation (IFN-γ)", "Congo red on paraffin sections (amyloid)", "Immunohistochemistry for MxA (type I IFN / IFN-β)", "Acid phosphatase for necrotic macrophages alone"], "answer": 2, "explain": "Perifascicular atrophy appears in perhaps only 50% of DM biopsies; MxA immunostaining is more sensitive and highly specific, pointing to type I IFN (IFN-β) toxicity. Alkaline phosphatase red perimysial fragmentation typifies ASyS, and Congo red on paraffin misses IBM amyloid."},
+        {"q": "A 64-year-old man taking atorvastatin develops symmetric proximal weakness and CK 22× normal. Three months after stopping the statin, he is weaker. Muscle biopsy shows scattered necrotic fibers with sparse infiltrate and sarcolemmal MAC on nonnecrotic fibers. Which statement is most accurate?", "options": ["This is toxic statin myopathy and requires only 3 more months of observation", "This is anti-HMGCR IMNM; it does not resolve off statins and often responds to IVIG monotherapy", "Complement inhibitor therapy is proven first-line treatment based on biopsy MAC", "Malignancy evaluation is unnecessary in anti-HMGCR myopathy"], "answer": 1, "explain": "Unlike toxic statin myopathy, anti-HMGCR IMNM persists after statin withdrawal and frequently responds to IVIG monotherapy. A complement inhibitor trial failed in both anti-HMGCR and anti-SRP IMNM, and cancer screening is recommended in anti-HMGCR myopathy."},
+        {"q": "A 45-year-old woman presents with nonerosive polyarthritis, Raynaud’s phenomenon, mechanic hands, fever, proximal weakness, and honeycombing on spiral chest CT. Which biopsy feature favors antisynthetase syndrome (ASyS) over DM?", "options": ["Perifascicular atrophy, intense MxA staining, and absent HLA-DR", "Rimmed vacuoles, COX-negative fibers, and nuclear TDP-43 extrusion", "Sparse necrosis with macrophages confined strictly inside dying fibers", "Alkaline phosphatase–red perimysial fragmentation and HLA-DR expression"], "answer": 3, "explain": "ASyS displays alkaline phosphatase–positive perimysial fragmentation, more perifascicular necrosis than atrophy, and sarcolemmal HLA-DR (IFN-γ axis). MxA without HLA-DR favors DM; rimmed vacuoles/TDP-43 favor IBM; paucicellular necrosis favors IMNM."},
+        {"q": "A 66-year-old man has asymmetric finger flexor and quadriceps weakness, dysphagia, and a muscle biopsy showing endomysial CD8<sup>+</sup> CD57<sup>+</sup> T-cell invasion but zero rimmed vacuoles. Which finding best resolves the diagnosis?", "options": ["COX-negative / ragged red fibers and p62-positive inclusions (IBM)", "Absence of rimmed vacuoles definitively establishes PM", "Elevated CK &gt;10× normal confirms polymyositis", "Rapid improvement after high-dose IV methylprednisolone is expected"], "answer": 0, "explain": "Rimmed vacuoles are absent in 20–30% of IBM biopsies. Mitochondrial changes (COX-negative and ragged red fibers) plus p62 inclusions distinguish IBM from PM, alongside the clinical weakness pattern and anti-cN-1A antibody."},
+        {"q": "A 52-year-old woman on prednisone 60 mg/d for 4 months develops worsening proximal weakness. She has ecchymoses, moon facies, a normal serum CK, and no abnormal spontaneous activity on EMG. What is the best interpretation?", "options": ["Relapse of inflammatory myositis requiring IV methylprednisolone pulse", "Transition to inclusion body myositis", "Steroid myopathy occurring on high-dose glucocorticoids", "Acute anti-SRP seroconversion"], "answer": 2, "explain": "Weakness developing on high-dose steroids with cushingoid features, normal CK, and quiet EMG (no membrane irritability) points to steroid myopathy. Myositis relapse typically emerges during taper with rising CK and abnormal spontaneous EMG activity."},
+        {"q": "A patient with ASyS-associated ILD requires a steroid-sparing second-line agent. According to the chapter, which agent is the second-line choice for myositis patients with ILD—and which caveat applies?", "options": ["Mycophenolate mofetil; decrease dose in renal insufficiency (lacks renal/hepatic toxicity)", "Azathioprine; rapid clinical onset expected within 2 weeks", "Oral methotrexate 50 mg weekly; carries no pulmonary toxicity", "Rituximab monotherapy only; never combined with glucocorticoids"], "answer": 0, "explain": "Mycophenolate mofetil is the second-line treatment of choice for myositis with ILD and lacks renal or hepatic toxicity, though renal excretion mandates dose reduction in renal insufficiency. Azathioprine takes 6–18 months, and methotrexate itself carries ILD/pulmonary fibrosis risk."},
+        {"q": "A 70-year-old patient with DM fails to improve after 3 months of prednisone 60 mg/d plus oral methotrexate 25 mg/week. Which statement accurately describes the evidence-based role of IVIG in DM?", "options": ["IVIG is contraindicated as first-line therapy in DM", "The ProDERM trial demonstrated efficacy in DM, leading to FDA approval (2 g/kg over 2–5 d monthly × ≥3 mo)", "IVIG is given as a single 1 g IV dose once yearly", "IVIG works solely in inclusion body myositis"], "answer": 1, "explain": "The ProDERM Trial Group RCT showed IVIG efficacy in DM and earned FDA approval, supporting both refractory and first-line DM use at 2 g/kg divided over 2–5 days monthly for at least 3 months (then 2 g/kg q2 mo or 1 g/kg/mo). IBM does not respond to IVIG."},
+        {"q": "A 61-year-old patient with metastatic lung cancer develops severe neck/proximal weakness, ptosis, diplopia, and dysphagia after 2 cycles of anti-PD-1 therapy. Which action is most appropriate?", "options": ["Continue anti-PD-1 and reassure since checkpoint myositis resolves spontaneously", "Stop the checkpoint inhibitor, check CK plus AChR antibodies/slow RNS (for MG overlap), evaluate for myocarditis, and start glucocorticoids or IVIG", "Check serum ACE level and start low-dose oral colchicine", "Defer immunotherapy because endomysial CD8<sup>+</sup> PD-1<sup>+</sup> lymphocytes exclude autoimmune injury"], "answer": 1, "explain": "Checkpoint inhibitor myositis presents after 1–2 cycles and can overlap with both myocarditis and myasthenia gravis. Discontinue the ICI, support the diagnosis of myositis (CK) and establish MG (AChR antibodies or slow RNS decrement), screen myocarditis, and treat concurrently with glucocorticoids or IVIG."},
+        {"q": "In hospitalized patients with acute COVID-19 experiencing myalgias and elevated CK (up to 33% in early series), what do autopsy findings indicate about the mechanism?", "options": ["Direct SARS-CoV-2 replication inside myofiber nuclei causing viral lysis", "Complement-mediated destruction of muscle capillaries by anti-Mi-2 antibodies", "Absence of SARS-CoV-2 in muscle fibers; injury attributed mostly to cytokine storm", "Confirmed causal induction of chronic IBM in 44% of survivors"], "answer": 2, "explain": "Autopsy studies have not demonstrated SARS-CoV-2 inside muscle fibers; acute COVID-19 myositis is attributed in most, if not all, cases to cytokine storm. Temporal reports of post-COVID IM/MSAs do not prove causation."},
+        {"q": "Which regional observation from Global Issues directly alters the cancer-screening workup or drug-trigger history in inflammatory myopathies?", "options": ["Anti-HMGCR myopathy in Asia is more strongly statin-triggered than in North America", "Patients with IBM in Western Europe show 28% HCV exposure", "HIV-associated “PM” almost never represents IBM", "Nasopharyngeal cancer is particularly common in Asia and should be considered in paraneoplastic workups from high-risk regions"], "answer": 3, "explain": "Regional cancer prevalence shapes paraneoplastic screening—nasopharyngeal cancer should be considered in Asian/high-risk patients. Conversely, the <em>majority</em> of anti-HMGCR cases in Asia are <em>not</em> statin-associated, 28% HCV exposure in IBM was reported from Japan, and most HIV-associated “PM” cases turn out to be IBM (even in the 30s)."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

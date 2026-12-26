@@ -1,0 +1,1112 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 360 · Cytokines &amp; Adaptive Immunity — Part 11</title>
+<meta name="description" content="Interactive Harrison’s 22e study lesson on cytokines, receptor families, JAK–STAT signaling, NK-cell and complement reference plates, T- and B-cell development, antigen recognition, and human immunoglobulins.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch360-s2.js"></script>
+<style>
+  #w-nk-encounter .w-subgrid,
+  #w-cytokine-jak .w-subgrid,
+  #w-lymph-pipeline .w-subgrid,
+  #w-ig-comparator .w-subgrid {
+    display: grid;
+    gap: 10px;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr));
+    margin-top: 10px;
+  }
+  #w-nk-encounter .w-kv,
+  #w-cytokine-jak .w-kv,
+  #w-lymph-pipeline .w-kv,
+  #w-ig-comparator .w-kv {
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 9px 11px;
+    font-size: 14px;
+    line-height: 1.42;
+  }
+  #w-nk-encounter .w-kv-k,
+  #w-cytokine-jak .w-kv-k,
+  #w-lymph-pipeline .w-kv-k,
+  #w-ig-comparator .w-kv-k {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 3px;
+  }
+  #w-nk-encounter .w-divider,
+  #w-cytokine-jak .w-divider,
+  #w-lymph-pipeline .w-divider,
+  #w-ig-comparator .w-divider {
+    border: 0;
+    border-top: 1px dashed var(--line-strong);
+    margin: 14px 0;
+  }
+  #w-ig-comparator .ig-bars {
+    display: grid;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  #w-ig-comparator .ig-bar-row {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr) auto;
+    gap: 8px;
+    align-items: center;
+    font-size: 14px;
+  }
+  #w-ig-comparator .ig-bar-track {
+    height: 14px;
+    background: var(--surface-2);
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  #w-ig-comparator .ig-bar-fill {
+    display: block;
+    height: 100%;
+    background: var(--accent);
+    transition: width 0.2s ease;
+  }
+  #w-ig-comparator .ig-bar-fill.is-sel {
+    background: var(--good);
+  }
+  #w-ig-comparator .ig-bar-row.is-dim {
+    opacity: 0.62;
+  }
+  #w-lymph-pipeline .w-stage-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin: 8px 0 12px;
+  }
+  #w-cytokine-jak .w-step-nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 10px;
+  }
+  #w-nk-encounter .w-tag-line,
+  #w-cytokine-jak .w-tag-line,
+  #w-lymph-pipeline .w-tag-line,
+  #w-ig-comparator .w-tag-line {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin: 0 0 6px;
+  }
+  /* Override core.css `.w-svg text { fill: var(--ink-soft); }` so every SVG label keeps theme-safe contrast */
+  #w-nk-encounter .w-svg text.t-ink,
+  #w-cytokine-jak .w-svg text.t-ink,
+  #w-lymph-pipeline .w-svg text.t-ink { fill: var(--ink); }
+  #w-nk-encounter .w-svg text.t-muted,
+  #w-cytokine-jak .w-svg text.t-muted,
+  #w-lymph-pipeline .w-svg text.t-muted { fill: var(--muted); }
+  #w-nk-encounter .w-svg text.t-accent,
+  #w-cytokine-jak .w-svg text.t-accent,
+  #w-lymph-pipeline .w-svg text.t-accent { fill: var(--accent); }
+  #w-nk-encounter .w-svg text.t-on-accent,
+  #w-cytokine-jak .w-svg text.t-on-accent,
+  #w-lymph-pipeline .w-svg text.t-on-accent { fill: var(--on-accent); }
+  #w-nk-encounter .w-svg text.t-good,
+  #w-cytokine-jak .w-svg text.t-good,
+  #w-lymph-pipeline .w-svg text.t-good { fill: var(--good); }
+  #w-nk-encounter .w-svg text.t-bad,
+  #w-cytokine-jak .w-svg text.t-bad,
+  #w-lymph-pipeline .w-svg text.t-bad { fill: var(--bad); }
+  #w-cytokine-jak .w-svg text.t-warn { fill: var(--warn); }
+  #w-cytokine-jak .w-svg text.t-info { fill: var(--info); }
+</style>
+</head>
+<body data-root=".." data-ch="360" data-section="ch360-s2">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 360</span>
+      <span class="sep">/</span>
+      <span>Page 2 of 3</span>
+    </p>
+    <h1>Cytokines</h1>
+    <div class="folio-meta">
+      <span>Introduction to the Immune System</span>
+      <span>Barton F. Haynes, Kelly A. Cuttle, Anthony S. Fauci</span>
+      <span>55 min read</span>
+      <span>5 figures</span>
+      <span>3 tables</span>
+    </div>
+    <p class="folio-lede">Cytokine networks and JAK–STAT cascades drive the inflammatory syndromes internists treat—and serve as the exact molecular switches targeted by biologics, JAK inhibitors, and checkpoint blockade. Mastering these pathways alongside NK-cell receptors, T- and B-cell selection, and human immunoglobulin isotypes equips you to decode primary immunodeficiencies, autoimmune serology, vaccine responses, and drug toxicities at the bedside.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Distinguish redundancy, pleiotropism, and autocrine/paracrine/endocrine modes across the major cytokine and receptor families, including shared signaling subunits and HIV-1 chemokine co-receptors.</li>
+        <li>Trace the JAK–STAT signaling cascade from receptor apposition to nuclear transcription, and contrast X-linked SCID (γ<sub>c</sub>) with autosomal recessive JAK3 deficiency.</li>
+        <li>Interpret NK-cell target outcomes from the balance of inhibitory and activating receptors (Figure 360-4; Tables 360-9 and 360-10) and trace complement pathway convergence (Figure 360-5).</li>
+        <li>Compare T-cell and B-cell antigen recognition, central selection checkpoints, receptor signaling complexes (TCR/ZAP-70/LAT vs BCR/SYK/SLP65), co-stimulation/exhaustion, and superantigens.</li>
+        <li>Differentiate human immunoglobulin classes (IgG, IgA, IgM, IgD, IgE) by structure, serum kinetics, complement fixation, Fc binding, and clinical roles (Table 360-11).</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>Cytokines form pleiotropic, redundant networks across five receptor families; shared subunits (gp130, 150-kDa, γ<sub>c</sub>) funnel signals through four JAK kinases (JAK1, JAK2, JAK3, Tyk2) and STAT transcription factors.</li>
+        <li>NK-cell killing hinges on the integrated balance of HLA class I–sensing inhibitory signals (ITIM) and stress/pathogen activating signals (ITAM), while three complement activation arms converge on C3 and the terminal C6–C9 pathway.</li>
+        <li>Thymic positive and negative selection shape MHC-restricted CD4<sup>+</sup> and CD8<sup>+</sup> T-cell repertoires, whereas B cells recognize native antigens directly and refine affinity in germinal centers via somatic hypermutation.</li>
+        <li>T-cell activation requires Signal 1 (TCR/CD3 in lipid rafts excluding CD45) plus CD28/ICOS co-stimulation; PD-1 and CTLA-4 dampen responses, driving exhaustion in chronic infection and cancer—and creating immunotherapy targets.</li>
+        <li>Five immunoglobulin isotypes balance affinity, valence, transport, and half-life: IgM leads primary responses, IgG carries long-lived systemic immunity (23-day half-life), sIgA guards mucosae, IgD marks mature naïve B cells, and IgE arms allergy and antiparasite defense.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="cytokines" data-toc="Cytokines &amp; JAK–STAT">
+    <h2>Cytokines</h2>
+    <aside class="callout key">
+      <p class="callout-title">Key Point · How Cytokine Networks Work</p>
+      <p>Cytokines act as soluble immune messengers characterized by <strong>redundancy</strong> (different cytokines share functions) and <strong>pleiotropism</strong> (one cytokine acts on many cell types expressing its receptor), signaling via five receptor families and the JAK–STAT cascade.</p>
+    </aside>
+    <p>Cytokines are soluble proteins produced by a wide variety of cell types (Tables 360-7 and 360-8). They are critical for both normal innate and adaptive immune responses, and their expression may be perturbed in most immune, inflammatory, and infectious disease states.</p>
+    <p>Cytokines are involved in the regulation of the growth, development, and activation of immune system cells and in the mediation of the inflammatory response. In general, cytokines are characterized by considerable redundancy in that different cytokines have similar functions. In addition, many cytokines are pleiotropic in that they are capable of acting on many different cell types. This pleiotropism results from the expression on multiple cell types of receptors for the same cytokine (see below), leading to the formation of “cytokine networks.”</p>
+    <div class="cards" aria-label="Modes of cytokine action">
+      <div class="card">
+        <span class="tag">Mode 1 · Local Self</span>
+        <h4>Autocrine</h4>
+        <p>(1) The target cell is the same cell that secretes the cytokine.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Mode 2 · Neighbor</span>
+        <h4>Paracrine</h4>
+        <p>(2) The target cell is nearby within the local tissue microenvironment.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Mode 3 · Systemic</span>
+        <h4>Endocrine</h4>
+        <p>(3) The cytokine is secreted into the circulation and acts distal to the source.</p>
+      </div>
+    </div>
+    <p>Cytokines have been named based on presumed targets or based on presumed functions. Those cytokines that are thought to primarily target leukocytes have been named IL-1, -2, -3, etc. Many cytokines that were originally described as having a certain function have retained those names (e.g., granulocyte colony-stimulating factor [G-CSF]). In general, cytokines belong to three major structural families:</p>
+    <div class="cards" aria-label="Major structural families of cytokines">
+      <div class="card">
+        <span class="tag">Family 1</span>
+        <h4>Hematopoietin Family</h4>
+        <p>Includes hematopoietic growth factors and many interleukins signaling through conserved type 1 receptors.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Family 2</span>
+        <h4>TNF, IL-1, PDGF &amp; TGF-β</h4>
+        <p>The TNF, IL-1, platelet-derived growth factor (PDGF), and transforming growth factor (TGF) β families.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Family 3</span>
+        <h4>CXC &amp; C-C Chemokines</h4>
+        <p>Chemokines are cytokines that regulate cell movement and trafficking; they act through G protein–coupled receptors and have a distinctive three-dimensional structure (Table 360-7).</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="Which of the three major structural cytokine families regulates cell trafficking and signals via G protein–coupled receptors rather than hematopoietin receptors?">
+      <p>The <strong>CXC and C-C chemokine family</strong> (Table 360-7). Chemokines share a distinctive three-dimensional structure and signal through seven-transmembrane G protein–coupled receptors (Table 360-8) to direct cell movement and trafficking.</p>
+    </div>
+    <aside class="callout note">
+      <p class="callout-title">Reader Note · Companion Innate Immunity Plates</p>
+      <p>In the printed chapter, Tables 360-9 and 360-10 and Figures 360-4 and 360-5 appear on the same pages as the cytokine text, though they illustrate natural killer (NK) cell recognition and complement cascades introduced in the preceding section of Chapter 360. Use the interactive Slide Lab below to practise applying both plates before continuing to cytokine receptors.</p>
+    </aside>
+    <div class="table-block" id="table-360-9">
+      <p class="table-cap"><span class="t-label">Table 360-9</span><span class="t-title">NK-Cell Receptors, Cognate Ligands, and Their Known Signaling Domains/Proximal Adapters</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th scope="col">RECEPTOR</th>
+      <th scope="col">GENE</th>
+      <th scope="col">LIGAND</th>
+      <th scope="col">SIGNALING DOMAINS AND PROXIMAL ADAPTERS</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Inhibitory KIR</td>
+      <td></td>
+      <td>Conserved epitopes on HLA I (“KIR ligands”)</td>
+      <td rowspan="8">ITIM, Src phosphatases</td>
+      </tr>
+      <tr>
+      <td>KIR2DL1</td>
+      <td><em>KIR2DL1</em></td>
+      <td>HLA-C2 alleles (Lys80)</td>
+      </tr>
+      <tr>
+      <td>KIR2DL2</td>
+      <td><em>KIR2DL2</em></td>
+      <td>HLA-C1 alleles (Asp80); HLA-C2 alleles (Lys80)</td>
+      </tr>
+      <tr>
+      <td>KIR2DL3</td>
+      <td><em>KIR2DL3</em></td>
+      <td>HLA-C1 alleles (Asp80)</td>
+      </tr>
+      <tr>
+      <td>KIR3DL1</td>
+      <td><em>KIR3DL1</em></td>
+      <td>HLA-B alleles carrying the Bw4 motif; HLA-A alleles carrying the Bw4 motif</td>
+      </tr>
+      <tr>
+      <td>KIR3DL2</td>
+      <td><em>KIR3DL2</em></td>
+      <td>HLA-A*03, HLA-A*11 carrying specific peptides</td>
+      </tr>
+      <tr>
+      <td>KIR2DL4</td>
+      <td><em>KIR2DL4</em></td>
+      <td>HLA-G</td>
+      </tr>
+      <tr>
+      <td>KIR2DL5</td>
+      <td></td>
+      <td>CD155</td>
+      </tr>
+      <tr>
+      <td>Activating KIR</td>
+      <td></td>
+      <td>HLA-C2, HLA-C1, HLA-F, certain configurations of HLA-peptide combinations</td>
+      <td rowspan="6">ITAM, SFK</td>
+      </tr>
+      <tr>
+      <td>KIR2DS1</td>
+      <td><em>KIR2DS1</em></td>
+      <td>HLA-C2 alleles (Lys80) carrying specific peptides</td>
+      </tr>
+      <tr>
+      <td>KIR2DS2</td>
+      <td><em>KIR2DS2</em></td>
+      <td>HLA-C1 (Asp80) HLA-A*11</td>
+      </tr>
+      <tr>
+      <td>KIR2DS3</td>
+      <td><em>KIR2DS3</em></td>
+      <td>Unknown</td>
+      </tr>
+      <tr>
+      <td>KIR3DS1</td>
+      <td></td>
+      <td>HLA-F</td>
+      </tr>
+      <tr>
+      <td>KIR2DS5</td>
+      <td></td>
+      <td>Unknown</td>
+      </tr>
+      <tr>
+      <td colspan="3">Natural cytotoxicity receptors (NCRs)</td>
+      <td rowspan="4"></td>
+      </tr>
+      <tr>
+      <td>NKp30</td>
+      <td><em>NCR3</em></td>
+      <td>B7-H6, BAT-3, heparan sulfates</td>
+      </tr>
+      <tr>
+      <td>NKp44</td>
+      <td><em>NCR2</em></td>
+      <td>PDGF, heparan sulfates, PCNA</td>
+      </tr>
+      <tr>
+      <td>NKp46</td>
+      <td><em>NCR1</em></td>
+      <td>Viral hemagglutinins, heparan sulfates, vimentin, ecto-calreticulin</td>
+      </tr>
+      <tr>
+      <td colspan="3">SLAM family receptors</td>
+      <td rowspan="8">ITSM, SAP, EAT</td>
+      </tr>
+      <tr>
+      <td>SLAMF1 (SLAM, CD150, IPO-3)</td>
+      <td><em>SLAMF1</em></td>
+      <td>SLAMF1</td>
+      </tr>
+      <tr>
+      <td>SLAMF2 (CD48, BLAST-1)</td>
+      <td><em>CD48</em></td>
+      <td>SLAMF4, CD2</td>
+      </tr>
+      <tr>
+      <td>SLAMF3 (CD229, Ly9)</td>
+      <td><em>LY9</em></td>
+      <td>SLAMF3</td>
+      </tr>
+      <tr>
+      <td>SLAMF4 (CD244, 2B4, ERT)</td>
+      <td><em>CD244</em></td>
+      <td>SLAMF2</td>
+      </tr>
+      <tr>
+      <td>SLAMF6 (NTB-A, Ly108, CD352)</td>
+      <td><em>SLAMF6</em></td>
+      <td>SLAMF6</td>
+      </tr>
+      <tr>
+      <td>SLAMF7 (CRACC, CD319)</td>
+      <td><em>SLAMF7</em></td>
+      <td>SLAMF7</td>
+      </tr>
+      <tr>
+      <td>SLAMF8 (BLAME, CD353)</td>
+      <td><em>SLAMF8</em></td>
+      <td>Unknown</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: BAT-3, human leukocyte antigen-B-associated transcript 3; EAT, Ewing sarcoma associated transcript; HLA, human leukocyte antigens; ITAM, immunoreceptor tyrosine-based activation motif; ITIM, immunoreceptor tyrosine-based inhibitory motif; ITSM, immunoreceptor tyrosine-based switch motif; KIR, killer cell immunoglobulin-like receptor; NCRs, natural cytotoxicity receptors; NK, natural killer cell; SAP, SLAM-associated protein; SFK, Src family kinase; SLAM, signalling lymphocyte activating molecule. Source: Reproduced from S Nersesian et al: Killer instincts: Natural killer cells as multifactorial cancer immunotherapy. Front Immunol. 2023; 14:1269614.</p>
+    </div>
+    <div class="table-block" id="table-360-10">
+      <p class="table-cap"><span class="t-label">Table 360-10</span><span class="t-title">Association of KIRS with Disease</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th scope="col">DISEASE</th>
+      <th scope="col">KIR ASSOCIATION</th>
+      <th scope="col">OBSERVATION</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Psoriatic arthritis</td>
+      <td>KIR2DS1/KIR2DS2; HLA-Cw group homozygosity</td>
+      <td>Susceptibility</td>
+      </tr>
+      <tr>
+      <td rowspan="2">Spondylarthritides</td>
+      <td>Increased KIR3DL2 expression</td>
+      <td>May contribute to disease pathology</td>
+      </tr>
+      <tr>
+      <td>Interaction of HLA-B27 homodimers with KIR3DL1/KIR3DL2; independent of peptide</td>
+      <td>May contribute to disease pathogenesis</td>
+      </tr>
+      <tr>
+      <td>Ankylosing spondylitis</td>
+      <td>KIR3DL1/3DS1; HLA-B27 genotypes</td>
+      <td>Susceptibility</td>
+      </tr>
+      <tr>
+      <td rowspan="2">Rheumatoid vasculitis</td>
+      <td>KIR2DS2; HLA-Cw*03</td>
+      <td>Susceptibility</td>
+      </tr>
+      <tr>
+      <td>Increased KIR2L2/2DS2 in patients with extraarticular manifestations</td>
+      <td>Clinical manifestations may have different genetic backgrounds with respect to KIR genotype</td>
+      </tr>
+      <tr>
+      <td rowspan="2">Rheumatoid arthritis</td>
+      <td>Decreased KIR2DS1/3DS1 in patients without bone erosions</td>
+      <td>Susceptibility</td>
+      </tr>
+      <tr>
+      <td>KIR2DS4; HLA-Cw4</td>
+      <td>Susceptibility</td>
+      </tr>
+      <tr>
+      <td>Scleroderma</td>
+      <td>KIR2DS2+/KIR2DL2–</td>
+      <td>Susceptibility</td>
+      </tr>
+      <tr>
+      <td>Behçet’s disease</td>
+      <td>Altered KIR3DL1 expression</td>
+      <td>Associated with severe eye disease</td>
+      </tr>
+      <tr>
+      <td rowspan="2">Psoriasis vulgaris</td>
+      <td>2DS1; HLA-Cw*06</td>
+      <td>Susceptibility</td>
+      </tr>
+      <tr>
+      <td>2DS1; 2DL5; haplotype B</td>
+      <td>Susceptibility</td>
+      </tr>
+      <tr>
+      <td>IDDM</td>
+      <td>KIR2DS2; HLA-C1</td>
+      <td>Susceptibility</td>
+      </tr>
+      <tr>
+      <td>Type 1 diabetes</td>
+      <td>KIR2DS2; HLA-C1 and no HLA-C2, no HLA-Bw4</td>
+      <td>Increased disease progression</td>
+      </tr>
+      <tr>
+      <td>Preeclampsia</td>
+      <td>KIR2DL1 with fewer KIR2DS (mother); HLA-C2 (fetus)</td>
+      <td>Increased disease progression</td>
+      </tr>
+      <tr>
+      <td rowspan="2">AIDS</td>
+      <td>KIR3DS1; HLA-Bw4Ile80</td>
+      <td>Decreased disease progression</td>
+      </tr>
+      <tr>
+      <td>KIR3DS1 homozygous; no HLA-Bw4Ile80</td>
+      <td>Increased disease progression</td>
+      </tr>
+      <tr>
+      <td>HCV infection</td>
+      <td>KIR2DL3 homozygous; HLA-C1 homozygous</td>
+      <td>Decreased disease progression</td>
+      </tr>
+      <tr>
+      <td>Cervical neoplasia (HPV induced)</td>
+      <td>KIR3DS1; HLA-C1 homozygous and no HLA-Bw4</td>
+      <td>Increased disease progression</td>
+      </tr>
+      <tr>
+      <td>Malignant melanoma</td>
+      <td>KIR2DL2 and/or KIR2DL3; HLA-C1</td>
+      <td>Increased disease progression</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: HCV, hepatitis C virus; HLA, human leukocyte antigen; HPV, human papillomavirus; IDDM, insulin-dependent diabetes mellitus; KIR, killer cell immunoglobulin-like receptor. Source: Reproduced with permission from R Diaz-Pena et al: KIR genes and their role in spondyloarthropathies. Adv Exp Med Biol 649:286, 2009.</p>
+    </div>
+    <div class="reveal" data-q="In Table 360-10, how does having the activating receptor KIR3DS1 affect AIDS progression when HLA-Bw4Ile80 is present versus absent?">
+      <p><strong>Opposite directions depending on its HLA pairing:</strong> KIR3DS1 together with <strong>HLA-Bw4Ile80</strong> is associated with <em>decreased</em> disease progression, whereas <strong>KIR3DS1 homozygosity without HLA-Bw4Ile80</strong> is associated with <em>increased</em> disease progression—illustrating that NK-cell genetic risk depends on receptor–ligand epistasis rather than a KIR gene alone.</p>
+    </div>
+    <div class="fig-row">
+      <figure class="fig" id="fig-360-4">
+        <img src="../assets/img/ch360/fig360-4.png" alt="Four stacked schematic panels (A–D) depicting interactions between an NK cell (with yellow inhibitory and pink/green activating receptors) and a target cell: panel A shows no HLA class I and no activating ligands (“No response”); panel B shows HLA class I (orange) bound to the inhibitory receptor with no activating ligands (“No response”); panel C shows no HLA class I with activating ligands (purple) bound to the activating receptor (“NK attacks target cells”); and panel D shows both HLA class I and activating ligands engaged simultaneously (“Outcome determined by balance of signals”)." width="703" height="911">
+        <figcaption><b>Figure 360-4</b> Encounters between natural killer (NK) cells: Potential targets and possible outcomes. The amount of activating and inhibitory receptors on the NK cells and the amount of ligands on the target cell, as well as the qualitative differences in the signals transduced, determine the extent of the NK response. A. When target cells have no HLA class I or activating ligands, NK cells cannot kill target cells. B. When target cells bear self-HLA, NK cells cannot kill targets. C. When target cells are pathogen-infected and have downregulated HLA and express activating ligands, NK cells kill target cells. D. When NK cells encounter targets with both self-HLA and activating receptors, then the level of target killing is determined by the balance of inhibitory and activating signals to the NK cell. HLA, human leukocyte antigen. (Republished with permission of Annual Review of Immunology, from NK Cell Recognition, L Lanier 23:225,2005: permission conveyed through Copyright Clearance Center, Inc.)</figcaption>
+        <aside class="callout note fig-explain">
+          <p class="callout-title">How to read it</p>
+          <p>Read panels A–D top to bottom like a 2×2 matrix of target ligands: missing HLA class I alone (A) does <em>not</em> trigger killing without an activating ligand (C). When both self-HLA and activating ligands coexist (D), net cytotoxicity depends on the signal balance.</p>
+        </aside>
+      </figure>
+      <figure class="fig" id="fig-360-5">
+        <img src="../assets/img/ch360/fig360-5.png" alt="Pathway diagram showing three initiating activation routes—Classic activation pathway (antigen/antibody immune complex; C1q-C1r-C1s, C4, C2), Mannose-binding lectin activation pathway (microbes with terminal mannose groups; MBL-MASP1-MASP2, C4, C2), and Alternative activation pathway (bacteria, fungi, virus, or tumor cells; C3 (H2O), B, D, P)—all converging on C3 and continuing via C3b and C5 through the Terminal pathway (C6, C7, C8, poly-C9). Dashed arrows mark effector outputs: clearance of apoptotic cells, immune complex modification, anaphylatoxin (from C3 and C5), opsonin, lymphocyte activation, lysis, and membrane perturbation." width="728" height="788">
+        <figcaption><b>Figure 360-5</b> The four pathways and the effector mechanisms of the complement system. Dashed arrows indicate the functions of pathway components. (Reproduced with permission from BJ Morley, MJ Walport: The Complement Facts Books. London, Academic Press, 2000.)</figcaption>
+        <aside class="callout note fig-explain">
+          <p class="callout-title">How to read it</p>
+          <p>Solid arrows trace enzymatic activation across the three initiating routes—Classic (immune complexes), Mannose-binding lectin (terminal mannose), and Alternative (C3(H<sub>2</sub>O), B, D, P)—into C3 and the Terminal pathway (C6–poly-C9). Dashed arrows branch outward to effector functions (opsonization, anaphylatoxins, clearance, and lysis).</p>
+        </aside>
+      </figure>
+    </div>
+    <div class="widget" id="w-nk-encounter">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>NK-Cell Target Encounter &amp; Receptor-Family Explorer</h4>
+      </div>
+      <div class="w-body"><!-- built by assets/js/chapters/ch360-s2.js --></div>
+    </div>
+    <p>In general, cytokines exert their effects by influencing gene activation that results in cellular activation, growth, differentiation, functional cell-surface molecule expression, and cellular effector function. In this regard, cytokines can have dramatic effects on the regulation of immune responses and the pathogenesis of a variety of diseases. Indeed, T cells have been categorized on the basis of the pattern of cytokines that they secrete (Fig. 360-2):</p>
+    <div class="cards" aria-label="T helper cell cytokine subsets">
+      <div class="card">
+        <span class="tag">Cell-Mediated</span>
+        <h4>T<sub>H</sub>1 Cells</h4>
+        <p>Cytokine profile driving the cell-mediated immune response.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Humoral</span>
+        <h4>T<sub>H</sub>2 Cells</h4>
+        <p>Cytokine profile driving the humoral immune response.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Mucosal Defense</span>
+        <h4>T<sub>H</sub>17 Cells</h4>
+        <p>A third type of T helper cell that contributes to host defense against extracellular bacteria and fungi, particularly at mucosal sites.</p>
+      </div>
+    </div>
+    <h3>Cytokine Receptor Families</h3>
+    <p>Cytokine receptors can be grouped into five general families based on similarities in their extracellular amino acid sequences and conserved structural domains. Select each tab to inspect its structural hallmark, shared subunits, and clinical links:</p>
+    <div class="tabs">
+      <div class="tab" data-label="Ig Superfamily">
+        <p>The immunoglobulin (Ig) superfamily represents a large number of cell-surface and secreted proteins. The IL-1 receptors (type 1, type 2) are examples of cytokine receptors with extracellular Ig domains.</p>
+      </div>
+      <div class="tab" data-label="Type 1 · Hematopoietin">
+        <p>The hallmark of the hematopoietic growth factor (type 1) receptor family is that the extracellular regions of each receptor contain two conserved motifs. One motif, located at the N terminus, is rich in cysteine residues. The other motif is located at the C terminus proximal to the transmembrane region and comprises five amino acid residues, tryptophan-serine-X-tryptophan-serine (WSXWS).</p>
+        <p>This family can be grouped on the basis of the number of receptor subunits they have and on the utilization of shared subunits. A number of cytokine receptors, i.e., IL-6, IL-11, IL-12, and leukemia inhibitory factor, are paired with gp130. There is also a common 150-kDa subunit shared by IL-3, IL-5, and granulocyte-macrophage colony-stimulating factor (GM-CSF) receptors. The gamma chain (γ<sub>c</sub>) of the IL-2 receptor is common to the IL-2, IL-4, IL-7, IL-9, and IL-15 receptors. Thus, the specific cytokine receptor is responsible for ligand-specific binding, whereas the subunits such as gp130, the 150-kDa subunit, and γ<sub>c</sub> are important in signal transduction. The γ<sub>c</sub> gene is on the X chromosome, and mutations in the γ<sub>c</sub> protein result in the X-linked form of severe combined immune deficiency syndrome (X-SCID) (<a href="ch362-s1.html">Chap. 362</a>).</p>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>The book prints that <span class="book-as-printed">IL-6, IL-11, IL-12, and leukemia inhibitory factor, are paired with gp130</span>; IL-12 itself signals through the IL-12Rβ1 and IL-12Rβ2 heterodimer rather than gp130 (other IL-12 family members such as IL-27 and IL-35 utilize gp130).</p>
+          <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4158817/">IL-12 family cytokines: immunological playmakers, Nature Immunology, 2012</a>
+        </aside>
+      </div>
+      <div class="tab" data-label="Type II · Interferon">
+        <p>The members of the interferon (type II) receptor family include the receptors for IFN-γ and -β, which share a similar 210-amino-acid binding domain with conserved cysteine pairs at both the amino and carboxy termini.</p>
+      </div>
+      <div class="tab" data-label="Type III · TNF">
+        <p>The members of the TNF (type III) receptor family share a common binding domain composed of repeated cysteine-rich regions. Members of this family include the p55 and p75 receptors for TNF (TNF-R1 and TNF-R2, respectively); CD40 antigen, which is an important B-cell surface marker involved in immunoglobulin isotype switching; fas/Apo-1, whose triggering induces apoptosis; CD27 and CD30, which are found on activated T cells and B cells; and nerve growth factor receptor.</p>
+      </div>
+      <div class="tab" data-label="7-TM · Chemokines">
+        <p>The common motif for the seven transmembrane helix family was originally found in receptors linked to GTP-binding proteins. This family includes receptors for chemokines (Table 360-8), β-adrenergic receptors, and retinal rhodopsin. It is important to note that two members of the chemokine receptor family, CXC chemokine receptor type 4 (CXCR4) and β chemokine receptor type 5 (CCR5), have been found to serve as the two major co-receptors for binding and entry of HIV-1 into CD4-expressing host cells (Chap. 208).</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="Why does a single mutation in the IL-2 receptor gamma chain (γc) wipe out signaling for five different cytokines and cause X-SCID?">
+      <p>In the type 1 hematopoietin receptor family, ligand-specific chains bind individual cytokines, whereas <strong>γ<sub>c</sub> is the shared signal-transducing subunit</strong> common to IL-2, IL-4, IL-7, IL-9, and IL-15 receptors. Because γ<sub>c</sub> sits on the X chromosome, loss-of-function mutations simultaneously silence all five cytokine pathways and produce X-linked severe combined immune deficiency (X-SCID).</p>
+    </div>
+    <h3>JAK–STAT Intracellular Signaling</h3>
+    <p>Significant advances have been made in defining the signaling pathways through which cytokines exert their intracellular effects. The Janus family of protein tyrosine kinases (JAK) is a critical element involved in signaling via the hematopoietin receptors. Four JAK kinases, JAK1, JAK2, JAK3, and Tyk2, preferentially bind different cytokine receptor subunits.</p>
+    <ol class="steps">
+      <li><b>Receptor Apposition &amp; JAK Activation</b>Cytokine binding to its receptor brings the cytokine receptor subunits into apposition and allows a pair of JAKs to transphosphorylate and activate one another.</li>
+      <li><b>Receptor Tyrosine Phosphorylation</b>The JAKs then phosphorylate the receptor on the tyrosine residues and allow signaling molecules to bind to the receptor, whereby the signaling molecules become phosphorylated.</li>
+      <li><b>SH2-Domain Docking (SHC &amp; STATs)</b>Signaling molecules bind the receptor because they have domains (SH2, or src homology 2 domains) that can bind phosphorylated tyrosine residues. There are a number of these important signaling molecules that bind the receptor, such as the adapter molecule SHC, which can couple the receptor to the activation of the mitogen-activated protein kinase pathway. In addition, an important class of substrate of the JAKs is the signal transducers and activators of transcription (STAT) family of transcription factors. STATs have SH2 domains that enable them to bind to phosphorylated receptors, where they are then phosphorylated by the JAKs. It appears that different STATs have specificity for different receptor subunits.</li>
+      <li><b>Nuclear Translocation &amp; Gene Transcription</b>The STATs then dissociate from the receptor and translocate to the nucleus, bind to DNA motifs that they recognize, and regulate gene expression. The STATs preferentially bind DNA motifs that are slightly different from one another and thereby control transcription of specific genes.</li>
+    </ol>
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · JAK3 Deficiency vs X-SCID &amp; JAK Inhibitors</p>
+      <p>The importance of this pathway is particularly relevant to lymphoid development. Mutations of JAK3 itself also result in a disorder identical to X-SCID; however, because JAK3 is found on chromosome 19 and not on the X chromosome, JAK3 deficiency occurs in boys and girls (<a href="ch362-s1.html">Chap. 362</a>). A new class of immunosuppressive drugs of JAK inhibitors has been developed that are approved to treat chronic inflammatory diseases such as rheumatoid arthritis (<a href="ch370-s1.html">Chap. 370</a>), psoriatic arthritis (<a href="ch374-s1.html">Chap. 374</a>), ulcerative colitis (Chap. 337), atopic dermatitis (Chap. 59), and alopecia areata (Chap. 61).</p>
+    </aside>
+    <div class="widget" id="w-cytokine-jak">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Cytokine Receptor Classifier &amp; JAK–STAT Cascade Lab</h4>
+      </div>
+      <div class="w-body"><!-- built by assets/js/chapters/ch360-s2.js --></div>
+    </div>
+    <div class="reveal" data-q="A 6-month-old girl presents with severe opportunistic infections and a lymphoid phenotype identical to X-SCID. Why does her sex point directly to chromosome 19?">
+      <p>X-SCID results from mutations in the X-linked common <strong>γ<sub>c</sub></strong> chain. Because <strong>JAK3</strong> binds downstream of γ<sub>c</sub> yet resides on <strong>chromosome 19</strong>, autosomal recessive JAK3 deficiency produces a clinically identical SCID phenotype in both <strong>boys and girls</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="the-adaptive-immune-system" data-toc="Adaptive Immunity">
+    <h2>The Adaptive Immune System</h2>
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Priming, Memory &amp; Dual Limbs</p>
+      <p>Adaptive immunity delivers antigen-specific responses that intensify with re-exposure (<strong>immunologic priming → memory</strong>), divided between cellular immunity (<strong>T lymphocytes</strong>, thymus-matured) and humoral immunity (<strong>B lymphocytes</strong>, bone marrow–matured) arising from a common stem cell.</p>
+    </aside>
+    <p>Adaptive immunity is characterized by antigen-specific responses to a foreign antigen or pathogen. A key feature of adaptive immunity is that following the initial contact with antigen (immunologic priming), subsequent antigen exposure leads to more rapid and vigorous immune responses (immunologic memory). The adaptive immune system consists of dual limbs of cellular and humoral immunity. The principal effectors of cellular immunity are T lymphocytes, whereas the principal effectors of humoral immunity are B lymphocytes. Both B and T lymphocytes derive from a common stem cell (Fig. 360-6).</p>
+    <p>The proportion and distribution of immunocompetent cells in various tissues reflect cell traffic, homing patterns, and functional capabilities. Bone marrow is the major site of maturation of B cells, monocytes-macrophages, DCs, and granulocytes and contains pluripotent stem cells that, under the influence of various colony-stimulating factors, can give rise to all hematopoietic cell types. T-cell precursors also arise from hematopoietic stem cells and home to the thymus for maturation. Mature T lymphocytes, B lymphocytes, monocytes, and DCs enter the circulation and home to peripheral lymphoid organs (lymph nodes, spleen) and mucosal surface-associated lymphoid tissue (gut, genitourinary, and respiratory tracts) as well as the skin and mucous membranes and await activation by foreign antigen.</p>
+    <h3>T Cells</h3>
+    <div class="stats" aria-label="T-cell output and tissue distribution">
+      <div class="stat"><span class="n">70–80%</span><span class="l">Normal peripheral blood lymphocytes</span></div>
+      <div class="stat"><span class="n">2%</span><span class="l">Total-body lymphocytes in blood</span></div>
+      <div class="stat"><span class="n">90%</span><span class="l">Thoracic duct lymphocytes</span></div>
+      <div class="stat"><span class="n">30–40%</span><span class="l">Lymph node cells (paracortex)</span></div>
+      <div class="stat"><span class="n">20–30%</span><span class="l">Spleen lymphoid cells (white pulp)</span></div>
+    </div>
+    <p>The pool of effector T cells is established in the thymus early in life and is maintained throughout life both by new T-cell production in the thymus and by antigen-driven expansion of virgin peripheral T cells into “memory” T cells that reside in peripheral lymphoid organs. The thymus exports ~2% of the total number of thymocytes per day throughout life, with the total number of daily thymic emigrants decreasing by ~3% per year during the first four decades of life.</p>
+    <p>Mature T lymphocytes constitute 70–80% of normal peripheral blood lymphocytes (only 2% of the total-body lymphocytes are contained in peripheral blood), 90% of thoracic duct lymphocytes, 30–40% of lymph node cells, and 20–30% of spleen lymphoid cells. In lymph nodes, T cells occupy deep paracortical areas around B-cell germinal centers, and in the spleen, they are located in periarteriolar areas of white pulp (Chap. 70). T cells are the primary effectors of cell-mediated immunity, with subsets of T cells maturing into CD8+ cytotoxic T cells capable of lysis of virus-infected or foreign cells (short-lived effector T cells) and CD4+ T cells capable of T-cell help for CD8+ T-cell and B-cell development.</p>
+    <div class="compare">
+      <div>
+        <h4>Effector Memory T Cells</h4>
+        <ul>
+          <li>Long-lived population triggered by infections</li>
+          <li>Reside in nonlymphoid organs</li>
+          <li>Respond rapidly to repeated pathogenic infections with cytokine production and cytotoxic functions to kill virus-infected cells</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Central Memory T Cells</h4>
+        <ul>
+          <li>Long-lived population triggered by infections</li>
+          <li>Home to lymphoid organs</li>
+          <li>Replenish long- and short-lived and effector memory T cells as needed</li>
+        </ul>
+      </div>
+    </div>
+    <div class="reveal" data-q="Only 2% of total-body lymphocytes circulate in peripheral blood. How do effector memory and central memory T cells divide tissue versus lymphoid roles during repeat infection?">
+      <p><strong>Effector memory T cells</strong> reside in <strong>nonlymphoid organs</strong> to deliver rapid cytokine release and cytotoxic killing of virus-infected cells on re-exposure, whereas <strong>central memory T cells</strong> home to <strong>lymphoid organs</strong> to replenish long-lived, short-lived, and effector memory pools as needed.</p>
+    </div>
+    <p>In general, CD4+ T cells are the primary regulatory cells of T and B lymphocyte and monocyte function by the production of cytokines and by direct cell contact (Fig. 360-2). In addition, T cells regulate erythroid cell maturation in bone marrow and, through cell contact (CD40 ligand), have an important role in activation of B cells and induction of Ig isotype switching.</p>
+    <aside class="callout note">
+      <p class="callout-title">Microbiome &amp; Peripheral CD4<sup>+</sup> Pool</p>
+      <p>Considerable evidence now exists that colonization of the gut by commensal bacteria (the gut microbiome) is responsible for expansion of the peripheral CD4+ T-cell compartment in normal children and adults.</p>
+    </aside>
+    <p>Human T cells express cell-surface proteins that mark stages of intrathymic T-cell maturation or identify specific functional subpopulations of mature T cells. Many of these molecules mediate or participate in important T-cell functions (Table 360-1, Fig. 360-6, <a href="ch361-s1.html">Chap. 361</a>).</p>
+    <p>The earliest identifiable T-cell precursors in bone marrow are CD34+ pro-T cells (i.e., cells in which TCR genes are neither rearranged nor expressed). In the thymus, CD34+ T-cell precursors begin cytoplasmic (c) synthesis of components of the CD3 complex of TCR-associated molecules (Fig. 360-6). Within T-cell precursors, TCR for antigen gene rearrangement yields two T-cell lineages, expressing either TCR-αβ chains or TCR-γδ chains.</p>
+    <div class="compare">
+      <div>
+        <h4>TCR-αβ Lineage (Majority)</h4>
+        <ul>
+          <li>Constitutes the majority of peripheral T cells in blood, lymph node, and spleen</li>
+          <li>Terminally differentiates into either CD4+ or CD8+ cells</li>
+          <li>MHC-restricted peptide recognition (class II for CD4+, class I for CD8+)</li>
+        </ul>
+      </div>
+      <div>
+        <h4>TCR-γδ Lineage (Minor Subset)</h4>
+        <ul>
+          <li>Circulates as a minor population in blood</li>
+          <li>Postulated roles: immune surveillance at epithelial surfaces and cellular defenses against mycobacterial organisms and other intracellular bacteria</li>
+          <li>Recognizes bacterial lipids (via CD1 molecules; see below)</li>
+        </ul>
+      </div>
+    </div>
+    <p>In the thymus, the recognition of self-peptides on thymic epithelial cells, thymic macrophages, and DCs plays an important role in shaping T-cell repertoire. As immature cortical thymocytes begin to express surface TCR for antigen, three fates govern selection (tap each card to check the outcome):</p>
+    <div class="flip-grid">
+      <div class="flip">
+        <div class="front">Positive Selection<br><small>(Low-affinity self-peptide–MHC binding)</small></div>
+        <div class="back">Thymocytes with TCRs capable of interacting with self-peptides in the context of self-MHC antigens with low affinity are activated and survive, maturing into CD4 or CD8 single positive T cells.</div>
+      </div>
+      <div class="flip">
+        <div class="front">No Selection<br><small>(Cannot bind self-MHC)</small></div>
+        <div class="back">Thymocytes with TCRs incapable of binding to self-MHC antigens die of attrition because they receive no survival signal.</div>
+      </div>
+      <div class="flip">
+        <div class="front">Negative Selection<br><small>(High-affinity self-binding)</small></div>
+        <div class="back">Thymocytes that bind self-peptide–self-MHC with high affinity die by apoptosis in the cortex or medulla to eliminate potential pathogenic autoreactive T cells.</div>
+      </div>
+    </div>
+    <p>Thymocytes that are positively selected undergo maturation into CD4 or CD8 single positive T cells, and then migrate to the thymus medulla where they interact with self-peptide–self-MHC molecules, where they can again undergo selection. The purpose of negative and positive thymocyte selection is to eliminate potential pathogenic autoreactive T cells, and at the same time, select a repertoire of mature T cells capable of recognizing foreign antigens.</p>
+    <p>Mature TCRαβ thymocytes that are positively selected are functional MHC class II–restricted CD4+ T cells (Fig. 360-2), or they are CD8+ T cells destined to become CD8+ MHC class I–restricted cytotoxic T cells. MHC class I or class II restriction means that T cells recognize antigen peptide fragments only when they are presented in the antigen-recognition site of a class I or class II MHC molecule, respectively. After thymocyte maturation and selection, CD4 and CD8 thymocytes leave the thymus and migrate to the peripheral immune system. The thymus can continue to be a contributor to the peripheral immune system well into adult life, both normally and when the peripheral T-cell pool is damaged, such as occurs in AIDS and cancer chemotherapy.</p>
+    <div class="reveal" data-q="A cortical thymocyte fails to recognize any self-MHC molecule, while its neighbor binds self-peptide–MHC very tightly. How do their fates differ, and why does the body eliminate both?">
+      <p>The non-binding thymocyte dies of <strong>attrition (no selection)</strong> because it would be useless in the periphery (unable to read antigen presented on self-MHC). The high-affinity self-binder undergoes <strong>apoptosis (negative selection)</strong> because escaping to the periphery would risk pathogenic autoimmunity.</p>
+    </div>
+    <h4>MOLECULAR BASIS OF T-CELL RECOGNITION OF ANTIGEN</h4>
+    <p>The TCR for antigen is a complex of molecules consisting of an antigen-binding heterodimer of either αβ or γδ chains noncovalently linked with five CD3 subunits (γ, δ, ε, ζ, and η) (Fig. 360-7). The CD3 ζ chains are either disulfide-linked homodimers (CD3-ζ<sub>2</sub>) or disulfide-linked heterodimers composed of one ζ chain and one η chain. TCR-αβ or TCR-γδ molecules must be associated with CD3 molecules to be inserted into the T-cell surface membrane, TCR-α being paired with TCR-β and TCR-γ being paired with TCR-δ. Molecules of the CD3 complex mediate transduction of T-cell activation signals via TCRs, whereas TCR-α and -β or -γ and -δ molecules combine to form the TCR antigen-binding site.</p>
+    <div class="cards two" aria-label="TCR gene chromosomal loci">
+      <div class="card">
+        <span class="tag">Chromosome 14</span>
+        <h4>TCR-α &amp; TCR-δ Loci</h4>
+        <p>The TCR-α chain is on chromosome 14 and consists of a series of V (variable), J (joining), and C (constant) regions. The TCR-δ chain is in the middle of the TCR-α locus on chromosome 14.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Chromosome 7</span>
+        <h4>TCR-β &amp; TCR-γ Loci</h4>
+        <p>The TCR-β chain is on chromosome 7 and consists of multiple V, D (diversity), J, and C TCR-β loci. The TCR-γ chain is on chromosome 7.</p>
+      </div>
+    </div>
+    <p>The α, β, γ, and δ TCR for antigen molecules have amino acid sequence homology and structural similarities to immunoglobulin heavy and light chains and are members of the immunoglobulin gene superfamily of molecules. The genes encoding TCR molecules are encoded as clusters of gene segments that rearrange during T-cell maturation. This creates an efficient and compact mechanism for housing the diversity requirements of antigen receptor molecules. Thus, molecules of the TCR for antigen have constant (framework) and variable regions, and the gene segments encoding the α, β, γ, and δ chains of these molecules are recombined and selected in the thymus, culminating in synthesis of the completed molecule. In both T- and B-cell precursors (see below), DNA rearrangements of antigen receptor genes involve the same enzymes, recombinase activating gene RAG1 and RAG2, both DNA-dependent protein kinases.</p>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">recombinase activating gene RAG1 and RAG2, both DNA-dependent protein kinases</span>; RAG1 and RAG2 catalyze the site-specific DNA cleavage step of V(D)J recombination, whereas DNA-dependent protein kinase (DNA-PK, comprising Ku70/Ku80 and DNA-PKcs) is a distinct repair enzyme complex required for subsequent end joining.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/9200330/">The end-joining reaction in V(D)J recombination, Seminars in Immunology, 1997</a>
+    </aside>
+    <p>TCR diversity is created by the different V, D, and J segments that are possible for each receptor chain by the many permutations of V, D, and J segment combinations, by “N-region diversification” due to the addition of nucleotides at the junction of rearranged gene segments, and by the pairing of individual chains to form a TCR dimer. As T cells mature in the thymus, the repertoire of antigen-reactive T cells is modified by selection processes that eliminate many autoreactive T cells, enhance the proliferation of cells that function appropriately with self-MHC molecules and antigen, and allow T cells with nonproductive TCR rearrangements to die.</p>
+    <p>TCR-αβ cells do not recognize native protein or carbohydrate antigens. Instead, T cells recognize only short (~9–13 amino acids) peptide fragments derived from protein antigens taken up or produced in APCs. Foreign antigens may be taken up by endocytosis into acidified intracellular vesicles or by phagocytosis and degraded into small peptides that associate with MHC class II molecules (exogenous antigen-presentation pathway). Other foreign antigens arise endogenously in the cytosol (such as from replicating viruses) and are broken down into small peptides that associate with MHC class I molecules (endogenous antigen-presenting pathway). Thus, APCs proteolytically degrade foreign proteins and display peptide fragments embedded in the MHC class I or II antigen-recognition site on the MHC molecule surface, where foreign peptide fragments are available to bind to TCR-αβ or TCR-γδ chains of reactive T cells. CD4 molecules act as adhesives and, by direct binding to MHC class II (DR, DQ, or DP) molecules, stabilize the interaction of TCR with peptide antigen (Fig. 360-7). Similarly, CD8 molecules also act as adhesives to stabilize the TCR-antigen interaction by direct CD8 molecule binding to MHC class Ia (HLA A, B, or C) molecules or to MHC class Ib (HLA E).</p>
+    <figure class="fig" id="fig-360-6">
+      <img src="../assets/img/ch360/fig360-6.png" alt="Schematic flowchart branching from a CD34+ hematopoietic stem cell into T-cell development along the top (three Pro-T stages, an Immature T stage, and Mature T cells expressing TCRγδ/CD8 or, via the thymus medulla and peripheral T-cell pools, TCRαβ/CD4 and TCRαβ/CD8, with surface/cytoplasmic markers and TCR gene rearrangement states labeled) and B-cell development along the bottom (Early pro-B cell, Late pro-B cell, Large pre-B cell, Small pre-B cell, Immature B cell, and Mature B cell expressing IgM and IgD). A four-row table beneath the B-cell stages lists Heavy-chain genes, Light-chain genes, Surface Ig, and Surface marker proteins (CD34, CD10, CD19, CD20, CD21, CD38, CD40) for each stage." width="1039" height="1244">
+      <figcaption><b>Figure 360-6</b> Development stages of T and B cells. Elements of the developing T- and B-cell receptor for antigen are shown schematically. The classification into the various stages of B-cell development is primarily defined by rearrangement of the immunoglobulin (Ig) heavy (H) and light (L) chain genes and by the absence or presence of specific surface markers. The classification of stages of T-cell development is primarily defined by cell-surface marker protein expression (sCD3, surface CD3 expression; cCD3, cytoplasmic CD3 expression; TCR, T-cell receptor). For B-cell development, the pre-B-cell receptor is shown as a blue-orange B-cell receptor. (Adapted from Janeway’s Immunobiology, 9th ed by Kenneth Murphy and Casey Weaver. Copyright © 2017 by Garland Science, Taylor &amp; Francis Group, LLC. Used by permission of W. W. Norton &amp; Company, Inc.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Start at the CD34<sup>+</sup> hematopoietic stem cell on the left: the upper branch traces <strong>T-cell development</strong> by CD markers and cytoplasmic/surface CD3 (cCD3 → sCD3), while the lower branch traces <strong>B-cell development</strong> aligned above a four-row matrix tracking H-chain genes, L-chain genes, surface Ig, and CD10/19/20/21/34/38/40 expression.</p>
+      </aside>
+    </figure>
+    <p>Switch between the three antigen-presentation routes to compare where antigens originate, how they are processed, and which T-cell subset reads them:</p>
+    <div class="tabs">
+      <div class="tab" data-label="Endogenous · MHC I (CD8+)">
+        <p>Antigens that arise in the cytosol and are processed via the endogenous antigen-presentation pathway are cleaved into small peptides by a complex of proteases called the proteasome. From the proteasome, antigen peptide fragments are transported from the cytosol into the lumen of the endoplasmic reticulum by a heterodimeric complex termed transporters associated with antigen processing or TAP proteins. There, MHC class I molecules in the endoplasmic reticulum membrane physically associate with processed cytosolic peptides. Following peptide association with class I molecules, peptide–class I complexes are exported to the Golgi apparatus, and then to the cell surface, for recognition by CD8+ T cells.</p>
+      </div>
+      <div class="tab" data-label="Exogenous · MHC II (CD4+)">
+        <p>Antigens taken up from the extracellular space via endocytosis into intracellular acidified vesicles are degraded by vesicle proteases into peptide fragments. Intracellular vesicles containing MHC class II molecules fuse with peptide-containing vesicles, thus allowing peptide fragments to physically bind to MHC class II molecules. Peptide–MHC class II complexes are then transported to the cell surface for recognition by CD4+ T cells.</p>
+      </div>
+      <div class="tab" data-label="Bacterial Lipids · CD1 (γδ / CD8+)">
+        <p>Whereas it is generally agreed that the TCR-αβ receptor recognizes peptide antigens in the context of MHC class I or class II molecules, lipids in the cell wall of intracellular bacteria such as M. tuberculosis can also be presented to a wide variety of T cells, including subsets of TCR-γδ T cells, and a subset of CD8+ TCR-αβ T cells. Importantly, bacterial lipid antigens are not presented in the context of MHC class I or II molecules, but rather are presented in the context of MHC-related CD1 molecules. Some γδ T cells that recognize lipid antigens via CD1 molecules have very restricted TCR usage, do not need antigen priming to respond to bacterial lipids, and may be a form of innate rather than acquired immunity to intracellular bacteria.</p>
+      </div>
+    </div>
+    <aside class="callout def">
+      <p class="callout-title">Definition · Peripheral Self-Tolerance &amp; Anergy</p>
+      <p>Just as foreign antigens are degraded and their peptide fragments presented in the context of MHC class I or class II molecules on APCs, endogenous self-proteins also are degraded, and self-peptide fragments are presented to T cells in the context of MHC class I or class II molecules on APCs. In peripheral lymphoid organs, there are T cells that are capable of recognizing self-protein fragments but normally are anergic or tolerant, i.e., nonresponsive to self-antigenic stimulation, due to lack of self-antigen upregulating APC co-stimulatory molecules such as B7-1 (CD80) and B7-2 (CD86) (see below and <a href="ch361-s1.html">Chap. 361</a>).</p>
+    </aside>
+    <p>Once engagement of mature T-cell TCR by foreign peptide occurs in the context of self-MHC class Ia (A, B, or C), class 1b (E), or class II molecules, binding of non-antigen-specific adhesion ligand pairs such as CD54-CD11/CD18 and CD58-CD2 stabilizes MHC peptide-TCR binding, and the expression of these adhesion molecules is upregulated. Once antigen ligation of the TCR occurs, the T-cell membrane is partitioned into lipid membrane microdomains, or lipid rafts, that coalesce the key signaling molecules TCR/CD3 complex, CD28, CD2, LAT (linker for activation of T cells), intracellular activated (dephosphorylated) src family protein tyrosine kinases (PTKs), and the key CD3ζ-associated protein-70 (ZAP-70) PTK (Fig. 360-7). Importantly, during T-cell activation, the CD45 molecule, with protein tyrosine phosphatase activity, is partitioned away from the TCR complex to allow activating phosphorylation events to occur. The coalescence of signaling molecules of activated T lymphocytes in microdomains has suggested that T cell–APC interactions can be considered immunologic synapses, analogous in function to neuronal synapses.</p>
+    <figure class="fig" id="fig-360-7">
+      <img src="../assets/img/ch360/fig360-7.png" alt="Signaling diagram across a lipid raft membrane showing an APC (displaying β/α chains, B7-1, LFA-3, and ICAM-1) engaging a T cell through CD3/TCR, CD28, CD2, and LFA-1, with intracellular LCK (above a Cytoskeletal reorganization box) and ZAP70. LAT binds GRB2/SOS (pointing to RAS), ITK, PLCγ, and GADS; an unlabeled teal bar holds VAV1, NCK, HPK1 (pointing to the RAS pathway arrow), and ADAP (pointing to Integrin activation). PLCγ points to a membrane oval beneath PtdIns (4,5)P3, which branches to InsP3 (leading to Release of Ca2+ and Translocation of NFAT to the nucleus) and DAG (leading to PKC and to RASGRP, which points to RAS). RAS points down to MAPK activation and branches to the same downstream box as PKC: “Activation of downstream effectors such as NFkB, AP1, and NFAT to induce specific gene transcription leading to cell proliferation and differentiation.”" width="1084" height="874">
+      <figcaption><b>Figure 360-7</b> Signaling through the T-cell receptor. Activation signals are mediated via immunoreceptor tyrosine-based activation (ITAM) sequences in LAT and CD3 chains (blue bars) that bind to enzymes and transduce activation signals to the nucleus via the indicated intracellular activation pathways. Ligation of the T-cell receptor (TCR) by MHC complexed with antigen results in sequential activation of LCK and γ-chain-associated protein kinase of 70 kDa (ZAP70). ZAP70 phosphorylates several downstream targets, including LAT (linker for activation of T cells) and SLP76 (SCR homology 2 [SH2] domain-containing leukocyte protein of 76 kDa). SLP76 is recruited to membrane-bound LAT through its constitutive interaction with GADS (GRB2-related adaptor protein). Together, SLP76 and LAT nucleate a multimolecular signaling complex, which induces a host of downstream responses, including calcium flux, mitogen-activated protein kinase (MAPK) activation, integrin activation, and cytoskeletal reorganization. APC, antigen-presenting cell; NFAT, nuclear factor of activated T cells. (Reproduced with permission from GA Koretzky, F Abtahian, MA Silverman. SLP76 and SLP65: Complex regulation of signalling in lymphocytes and beyond. Nat Rev Immunol 6:67, 2006.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Follow the signal downward from the APC–T-cell lipid raft: LCK and ZAP70 activate LAT and the GADS/SLP76 scaffold, branching into four outputs—PLCγ/InsP<sub>3</sub>/Ca<sup>2+</sup>→NFAT, DAG/PKC→NF-κB, GRB2/SOS/RAS→MAPK/AP-1, and ADAP/VAV1→integrin and cytoskeletal remodeling (note the artwork prints “PtdIns (4,5)P3”).</p>
+      </aside>
+    </figure>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The caption prints <span class="book-as-printed">ITAM sequences in LAT and CD3 chains</span>, <span class="book-as-printed">γ-chain-associated protein kinase of 70 kDa (ZAP70)</span>, and <span class="book-as-printed">SCR homology 2 [SH2]</span>; ZAP-70 is the ζ-chain-associated protein kinase of 70 kDa (CD3ζ, as written in the prose), canonical ITAMs reside in the CD3 and ζ chains while LAT is a transmembrane adaptor phosphorylated on tyrosines, and SH2 stands for Src homology 2.</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10525366/">A Story of Kinases and Adaptors: The Role of Lck, ZAP-70 and LAT in Switch Panel Governing T-Cell Development and Activation, Biology, 2023</a>
+    </aside>
+    <p>After TCR-MHC binding is stabilized, activation signals are transmitted through the cell to the nucleus and lead to the expression of gene products important in mediating the wide diversity of T-cell functions such as the secretion of IL-2. The TCR does not have intrinsic signaling activity but is linked to a variety of signaling pathways via ITAMs expressed on the various CD3 chains that bind to proteins that mediate signal transduction. Each of the pathways results in the activation of particular transcription factors that control the expression of cytokine and cytokine receptor genes. Thus, antigen-MHC binding to the TCR induces the activation of the src family of PTKs, Fyn and Lck (Lck is associated with CD4 or CD8 co-stimulatory molecules); phosphorylation of CD3ζ chain; activation of the related tyrosine kinases ZAP-70 and Syk; and downstream activation of the calcium-dependent calcineurin pathway, the ras pathway, and the protein kinase C pathway. Each of these pathways leads to activation of specific families of transcription factors (including NF-AT, fos and jun, and rel/NF-κB) that form heteromultimers capable of inducing expression of IL-2, IL-2 receptor, IL-4, TNF-α, and other T-cell mediators.</p>
+    <div class="reveal" data-q="During TCR engagement inside the immunologic synapse, why must the CD45 molecule be partitioned away from the TCR/CD3 complex?">
+      <p>CD45 carries <strong>protein tyrosine phosphatase activity</strong>. Excluding it from the lipid raft around the TCR prevents it from stripping away phosphate groups, allowing activating tyrosine phosphorylation (by Lck, Fyn, ZAP-70, and Syk) to proceed and drive IL-2 and effector gene transcription.</p>
+    </div>
+    <div class="compare">
+      <div>
+        <h4>Co-stimulation · Go Signal (CD28 / ICOS)</h4>
+        <ul>
+          <li>Molecules on T cell: <strong>CD28</strong> and inducible co-stimulator (<strong>ICOS</strong>)</li>
+          <li>Co-stimulatory molecules on DCs (CD28 ligands): <strong>B7-1 (CD80)</strong> and <strong>B7-2 (CD86)</strong></li>
+          <li>Upregulates T-cell cytokine production; essential for activation</li>
+          <li>If absent or blocked, the T cell becomes <strong>anergic</strong> rather than activated (see “Immune Tolerance and Autoimmunity” below and <a href="ch361-s1.html">Chap. 361</a>)</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Co-inhibition · Off Switch (CTLA-4 / CD152)</h4>
+        <ul>
+          <li>Similar to CD28 in its ability to bind <strong>CD80</strong> and <strong>CD86</strong></li>
+          <li>Transmits an <strong>inhibitory signal</strong> to T cells, acting as an off switch</li>
+          <li>Therapeutic blockade enhances effector T-cell killing of tumor cells (see below)</li>
+        </ul>
+      </div>
+    </div>
+    <div class="widget" id="w-lymph-pipeline">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Lymphocyte Selection, Antigen Presentation &amp; B-Cell Stage Lab</h4>
+      </div>
+      <div class="w-body"><!-- built by assets/js/chapters/ch360-s2.js --></div>
+    </div>
+    <h4>T-CELL EXHAUSTION IN VIRAL INFECTIONS AND CANCER</h4>
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Exhaustion &amp; Checkpoint Therapy</p>
+      <p>In chronic viral infections such as HIV-1, hepatitis C virus, and hepatitis B virus and in chronic malignancies, the persistence of antigen disrupts memory T-cell function, resulting in defects in memory T-cell responses. This has been defined as T-cell exhaustion and is associated with T-cell programmed cell death protein 1 (PD-1) (CD279) expression. Exhausted T cells have compromised proliferation and lose the ability to produce effector molecules, like IL-2, TNF-α, and IFN-γ. PD-1 and CTLA-4 activation downregulates T-cell responses and is associated with T-cell exhaustion and tumor progression. Inhibition of T-cell PD-1 or CTLA-4 activity to enhance effector T-cell killing of tumor cells has become a critical component of therapy for certain malignancies (<a href="ch361-s1.html">Chap. 361</a>).</p>
+    </aside>
+    <div class="reveal" data-q="Which three effector cytokines are progressively lost when persistent viral or tumor antigen induces PD-1+ T-cell exhaustion?">
+      <p>Exhausted T cells lose proliferation capacity and fail to produce <strong>IL-2, TNF-α, and IFN-γ</strong>. Blocking PD-1 (CD279) or CTLA-4 (CD152) relieves that brake to restore effector T-cell killing in certain malignancies.</p>
+    </div>
+    <h4>T-CELL SUPERANTIGENS</h4>
+    <div class="compare">
+      <div>
+        <h4>Conventional Peptide Antigen</h4>
+        <ul>
+          <li>Binds in the <strong>groove</strong> of the MHC class I or II αβ heterodimer</li>
+          <li>Engages V regions of <strong>both</strong> TCR-α and TCR-β chains</li>
+          <li>Activates <strong>&lt;1 in 10,000</strong> T cells (&lt;0.01%)</li>
+        </ul>
+      </div>
+      <div>
+        <h4>T-Cell Superantigen (e.g., Staphylococcal Enterotoxins)</h4>
+        <ul>
+          <li>Binds directly to the <strong>lateral portion</strong> of TCR-β and MHC class II β chain</li>
+          <li>Stimulates based solely on the <strong>Vβ gene segment</strong> (independent of D, J, and Vα sequences)</li>
+          <li>Activates <strong>up to 20%</strong> of the peripheral T-cell pool</li>
+        </ul>
+      </div>
+    </div>
+    <div class="hbars" aria-label="Scale comparison of peripheral T-cell pool activated">
+      <div class="hbar"><span class="lab">Conventional antigen (&lt;1 / 10,000)</span><span class="track"><span class="fill" style="--v:0.5%"></span><span class="val">&lt;0.01%</span></span></div>
+      <div class="hbar"><span class="lab">Superantigen (up to 20%)</span><span class="track"><span class="fill" style="--v:100%"></span><span class="val">up to 20%</span></span></div>
+    </div>
+    <aside class="callout case">
+      <p class="callout-title">Clinical Link · Staphylococcal Toxic Shock Syndrome</p>
+      <p>T-cell superantigens include staphylococcal enterotoxins and other bacterial products. Superantigen stimulation of human peripheral T cells occurs in the clinical setting of staphylococcal toxic shock syndrome, leading to massive overproduction of T-cell cytokines that leads to hypotension and shock (Chap. 152).</p>
+    </aside>
+    <h4>B CELLS</h4>
+    <div class="stats" aria-label="Mature B-cell distribution across compartments">
+      <div class="stat"><span class="n">5–10%</span><span class="l">Peripheral blood lymphocytes</span></div>
+      <div class="stat"><span class="n">20–30%</span><span class="l">Lymph node cells</span></div>
+      <div class="stat"><span class="n">50%</span><span class="l">Splenic lymphocytes</span></div>
+      <div class="stat"><span class="n">~10%</span><span class="l">Bone marrow lymphocytes</span></div>
+    </div>
+    <p>Mature B cells constitute 5–10% of human peripheral blood lymphocytes, 20–30% of lymph node cells, 50% of splenic lymphocytes, and ~10% of bone marrow lymphocytes. B cells express on their surface intramembrane immunoglobulin (Ig) molecules that function as BCRs for antigen in a complex of Ig-associated α and β signaling molecules with properties similar to those described in T cells (Fig. 360-8). B cells also express surface receptors for the Fc region of IgG molecules (CD32) as well as receptors for activated complement components (C3d or CD21, C3b or CD35). The primary function of B cells is to produce antibodies. B cells also serve as APCs and are highly efficient at antigen processing. Their antigen-presenting function is enhanced by a variety of cytokines. Mature B cells are derived from bone marrow precursor cells that arise continuously throughout life (Fig. 360-6).</p>
+    <div class="compare">
+      <div>
+        <h4>T Cells · Antigen &amp; Repertoire</h4>
+        <ul>
+          <li>Recognize only processed peptide fragments of conventional antigens embedded in the notches of MHC class I and class II antigens of APCs</li>
+          <li>Repertoire generated intrathymically <strong>before</strong> contact with foreign antigen</li>
+        </ul>
+      </div>
+      <div>
+        <h4>B Cells · Antigen &amp; Repertoire</h4>
+        <ul>
+          <li>Recognize and proliferate to <strong>whole unprocessed native antigens</strong> via antigen binding to B-cell surface Ig (sIg) receptors</li>
+          <li>After antigen stimulation in lymph node germinal centers, Ig genes undergo <strong>somatic hypermutation</strong> via activation-induced cytidine deaminase (AID)</li>
+        </ul>
+      </div>
+    </div>
+    <p>B lymphocyte development can be separated into antigen-independent and antigen-dependent phases. Antigen-independent B-cell development occurs in primary lymphoid organs and includes all stages of B-cell maturation up to the sIg+ mature B cell. Antigen-dependent B-cell maturation is driven by the interaction of antigen with the mature B-cell sIg, leading to memory B-cell induction, Ig class switching, and plasma cell formation. Antigen-dependent stages of B-cell maturation occur in secondary lymphoid organs, including lymph node, spleen, and gut Peyer’s patches.</p>
+    <ol class="steps">
+      <li><b>Heavy-Chain D–J Rearrangement</b>During B-cell development, diversity of the antigen-binding variable region of Ig is generated by an ordered set of Ig gene rearrangements that are similar to the rearrangements undergone by TCR α, β, γ, and δ genes. For the heavy chain, there is first a rearrangement of D segments to J segments,</li>
+      <li><b>Heavy-Chain V–DJ &amp; C Alignment</b>followed by a second rearrangement between a V gene segment and the newly formed D-J sequence; the C segment is aligned to the V-D-J complex to yield a functional Ig heavy chain gene (V-D-J-C).</li>
+      <li><b>Light-Chain V–J Rearrangement</b>During later stages, a functional κ or γ light chain gene is generated by rearrangement of a V segment to a J segment, ultimately yielding an intact Ig molecule composed of heavy and light chains.</li>
+    </ol>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>Step 3 prints <span class="book-as-printed">a functional κ or γ light chain gene</span>; it should read κ or λ (lambda) light chain gene, matching the κ and λ germline gene counts directly below.</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6249383/">The Role of the Pre-B Cell Receptor in B Cell Development, Repertoire Selection, and Tolerance, Frontiers in Immunology, 2018</a>
+    </aside>
+    <aside class="callout def">
+      <p class="callout-title">Definition · Allelic Exclusion</p>
+      <p>The process of Ig gene rearrangement is regulated and results in a single antibody specificity produced by each B cell, with each Ig molecule comprising one type of heavy chain and one type of light chain. Although each B cell contains two copies of Ig light and heavy chain genes, only one gene of each type is productively rearranged and expressed in each B cell, a process termed allelic exclusion.</p>
+    </aside>
+    <div class="cards two" aria-label="Germline light-chain gene segment diversity">
+      <div class="card">
+        <span class="tag">κ Light Chain</span>
+        <h4>&gt;1,500 Combinations</h4>
+        <p>There are ~300 V<sub>κ</sub> genes and 5 J<sub>κ</sub> genes, resulting in the pairing of V<sub>κ</sub> and J<sub>κ</sub> genes to create &gt;1500 different kappa light chain combinations.</p>
+      </div>
+      <div class="card">
+        <span class="tag">λ Light Chain</span>
+        <h4>&gt;280 Combinations</h4>
+        <p>There are ~70 V<sub>λ</sub> genes and 4 J<sub>λ</sub> genes for &gt;280 different lambda light chain combinations.</p>
+      </div>
+    </div>
+    <p>The number of distinct light chains that can be generated is increased by somatic mutations within the V and J genes, thus creating large numbers of possible specificities from a limited amount of germline genetic information. As noted above, in heavy chain Ig gene rearrangement, the VH domain is created by the joining of three types of germline genes called V<sub>H</sub>, D<sub>H</sub>, and J<sub>H</sub>, thus allowing for even greater diversity in the variable region of heavy chains than of light chains.</p>
+    <p>The most immature B-cell precursors (early pro-B cells) lack cytoplasmic Ig (cIg) and sIg (Fig. 360-6). The large pre-B cell is marked by the acquisition of the surface pre-BCR composed of μ heavy (H) chains and a pre-B light chain, termed V pre-B. V pre-B is a surrogate light chain receptor encoded by the non-rearranged V pre-B and the γ5 light chain locus (the pre-BCR). Pro- and pre-B cells are driven to proliferate and mature by signals from bone marrow stroma—in particular, IL-7. Light chain rearrangement occurs in the small pre-B-cell stage such that the full BCR is expressed at the immature B-cell stage. Immature B cells have rearranged Ig light chain genes and express sIgM. As immature B cells develop into mature B cells, sIgD is expressed as well as sIgM. At this point, B lineage development in bone marrow is complete, and B cells exit into the peripheral circulation and migrate to secondary lymphoid organs to encounter specific antigens.</p>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">V pre-B and the γ5 light chain locus</span>; it should read λ5 (lambda 5), as the surrogate light chain is composed of VpreB and λ5.</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6249383/">The Role of the Pre-B Cell Receptor in B Cell Development, Repertoire Selection, and Tolerance, Frontiers in Immunology, 2018</a>
+    </aside>
+    <figure class="fig" id="fig-360-8">
+      <img src="../assets/img/ch360/fig360-8.png" alt="Signaling diagram of a transmembrane BCR (labeled with Fab region, Heavy chain, and Light chain) paired with Igβ and Igα chains, showing LYN pointing to Igβ and SYK pointing to Igα and BTK (with a curved arrow to PLCγ). Two dashed arrows labeled a (to Igα) and b (to the plasma membrane) rise from the vertical SLP65 scaffold, which binds GRB2/SOS (pointing up to RAS and MAPK activation), VAV1/NCK (pointing to Cytoskeletal reorganization), and BTK/PLCγ. PLCγ points to a membrane oval beneath PtdIns(4,S)P3 (printed with “S”), which branches to InsP3 (leading to Release of Ca2+) and DAG (leading to PKCβ for Activation of downstream effectors, and to RASGRP, which loops back to RAS)." width="1115" height="940">
+      <figcaption><b>Figure 360-8</b> B-cell receptor (BCR) activation results in the sequential activation of protein tyrosine kinases, which results in the formation of a signaling complex and activation of downstream pathways as shown. Whereas SLP76 is recruited to the membrane through GADS and LAT, the mechanism of SLP65 recruitment is unclear. Studies have indicated two mechanisms: (a) direct binding by the SH2 domain of SLP65 to immunoglobulin (Ig) of the BCR complex or (b) membrane recruitment through a leucine zipper in the amino terminus of SLP65 and an unknown binding partner. ADAP, adhesion- and degranulation-promoting adaptor protein; AP1, activator protein 1; BTK, Bruton’s tyrosine kinase; DAG, diacylglycerol; GRB2, growth factor receptor-bound protein 2; HPK1, hematopoietic progenitor kinase 1; InsP<sub>3</sub>, inositol-1,4,5-trisphosphate; ITK, interleukin-2-inducible T-cell kinase; NCK, noncatalytic region of tyrosine kinase; NF-B, nuclear factor B; PKC, protein kinase C; PLC, phospholipase C; PtdIns(4,5)P<sub>2</sub>, phosphatidylinositol-4,5-bisphosphate; RASGRP, RAS guanyl-releasing protein; SOS, son of sevenless homologue; SYK, spleen tyrosine kinase. (Reproduced with permission from GA Koretzky et al: SLP76 and SLP65: Complex regulation of signalling in lymphocytes and beyond. Nat Rev Immunol 6:67, 2006.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Compare directly with Figure 360-7: LYN and SYK replace LCK and ZAP70, and the vertical <strong>SLP65</strong> scaffold replaces GADS/LAT/SLP76 (dashed arrows <em>a</em> and <em>b</em> show the two proposed recruitment routes). BTK joins PLCγ to drive InsP<sub>3</sub>/Ca<sup>2+</sup>, DAG/PKCβ, and RAS/MAPK pathways (note the artwork prints “PtdIns(4,S)P3” with an “S” and the caption prints “NF-B” without κ for NF-κB).</p>
+      </aside>
+    </figure>
+    <p>From bone marrow quality control to germinal-center antibody maturation, B cells follow four linked checkpoints:</p>
+    <ol class="steps">
+      <li><b>BCR Editing</b>Random rearrangements of Ig genes occasionally generate self-reactive antibodies, and mechanisms must be in place to correct these mistakes. One such mechanism is BCR editing, whereby autoreactive BCRs are mutated to not react with self-antigens.</li>
+      <li><b>Bone Marrow Negative Selection</b>If receptor editing is unsuccessful in eliminating autoreactive B cells, then autoreactive B cells may undergo negative selection in the bone marrow through induction of apoptosis after BCR engagement of self-antigen.</li>
+      <li><b>Somatic Hypermutation &amp; Affinity Maturation</b>After leaving the bone marrow, B cells populate peripheral B-cell sites, such as lymph node and spleen, and await contact with foreign antigens that react with each BCR. Antigen-driven B-cell activation occurs through the BCR, and somatic hypermutation takes place whereby point mutations in rearranged H- and L-genes give rise to mutant sIg molecules, some of which bind antigen better than the original sIg molecules. Somatic hypermutation, therefore, is a process whereby memory B cells in peripheral lymph organs have the best binding or the highest-affinity antibodies. This overall process of generating the best antibodies is called affinity maturation of antibody.</li>
+      <li><b>CD40–CD40L Class Switching &amp; Plasma Cell Differentiation</b>Lymphocytes that synthesize IgG, IgA, and IgE are derived from sIgM+, sIgD+ mature B cells. Ig class switching occurs in lymph node and other peripheral lymphoid tissue germinal centers. CD40 on B cells and CD40 ligand on T cells constitute a critical co-stimulatory receptor-ligand pair of immune-stimulatory molecules. Pairs of CD40+ B cells and CD40 ligand+ T cells bind and drive B-cell Ig class switching via T cell–produced cytokines such as IL-4 and TGF-β. IL-1, -2, -4, -5, and -6 synergize to drive mature B cells to proliferate and differentiate into Ig-secreting cells.</li>
+    </ol>
+    <div class="reveal" data-q="How does a developing B cell in bone marrow attempt to rescue a self-reactive BCR before resorting to apoptosis—and which cytokine from bone marrow stroma supports pro- and pre-B-cell proliferation?">
+      <p>It first attempts <strong>BCR editing</strong> (altering autoreactive BCRs so they no longer bind self-antigen); only if editing fails does it undergo negative selection by apoptosis. Early pro- and pre-B-cell proliferation and maturation are driven by bone marrow stromal signals, in particular <strong>IL-7</strong>.</p>
+    </div>
+    <h3>Humoral Mediators of Adaptive Immunity: Immunoglobulins</h3>
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Modular Antibody Architecture</p>
+      <p>Every immunoglobulin monomer pairs <strong>two heavy chains</strong> (which define isotype G, M, A, D, E and subclasses) and <strong>two light chains</strong> linked by disulfide bonds: <strong>Fab (V<sub>L</sub>/V<sub>H</sub>)</strong> determines antigen specificity (idiotype), while <strong>Fc (C<sub>H</sub>)</strong> mediates complement C1q fixation and Fc-receptor binding.</p>
+    </aside>
+    <p>Immunoglobulins are the products of differentiated B cells and mediate the humoral arm of the immune response. The primary functions of antibodies are to bind specifically to antigen and bring about the inactivation or removal of the offending toxin, microbe, parasite, or other foreign substance from the body. The structural basis of Ig molecule function and Ig gene organization has provided insight into the role of antibodies in normal protective immunity, pathologic immune-mediated damage by immune complexes, and autoantibody formation against host determinants. All immunoglobulins have the basic structure of two heavy and two light chains (Fig. 360-8). Immunoglobulin isotype (i.e., G, M, A, D, E) is determined by the type of Ig heavy chain present. IgG and IgA isotypes can be divided further into subclasses (G1, G2, G3, G4, and A1, A2) based on specific antigenic determinants on Ig heavy chains. The characteristics of human immunoglobulins are outlined in Table 360-11. The four chains are covalently linked by disulfide bonds. Each chain is made up of a V region and C regions (also called domains), themselves made up of units of ~110 amino acids. Light chains have one variable (V<sub>L</sub>) and one constant (C<sub>L</sub>) unit; heavy chains have one variable unit (V<sub>H</sub>) and three or four constant (C<sub>H</sub>) units, depending on isotype. As the name suggests, the constant, or C, regions of Ig molecules are made up of homologous sequences and share the same primary structure as all other Ig chains of the same isotype and subclass. Constant regions are involved in biologic functions of Ig molecules. The C<sub>H</sub>2 domain of IgG and the C<sub>H</sub>4 units of IgM are involved with the binding of the C1q portion of C1 during complement activation. The C<sub>H</sub> region at the carboxy-terminal end of the IgG molecule, the Fc region, binds to surface Fc receptors (CD16, CD32, CD64) of macrophages, DCs, NK cells, B cells, neutrophils, and eosinophils. The Fc of IgA binds to FcαR (CD89), and the Fc of IgE binds to FcεR (CD23).</p>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">the Fc of IgE binds to FcεR (CD23)</span> without distinguishing the two IgE receptors; CD23 is the low-affinity IgE receptor (FcεRII, e.g., on B cells, regulating IgE synthesis), whereas the high-affinity receptor FcεRI on mast cells and basophils mediates allergic sensitization and degranulation.</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3807792/">Conformational plasticity at the IgE-binding site of the B-cell receptor CD23, Molecular Immunology, 2013</a>
+    </aside>
+    <p>Variable regions (V<sub>L</sub> and V<sub>H</sub>) constitute the antibody-binding (Fab) region of the molecule. Within the V<sub>L</sub> and V<sub>H</sub> regions are hypervariable regions (extreme sequence variability) that constitute the antigen-binding site unique to each Ig molecule. The idiotype is defined as the specific region of the Fab portion of the Ig molecule to which antigen binds. Antibodies against the idiotype portion of an antibody molecule are called anti-idiotype antibodies. The formation of such antibodies in vivo during a normal B-cell antibody response may generate a negative (or “off”) signal to B cells to terminate antibody production.</p>
+    <div class="flip-grid">
+      <div class="flip">
+        <div class="front">C<sub>H</sub>2 (IgG) &amp; C<sub>H</sub>4 (IgM)</div>
+        <div class="back">Constant-region domains responsible for binding the C1q portion of C1 during classical complement activation.</div>
+      </div>
+      <div class="flip">
+        <div class="front">CD16, CD32, CD64</div>
+        <div class="back">Surface Fc receptors for the IgG Fc region on macrophages, DCs, NK cells, B cells, neutrophils, and eosinophils.</div>
+      </div>
+      <div class="flip">
+        <div class="front">FcαR (CD89)</div>
+        <div class="back">Surface Fc receptor mediating binding of the IgA Fc region.</div>
+      </div>
+      <div class="flip">
+        <div class="front">Anti-idiotype Antibody</div>
+        <div class="back">Antibody directed against the unique Fab antigen-binding idiotype; may deliver a negative (“off”) signal to terminate B-cell antibody production.</div>
+      </div>
+    </div>
+    <p>Select each immunoglobulin isotype tab to review its clinical role, polymeric form, and disease links:</p>
+    <div class="tabs">
+      <div class="tab" data-label="IgG · 75–85%">
+        <p>IgG constitutes ~75–85% of total serum immunoglobulin. The four IgG subclasses are numbered in order of their level in serum, IgG1 being found in greatest amounts and IgG4 the least. IgG subclasses have clinical relevance in their varying ability to bind macrophage and neutrophil Fc receptors and to activate complement (Table 360-11). Moreover, selective deficiencies of certain IgG subclasses give rise to clinical syndromes in which the patient is inordinately susceptible to bacterial infections. IgG antibodies are frequently the predominant antibody made after rechallenge of the host with antigen (secondary antibody response).</p>
+      </div>
+      <div class="tab" data-label="IgM · Primary">
+        <p>IgM antibodies normally circulate as a 950-kDa pentamer with 160-kDa bivalent monomers joined by a molecule called the J chain, a 15-kDa nonimmunoglobulin molecule that also effects polymerization of IgA molecules. IgM is the first immunoglobulin to appear in the immune response (primary antibody response) and is the initial type of antibody made by neonates. Membrane IgM in the monomeric form also functions as a major antigen receptor on the surface of mature B cells (Table 360-11). IgM is an important component of immune complexes in autoimmune diseases. For example, IgM antibodies against IgG molecules (rheumatoid factors) are present in high titers in rheumatoid arthritis, other collagen diseases, and some infectious diseases (subacute bacterial endocarditis).</p>
+      </div>
+      <div class="tab" data-label="IgA · Secretory">
+        <p>IgA constitutes only 7–15% of total serum immunoglobulin but is the predominant class of immunoglobulin in secretions. IgA in secretions (tears, saliva, nasal secretions, gastrointestinal tract fluid, and human milk) is in the form of secretory IgA (sIgA), a polymer consisting of two IgA monomers, a joining molecule, again termed the J chain, and a glycoprotein called the secretory protein. Of the two IgA subclasses, IgA1 is primarily found in serum, whereas IgA2 is more prevalent in secretions. IgA fixes complement via the alternative complement pathway and has potent antiviral activity in humans by prevention of virus binding to respiratory and gastrointestinal epithelial cells.</p>
+      </div>
+      <div class="tab" data-label="IgD &amp; IgE">
+        <p>IgD is found in minute quantities in serum and, together with IgM, is a major receptor for antigen on the naïve B-cell surface. IgE, which is present in serum in very low concentrations, is the major class of immunoglobulin involved in arming mast cells and basophils by binding to these cells via the Fc region. Antigen cross-linking of IgE molecules on basophil and mast cell surfaces results in release of mediators of the immediate hypersensitivity (allergic) response (Table 360-11).</p>
+      </div>
+    </div>
+    <div class="table-block" id="table-360-11">
+      <p class="table-cap"><span class="t-label">Table 360-11</span><span class="t-title">Physical, Chemical, and Biologic Properties of Human Immunoglobulins</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th scope="col">PROPERTY</th>
+      <th scope="col">IgG</th>
+      <th scope="col">IgA</th>
+      <th scope="col">IgM</th>
+      <th scope="col">IgD</th>
+      <th scope="col">IgE</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <th scope="row">Usual molecular form</th>
+      <td>Monomer</td>
+      <td>Monomer, dimer</td>
+      <td>Pentamer, hexamer</td>
+      <td>Monomer</td>
+      <td>Monomer</td>
+      </tr>
+      <tr>
+      <th scope="row">Other chains</th>
+      <td>None</td>
+      <td>J chain, SC</td>
+      <td>J chain</td>
+      <td>None</td>
+      <td>None</td>
+      </tr>
+      <tr>
+      <th scope="row">Subclasses</th>
+      <td>G1, G2, G3, G4</td>
+      <td>A1, A2</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+      </tr>
+      <tr>
+      <th scope="row">Heavy chain allotypes</th>
+      <td>Gm (=30)</td>
+      <td>No A1, A2m (2)</td>
+      <td>None</td>
+      <td>None</td>
+      <td>None</td>
+      </tr>
+      <tr>
+      <th scope="row">Molecular mass, kDa</th>
+      <td>150</td>
+      <td>160, 400</td>
+      <td>950, 1150</td>
+      <td>175</td>
+      <td>190</td>
+      </tr>
+      <tr>
+      <th scope="row">Serum level in average adult, mg/mL</th>
+      <td>9.5–12.5</td>
+      <td>1.5–2.6</td>
+      <td>0.7–1.7</td>
+      <td>0.04</td>
+      <td>0.0003</td>
+      </tr>
+      <tr>
+      <th scope="row">Percentage of total serum Ig</th>
+      <td>75–85</td>
+      <td>7–15</td>
+      <td>5–10</td>
+      <td>0.3</td>
+      <td>0.019</td>
+      </tr>
+      <tr>
+      <th scope="row">Serum half-life, days</th>
+      <td>23</td>
+      <td>6</td>
+      <td>5</td>
+      <td>3</td>
+      <td>2.5</td>
+      </tr>
+      <tr>
+      <th scope="row">Synthesis rate, mg/kg per day</th>
+      <td>33</td>
+      <td>65</td>
+      <td>7</td>
+      <td>0.4</td>
+      <td>0.016</td>
+      </tr>
+      <tr>
+      <th scope="row">Antibody valence</th>
+      <td>2</td>
+      <td>2, 4</td>
+      <td>10, 12</td>
+      <td>2</td>
+      <td>2</td>
+      </tr>
+      <tr>
+      <th scope="row">Classical complement activation</th>
+      <td>+(G1, 2?, 3)</td>
+      <td>–</td>
+      <td>++</td>
+      <td>–</td>
+      <td>–</td>
+      </tr>
+      <tr>
+      <th scope="row">Alternate complement activation</th>
+      <td>+(G4)</td>
+      <td>+</td>
+      <td>–</td>
+      <td>+</td>
+      <td>–</td>
+      </tr>
+      <tr>
+      <th scope="row">Binding cells via Fc</th>
+      <td>Macrophages, neutrophils, large granular lymphocytes</td>
+      <td>Lymphocytes</td>
+      <td>Lymphocytes</td>
+      <td>None</td>
+      <td>Mast cells, basophils, B cells</td>
+      </tr>
+      <tr>
+      <th scope="row">Biologic properties</th>
+      <td>Placental transfer, secondary antibody for most antipathogen responses</td>
+      <td>Secretory immunoglobulin</td>
+      <td>Primary antibody responses</td>
+      <td>Marker for mature B cells</td>
+      <td>Allergy, antiparasite responses</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Source: Reproduced with permission from L Carayannopoulos, JD Capra, in WE Paul (ed): Fundamental Immunology, 3rd ed. New York, Raven, 1993.</p>
+    </div>
+    <div class="widget" id="w-ig-comparator">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Human Immunoglobulin Isotype Comparator &amp; Clinical Matcher</h4>
+      </div>
+      <div class="w-body"><!-- built by assets/js/chapters/ch360-s2.js --></div>
+    </div>
+    <div class="reveal" data-q="In Table 360-11, IgA has nearly twice the daily synthesis rate of IgG (65 vs 33 mg/kg per day), yet serum IgG is roughly five times higher (9.5–12.5 vs 1.5–2.6 mg/mL). How do you explain this paradox?">
+      <p>Two factors in this section explain it: IgG has a far longer <strong>serum half-life</strong> (<strong>23 days</strong> vs <strong>6 days</strong> for IgA), and most IgA is exported into external secretions (tears, saliva, nasal secretions, GI fluid, human milk) as <strong>secretory IgA (sIgA)</strong> rather than remaining in serum.</p>
+    </div>
+    <aside class="callout evidence">
+      <p class="callout-title">Clinical Serology Check · Rheumatoid Factor</p>
+      <p>Classic rheumatoid factors are <strong>IgM antibodies directed against IgG molecules</strong>. High titers occur not only in rheumatoid arthritis and other collagen diseases, but also in chronic infections such as <strong>subacute bacterial endocarditis</strong>—a reminder to interpret RF alongside the clinical syndrome.</p>
+    </aside>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 360 · Cytokines &amp; Adaptive Immunity">[
+        {"q": "Distinguish cytokine redundancy from pleiotropism.", "a": "Redundancy means different cytokines perform similar functions; pleiotropism means a single cytokine acts on many cell types that express its receptor, creating cytokine networks."},
+        {"q": "Define autocrine, paracrine, and endocrine cytokine actions.", "a": "Autocrine acts on the same cell that secretes it; paracrine acts on a nearby target cell; endocrine enters the circulation to act distal to its source."},
+        {"q": "Name the three major structural families of cytokines.", "a": "The hematopoietin family; the TNF, IL-1, PDGF, and TGF-β families; and the CXC and C-C chemokine families."},
+        {"q": "What two conserved extracellular motifs define the type 1 hematopoietin cytokine receptor family?", "a": "An N-terminal cysteine-rich motif and a C-terminal membrane-proximal WSXWS (tryptophan-serine-X-tryptophan-serine) five-amino-acid motif."},
+        {"q": "Which cytokine receptors share the common gamma chain (γ<sub>c</sub>) of the IL-2 receptor?", "a": "IL-2, IL-4, IL-7, IL-9, and IL-15 receptors share γ<sub>c</sub> for signal transduction, while each receptor’s specific chain binds its ligand."},
+        {"q": "Contrast X-SCID and JAK3 deficiency genetically and clinically.", "a": "Both cause identical severe combined immunodeficiency because JAK3 signals through γ<sub>c</sub>; γ<sub>c</sub> is X-linked (X-SCID), whereas JAK3 is on chromosome 19 and affects both boys and girls."},
+        {"q": "Which two chemokine receptors serve as the major HIV-1 co-receptors on CD4<sup>+</sup> host cells?", "a": "CXCR4 (CXC chemokine receptor type 4) and CCR5 (β chemokine receptor type 5), both seven-transmembrane G protein–coupled receptors."},
+        {"q": "Name representative members of the TNF (type III) cytokine receptor family.", "a": "TNF-R1 (p55), TNF-R2 (p75), CD40 (Ig isotype switching on B cells), fas/Apo-1 (apoptosis), CD27, CD30, and nerve growth factor receptor."},
+        {"q": "List the four Janus family tyrosine kinases (JAKs) and the role of SH2 domains in JAK–STAT signaling.", "a": "JAK1, JAK2, JAK3, and Tyk2. After JAKs phosphorylate receptor tyrosines, SH2 domains on adapters (e.g., SHC) and STAT transcription factors dock onto those phosphotyrosines."},
+        {"q": "Name the five chronic inflammatory diseases listed in this chapter as approved indications for JAK inhibitors.", "a": "Rheumatoid arthritis, psoriatic arthritis, ulcerative colitis, atopic dermatitis, and alopecia areata."},
+        {"q": "Which signaling motifs and proximal adapters are paired with inhibitory KIRs, activating KIRs, and SLAM family receptors (Table 360-9)?", "a": "Inhibitory KIRs use ITIM and Src phosphatases; activating KIRs use ITAM and SFK; SLAM family receptors use ITSM, SAP, and EAT."},
+        {"q": "In Figure 360-4, what happens when a target cell lacks HLA class I <em>and</em> lacks activating ligands?", "a": "No response: NK cells cannot kill the target cell without activating ligand engagement (panel A)."},
+        {"q": "In Table 360-10, contrast the AIDS progression association of KIR3DS1 with versus without HLA-Bw4Ile80.", "a": "KIR3DS1 with HLA-Bw4Ile80 is associated with decreased disease progression, whereas KIR3DS1 homozygosity without HLA-Bw4Ile80 is associated with increased progression."},
+        {"q": "Name the three initiating complement pathways in Figure 360-5 and the central component on which they converge.", "a": "Classic (C1q-C1r-C1s), Mannose-binding lectin (MBL-MASP1-MASP2), and Alternative (C3(H<sub>2</sub>O), B, D, P) pathways all converge on C3 before continuing to C5 and C6–poly-C9."},
+        {"q": "What percentage of total-body lymphocytes circulate in peripheral blood, and what fraction of PBLs are mature T cells?", "a": "Only 2% of total-body lymphocytes reside in peripheral blood; mature T cells make up 70–80% of normal peripheral blood lymphocytes (and 90% of thoracic duct lymphocytes)."},
+        {"q": "How do effector memory and central memory T cells differ in location and role?", "a": "Effector memory T cells reside in nonlymphoid organs for rapid cytokine release and killing; central memory T cells home to lymphoid organs to replenish memory and effector pools."},
+        {"q": "Contrast the three outcomes of thymic selection based on TCR affinity for self-peptide–self-MHC.", "a": "No binding causes death by attrition (no selection); low-affinity binding triggers survival and maturation (positive selection); high-affinity binding triggers apoptosis (negative selection)."},
+        {"q": "On which chromosomes lie the TCR-α, -β, -γ, and -δ chain loci?", "a": "TCR-α and TCR-δ (embedded inside TCR-α) are on chromosome 14; TCR-β and TCR-γ are on chromosome 7."},
+        {"q": "Compare the endogenous and exogenous peptide antigen-presentation pathways.", "a": "Cytosolic proteins are cleaved by the proteasome, moved into the ER by TAP proteins, loaded onto MHC class I, and shown to CD8<sup>+</sup> T cells; endocytosed proteins enter acidified vesicles, bind MHC class II, and are shown to CD4<sup>+</sup> T cells."},
+        {"q": "How are mycobacterial cell-wall lipid antigens presented to TCR-γδ and select CD8<sup>+</sup> TCR-αβ T cells?", "a": "They are presented by MHC-related CD1 molecules rather than MHC class I or class II molecules."},
+        {"q": "Why is CD45 partitioned away from the TCR/CD3 complex inside the immunologic synapse?", "a": "CD45 is a protein tyrosine phosphatase; moving it out of the lipid raft allows activating phosphorylation cascades (Lck, Fyn, ZAP-70, Syk) to proceed."},
+        {"q": "Compare CD28/ICOS with CTLA-4 (CD152) on T cells.", "a": "CD28 and CTLA-4 both bind CD80 (B7-1) and CD86 (B7-2) on DCs; CD28 and ICOS deliver essential co-stimulatory signals (preventing anergy), whereas CTLA-4 transmits an inhibitory off switch."},
+        {"q": "Define T-cell exhaustion and name its signature surface receptor and lost cytokines.", "a": "Exhaustion arises in chronic viral infections (HIV-1, HCV, HBV) and malignancy due to persistent antigen; it features PD-1 (CD279) expression, poor proliferation, and loss of IL-2, TNF-α, and IFN-γ."},
+        {"q": "Contrast the T-cell activation scope and binding site of superantigens versus conventional peptide antigens.", "a": "Conventional antigens bind the MHC groove and TCR Vα/Vβ (&lt;1 in 10,000 T cells); superantigens bind laterally to TCR-β and MHC II β based solely on Vβ, activating up to 20% of peripheral T cells."},
+        {"q": "Contrast the scaffold protein that recruits SLP76 in T cells with its counterpart in B cells (Figures 360-7 and 360-8).", "a": "In T cells, ZAP70 activates LAT/GADS to recruit SLP76; in B cells, LYN/SYK act with SLP65 (recruited via SH2-to-Igα binding or an N-terminal leucine zipper)."},
+        {"q": "Define allelic exclusion in B-cell immunoglobulin gene rearrangement.", "a": "Although each B cell holds two copies of heavy- and light-chain genes, only one gene of each type is productively rearranged and expressed, yielding a single antibody specificity per B cell."},
+        {"q": "Name the germline gene counts for human κ and λ light chains.", "a": "About 300 V<sub>κ</sub> and 5 J<sub>κ</sub> genes (&gt;1500 κ combinations), and about 70 V<sub>λ</sub> and 4 J<sub>λ</sub> genes (&gt;280 λ combinations)."},
+        {"q": "Distinguish BCR editing, somatic hypermutation, and Ig class switching.", "a": "BCR editing mutates autoreactive BCRs in bone marrow; somatic hypermutation (via AID) drives affinity maturation in germinal centers after antigen exposure; class switching (via CD40–CD40L, IL-4, TGF-β) shifts sIgM<sup>+</sup>/sIgD<sup>+</sup> cells to IgG, IgA, or IgE."},
+        {"q": "Which immunoglobulin has the longest serum half-life, and which has the highest daily synthesis rate (Table 360-11)?", "a": "IgG has the longest half-life (23 days; 75–85% of serum Ig); IgA has the highest synthesis rate (65 mg/kg per day, vs 33 mg/kg per day for IgG) because most is exported as sIgA and IgG has a much longer half-life (23 vs 6 days)."},
+        {"q": "What is a rheumatoid factor, and in which non-autoimmune infection can it appear at high titer?", "a": "Rheumatoid factors are IgM antibodies against IgG molecules; besides rheumatoid arthritis and other collagen diseases, they appear at high titer in subacute bacterial endocarditis."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 360 · Cytokines &amp; Adaptive Immunity">[
+        {"q": "A 5-month-old girl presents with recurrent severe opportunistic infections and absent T and NK cells—a clinical picture identical to X-linked SCID (X-SCID). Which molecular defect best explains her presentation?", "options": ["Autosomal recessive mutation in JAK3 (chromosome 19)", "Loss-of-function mutation in the X-linked γ<sub>c</sub> subunit", "Homozygous deletion of CXCR4 on CD4<sup>+</sup> T cells", "Selective absence of serum IgA2 in secretions"], "answer": 0, "explain": "JAK3 binds the common γ<sub>c</sub> subunit to transduce IL-2, IL-4, IL-7, IL-9, and IL-15 signals, so JAK3 deficiency produces a phenotype identical to X-SCID. Unlike X-linked γ<sub>c</sub> mutations (primarily affecting boys), JAK3 sits on chromosome 19 and affects both boys and girls."},
+        {"q": "A cytokine secreted by an activated T cell acts on the very same T cell to drive proliferation, while a second cytokine acts on neighboring macrophages. How are these two actions classified?", "options": ["Endocrine and paracrine", "Autocrine and endocrine", "Autocrine and paracrine", "Paracrine and autocrine"], "answer": 2, "explain": "Action on the secreting cell itself is autocrine; action on a nearby cell is paracrine. Endocrine action requires secretion into the circulation to reach a distal target."},
+        {"q": "Which conserved sequence motif sits near the transmembrane domain on the C-terminal extracellular region of type 1 hematopoietin cytokine receptors?", "options": ["ITIM (inhibitory tyrosine motif)", "WSXWS (tryptophan-serine-X-tryptophan-serine)", "C1q-binding C<sub>H</sub>2 domain", "Seven-transmembrane GTP-binding helix"], "answer": 1, "explain": "Type 1 hematopoietin receptors carry an N-terminal cysteine-rich motif and a C-terminal membrane-proximal WSXWS motif. ITIMs reside on inhibitory NK receptors such as KIRs, and seven-transmembrane helices define chemokine receptors."},
+        {"q": "An investigator engineers a virus-infected target cell that loses HLA class I expression yet expresses <em>no</em> activating ligands. According to Figure 360-4, what occurs when an NK cell encounters this target?", "options": ["Immediate target lysis due to missing self", "Antibody-dependent activation via CD89", "Complement terminal pathway lysis", "No response—the NK cell cannot kill the target"], "answer": 3, "explain": "Figure 360-4 panel A shows that absence of HLA class I alone is insufficient for killing when activating ligands are also absent. Killing requires activating ligand engagement (panel C) or an excess of activating over inhibitory signaling (panel D)."},
+        {"q": "Which KIR/HLA pairing in Table 360-10 is associated with <em>decreased</em> AIDS disease progression?", "options": ["KIR3DS1 homozygous with no HLA-Bw4Ile80", "KIR3DS1 with HLA-Bw4Ile80", "KIR2DL3 homozygous with HLA-C1 homozygous", "KIR2DL2 and/or KIR2DL3 with HLA-C1"], "answer": 1, "explain": "In Table 360-10, KIR3DS1 paired with HLA-Bw4Ile80 slows AIDS progression, whereas KIR3DS1 homozygosity without HLA-Bw4Ile80 accelerates it. KIR2DL3/HLA-C1 homozygosity slows HCV progression, and KIR2DL2/3 with HLA-C1 accelerates melanoma progression."},
+        {"q": "In the complement diagram (Figure 360-5), which component initiates the mannose-binding lectin pathway, and where do all three initiating pathways converge?", "options": ["C1q-C1r-C1s; converge on C5", "C3(H<sub>2</sub>O), B, D, P; converge on C4", "MBL-MASP1-MASP2; converge on C3", "Poly-C9; converge on C2"], "answer": 2, "explain": "Microbes bearing terminal mannose groups trigger MBL-MASP1-MASP2, which cleaves C4 and C2 and joins the Classic and Alternative pathways at C3. C1q-C1r-C1s starts the Classic pathway, and C3(H<sub>2</sub>O)/B/D/P starts the Alternative pathway."},
+        {"q": "A viral protein replicates in the cytosol of a respiratory epithelial cell. Which antigen-processing sequence displays its peptide to CD8<sup>+</sup> T cells?", "options": ["Acidified vesicle proteases → MHC class II → Golgi → CD8<sup>+</sup> T cell", "Proteasome → TAP transport into ER lumen → MHC class I → Golgi → cell surface", "CD1 lipid loading in endosomes → surface → TCR-γδ exclusively", "Direct intact viral protein binding to surface CD28"], "answer": 1, "explain": "The endogenous pathway degrades cytosolic antigens via the proteasome, imports peptides into the ER via TAP proteins, loads them onto MHC class I, and exports the complex via the Golgi to CD8<sup>+</sup> T cells. Acidified vesicles and MHC class II serve the exogenous CD4<sup>+</sup> pathway."},
+        {"q": "During thymic cortical development, what happens to a thymocyte whose TCR binds self-peptide–self-MHC with <em>high</em> affinity?", "options": ["It receives positive selection and exits to lymph nodes", "It dies by attrition (no selection)", "It converts directly into a memory B cell", "It undergoes apoptosis (negative selection)"], "answer": 3, "explain": "High-affinity binding to self-peptide–self-MHC triggers apoptosis (negative selection) to delete potentially autoreactive clones. Low-affinity binding supports positive selection, whereas inability to bind self-MHC causes death by attrition."},
+        {"q": "Why does blocking CD28 co-stimulation while permitting TCR–MHC engagement suppress an immune response rather than activate the T cell?", "options": ["The T cell becomes anergic rather than activated", "TCRs lack variable regions capable of binding peptide", "CD45 permanently traps Lck inside the nucleus", "MHC class II shifts into the endogenous proteasome pathway"], "answer": 0, "explain": "Co-stimulation through CD28 or ICOS binding CD80 (B7-1)/CD86 (B7-2) is essential for activation; if it is absent or blocked, TCR engagement induces anergy. Conversely, CTLA-4 binding CD80/CD86 delivers an active inhibitory signal."},
+        {"q": "A patient with severe hypotension and erythematous shock after a staphylococcal wound infection has massive polyclonal cytokine release. Which mechanism explains why up to 20% of peripheral T cells are activated?", "options": ["High-affinity binding strictly inside the MHC class I peptide groove", "IgE cross-linking of basophils via the J chain", "Selective mutation of the CD34<sup>+</sup> bone marrow stem cell", "Lateral binding to TCR-β and MHC class II β based solely on the Vβ segment"], "answer": 3, "explain": "Superantigens such as staphylococcal enterotoxins bypass the peptide groove and bridge the lateral TCR-β and MHC class II β chains purely by Vβ segment, activating up to 20% of T cells versus &lt;1 in 10,000 for conventional antigens."},
+        {"q": "In chronic untreated HIV-1 infection or advanced malignancy, tumor- or virus-specific T cells proliferate poorly and fail to make IL-2, TNF-α, and IFN-γ. Which surface molecule defines this exhausted state and is a major therapeutic blockade target?", "options": ["CD21 (C3d receptor)", "CD34", "PD-1 (CD279)", "FcαR (CD89)"], "answer": 2, "explain": "Persistent antigen drives T-cell exhaustion linked to PD-1 (CD279) expression, compromising proliferation and IL-2, TNF-α, and IFN-γ production. Inhibiting PD-1 or CTLA-4 enhances effector T-cell killing of tumor cells."},
+        {"q": "Comparing TCR signaling (Figure 360-7) with BCR signaling (Figure 360-8), which pairing correctly matches the proximal tyrosine kinase and scaffold?", "options": ["TCR: SYK + SLP65; BCR: ZAP70 + LAT/GADS", "TCR: ZAP70 + LAT/GADS/SLP76; BCR: SYK + SLP65 (plus BTK)", "TCR: BTK + Igα/Igβ; BCR: LCK + CD3ζ", "TCR: JAK3 + STAT; BCR: MASP1 + C4"], "answer": 1, "explain": "TCR ligation activates LCK/ZAP70 to phosphorylate LAT and recruit SLP76 via GADS. BCR ligation activates LYN/SYK and engages the SLP65 scaffold together with BTK and PLCγ to activate Ca<sup>2+</sup>, PKCβ, and RAS/MAPK pathways."},
+        {"q": "According to Figure 360-6 and the B-cell development text, at which stage is the pre-BCR (μ heavy chain with surrogate light chain) present before light-chain rearrangement completes the full surface IgM BCR?", "options": ["Early pro-B cell", "Immature B cell", "Mature B cell", "Large pre-B cell"], "answer": 3, "explain": "Early pro-B cells lack cIg and sIg. The large pre-B cell expresses the pre-BCR (μ H-chain plus surrogate light chain); light-chain rearrangement proceeds in the small pre-B cell, yielding surface IgM in the immature B cell and IgM+IgD in the mature B cell."},
+        {"q": "A 3-week-old neonate develops a first-time bacterial infection and also acquires mucosal protection from human milk. Which pair of immunoglobulins accounts for (1) the neonate’s own initial primary antibody and (2) the milk’s secretory antibody?", "options": ["(1) IgG, (2) IgD", "(1) IgE, (2) IgM", "(1) IgM, (2) secretory IgA (IgA2 predominant)", "(1) IgD, (2) IgG4"], "answer": 2, "explain": "IgM is the first antibody made in primary responses and by neonates (950-kDa pentamer with J chain). Secretory IgA (dimer + J chain + secretory protein; IgA2 predominant in secretions) dominates tears, saliva, GI fluid, and human milk."},
+        {"q": "According to Table 360-11, which immunoglobulin displays the <em>highest</em> antibody valence and activates the classical complement pathway most strongly (++)?", "options": ["IgM", "IgA", "IgG", "IgE"], "answer": 0, "explain": "IgM circulates as a pentamer or hexamer with a valence of 10 or 12 and scores ++ for classical complement activation via C<sub>H</sub>4 C1q binding. IgG has valence 2 (+ for G1, 2?, 3), while IgA (valence 2, 4) and IgE (valence 2) do not activate the classical pathway."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

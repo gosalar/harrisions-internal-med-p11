@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 366 · Mastocytosis — Part 11</title>
+<meta name="description" content="Mastocytosis: KIT D816V clonal mast cell expansion, cutaneous and systemic variants, B/C findings, diagnostic criteria, differentials, and targeted therapy.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+  #w-variant-atlas .va-strip,
+  #w-bc-grader .bc-presets,
+  #w-sm-criteria .sc-presets,
+  #w-mgmt-stepwise .ms-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  #w-variant-atlas .va-btn,
+  #w-bc-grader .preset-btn,
+  #w-sm-criteria .preset-btn,
+  #w-mgmt-stepwise .ms-tab {
+    font: inherit;
+    font-size: 0.85rem;
+    padding: 8px 11px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius, 2px);
+    background: var(--surface);
+    color: var(--ink);
+    cursor: pointer;
+    text-align: left;
+    transition: background-color 140ms ease, border-color 140ms ease, color 140ms ease;
+  }
+  #w-variant-atlas .va-btn[aria-pressed="true"],
+  #w-bc-grader .preset-btn[aria-pressed="true"],
+  #w-sm-criteria .preset-btn[aria-pressed="true"],
+  #w-mgmt-stepwise .ms-tab[aria-pressed="true"] {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+  }
+  #w-variant-atlas .va-btn:focus-visible,
+  #w-bc-grader .preset-btn:focus-visible,
+  #w-sm-criteria .preset-btn:focus-visible,
+  #w-mgmt-stepwise .ms-tab:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  #w-variant-atlas .va-group-label {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin: 10px 0 4px;
+  }
+  #w-variant-atlas .va-detail,
+  #w-bc-grader .bc-summary,
+  #w-sm-criteria .sc-summary {
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius, 2px);
+    background: var(--surface);
+    padding: 12px 14px;
+    min-width: 0;
+  }
+  #w-variant-atlas .va-meta {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 8px;
+    margin-top: 10px;
+  }
+  #w-variant-atlas .va-kv {
+    background: var(--surface-2);
+    padding: 8px 10px;
+    border-left: 3px solid var(--accent);
+    min-width: 0;
+  }
+  #w-variant-atlas .va-kv span {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+  }
+  #w-variant-atlas .va-kv strong {
+    display: block;
+    margin-top: 2px;
+    font-size: 0.92rem;
+    color: var(--ink);
+  }
+  #w-variant-atlas .va-pill {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    padding: 2px 7px;
+    border: 1px solid var(--line-strong);
+    margin-bottom: 6px;
+  }
+  #w-variant-atlas .va-pill.good { background: var(--good-soft); color: var(--good); border-color: var(--good); }
+  #w-variant-atlas .va-pill.warn { background: var(--warn-soft); color: var(--warn); border-color: var(--warn); }
+  #w-variant-atlas .va-pill.bad  { background: var(--bad-soft);  color: var(--bad);  border-color: var(--bad); }
+  #w-variant-atlas .va-pill.info { background: var(--info-soft); color: var(--info); border-color: var(--info); }
+  #w-variant-atlas .va-svg-wrap { margin-bottom: 12px; }
+
+  #w-bc-grader .bc-subhead,
+  #w-sm-criteria .sc-subhead {
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    margin: 12px 0 6px;
+    padding-bottom: 3px;
+    border-bottom: 1px solid var(--line);
+  }
+  #w-bc-grader .bc-trap {
+    margin-top: 8px;
+    padding: 8px 10px;
+    border: 1px dashed var(--warn);
+    background: var(--warn-soft);
+    border-radius: var(--radius, 2px);
+  }
+  #w-bc-grader .bc-status-tag,
+  #w-sm-criteria .sc-status-tag {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    border: 1px solid currentColor;
+    margin-bottom: 6px;
+  }
+  #w-bc-grader .bc-status-tag.good, #w-sm-criteria .sc-status-tag.good { color: var(--good); background: var(--good-soft); }
+  #w-bc-grader .bc-status-tag.warn, #w-sm-criteria .sc-status-tag.warn { color: var(--warn); background: var(--warn-soft); }
+  #w-bc-grader .bc-status-tag.bad,  #w-sm-criteria .sc-status-tag.bad  { color: var(--bad);  background: var(--bad-soft); }
+  #w-bc-grader .bc-status-tag.info, #w-sm-criteria .sc-status-tag.info { color: var(--info); background: var(--info-soft); }
+  #w-bc-grader .bc-num-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 8px;
+    margin: 6px 0 10px;
+  }
+  #w-bc-grader .bc-field {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    min-width: 0;
+  }
+  #w-bc-grader .bc-field label {
+    font-size: 0.8rem;
+    color: var(--ink-soft);
+  }
+  #w-bc-grader .bc-field input[type="number"],
+  #w-sm-criteria .sc-num {
+    width: 100%;
+    min-width: 0;
+    font-size: 16px;
+    padding: 6px 8px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius, 2px);
+    background: var(--surface);
+    color: var(--ink);
+  }
+  #w-bc-grader .bc-counts,
+  #w-sm-criteria .sc-counts {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 8px 0;
+    font-family: var(--font-mono);
+    font-size: 0.84rem;
+    color: var(--ink-soft);
+  }
+  #w-bc-grader .bc-list {
+    margin: 8px 0 0;
+    padding-left: 18px;
+    font-size: 0.9rem;
+    color: var(--ink-soft);
+  }
+  #w-sm-criteria .sc-check-note {
+    display: block;
+    font-size: 0.8rem;
+    color: var(--muted);
+    margin-top: 2px;
+  }
+  #w-mgmt-stepwise .ms-progress {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  #w-mgmt-stepwise .ms-case {
+    padding: 10px 12px;
+    border-left: 3px solid var(--info);
+    background: var(--info-soft);
+    margin-bottom: 10px;
+    color: var(--ink);
+  }
+  #w-mgmt-stepwise .ms-opts {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  #w-mgmt-stepwise .ms-opt {
+    font: inherit;
+    font-size: 0.94rem;
+    text-align: left;
+    padding: 10px 12px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius, 2px);
+    background: var(--surface);
+    color: var(--ink);
+    cursor: pointer;
+  }
+  #w-mgmt-stepwise .ms-opt[aria-pressed="true"] {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  #w-mgmt-stepwise .ms-opt.is-right {
+    border-color: var(--good);
+    background: var(--good-soft);
+  }
+  #w-mgmt-stepwise .ms-opt.is-wrong {
+    border-color: var(--bad);
+    background: var(--bad-soft);
+  }
+  #w-mgmt-stepwise .ms-opt:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  #w-mgmt-stepwise .ms-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  @media (pointer: coarse) {
+    #w-variant-atlas .va-btn {
+      min-height: 44px;
+      min-width: 44px;
+      text-align: center;
+    }
+    #w-bc-grader .preset-btn,
+    #w-sm-criteria .preset-btn,
+    #w-mgmt-stepwise .ms-tab,
+    #w-mgmt-stepwise .ms-opt,
+    #w-bc-grader .bc-field input[type="number"],
+    #w-sm-criteria .sc-num {
+      min-height: 44px;
+    }
+  }
+</style>
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch366-s1.js"></script>
+</head>
+<body data-root=".." data-ch="366" data-section="ch366-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 366</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 1</span>
+    </p>
+    <h1>Mastocytosis</h1>
+    <div class="folio-meta">
+      <span>Mastocytosis</span>
+      <span>Matthew P. Giannetti, Joshua A. Boyce</span>
+      <span>15 min read</span>
+      <span>3 tables</span>
+    </div>
+    <p class="folio-lede">Unexplained hypotensive anaphylaxis, flushing, peptic ulcer disease, chronic diarrhea, osteoporosis, or cytopenias can all signal clonal mast cell expansion rather than routine allergy. Mastering the distinction between indolent, smoldering, and aggressive systemic mastocytosis lets the internist prevent fatal venom or drug reactions while directing appropriate patients to targeted <i>KIT</i> tyrosine kinase inhibition.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Distinguish cutaneous mastocytosis, the five systemic mastocytosis variants, and mast cell sarcoma using organ involvement, B and C findings, and prognosis.</li>
+        <li>Differentiate symptoms arising from bioactive mediator release, local mast cell infiltration, and fibrotic tissue remodeling—including the cutaneous and skeletal traps.</li>
+        <li>Apply the major and minor diagnostic criteria for systemic mastocytosis and recognize key variants and mimics (WDSM, MMAS, carcinoid, pheochromocytoma, hereditary α-tryptasemia, and IgE/idiopathic anaphylaxis).</li>
+        <li>Select stepwise symptom-directed pharmacotherapy, epinephrine prophylaxis, and lifelong venom immunotherapy according to organ involvement and NSAID tolerance.</li>
+        <li>Choose targeted kinase or cytoreductive therapy for advanced SM and refractory ISM, explaining why <i>KIT</i> D816V mediates imatinib resistance.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li><strong>Clonal, rarely familial, not atopic:</strong> Mastocytosis (~1 in 10,000) is driven in &gt;90% of patients by somatic activating <i>KIT</i> D816V mutations; familial cases are rare and atopy is not increased.</li>
+        <li><strong>Burden versus organ failure:</strong> Over 70% of adults have indolent SM with a normal life expectancy. Two or more B findings (without C findings) define smoldering SM; one or more C findings define aggressive SM with poor prognosis (osteoporosis alone is <em>not</em> a C finding).</li>
+        <li><strong>Tissue biopsy establishes SM:</strong> Screen noninvasively with basal serum tryptase, then confirm SM on an extracutaneous biopsy via <strong>1 major (&gt;15 mast cells/aggregate) + 1 minor</strong> or <strong>3 minor</strong> criteria; exclude carcinoid, pheochromocytoma, and hereditary α-tryptasemia.</li>
+        <li><strong>Block mediators, then target the clone:</strong> Control symptoms stepwise (H<sub>1</sub>, H<sub>2</sub>/PPI, cromolyn, aspirin only if NSAID-tolerant, glucocorticoids for malabsorption), prescribe self-injectable epinephrine and venom immunotherapy when indicated, and use targeted TKIs (such as avapritinib)—not imatinib—for advanced SM or refractory ISM.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="definition-and-epidemiology" data-toc="Definition &amp; Epidemiology">
+    <h2>Definition and Epidemiology</h2>
+    <aside class="callout def">
+      <p class="callout-title">Definition · Clonal Mast Cell Expansion</p>
+      <p><i>Mastocytosis</i> is defined by accumulation of clonally expanded mast cells in tissues such as skin, bone marrow, liver, spleen, and gut. Diagnostically, mast cell expansion is most readily identified in skin and/or bone marrow.</p>
+    </aside>
+    <div class="stats" aria-label="Key epidemiologic figures">
+      <div class="stat"><span class="n">~1 in 10,000</span><span class="l">Estimated prevalence</span></div>
+      <div class="stat"><span class="n">&gt;90%</span><span class="l">Carry somatic <i>KIT</i> D816V mutation</span></div>
+      <div class="stat"><span class="n">Rare</span><span class="l">Familial occurrence</span></div>
+      <div class="stat"><span class="n">Not ↑</span><span class="l">Atopy vs general population</span></div>
+    </div>
+    <p>Mastocytosis occurs at any age, although it is most commonly diagnosed in infancy and young adulthood. The prevalence of mastocytosis is estimated at ~1 in 10,000 people. Most forms of the disease are characterized by somatic gain-of-function mutations in the stem cell factor receptor (<dfn data-tip="Stem cell factor receptor gene; somatic gain-of-function mutations (KIT D816V in &gt;90% of patients) drive clonal mast cell accumulation."><i>KIT</i></dfn>) gene, and &gt;90% of patients carry the <i>KIT</i> D816V mutation. Familial occurrence is rare, and atopy is not increased compared with the general population.</p>
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Two Common Misconceptions</p>
+      <p>Do not dismiss mastocytosis because a patient lacks allergic rhinitis, asthma, or a positive family history: somatic <i>KIT</i> mutations drive sporadic clonal disease, so neither atopy nor heritability is heightened.</p>
+    </aside>
+    <div class="reveal" data-q="A 34-year-old man presents with unexplained episodic flushing and hypotension. He has no history of eczema, asthma, or allergic rhinitis, and no affected relatives. Does this make mastocytosis unlikely?">
+      <p><strong>No.</strong> Most forms of mastocytosis stem from somatic gain-of-function mutations in <i>KIT</i> (<i>KIT</i> D816V in &gt;90% of patients). Accordingly, familial occurrence is rare, and atopy is not increased compared with the general population.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="classification-and-pathophysiology" data-toc="Classification &amp; Pathophysiology">
+    <h2>Classification and Pathophysiology</h2>
+    <p>A consensus classification for mastocytosis recognizes cutaneous mastocytosis with variants, systemic mastocytosis with five variants, and mast cell sarcoma (Table 366-1). Disease behavior ranges from self-limited pediatric skin lesions to aggressive, organ-damaging or leukemic malignancies.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Cutaneous (CM)">
+        <p>Cutaneous mastocytosis is the most common diagnosis in children and indicates disease limited to skin with absence of pathologic infiltrates in internal organs. It is usually diagnosed within the first year of life with demonstration of fixed, maculopapular, polymorphic, and hyperpigmented lesions (known as maculopapular cutaneous mastocytosis [MPCM]), solitary mastocytoma(s), or diffuse cutaneous mastocytosis. Although mast cell accumulation is limited to the skin, children often have systemic symptoms.</p>
+      </div>
+      <div class="tab" data-label="Systemic (SM · 5 Variants)">
+        <p>Systemic mastocytosis (SM) refers to involvement of an extracutaneous site (most often bone marrow). There are five distinct variants of SM.</p>
+        <div class="cards two">
+          <div class="card">
+            <span class="tag">Normal life expectancy</span>
+            <h4>Indolent SM (ISM)</h4>
+            <p><i>Indolent systemic mastocytosis</i> (ISM) accounts for &gt;70% of adult patients. ISM is diagnosed when there is no evidence of organ dysfunction due to mast cell infiltration, an associated hematologic disorder, or mast cell leukemia. ISM is associated with a normal life expectancy.</p>
+          </div>
+          <div class="card">
+            <span class="tag">Intermediate · ≥2 B findings</span>
+            <h4>Smoldering SM (SSM)</h4>
+            <p><i>Smoldering systemic mastocytosis</i> (SSM) is characterized by high mast cell burden including bone marrow infiltration of &gt;30% and a baseline serum tryptase &gt;200 ng/mL (B findings), but absence of <i>systemic mastocytosis associated with clonal hematologic non–mast cell lineage disease</i> (SM-AHNMD) or <i>aggressive systemic mastocytosis</i> (ASM) (Table 366-2).</p>
+          </div>
+          <div class="card">
+            <span class="tag">Prognosis by AHNMD</span>
+            <h4>SM-AHNMD</h4>
+            <p>In SM-AHNMD, the prognosis is determined by the nature of the associated disorder, which can range from dysmyelopoiesis to leukemia.</p>
+          </div>
+          <div class="card">
+            <span class="tag">Poor prognosis · ≥1 C finding</span>
+            <h4>Aggressive SM (ASM)</h4>
+            <p>In ASM, mast cell infiltration may occur in multiple organs such as liver, spleen, gut, bone, and bone marrow resulting in one or more C findings and a poor prognosis (Table 366-2).</p>
+          </div>
+        </div>
+        <aside class="callout pitfall" style="margin-top:12px">
+          <p class="callout-title">Rarest &amp; Most Lethal · Mast Cell Leukemia (MCL)</p>
+          <p><i>Mast cell leukemia</i> (MCL) is the rarest form of SM and is invariably fatal at present; the peripheral blood contains circulating, metachromatically staining, atypical mast cells. An aleukemic form of MCL is recognized without circulating mast cells when the percentage of high-grade immature mast cells in bone marrow smears exceeds 20% in a nonspicular area.</p>
+        </aside>
+      </div>
+      <div class="tab" data-label="Mast Cell Sarcoma">
+        <p>Mast cell sarcoma is a rare solid mast cell tumor with malignant invasive features.</p>
+      </div>
+    </div>
+
+    <div class="table-block" id="table-366-1">
+      <p class="table-cap"><span class="t-label">Table 366-1</span><span class="t-title">Classification of Mastocytosis</span></p>
+      <table class="data">
+      <thead>
+      <tr><th>Classification of Mastocytosis</th></tr>
+      </thead>
+      <tbody>
+      <tr><th scope="rowgroup">Cutaneous mastocytosis (CM)</th></tr>
+      <tr><td style="padding-left:1.5em">Maculopapular cutaneous mastocytosis (MPCM)</td></tr>
+      <tr><td style="padding-left:1.5em">Solitary mastocytoma of skin</td></tr>
+      <tr><td style="padding-left:1.5em">Diffuse cutaneous mastocytosis</td></tr>
+      <tr><th scope="rowgroup">Systemic mastocytosis</th></tr>
+      <tr><td style="padding-left:1.5em">Indolent systemic mastocytosis (ISM)</td></tr>
+      <tr><td style="padding-left:1.5em">Smoldering systemic mastocytosis</td></tr>
+      <tr><td style="padding-left:1.5em">Systemic mastocytosis with associated clonal hematologic non–mast cell lineage disease (SM-AHNMD)</td></tr>
+      <tr><td style="padding-left:1.5em">Aggressive systemic mastocytosis (ASM)</td></tr>
+      <tr><td style="padding-left:1.5em">Mast cell leukemia (MCL)</td></tr>
+      <tr><th scope="row">Mast cell sarcoma (MCS)</th></tr>
+      </tbody>
+      </table>
+      <p class="table-note"><i>Source:</i> Modified from DA Arber et al: International consensus classification of myeloid neoplasms and acute leukemias: integrating morphologic, clinical, and genomic data. Blood 140:1200, 2022.</p>
+    </div>
+
+    <div class="widget" id="w-variant-atlas">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Classifier</span>
+        <h4>Mastocytosis Variant &amp; Prognosis Spectrum</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Select any variant button below to highlight it on the spectrum and compare tissue extent, key defining feature, cutaneous lesion frequency, and prognosis from Table 366-1 and the chapter text.</p>
+        <div class="va-mount"></div>
+      </div>
+    </div>
+
+    <div class="table-block" id="table-366-2">
+      <p class="table-cap"><span class="t-label">Table 366-2</span><span class="t-title">B and C Findings for Diagnosis of SSM and ASM</span></p>
+      <table class="data">
+      <thead>
+      <tr><th colspan="2">B and C Findings for Diagnosis of SSM and ASM</th></tr>
+      </thead>
+      <tbody>
+      <tr><th colspan="2" scope="colgroup"><strong>B Findings</strong> (2 or more in the absence of any C findings are required for a diagnosis of SSM):</th></tr>
+      <tr><td>1.</td><td>High MC burden: MC infiltration in bone marrow of &gt;30%, basal serum tryptase level &gt;200 ng/mL, and/or <i>KIT</i> D816V &gt;10% VAF in bone marrow</td></tr>
+      <tr><td>2.</td><td>Hypercellular bone marrow with signs of dysmyelopoiesis but without cytopenias meeting C criteria or WHO criteria for an MDS or MPN</td></tr>
+      <tr><td>3.</td><td>Palpable hepatomegaly, palpable splenomegaly, or lymphadenopathy (on CT or ultrasound: &gt;2 cm) without impaired liver function or hypersplenism</td></tr>
+      <tr><th colspan="2" scope="colgroup"><strong>C Findings</strong> (1 or more required for a diagnosis of ASM). C findings should be reasonably attributable to high tissue MC infiltration:</th></tr>
+      <tr><td>1.</td><td>Cytopenia(s): ANC &lt;1000/μL or Hb &lt;10 g/dL or PLT &lt;100,000/μL</td></tr>
+      <tr><td>2.</td><td>Hepatomegaly with ascites and impaired liver function</td></tr>
+      <tr><td>3.</td><td>Palpable splenomegaly with associated hypersplenism</td></tr>
+      <tr><td>4.</td><td>Malabsorption with hypoalbuminemia and weight loss</td></tr>
+      <tr><td>5.</td><td>Skeletal lesions: large area(s) of osteolysis with pathologic fractures (presence of osteoporosis alone without osteolytic lesions does not satisfy this criterion)</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note"><i>Abbreviations:</i> ANC, absolute neutrophil count; ASM, aggressive systemic mastocytosis; CT, computed tomography; Hb, hemoglobin; MC, mast cells; MDS, myelodysplastic syndromes; MPN, myeloproliferative disorders; PLT, platelets; SSM, smoldering systemic mastocytosis; VAF, variant allele frequency; WHO, World Health Organization.</p>
+    </div>
+
+    <div class="widget" id="w-bc-grader">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Grader</span>
+        <h4>B &amp; C Findings Subtype Evaluator (ISM vs SSM vs ASM)</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Enter laboratory values and toggle organ findings (from Table 366-2) in a patient with confirmed SM and no AHNMD or MCL criteria. Watch how the osteoporosis-alone trap affects staging.</p>
+        <div class="bc-mount"></div>
+      </div>
+    </div>
+
+    <p>Somatic activating mutations in the <i>KIT</i> gene are characteristic of mastocytosis. <i>KIT</i> D816V is most common, although other mutations have been reported. <i>KIT</i> mutations are found in mast cells and sometimes in other cell lineages in patients with mastocytosis. <i>KIT</i> mutations are observed in patients with all forms of SM but are also present in some children with cutaneous mastocytosis in lesional skin.</p>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Additional Myeloid Mutations</p>
+      <p>Additional mutations in genes such as <i>TET2</i>, <i>SRSF2</i>, <i>ASLX1</i>, and <i>RUNX1</i> known to be associated with other hematologic neoplastic disorders can be detected in patients, usually with advanced variants of SM.</p>
+    </aside>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">ASLX1</span>; it should read <i>ASXL1</i> (ASXL transcriptional regulator 1, HGNC:18318), as <i>ASLX1</i> is not a recognized gene symbol in HGNC.</p>
+      <a class="source" href="https://www.genenames.org/data/gene-symbol-report/#!/hgnc_id/HGNC:18318">ASXL1 gene symbol report, HGNC (HGNC:18318)</a>
+    </aside>
+
+    <div class="compare">
+      <div>
+        <h4>Adult Variants &amp; Long-Term Prognosis</h4>
+        <p>The life expectancy for patients with cutaneous mastocytosis and for most patients with ISM is normal, whereas that for patients with SM-AHNMD is determined by the non–mast cell component. ASM and MCL have a poor prognosis, while patients with SSM have an intermediate prognosis. Progression from ISM to a more advanced form is uncommon (~5% lifetime risk); however, patients should be monitored for emergence of hematologic disease and end-organ manifestations of ASM.</p>
+      </div>
+      <div>
+        <h4>Pediatric Course &amp; Progression Risk</h4>
+        <p>In infants and children with cutaneous manifestations, namely, maculopapular cutaneous mastocytosis, mastocytoma(s), or bullous lesions, visceral involvement is usually lacking, and spontaneous resolution is common prior to adolescence. Polymorphic maculopapular cutaneous mastocytosis usually resolves spontaneously. Progression from cutaneous mastocytosis (CM) to ISM may occur in ~10% of children, especially in those with high mast cell burden (diffuse cutaneous mastocytosis) or hematologic abnormalities and those who present with smaller uniform lesions with diameters measuring &lt;2 cm (monomorphic MPCM).</p>
+      </div>
+    </div>
+
+    <div class="hbars" aria-label="Key frequencies and progression risks reported in the chapter">
+      <div class="hbar"><span class="lab"><i>KIT</i> D816V across patients</span><span class="track"><span class="fill" style="--v:90%"></span><span class="val">&gt;90%</span></span></div>
+      <div class="hbar"><span class="lab">ISM share of adult SM</span><span class="track"><span class="fill" style="--v:70%"></span><span class="val">&gt;70%</span></span></div>
+      <div class="hbar"><span class="lab">Pediatric CM → ISM risk</span><span class="track"><span class="fill" style="--v:10%"></span><span class="val">~10%</span></span></div>
+      <div class="hbar"><span class="lab">ISM → advanced SM (lifetime)</span><span class="track"><span class="fill" style="--v:5%"></span><span class="val">~5%</span></span></div>
+    </div>
+
+    <div class="reveal" data-q="A patient with confirmed systemic mastocytosis has bone marrow mast cell infiltration of 35%, basal serum tryptase of 240 ng/mL, palpable splenomegaly without hypersplenism, normal blood counts, and osteoporosis on DXA without osteolytic lesions. Is this ISM, SSM, or ASM?">
+      <p><strong>Smoldering systemic mastocytosis (SSM).</strong> Osteoporosis alone without large osteolytic lesions and pathologic fractures does <em>not</em> satisfy C criterion #5. The patient therefore has 0 C findings and 2 B findings—B1 (high MC burden: marrow &gt;30% and basal tryptase &gt;200 ng/mL) plus B3 (palpable splenomegaly without hypersplenism)—meeting SSM criteria.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="clinical-manifestations" data-toc="Clinical Manifestations">
+    <h2>Clinical Manifestations</h2>
+    <p>The clinical manifestations of SM are due to the release of bioactive substances acting at both local and distal sites, tissue infiltration by mast cells, and the tissue response to the cellular infiltrate.</p>
+
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Mechanism 1 · Mediators</span>
+        <h4>Bioactive Substance Release</h4>
+        <p>Clinical manifestations include intermittent urticaria, flushing, tachycardia and vascular collapse, gastric acid hypersecretion, crampy lower abdominal pain, and diarrhea.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Mechanism 2 · Burden</span>
+        <h4>Local Tissue Infiltration</h4>
+        <p>The increased local mast cell burden in the skin (MPCM), bone marrow, and gastrointestinal tract may be a direct cause of pruritus, bone pain, and malabsorption, respectively.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Mechanism 3 · Remodeling</span>
+        <h4>Fibrotic Tissue Response</h4>
+        <p>Mast cell–mediated fibrotic changes may occur in liver, spleen, and bone marrow but not in gastrointestinal tissue or skin.</p>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Where Does Fibrosis Occur?</p>
+      <p>Mast cell–mediated fibrosis develops in <strong>liver, spleen, and bone marrow</strong>—it does <em>not</em> occur in gastrointestinal tissue or skin.</p>
+    </aside>
+
+    <div class="tabs">
+      <div class="tab" data-label="MPCM &amp; Darier’s Sign">
+        <p>The cutaneous lesions of MPCM are reddish-brown macules, papules, or plaques that respond to trauma with urtication and erythema (<dfn data-tip="Urtication (wheal) and surrounding erythema elicited by stroking or traumatizing a cutaneous mastocytosis lesion.">Darier’s sign</dfn>). Two distinct forms of MPCM are recognized: polymorphic MPCM and monomorphic MPCM. Children with CM may present with MPCM, mastocytomas, or diffuse cutaneous mastocytosis (DCM).</p>
+      </div>
+      <div class="tab" data-label="Solitary Mastocytoma">
+        <p>Mastocytomas are generally solitary elevated lesions that are yellow, brown, or red in color. Their size may vary from a few millimeters to several centimeters. Rubbing or irritation of a mastocytoma lesion may lead to systemic symptoms such as flushing and urticaria.</p>
+      </div>
+      <div class="tab" data-label="Diffuse Cutaneous (DCM)">
+        <p>Children with DCM present without distinct lesions, but rather a generalized thickening of skin and “peau d’orange” appearance due to diffuse mast cell infiltration. DCM is associated with bullae formation and more severe systemic symptoms, including upper gastrointestinal irritation and vascular collapse in the first few years of life.</p>
+      </div>
+    </div>
+
+    <div class="stats" aria-label="Incidence of cutaneous lesions in adult systemic mastocytosis">
+      <div class="stat"><span class="n">≥80%</span><span class="l">Skin lesions in ISM</span></div>
+      <div class="stat"><span class="n">&lt;50%</span><span class="l">Skin lesions in SM-AHNMD or ASM</span></div>
+    </div>
+    <p>Maculopapular skin lesions of mastocytosis may be present in patients with adult-onset systemic disease. The apparent incidence of cutaneous lesions is ≥80% in patients with ISM and &lt;50% in those with SM-AHNMD or ASM.</p>
+
+    <div class="compare">
+      <div>
+        <h4>GI, Hepatic &amp; Anaphylactic Manifestations</h4>
+        <p>In the upper gastrointestinal tract, gastritis and peptic ulcer are significant problems. In the lower intestinal tract, the occurrence of diarrhea and abdominal pain is attributed to increased motility due to mast cell mediators. The periportal fibrosis associated with mast cell infiltration may lead to portal hypertension and ascites. In some patients, anaphylaxis may occur with rapid and life-threatening vascular collapse. Anaphylaxis is most commonly induced by Hymenoptera stings and nonsteroidal anti-inflammatory drugs (NSAIDs).</p>
+      </div>
+      <div>
+        <h4>Neuropsychiatric Symptoms &amp; Triggers</h4>
+        <p>The neuropsychiatric disturbances are clinically most evident as impaired recent memory, decreased attention span, and “migraine-like” headaches. Patients may experience exacerbation of a specific clinical sign or symptom variably with alcohol ingestion, temperature changes, stress, use of mast cell–interactive opioids, or ingestion of NSAIDs.</p>
+      </div>
+    </div>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Absence of Skin Lesions</p>
+      <p>Never exclude advanced systemic mastocytosis just because skin is clear: cutaneous lesions appear in ≥80% of ISM patients but in <strong>&lt;50%</strong> of those with SM-AHNMD or ASM.</p>
+    </aside>
+
+    <div class="reveal" data-q="A 58-year-old man presents with hepatomegaly, ascites, cytopenias, and unexplained hypotension after an ibuprofen tablet—but no reddish-brown macules on exam. Why does clear skin fail to reassure against aggressive SM, and which mechanism explains his ascites?">
+      <p>Cutaneous lesions occur in <strong>&lt;50%</strong> of patients with SM-AHNMD or ASM (versus ≥80% in ISM), so absent skin disease never excludes advanced SM. His ascites stems from <strong>periportal fibrosis</strong> associated with mast cell infiltration leading to portal hypertension (and NSAIDs are one of the two most common anaphylaxis triggers, alongside Hymenoptera stings).</p>
+    </div>
+  </section>
+
+  <section class="sec" id="diagnosis-and-differential-diagnosis" data-toc="Diagnosis &amp; Differential">
+    <h2>Diagnosis and Differential Diagnosis</h2>
+    <p>Cutaneous mastocytosis is recognized clinically, whereas systemic mastocytosis requires histopathologic confirmation from an extracutaneous tissue biopsy meeting Table 366-3 criteria—with a basal serum tryptase level as a noninvasive approach to consider before bone marrow biopsy.</p>
+
+    <ol class="steps">
+      <li><b>Identify cutaneous disease &amp; selective skin biopsy</b>Cutaneous mastocytosis is diagnosed by observing the characteristic lesions of MPCM or mastocytoma(s). A skin biopsy may be obtained to confirm these subvariants of CM, whereas patients with suspected DCM and bullous mastocytosis require a skin biopsy to confirm the diagnosis.</li>
+      <li><b>Check noninvasive basal serum tryptase before marrow biopsy</b>Although the diagnosis of SM is generally suspected based on clinical history, physical examination findings, and laboratory procedures, it can only be confirmed with a tissue diagnosis. A basal serum tryptase level is a noninvasive approach to consider before bone marrow biopsy.</li>
+      <li><b>Confirm SM on lesional extracutaneous biopsy (Table 366-3)</b>The diagnosis of SM necessitates a lesional biopsy to meet the criteria of one major plus one minor or three minor findings (Table 366-3). The major criterion requires mast cell aggregates of &gt;15 mast cells, often in paratrabecular and perivascular locations with associated lymphocytes and eosinophils. Minor criteria include abnormal “spindled” mast cell morphology, aberrant mast cell membrane immunophenotype, or an activating <i>KIT</i> mutation (classically <i>KIT</i> D816V).</li>
+      <li><b>Complete presentation-directed staging &amp; skeletal screening</b>Additional studies directed by the presentation include a bone densitometry, bone scan, or skeletal survey; computed tomography scan or endoscopy; and a neuropsychiatric evaluation. Osteoporosis is increased in mastocytosis and may lead to pathologic fractures.</li>
+    </ol>
+
+    <div class="table-block" id="table-366-3">
+      <p class="table-cap"><span class="t-label">Table 366-3</span><span class="t-title">Diagnostic Criteria for Systemic Mastocytosis<sup>a</sup></span></p>
+      <table class="data">
+      <thead>
+      <tr><th>Diagnostic Criteria for Systemic Mastocytosis<sup>a</sup></th></tr>
+      </thead>
+      <tbody>
+      <tr><th scope="rowgroup">Major:</th></tr>
+      <tr><td style="padding-left:1.5em">Multifocal dense infiltrates of mast cells (&gt;15 mast cells per aggregate) in bone marrow or other extracutaneous tissues</td></tr>
+      <tr><th scope="rowgroup">Minor:</th></tr>
+      <tr><td style="padding-left:1.5em">Abnormal mast cell morphology (spindle shape or atypical immature morphology) in &gt;25% of mast cells</td></tr>
+      <tr><td style="padding-left:1.5em">Aberrant mast cell phenotype with expression of CD25, CD2, or CD30</td></tr>
+      <tr><td style="padding-left:1.5em">Detection of <i>KIT</i> D816V mutation or other activating <i>KIT</i> mutation in peripheral blood, bone marrow, or an extracutaneous organ</td></tr>
+      <tr><td style="padding-left:1.5em">Total serum tryptase &gt;20 ng/mL</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note"><sup>a</sup>Diagnosis requires either the major criterion and one minor criterion or three minor criteria.</p>
+    </div>
+
+    <div class="widget" id="w-sm-criteria">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Criteria Lab</span>
+        <h4>Systemic Mastocytosis Diagnostic Criteria Evaluator</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Toggle Table 366-3 criteria or load a preset phenotype (including WDSM and clonal sub-threshold MMAS) to see whether biopsy evidence establishes SM.</p>
+        <div class="sc-mount"></div>
+      </div>
+    </div>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Histopathologic Subvariant</span>
+        <h4>Well-Differentiated SM (WDSM)</h4>
+        <p>A rare histopathologic subvariant called <i>well-differentiated systemic mastocytosis</i> (WDSM) is characterized by clusters of mature-appearing, fully granulated and round mast cells, lack of aberrant CD25 and CD2 expression, and lack of D816V <i>KIT</i> mutation in most patients. These patients often have a history of childhood-onset cutaneous disease, and their mast cells may display aberrant CD30 expression and other markers of clonality such as atypical (non-D816V) <i>KIT</i> mutations.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Clonal, Sub-Threshold</span>
+        <h4>Monoclonal Mast Cell Activation Syndrome</h4>
+        <p>Some patients presenting with recurrent symptoms referrable to mast cell activation (particularly anaphylaxis with hypotensive syncope) have been found to have underlying mastocytosis. A subset of these patients may be found to have evidence of a clonal hematologic process such as the D816V <i>KIT</i> mutation, but lack full diagnostic criteria for SM. Such patients are termed to have <i>monoclonal mast cell activation syndrome</i>.</p>
+      </div>
+    </div>
+
+    <p>The differential diagnosis requires the exclusion of other disorders. A 24-h urine assessment of 5-hydroxy-indoleacetic acid and metanephrines should exclude a carcinoid tumor and pheochromocytoma, respectively. Hereditary α-tryptasemia may be characterized by symptoms consistent with mast cell activation in addition to multisystem involvement and elevated baseline serum tryptase. These patients have autosomal dominant inheritance of extra-allelic copies of the α-tryptase gene at the <i>TPSAB1</i> locus. Most patients with recurrent IgE-induced or idiopathic anaphylaxis present with urticaria, angioedema, and/or bronchospasm, which are not typical manifestations of anaphylaxis in SM.</p>
+
+    <div class="flip-grid" aria-label="Differential diagnosis quick flip cards">
+      <div class="flip"><div class="front">Carcinoid tumor</div><div class="back">Exclude with 24-h urine 5-hydroxy-indoleacetic acid.</div></div>
+      <div class="flip"><div class="front">Pheochromocytoma</div><div class="back">Exclude with 24-h urine metanephrines.</div></div>
+      <div class="flip"><div class="front">Hereditary α-tryptasemia</div><div class="back">Autosomal dominant extra-allelic α-tryptase gene copies at <i>TPSAB1</i>; elevated baseline serum tryptase with multisystem symptoms.</div></div>
+      <div class="flip"><div class="front">IgE / idiopathic anaphylaxis</div><div class="back">Typically presents with urticaria, angioedema, and/or bronchospasm—not typical of anaphylaxis in SM.</div></div>
+    </div>
+
+    <aside class="callout case">
+      <p class="callout-title">Case Vignette · Sub-Threshold Clonal Disease</p>
+      <p>A 42-year-old man has two episodes of sudden hypotensive syncope after wasp stings, without urticaria, angioedema, or bronchospasm. Basal serum tryptase is 14 ng/mL. Bone marrow biopsy shows no multifocal dense aggregates (&gt;15 mast cells), but &gt;25% of scattered mast cells are spindle-shaped and <i>KIT</i> D816V is detected, while mast cells lack aberrant CD25, CD2, or CD30 expression.</p>
+    </aside>
+
+    <div class="reveal" data-q="Does this patient satisfy Table 366-3 criteria for systemic mastocytosis, and what diagnostic term fits best?">
+      <p><strong>No—this fits monoclonal mast cell activation syndrome.</strong> He has 0 major criteria and only 2 minor criteria (&gt;25% spindled mast cells and <i>KIT</i> D816V; tryptase is ≤20 ng/mL and CD25/CD2/CD30 are negative). Because he presents with recurrent mast cell activation (hypotensive anaphylaxis) and clonal hematologic evidence without meeting full SM criteria (1 major + 1 minor or 3 minor), he is classified as having <strong>monoclonal mast cell activation syndrome</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="treatment" data-toc="Treatment">
+    <h2>Treatment</h2>
+    <h3>Mastocytosis</h3>
+    <p>The management of SM is symptom control using a stepwise symptom/sign–directed approach, reserving targeted tyrosine kinase inhibition and cytoreductive therapy for advanced variants or refractory ISM.</p>
+
+    <p>Medications include an H<sub>1</sub> antihistamine for flushing and pruritus, an H<sub>2</sub> antihistamine or proton pump inhibitor for gastric acid hypersecretion, oral cromolyn sodium for diarrhea and abdominal pain, and occasionally aspirin (in those who are known to be tolerant of NSAIDs) for severe flushing to block biosynthesis of prostaglandin D<sub>2</sub>. Systemic glucocorticoids appear to alleviate malabsorption. A self-injectable epinephrine prescription is recommended for most patients due to increased incidence of anaphylaxis. Patients with a history of systemic Hymenoptera venom reaction should be evaluated for venom-specific IgE and placed on lifelong venom immunotherapy if positive.</p>
+
+    <div class="cards" aria-label="Symptom-directed therapy map">
+      <div class="card"><span class="tag">Skin / Flushing</span><h4>H<sub>1</sub> Antihistamine</h4><p>Flushing and pruritus.</p></div>
+      <div class="card"><span class="tag">Upper GI</span><h4>H<sub>2</sub> Blocker or PPI</h4><p>Gastric acid hypersecretion.</p></div>
+      <div class="card"><span class="tag">Lower GI</span><h4>Oral Cromolyn Sodium</h4><p>Diarrhea and abdominal pain.</p></div>
+      <div class="card"><span class="tag">Severe Flushing</span><h4>Aspirin (Caution)</h4><p>Blocks prostaglandin D<sub>2</sub>—only in patients known to be NSAID-tolerant.</p></div>
+      <div class="card"><span class="tag">Malabsorption</span><h4>Systemic Glucocorticoids</h4><p>Appear to alleviate malabsorption.</p></div>
+      <div class="card"><span class="tag">Anaphylaxis</span><h4>Epinephrine &amp; VIT</h4><p>Self-injectable epinephrine for most patients; lifelong venom immunotherapy if venom-specific IgE positive.</p></div>
+    </div>
+
+    <p>Mast cell cytoreductive therapy consisting of midostaurin, avapritinib, IFN-α, or cladribine has classically been reserved for advanced variants of SM. Targeted tyrosine kinase inhibitors (such as avapritinib) are now considered first-line therapy for those with advanced SM or refractory symptoms in ISM. In ISM, avapritinib reduces bone marrow mast cell burden and improves symptoms. The efficacy of cytoreductive therapy in mastocytosis is variable, perhaps because of side effects that limit dosage. Imatinib is not effective in most cases as the D816V <i>KIT</i> mutation mediates resistance. Combination chemotherapy is appropriate for the frank leukemias. Stem cell transplantation has been shown to be effective in a small subset of patients with advanced mastocytosis.</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Two Critical Drug Traps</p>
+      <p><strong>1. Aspirin:</strong> Use only in patients known to be tolerant of NSAIDs, since NSAIDs are a leading anaphylaxis trigger in SM. <strong>2. Imatinib:</strong> Not effective in most cases because the <i>KIT</i> D816V mutation mediates resistance—do not confuse it with targeted TKIs such as avapritinib.</p>
+    </aside>
+
+    <div class="widget" id="w-mgmt-stepwise">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Decision Lab</span>
+        <h4>Choose the Next Step: Management Walkthrough</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Work through four bedside decisions using the chapter’s symptom-directed and targeted therapy rules.</p>
+        <div class="ms-mount"></div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient with aggressive systemic mastocytosis carrying KIT D816V is referred for tyrosine kinase inhibitor therapy. Why is imatinib the wrong choice, and what targeted agent is now first-line?">
+      <p><strong>Imatinib is ineffective in most cases</strong> because the <i>KIT</i> D816V mutation mediates resistance to imatinib. Targeted tyrosine kinase inhibitors such as <strong>avapritinib</strong> are now considered first-line therapy for advanced SM or refractory symptoms in ISM (midostaurin, IFN-α, and cladribine are other cytoreductive options; combination chemotherapy is used for frank leukemias, and stem cell transplantation helps a small subset with advanced disease).</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Akin C: <i>Mastocytosis: A Comprehensive Guide</i>. New York, Springer International Publishing, 2020.</li>
+      <li>Arber DA et al: International consensus classification of myeloid neoplasms and acute leukemias: Integrating morphologic, clinical, and genomic data. Blood 140:1200, 2022.</li>
+      <li>Gotlib J et al: Avapritinib versus placebo in indolent systemic mastocytosis. NEJM Evid 2:6, 2023.</li>
+      <li>Hartmann K et al: Cutaneous manifestations in patients with mastocytosis: Consensus report of the European Competence Network on Mastocytosis; the American Academy of Allergy, Asthma &amp; Immunology; and the European Academy of Allergology and Clinical Immunology. J Allergy Clin Immunol 137:35, 2016.</li>
+      <li>Theoharides TC et al: Mast cells, mastocytosis, and related disorders. N Engl J Med 373:163, 2015.</li>
+      <li>Valent P et al: European Competence Network on Mastocytosis. Proposed diagnostic algorithm for patients with suspected mastocytosis: A proposal of the European Competence Network on Mastocytosis. Allergy 69:1267, 2014.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 366 · Mastocytosis">[
+        {"q": "What is the estimated prevalence of mastocytosis, and which age groups are most commonly diagnosed?", "a": "Estimated prevalence is ~1 in 10,000 people; it occurs at any age but is most commonly diagnosed in infancy and young adulthood."},
+        {"q": "Which mutation drives &gt;90% of mastocytosis cases, and is familial disease common?", "a": "Somatic gain-of-function <i>KIT</i> D816V (stem cell factor receptor). Familial occurrence is rare, and atopy is not increased compared with the general population."},
+        {"q": "What are the three main divisions in the consensus classification of mastocytosis (Table 366-1)?", "a": "Cutaneous mastocytosis (CM) with 3 variants (MPCM, solitary mastocytoma, diffuse CM), systemic mastocytosis (SM) with 5 variants (ISM, SSM, SM-AHNMD, ASM, MCL), and mast cell sarcoma (MCS)."},
+        {"q": "Which SM variant accounts for &gt;70% of adult patients, and what is its life expectancy?", "a": "Indolent systemic mastocytosis (ISM), characterized by absence of organ dysfunction, associated hematologic disorder, or MCL; it carries a normal life expectancy."},
+        {"q": "What is the lifetime risk of ISM progressing to a more advanced SM variant?", "a": "~5% lifetime risk; patients should still be monitored for emergence of hematologic disease and end-organ manifestations of ASM."},
+        {"q": "How does aleukemic mast cell leukemia (MCL) differ from classic MCL?", "a": "Classic MCL has circulating, metachromatically staining atypical mast cells in peripheral blood. Aleukemic MCL lacks circulating mast cells but has &gt;20% high-grade immature mast cells in bone marrow smears in a nonspicular area."},
+        {"q": "List the three B findings used to define smoldering SM (SSM).", "a": "(1) High MC burden (BM &gt;30%, basal tryptase &gt;200 ng/mL, and/or <i>KIT</i> D816V &gt;10% VAF in BM); (2) hypercellular BM with dysmyelopoiesis without C-level cytopenias or WHO MDS/MPN criteria; (3) palpable hepatomegaly/splenomegaly or lymphadenopathy (&gt;2 cm on CT/US) without liver dysfunction or hypersplenism."},
+        {"q": "How many B and C findings are required to diagnose SSM versus ASM?", "a": "SSM requires ≥2 B findings in the absence of any C findings. ASM requires ≥1 C finding reasonably attributable to high tissue MC infiltration."},
+        {"q": "List the five C findings and name the key skeletal exclusion.", "a": "Cytopenias (ANC &lt;1000/μL, Hb &lt;10 g/dL, or PLT &lt;100,000/μL), hepatomegaly with ascites and impaired liver function, splenomegaly with hypersplenism, malabsorption with hypoalbuminemia and weight loss, and large osteolytic lesions with pathologic fractures. Osteoporosis alone does <em>not</em> satisfy this criterion."},
+        {"q": "Which additional gene mutations are associated with other hematologic neoplasms and usually seen in advanced SM?", "a": "<i>TET2</i>, <i>SRSF2</i>, <i>ASLX1</i> (printed error for <i>ASXL1</i>), and <i>RUNX1</i>."},
+        {"q": "What proportion of children with CM progress to ISM, and which clinical features raise that risk?", "a": "~10% progress to ISM, especially those with diffuse cutaneous mastocytosis (high MC burden), hematologic abnormalities, or monomorphic MPCM (smaller uniform lesions &lt;2 cm in diameter)."},
+        {"q": "In which organs does mast cell–mediated fibrosis occur—and which two organs are spared?", "a": "Fibrosis occurs in liver, spleen, and bone marrow, but <em>not</em> in gastrointestinal tissue or skin."},
+        {"q": "What is Darier’s sign?", "a": "Urtication and erythema of MPCM reddish-brown macules, papules, or plaques in response to trauma."},
+        {"q": "How does diffuse cutaneous mastocytosis (DCM) present clinically?", "a": "Without distinct lesions—instead generalized skin thickening with a “peau d’orange” appearance, bullae formation, and more severe systemic symptoms (upper GI irritation, vascular collapse) in the first few years of life."},
+        {"q": "Compare the incidence of cutaneous lesions in ISM versus SM-AHNMD or ASM.", "a": "Cutaneous lesions occur in ≥80% of patients with ISM, compared with &lt;50% of patients with SM-AHNMD or ASM."},
+        {"q": "What are the two most common triggers of anaphylaxis in mastocytosis, and what other triggers exacerbate symptoms?", "a": "Anaphylaxis is most commonly induced by Hymenoptera stings and NSAIDs. Other variable triggers include alcohol ingestion, temperature changes, stress, and mast cell–interactive opioids."},
+        {"q": "When is a skin biopsy <em>required</em> in suspected cutaneous mastocytosis?", "a": "A skin biopsy may confirm MPCM or mastocytoma(s), but it is <em>required</em> to confirm suspected diffuse cutaneous mastocytosis (DCM) and bullous mastocytosis."},
+        {"q": "State the diagnostic rule for systemic mastocytosis (Table 366-3).", "a": "On a lesional extracutaneous biopsy: either the major criterion (&gt;15 mast cells per aggregate) + 1 minor criterion, OR 3 of the 4 minor criteria (&gt;25% spindled/atypical morphology, CD25/CD2/CD30 expression, activating <i>KIT</i> mutation, or total serum tryptase &gt;20 ng/mL)."},
+        {"q": "How does well-differentiated systemic mastocytosis (WDSM) differ from classic SM?", "a": "Clusters of mature-appearing, fully granulated round mast cells that typically lack CD25, CD2, and <i>KIT</i> D816V; patients often have childhood-onset cutaneous disease and may express CD30 and atypical non-D816V <i>KIT</i> mutations."},
+        {"q": "What defines monoclonal mast cell activation syndrome (MMAS)?", "a": "Recurrent symptoms of mast cell activation (especially anaphylaxis with hypotensive syncope) plus clonal evidence such as <i>KIT</i> D816V, without meeting full diagnostic criteria for SM."},
+        {"q": "How are carcinoid tumor and pheochromocytoma excluded in the differential diagnosis of mastocytosis?", "a": "By 24-h urine 5-hydroxy-indoleacetic acid (for carcinoid tumor) and 24-h urine metanephrines (for pheochromocytoma)."},
+        {"q": "What is the genetic cause of hereditary α-tryptasemia?", "a": "Autosomal dominant inheritance of extra-allelic copies of the α-tryptase gene at the <i>TPSAB1</i> locus, causing elevated baseline serum tryptase and multisystem/MCA symptoms."},
+        {"q": "Match the symptom-directed drugs in SM to their indications.", "a": "H<sub>1</sub> antihistamine: flushing/pruritus. H<sub>2</sub> blocker or PPI: gastric acid hypersecretion. Oral cromolyn sodium: diarrhea/abdominal pain. Aspirin (only if NSAID-tolerant): severe flushing (PGD<sub>2</sub> blockade). Systemic glucocorticoids: malabsorption."},
+        {"q": "Why is imatinib ineffective in most patients with SM, and what targeted therapy is first-line for advanced SM or refractory ISM?", "a": "The <i>KIT</i> D816V mutation mediates resistance to imatinib. Targeted tyrosine kinase inhibitors such as avapritinib are first-line for advanced SM or refractory symptoms in ISM."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 366 · Mastocytosis">[
+        {"q": "A 46-year-old man with confirmed systemic mastocytosis has bone marrow mast cell infiltration of 35%, basal serum tryptase of 250 ng/mL, palpable hepatomegaly without ascites or abnormal liver tests, Hb 13.4 g/dL, ANC 3200/μL, PLT 220,000/μL, and lumbar spine osteoporosis on DXA without osteolytic lesions. What is his SM variant?", "options": ["Smoldering systemic mastocytosis (SSM)", "Aggressive systemic mastocytosis (ASM)", "Indolent systemic mastocytosis (ISM)", "Mast cell leukemia (MCL)"], "answer": 0, "explain": "Osteoporosis alone without large osteolytic lesions and pathologic fractures does <em>not</em> satisfy C criterion #5. He has 0 C findings and 2 B findings (B1: BM &gt;30% and basal tryptase &gt;200 ng/mL; B3: palpable hepatomegaly without impaired liver function), defining SSM. ASM requires ≥1 C finding; ISM cannot have ≥2 B findings."},
+        {"q": "A 52-year-old woman presents with hepatomegaly, ascites, elevated liver tests, weight loss, and serum albumin of 2.4 g/dL. She has no skin lesions. Bone marrow confirms SM with <i>KIT</i> D816V. Which statement best describes her presentation?", "options": ["Absent skin lesions rule out ASM because &gt;80% of ASM patients have MPCM", "Ascites most likely reflects GI mucosal fibrosis from local mast cell infiltration", "Absent skin lesions are common (&lt;50%) in ASM, and ascites reflects periportal fibrosis causing portal hypertension", "SM-AHNMD is excluded because <i>KIT</i> D816V only occurs in ISM"], "answer": 2, "explain": "Cutaneous lesions appear in ≥80% of ISM patients but &lt;50% of SM-AHNMD or ASM patients. Mast cell–mediated fibrosis occurs in liver, spleen, and bone marrow—not GI tissue or skin—so periportal fibrosis drives portal hypertension and ascites. <i>KIT</i> mutations occur across all SM variants."},
+        {"q": "A 9-month-old infant presents with diffuse skin thickening, a “peau d’orange” appearance, and bullae, along with episodes of upper GI irritation. Which step is essential for diagnosis and risk counseling?", "options": ["Clinical observation alone; skin biopsy is unnecessary in bullous mastocytosis", "Skin biopsy to confirm DCM, recognizing higher risk of severe systemic symptoms and ~10% CM→ISM progression", "Reassurance that DCM carries zero systemic risk before adolescence", "Immediate bone marrow transplant for presumed mast cell leukemia"], "answer": 1, "explain": "While MPCM or mastocytoma(s) may be diagnosed clinically, suspected DCM and bullous mastocytosis <em>require</em> a skin biopsy for confirmation. DCM carries more severe systemic symptoms (including vascular collapse) in early childhood and higher risk (~10%) of pediatric CM progressing to ISM than polymorphic MPCM."},
+        {"q": "Which combination of findings from an adult’s bone marrow and blood evaluation establishes systemic mastocytosis under Table 366-3?", "options": ["Basal serum tryptase 18 ng/mL, &gt;25% spindled mast cells, and CD25 expression without aggregates", "Basal serum tryptase 28 ng/mL, solitary aggregate of 10 mast cells, and negative <i>KIT</i>/immunophenotype", "Dense multifocal aggregates of &gt;15 mast cells alone with normal tryptase, morphology, and no markers", "Dense multifocal aggregates of &gt;15 mast cells plus aberrant CD25 expression on mast cells"], "answer": 3, "explain": "Table 366-3 requires either 1 major (&gt;15 MC/aggregate) + 1 minor criterion, OR 3 minor criteria. Dense multifocal aggregates (&gt;15 MCs) plus aberrant CD25 expression provides 1 major + 1 minor. Spindled mast cells plus CD25 with tryptase 18 ng/mL gives only 2 minor criteria (tryptase is ≤20 ng/mL); tryptase 28 ng/mL with a 10-cell aggregate gives only 1 minor; dense aggregates alone lack the required minor criterion."},
+        {"q": "A 38-year-old woman with a history of childhood-onset cutaneous mastocytosis now has bone marrow clusters of round, fully granulated, mature-appearing mast cells. Immunophenotyping is negative for CD25 and CD2, and PCR is negative for <i>KIT</i> D816V. Which rare subvariant should the pathologist evaluate for next?", "options": ["Well-differentiated SM (WDSM), checking CD30 and atypical non-D816V <i>KIT</i> mutations", "Classic mast cell leukemia (MCL) with circulating metachromatic blasts", "Hereditary α-tryptasemia at the <i>TPSAB1</i> locus", "SM-AHNMD secondary to acute myeloid leukemia"], "answer": 0, "explain": "WDSM features clusters of mature-appearing, fully granulated round mast cells lacking CD25, CD2, and <i>KIT</i> D816V in most patients, often with childhood-onset skin disease; CD30 expression and atypical (non-D816V) <i>KIT</i> mutations support clonality. MCL shows high-grade immature/atypical mast cells."},
+        {"q": "A 41-year-old man has recurrent hypotensive syncope after insect stings without urticaria, angioedema, or bronchospasm. Tryptase is 15 ng/mL. Bone marrow lacks aggregates &gt;15 MCs and lacks aberrant CD25/CD2/CD30 expression, but shows &gt;25% spindle-shaped MCs and <i>KIT</i> D816V. What is the best classification?", "options": ["Idiopathic anaphylaxis", "Indolent systemic mastocytosis (ISM)", "Monoclonal mast cell activation syndrome (MMAS)", "Hereditary α-tryptasemia"], "answer": 2, "explain": "He has only 2 minor criteria (spindled morphology and <i>KIT</i> D816V) and 0 major criteria (tryptase is ≤20 ng/mL and CD25/CD2/CD30 are negative), so he does not meet full SM criteria. Recurrent mast cell activation (hypotensive anaphylaxis) plus clonal evidence such as <i>KIT</i> D816V without full SM criteria defines MMAS. Idiopathic anaphylaxis typically features urticaria, angioedema, or bronchospasm."},
+        {"q": "Which diagnostic feature most reliably distinguishes hereditary α-tryptasemia from systemic mastocytosis?", "options": ["Elevated 24-h urine 5-hydroxy-indoleacetic acid", "Markedly elevated 24-h urine metanephrines", "Urticaria and bronchospasm only after Hymenoptera stings", "Autosomal dominant extra-allelic copies of the α-tryptase gene at the <i>TPSAB1</i> locus"], "answer": 3, "explain": "Hereditary α-tryptasemia causes elevated baseline serum tryptase and multisystem/MCA symptoms due to autosomal dominant extra-allelic copies at <i>TPSAB1</i>. Urine 5-HIAA screens for carcinoid tumor and urine metanephrines exclude pheochromocytoma."},
+        {"q": "A patient with ISM complains primarily of chronic crampy lower abdominal pain and watery diarrhea despite H<sub>1</sub> and H<sub>2</sub> antihistamines. Which agent is most specifically directed at these lower GI symptoms?", "options": ["Oral cromolyn sodium", "Imatinib", "Aspirin", "Lifelong venom immunotherapy"], "answer": 0, "explain": "Oral cromolyn sodium targets diarrhea and abdominal pain from mast cell mediators causing increased lower GI motility. Aspirin is reserved for severe flushing in NSAID-tolerant patients, and imatinib is ineffective against <i>KIT</i> D816V."},
+        {"q": "A 49-year-old woman with ISM has severe refractory flushing despite high-dose H<sub>1</sub> antihistamines. She reports sudden hypotension and wheezing last year after taking naproxen. How should you manage her flushing?", "options": ["Start low-dose aspirin immediately to block prostaglandin D<sub>2</sub> biosynthesis", "Avoid aspirin because she is NSAID-intolerant; do not initiate NSAID-class PGD<sub>2</sub> blockade", "Switch her H<sub>1</sub> antihistamine directly to imatinib", "Prescribe oral cromolyn sodium as first-line prophylaxis for anaphylaxis"], "answer": 1, "explain": "Aspirin blocks PGD<sub>2</sub> synthesis for severe flushing, but the book restricts it strictly to patients <em>known to be tolerant of NSAIDs</em> because NSAIDs are a top trigger of anaphylaxis in SM. Imatinib fails in <i>KIT</i> D816V disease, and self-injectable epinephrine—not cromolyn—is prescribed for anaphylaxis."},
+        {"q": "A 55-year-old beekeeper with ISM suffered hypotensive collapse after a honeybee sting. Venom-specific IgE testing returns positive. Beyond prescribing self-injectable epinephrine, what long-term intervention is indicated?", "options": ["A 1-year course of oral glucocorticoids", "Daily aspirin desensitization alone", "Lifelong venom immunotherapy", "Allogeneic stem cell transplantation"], "answer": 2, "explain": "Patients with a history of systemic Hymenoptera venom reaction should be tested for venom-specific IgE and placed on <em>lifelong</em> venom immunotherapy if positive, alongside self-injectable epinephrine. Systemic glucocorticoids are for malabsorption, not venom prophylaxis, and SCT is reserved for a small subset of advanced mastocytosis."},
+        {"q": "A 61-year-old man with aggressive SM (Hb 8.9 g/dL, PLT 72,000/μL, large osteolytic lesions) tests positive for <i>KIT</i> D816V. Which therapy is considered first-line among tyrosine kinase inhibitors, and which TKI fails due to mutation resistance?", "options": ["Midostaurin fails; imatinib is first-line", "Cladribine fails; IFN-α is first-line TKI", "Imatinib fails; midostaurin is contraindicated in D816V", "Avapritinib is first-line; imatinib is ineffective"], "answer": 3, "explain": "Targeted TKIs such as avapritinib are now first-line therapy for advanced SM or refractory symptoms in ISM. Imatinib is ineffective in most cases because <i>KIT</i> D816V mediates resistance. Midostaurin, IFN-α, and cladribine are other cytoreductive options (midostaurin is not contraindicated, and IFN-α is not a TKI)."},
+        {"q": "A peripheral blood smear from a critically ill 63-year-old man shows no circulating mast cells, yet a nonspicular area of his bone marrow smear reveals 26% high-grade immature mast cells. What diagnosis does this establish?", "options": ["Aleukemic form of mast cell leukemia (MCL)", "Smoldering systemic mastocytosis (SSM)", "Mast cell sarcoma (MCS)", "Indolent systemic mastocytosis (ISM) with dysmyelopoiesis"], "answer": 0, "explain": "An aleukemic form of MCL is recognized without circulating mast cells when high-grade immature mast cells exceed 20% in a nonspicular area of bone marrow smears. Mast cell sarcoma is a rare solid invasive tumor, and SSM lacks leukemic immature mast cell proliferation."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

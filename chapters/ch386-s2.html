@@ -1,0 +1,770 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 386 · TREATMENT — Part 11</title>
+<meta name="description" content="Treatment of hypertrophic osteoarthropathy, complex regional pain syndrome type 1, Tietze syndrome and costochondritis, myofascial pain syndrome, synovial tumors, and paraneoplastic or checkpoint-inhibitor arthritis.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch386-s2.js"></script>
+<style>
+  #w-chest-pain-sorter .cp-tabs,
+  #w-synovial-lab .sl-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--line);
+  }
+  #w-chest-pain-sorter .cp-grid,
+  #w-synovial-lab .sl-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+    margin-top: 12px;
+  }
+  #w-chest-pain-sorter .cp-card,
+  #w-synovial-lab .sl-card {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    padding: 12px;
+    min-width: 0;
+    transition: border-color 0.15s ease, background-color 0.15s ease, opacity 0.15s ease;
+  }
+  #w-chest-pain-sorter .cp-card.is-match {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  #w-chest-pain-sorter .cp-card.is-dim {
+    opacity: 0.52;
+  }
+  #w-chest-pain-sorter .cp-card-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  #w-chest-pain-sorter .cp-card h5,
+  #w-synovial-lab .sl-card h5 {
+    font-family: var(--font-display);
+    font-size: 0.98rem;
+    margin: 0;
+    color: var(--ink);
+  }
+  #w-chest-pain-sorter .cp-tag,
+  #w-synovial-lab .sl-tag {
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 2px 6px;
+    border: 1px solid var(--line-strong);
+    color: var(--muted);
+    background: var(--surface);
+    white-space: nowrap;
+  }
+  #w-chest-pain-sorter .cp-card.is-match .cp-tag {
+    border-color: var(--accent);
+    color: var(--accent);
+    font-weight: 600;
+  }
+  #w-chest-pain-sorter .cp-card p,
+  #w-synovial-lab .sl-card p {
+    font-size: 0.88rem;
+    line-height: 1.45;
+    margin: 0;
+    color: var(--ink-soft);
+  }
+  #w-chest-pain-sorter .cp-warn {
+    margin-top: 6px;
+    padding-top: 6px;
+    border-top: 1px dashed var(--line);
+    font-size: 0.82rem;
+    color: var(--warn);
+  }
+  #w-chest-pain-sorter .cp-case-box,
+  #w-synovial-lab .sl-case-box {
+    border: 1px solid var(--line-strong);
+    background: var(--bg);
+    padding: 14px;
+  }
+  #w-chest-pain-sorter .cp-case-kicker,
+  #w-synovial-lab .sl-case-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 6px;
+    font-weight: 600;
+  }
+  #w-chest-pain-sorter .cp-case-stem,
+  #w-synovial-lab .sl-case-stem {
+    margin: 0 0 12px;
+    font-size: 0.96rem;
+    line-height: 1.5;
+    color: var(--ink);
+  }
+  #w-chest-pain-sorter .cp-case-nav,
+  #w-synovial-lab .sl-case-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+  }
+  #w-chest-pain-sorter .cp-filter-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  #w-chest-pain-sorter .cp-filter-head p {
+    margin: 0;
+    font-size: 0.86rem;
+    color: var(--muted);
+  }
+  #w-chest-pain-sorter .cp-card.is-match .cp-match-count {
+    color: var(--accent);
+  }
+  #w-myofascial-map .mf-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+    gap: 16px;
+    align-items: start;
+  }
+  @media (max-width: 720px) {
+    #w-myofascial-map .mf-layout {
+      grid-template-columns: minmax(0, 1fr);
+    }
+  }
+  #w-myofascial-map .mf-svg-wrap {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    padding: 6px;
+    min-width: 0;
+  }
+  #w-myofascial-map .w-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 360px;
+    margin: 0 auto;
+  }
+  #w-myofascial-map .mf-node {
+    cursor: pointer;
+  }
+  #w-myofascial-map .mf-node:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 2px;
+  }
+  #w-myofascial-map .mf-readout {
+    border: 1px solid var(--line-strong);
+    background: var(--bg);
+    padding: 14px;
+    min-width: 0;
+  }
+  #w-myofascial-map .mf-kicker {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin: 0 0 4px;
+    font-weight: 600;
+  }
+  #w-myofascial-map .mf-title {
+    font-family: var(--font-display);
+    font-size: 1.12rem;
+    margin: 0 0 8px;
+    color: var(--ink);
+  }
+  #w-myofascial-map .mf-detail {
+    margin: 0 0 10px;
+    font-size: 0.92rem;
+    line-height: 1.5;
+    color: var(--ink-soft);
+  }
+  #w-myofascial-map .mf-mimic {
+    padding: 8px 10px;
+    border-left: 3px solid var(--warn);
+    background: var(--warn-soft);
+    font-size: 0.86rem;
+    color: var(--ink);
+    margin: 0 0 10px;
+  }
+  #w-myofascial-map .mf-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 8px;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    color: var(--muted);
+  }
+  #w-myofascial-map .mf-dot-key {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  #w-myofascial-map .mf-swatch-tp,
+  #w-myofascial-map .mf-swatch-ref {
+    display: inline-block;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+  }
+  #w-myofascial-map .mf-swatch-tp {
+    background: var(--accent);
+  }
+  #w-myofascial-map .mf-swatch-ref {
+    border: 2px dashed var(--bad);
+    background: var(--bad-soft);
+  }
+  #w-synovial-lab .sl-matrix-wrap {
+    overflow-x: auto;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    margin-top: 10px;
+  }
+  #w-synovial-lab .sl-matrix {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.88rem;
+    min-width: 480px;
+  }
+  #w-synovial-lab .sl-matrix th,
+  #w-synovial-lab .sl-matrix td {
+    padding: 9px 10px;
+    border-bottom: 1px solid var(--line);
+    text-align: left;
+    vertical-align: top;
+  }
+  #w-synovial-lab .sl-matrix thead th {
+    background: var(--surface-2);
+    font-family: var(--font-display);
+    font-size: 0.92rem;
+    color: var(--ink);
+  }
+  #w-synovial-lab .sl-matrix tbody th {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--muted);
+    width: 22%;
+  }
+  #w-synovial-lab .sl-matrix tr.is-focus td,
+  #w-synovial-lab .sl-matrix tr.is-focus th {
+    background: var(--accent-soft);
+    color: var(--ink);
+  }
+  #w-synovial-lab .sl-matrix tr.is-dim {
+    opacity: 0.45;
+  }
+  #w-synovial-lab .sl-summary {
+    margin-top: 10px;
+    padding: 10px 12px;
+    border-left: 3px solid var(--info);
+    background: var(--info-soft);
+    font-size: 0.88rem;
+    color: var(--ink);
+  }
+</style>
+</head>
+<body data-root=".." data-ch="386" data-section="ch386-s2">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 386</span>
+      <span class="sep">/</span>
+      <span>Page 2 of 2</span>
+    </p>
+    <h1>TREATMENT</h1>
+    <div class="folio-meta">
+      <span>Arthritis Associated with Systemic Disease and Other Arthritides</span>
+      <span>Carol A. Langford, Brian F. Mandell</span>
+      <span>15 min read</span>
+      <span>1 figure</span>
+    </div>
+    <p class="folio-lede">A painful chest wall, aching shoulder, or swollen single joint frequently masquerades as cardiopulmonary crisis, fibromyalgia, or routine osteoarthritis when an underlying malignancy, sarcoma, or treatable regional disorder is actually driving it. Knowing when to target a systemic driver, map referred pain, order a gradient echo MRI, or biopsy a juxta-articular mass turns symptom complaints into decisive internal medicine.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Prioritize causative treatment, vagal interruption, and symptomatic therapy for hypertrophic osteoarthropathy (HOA).</li>
+        <li>Identify complex regional pain syndrome, type 1, from its distal extremity pain, vasomotor/trophic features, and rapid bony demineralization.</li>
+        <li>Differentiate Tietze syndrome, costochondritis, slipping rib syndrome, and xiphoidalgia from acute cardiopulmonary, inflammatory, malignant, and metabolic chest wall pain.</li>
+        <li>Map myofascial tender points to their distant referred pain zones—including headache, sciatica, and coronary mimics—and apply targeted local measures.</li>
+        <li>Distinguish primary synovial neoplasias (PVNS, synovial chondromatosis, synovial sarcoma) and hematologic, paraneoplastic, or checkpoint-inhibitor arthritides to direct biopsy and therapy.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>In <strong>HOA</strong>, treating the underlying tumor or chronic pulmonary infection can make musculoskeletal signs disappear completely; analgesics and vagal blockade address symptoms.</li>
+        <li><strong>Tietze syndrome</strong> (swelling, usually age &lt;40, usually 2nd–3rd joint) and <strong>costochondritis</strong> (age &gt;40, tends to affect 3rd–5th joints, more often in women) must not be overdiagnosed in acute chest pain; also consider cardiac, pulmonary-vascular, systemic arthritic, malignant, zoster, or osteomalacic causes.</li>
+        <li><strong>Myofascial tender points</strong> occur even in pain-free people and refer pain far from the muscle belly; look for poor posture, overlapping fibromyalgia, and nonrestorative sleep.</li>
+        <li>In chronic monoarticular disease, gradient echo MRI dark signal from hemosiderin favors <strong>PVNS</strong>, calcified loose bodies favor <strong>synovial osteochondromatosis</strong>, and a painless deep <em>juxta-articular</em> mass in a young man demands biopsy to exclude <strong>synovial sarcoma</strong>.</li>
+        <li>Hairy cell leukemia (gout-like flares), abrupt palmar fasciitis with finger contractures, acute arthritis in older men, and <strong>immune checkpoint inhibitor</strong> reactions all link neoplasia or cancer therapy directly to inflammatory joint disease.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="treatment" data-toc="HOA Treatment">
+    <h2>Treatment</h2>
+    <h3>Hypertrophic Osteoarthropathy</h3>
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Treat the Driver First</p>
+      <p>The treatment of HOA aims to identify the associated disorder and treat it appropriately. Symptom-directed drugs alone do not remove the underlying trigger.</p>
+    </aside>
+    <ol class="steps">
+      <li><b>Target the associated disorder</b>The symptoms and signs of HOA may disappear completely with removal of or effective chemotherapy for a tumor or with antibiotic therapy for a chronic pulmonary infection and drainage of the infected site.</li>
+      <li><b>Interrupt vagal pathways (selected patients)</b>Vagotomy or percutaneous block of the vagus nerve leads to symptomatic relief in some patients.</li>
+      <li><b>Control symptoms</b>NSAIDs or analgesics may help control symptoms of HOA.</li>
+    </ol>
+    <div class="reveal" data-q="A patient with a chronic lung abscess and painful HOA starts NSAIDs with only partial relief. Which intervention can make the signs of HOA disappear completely?">
+      <p>Antibiotic therapy for the chronic pulmonary infection and drainage of the infected site. Because HOA is driven by the associated disorder, definitive treatment—tumor removal or effective chemotherapy, or antibiotics and drainage for chronic pulmonary infection—may completely resolve the symptoms and signs. Vagotomy or percutaneous block of the vagus nerve provides symptomatic relief in some patients, while NSAIDs or analgesics help control symptoms.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="complex-regional-pain-syndrome" data-toc="CRPS Type 1">
+    <h2>Complex Regional Pain Syndrome</h2>
+    <aside class="callout def">
+      <p class="callout-title">Nomenclature Update</p>
+      <p>The reflex sympathetic dystrophy syndrome is now referred to as <i>complex regional pain syndrome, type 1</i>.</p>
+    </aside>
+    <p>Look for four core features clustered in a distal limb:</p>
+    <div class="cards two">
+      <div class="card"><span class="tag">Core Feature</span><h4>Distal Pain &amp; Swelling</h4><p>Pain, sometimes with swelling, usually of a distal extremity.</p></div>
+      <div class="card"><span class="tag">Autonomic</span><h4>Vasomotor Instability</h4><p>Accompanied by variable vasomotor instability.</p></div>
+      <div class="card"><span class="tag">Cutaneous</span><h4>Trophic Skin Changes</h4><p>Trophic skin changes alongside the limb pain.</p></div>
+      <div class="card"><span class="tag">Skeletal</span><h4>Rapid Bone Loss</h4><p>Rapid development of bony demineralization.</p></div>
+    </div>
+    <p>Complex regional pain syndrome, including its treatment, is covered in greater detail in Chap. 451.</p>
+    <div class="reveal" data-q="What older term has been replaced by complex regional pain syndrome, type 1, and what skeletal change develops rapidly in this condition?">
+      <p>It replaces <i>reflex sympathetic dystrophy syndrome</i>. Alongside pain (sometimes with swelling) usually of a distal extremity, variable vasomotor instability, and trophic skin changes, patients show the rapid development of bony demineralization (see Chap. 451 for full treatment details).</p>
+    </div>
+  </section>
+
+  <section class="sec" id="tietze-syndrome-and-costochondritis" data-toc="Tietze &amp; Costochondritis">
+    <h2>Tietze Syndrome and Costochondritis</h2>
+    <p>Both syndromes cause anterior chest pain that may radiate to the arms or shoulders and superficially mimic cardiac or pulmonary-vascular disease. Although the term <i>costochondritis</i> is often used interchangeably with <i>Tietze syndrome</i>, some authors restrict Tietze syndrome to pain of the costochondral articulations <strong>with swelling</strong>.</p>
+    <div class="compare">
+      <div>
+        <h4>Tietze Syndrome</h4>
+        <ul>
+          <li><b>Key sign:</b> Manifested by painful swelling of one or more costochondral articulations.</li>
+          <li><b>Age &amp; sex:</b> Age of onset is usually before 40; both sexes are affected equally.</li>
+          <li><b>Distribution:</b> In most patients, only one joint is involved, usually the second or third costochondral joint.</li>
+          <li><b>Pain pattern:</b> Onset of anterior chest pain may be sudden or gradual; may radiate to the arms or shoulders; aggravated by sneezing, coughing, deep inspirations, or twisting motions of the chest.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Costochondritis</h4>
+        <ul>
+          <li><b>Key distinction:</b> Often used interchangeably with Tietze syndrome, though some authors restrict Tietze syndrome to pain of the costochondral articulations with swelling.</li>
+          <li><b>Age &amp; sex:</b> Observed in patients aged &gt;40 years; occurs more often in women.</li>
+          <li><b>Distribution:</b> Tends to affect the third, fourth, and fifth costochondral joints.</li>
+          <li><b>Cardiopulmonary overlap:</b> Both syndromes may superficially mimic cardiac or pulmonary-vascular causes of pain.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="widget" id="w-chest-pain-sorter">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Anterior Chest Wall Pain Differentiator</h4>
+      </div>
+      <div class="w-body">
+        <div class="cp-tabs" role="tablist" aria-label="Chest wall pain lab modes">
+          <button type="button" class="btn" role="tab" aria-selected="true" data-mode="filter">Feature Matcher</button>
+          <button type="button" class="btn" role="tab" aria-selected="false" data-mode="quiz">Case Sort (4 cases)</button>
+        </div>
+        <div data-panel="filter"></div>
+        <div data-panel="quiz" hidden></div>
+      </div>
+    </div>
+
+    <p><strong>Differential diagnoses and management:</strong></p>
+    <div class="cards two">
+      <div class="card"><span class="tag">Inflammatory Arthritis</span><h4>Systemic Arthritides</h4><p>Rheumatoid and psoriatic arthritis, ankylosing spondylitis, and reactive arthritis may involve costochondral joints but are readily distinguished by the presence of other clinical features.</p></div>
+      <div class="card"><span class="tag">Mechanical</span><h4>Xiphoidalgia &amp; Slipping Rib Syndrome</h4><p>Other anterior chest wall pain syndromes include xiphoidalgia and the slipping rib syndrome, which usually involves the tenth or lower ribs and causes pain below the rib cage that can be reproduced or exacerbated by gently hooking the examiner’s fingers around the rib and exerting mild caudal traction.</p></div>
+      <div class="card"><span class="tag">Infiltrative / Viral</span><h4>Malignancy &amp; Herpes Zoster</h4><p>Malignancies can invade the ribs, thoracic spine, or chest wall and produce symptoms suggesting Tietze syndrome, as can thoracic herpes zoster.</p></div>
+      <div class="card"><span class="tag">Metabolic Bone</span><h4>Osteomalacia</h4><p>Patients with osteomalacia may have significant rib pain, with or without documented microfractures; this can be suggested by documenting very low vitamin D levels and nuclear bone imaging.</p></div>
+    </div>
+
+    <p><strong>Treatment:</strong> Analgesics, anti-inflammatory drugs, and local glucocorticoid injections usually relieve symptoms of costochondritis/Tietze syndrome.</p>
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Overdiagnosing Acute Chest Pain</p>
+      <p>Care should be taken to avoid overdiagnosing these syndromes in patients with acute chest pain syndromes; many patients are tender to overly vigorous palpation of the costochondral joints.</p>
+    </aside>
+    <div class="reveal" data-q="A 58-year-old woman arrives in the ED with acute anterior chest pain and grimaces when the examiner presses firmly on her fourth costochondral junction. Why does that finding not safely establish costochondritis?">
+      <p>Costochondritis and Tietze syndrome can superficially mimic cardiac or pulmonary-vascular causes of pain, and many patients are tender to overly vigorous palpation of the costochondral joints. Avoid overdiagnosing anterior chest wall syndromes in acute chest pain before excluding urgent cardiopulmonary causes (and, when persistent, systemic arthritis, malignancy, thoracic herpes zoster, or osteomalacia).</p>
+    </div>
+  </section>
+
+  <section class="sec" id="myofascial-pain-syndrome" data-toc="Myofascial Pain">
+    <h2>Myofascial Pain Syndrome</h2>
+    <p>Myofascial pain syndrome is characterized by multiple areas of localized musculoskeletal pain and tenderness, often in association with tender points that can fluctuate in intensity. The pain is deep and aching and may be accompanied by a burning sensation.</p>
+    <p>It may be regional following trauma, overuse, or prolonged static contraction of a muscle or muscle group—such as when reading or writing at a desk or working at a computer—and may be associated with underlying osteoarthritis of the neck or low back. Myofascial pain most often involves the posterior neck, low back, shoulders, and chest.</p>
+    <div class="compare">
+      <div>
+        <h4>Where Tender Points Sit</h4>
+        <ul>
+          <li>Usually located in the <strong>center of a muscle belly</strong>.</li>
+          <li>Can occur at other sites: costosternal junctions, the xiphoid process, ligamentous and tendinous insertions, fascia, and fatty areas.</li>
+          <li>Palpation of the tender point reproduces or accentuates the pain.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Key Interpretation Caveat</h4>
+        <ul>
+          <li>Pain may be <strong>referred</strong> from tender points to defined areas distant from the area of original tenderness.</li>
+          <li>Notably, tender point sites in muscles are <strong>also present in pain-free patients</strong>—so tenderness alone must match the patient’s pain pattern.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="widget" id="w-myofascial-map">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Referred Pain &amp; Tender-Point Atlas</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Tap a tender-point site on the diagram or choose a button below to trace its referred pain pattern and key clinical mimic.</p>
+        <div class="w-choices" role="group" aria-label="Select myofascial tender point" data-role="mf-buttons"></div>
+        <div class="mf-layout">
+          <div class="mf-svg-wrap" data-role="mf-svg-slot"></div>
+          <div class="mf-readout" aria-live="polite" data-role="mf-readout"></div>
+        </div>
+      </div>
+    </div>
+
+    <p><strong>Management options:</strong> targeted local therapy relieves pain and helps interrupt abnormal muscle tension:</p>
+    <div class="cards two">
+      <div class="card"><span class="tag">Local Injection</span><h4>1% Lidocaine</h4><p>Injection of a local anesthetic such as 1% lidocaine into the tender point site often results in at least transient pain relief.</p></div>
+      <div class="card"><span class="tag">Spray &amp; Stretch</span><h4>Ethyl Chloride</h4><p>First spray an agent such as ethyl chloride from the tender point toward the area of referred pain and then stretch the muscle. This maneuver may need to be repeated several times.</p></div>
+      <div class="card"><span class="tag">Physical Modalities</span><h4>Massage &amp; Ultrasound</h4><p>Massage and application of ultrasound to the affected area also may be beneficial.</p></div>
+      <div class="card"><span class="tag">Ergonomics</span><h4>Posture &amp; Rest</h4><p>Attention to posture and resting positions can be helpful in preventing abnormal muscle tension.</p></div>
+    </div>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Prognosis, Fibromyalgia &amp; Sleep</p>
+      <p>The prognosis in most patients is good. In some patients, regionally localized myofascial pain syndrome may seem to evolve into or be part of previously unrecognized generalized fibromyalgia (<a href="ch385-s1.html">Chap. 385</a>). Abnormal or nonrestorative sleep is a common accompaniment in these patients and should be specifically addressed, as fatigue and “brain fog” are often present.</p>
+    </aside>
+
+    <div class="reveal" data-q="A desk worker presents with pain radiating across the anterior chest and arm; firm pressure medial to the scapula reproduces the ache. Which distant mimic does this pattern resemble, and what other two systemic features should you ask about if localized pain seems to generalize?">
+      <p>A tender point medial to the scapula can radiate to the anterior chest or arm in a distribution that mimics <strong>coronary pain</strong> (which still requires appropriate clinical consideration when chest pain is acute). If localized myofascial pain appears to evolve into generalized fibromyalgia (<a href="ch385-s1.html">Chap. 385</a>), specifically ask about <strong>abnormal or nonrestorative sleep</strong>, along with fatigue and “brain fog.”</p>
+    </div>
+  </section>
+
+  <section class="sec" id="neoplasias-and-arthritis" data-toc="Neoplasias &amp; Arthritis">
+    <h2>Neoplasias and Arthritis</h2>
+    <p>Primary tumors and tumor-like disorders of synovium are uncommon but should be considered in the differential diagnosis of <strong>chronic monoarticular joint disease</strong>. In addition, metastases to bone and primary bone tumors adjacent to a joint may produce joint symptoms, occasionally with joint effusions.</p>
+
+    <p><strong>Pigmented villonodular synovitis (PVNS)</strong>, likely the same process causing tenosynovial giant cell tumors, is characterized by slowly progressive, benign proliferation of tenosynovial tissue—usually involving a single large joint or tendon. The most common age of onset is in the third decade, and women are affected slightly more often than men.</p>
+    <div class="cards two">
+      <div class="card"><span class="tag">Pathology &amp; Genetics</span><h4>CSF-1 Pathway &amp; Hemosiderin</h4><p>The proliferating tissue usually displays clonal chromosomal translocations, often involving the colony stimulating factor-1 (CSF-1) pathway, which influences the proliferation and maturation of mononuclear cells and macrophages—providing a target for potential therapy. Grossly, the synovium has a brownish color and numerous large, fingerlike villi and nodules. Histologically, there is marked hyperplasia of synovial cells in the stroma of the villi, hemosiderin and lipids in the cytoplasm of macrophages and in the interstitial tissue, and possibly multinucleated giant cells. It may behave as a simple mass or as a more diffuse invasive tissue growing into the adjacent cartilage and bone.</p></div>
+      <div class="card"><span class="tag">Clinical &amp; Diagnostics</span><h4>Insidious Monoarthritis</h4><p>Insidious onset of progressive swelling and pain, most commonly in the knee or flexor tendons of the hand; also hips, ankles, calcaneocuboid joints, elbows, and small joints of the fingers or toes. A multifocal form occurs less commonly, and tendon sheaths in the wrist, ankle, or foot may be involved. Pain, a catching sensation, and stiffness are often mild and intermittent for years before presentation. Radiographs may show joint space narrowing, erosions, and subchondral cysts. Gradient echo MRI strongly suggests the diagnosis by showing a synovial mass lesion of low signal intensity typical of tissue containing hemosiderin (Fig. 386-3). Joint fluid may contain blood (often dark red or almost black) and lipid-containing macrophages.</p></div>
+    </div>
+    <p><strong>PVNS treatment:</strong> If needed, treatment is open or arthroscopic synovectomy. Irradiation of the involved joint has been successful in some patients but may cause a delayed malignant transformation. Treatment directed at inhibiting the CSF-1 pathway activated kinase has demonstrated efficacy.</p>
+
+    <div class="reveal" data-q="A 29-year-old woman with recurrent knee PVNS asks about joint irradiation instead of repeat synovectomy. What key delayed risk must you weigh, and what molecular pathway offers a targeted alternative?">
+      <p>Although irradiation of the involved joint has been successful in some patients, it may cause a <strong>delayed malignant transformation</strong>. Because proliferating PVNS tissue usually displays clonal chromosomal translocations often involving the <strong>colony stimulating factor-1 (CSF-1) pathway</strong>, treatment directed at inhibiting the CSF-1 pathway activated kinase has demonstrated efficacy.</p>
+    </div>
+
+    <figure class="fig" id="fig-386-3">
+      <img src="../assets/img/ch386/fig386-3.png" alt="Single-panel grayscale sagittal MRI image of the ankle and foot, with no text labels, arrows, or axes. Anterior to the ankle joint and abutting the neck of the talus is a prominent, lobulated mass of markedly low (dark) signal intensity; a second dark, rounded-to-elongated low-signal region is visible posterior to the distal tibia and talus." width="535" height="534">
+      <figcaption><b>Figure 386-3</b> Pigmented villonodular synovitis. Magnetic resonance imaging gradient echo sagittal image showing a mass that abuts the neck of the talus with marked low signal typical of tissue containing hemosiderin. (Courtesy of Donald Flemming, MD; with permission.)</figcaption>
+      <aside class="callout note fig-explain"><p class="callout-title">How to read it</p><p>On this sagittal gradient echo MRI of the ankle and foot, look immediately anterior to the tibiotalar joint where the lobulated dark mass abuts the neck of the talus. Marked low (dark) signal on gradient echo imaging is the signature clue for hemosiderin-laden synovial tissue in PVNS. A second dark, rounded-to-elongated low-signal region is also visible posterior to the distal tibia and talus.</p></aside>
+    </figure>
+
+    <p><strong>Synovial chondromatosis</strong> is characterized by multiple focal metaplastic growths of normal-appearing cartilage in the synovium or tendon sheath. Segments of cartilage break loose and continue to grow as loose bodies. When calcification and ossification of loose bodies occur, the disorder is referred to as <i>synovial osteochondromatosis</i>.</p>
+    <div class="compare">
+      <div>
+        <h4>Presentation &amp; Imaging</h4>
+        <ul>
+          <li>Usually monoarticular in young to middle-aged individuals.</li>
+          <li>Knee most often involved, followed by hip, elbow, and shoulder.</li>
+          <li>Symptoms: pain, swelling, and decreased motion of the joint.</li>
+          <li>Radiographs may show several rounded calcifications within the joint cavity.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Treatment &amp; Course</h4>
+        <ul>
+          <li>Treatment is synovectomy.</li>
+          <li>As in PVNS, the growths may recur.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p><strong>Synovial sarcoma</strong> is a malignant neoplasm often found <strong>near</strong> a large joint of upper or lower extremities, commonly in the legs; it seldom arises within the joint itself. Constituting 10% of soft tissue sarcomas, it is believed to arise from primitive mesenchymal tissue that differentiates into epithelial and/or spindle cells, and small foci of calcification may be present in the tumor mass.</p>
+    <div class="cards two">
+      <div class="card"><span class="tag">Presentation &amp; Spread</span><h4>Deep Painless Mass</h4><p>Occurs most often in young male adults as a slowly growing deep-seated mass near a joint, without much pain. Area of the knee is most common, followed by foot, ankle, elbow, and shoulder; other primary sites include the buttocks, abdominal wall, retroperitoneum, and mediastinum. Spreads along tissue planes. The most common site of visceral metastasis is the lung, and tumors tend to recur locally and metastasize to regional lymph nodes, lungs, and skeleton.</p></div>
+      <div class="card"><span class="tag">Diagnosis, Therapy &amp; Survival</span><h4>Biopsy &amp; Multimodal Care</h4><p>Diagnosis is made by <strong>biopsy</strong> and must be distinguished from PVNS. Treatment consists of wide resection of the tumor, including adjacent muscle and regional lymph nodes, followed by chemotherapy and radiation therapy; amputation of the involved distal extremity may be required. Chemotherapy may benefit some patients with metastatic disease, and isolated pulmonary metastases can be surgically removed. The 5-year survival rate with treatment depends on staging, ranging from ~25% to ≥60%.</p></div>
+    </div>
+
+    <div class="widget" id="w-synovial-lab">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Synovial Tumor &amp; Paraneoplastic Case Lab</h4>
+      </div>
+      <div class="w-body">
+        <div class="sl-tabs" role="tablist" aria-label="Synovial and paraneoplastic lab modes">
+          <button type="button" class="btn" role="tab" aria-selected="true" data-mode="matrix">Lesion Comparator</button>
+          <button type="button" class="btn" role="tab" aria-selected="false" data-mode="cases">Choose the Next Step (5 cases)</button>
+        </div>
+        <div data-panel="matrix"></div>
+        <div data-panel="cases" hidden></div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A 26-year-old man presents with a slowly growing, deep-seated, largely painless mass just lateral to the knee with small foci of calcification. How does this differ clinically from PVNS, and what diagnostic step is mandatory before treatment?">
+      <p><strong>Synovial sarcoma</strong> typically arises <em>near</em> a joint (seldom within it) in young male adults with little pain and small foci of calcification, whereas <strong>PVNS</strong> is an intra-articular or tenosynovial proliferation (slightly more common in women, third decade) causing progressive pain, catching, swelling, and gradient echo MRI hemosiderin low signal. <strong>Biopsy</strong> is mandatory to establish the diagnosis and distinguish synovial sarcoma from PVNS before committing to wide resection, chemotherapy, and radiation therapy.</p>
+    </div>
+
+    <p><strong>Direct metastases and hematologic neoplasias:</strong> In addition to rare direct metastases of solid cell tumors to the highly vascular synovium, neoplasia arising from nonarticular organ sites can affect joints in several ways:</p>
+    <ul>
+      <li><b>Acute leukemias in children:</b> can mimic juvenile systemic inflammatory arthritis with severe joint pain and fever.</li>
+      <li><b>Chronic and acute myeloid leukemia in adults:</b> rarely infiltrates the synovium.</li>
+      <li><b>Hairy cell leukemia:</b> has a peculiar tendency to cause episodic inflammatory oligoarthritis and tenosynovitis—dramatic episodes that mimic acute gout flares, respond to potent anti-inflammatory therapy with glucocorticoids, and may abate with remission of the leukemia.</li>
+      <li><b>Lymphomas:</b> usually of T-cell origin, may also involve the synovium.</li>
+    </ul>
+
+    <p><strong>Paraneoplastic articular syndromes:</strong> Carcinomas can be associated with several paraneoplastic articular syndromes, including HOA (discussed above):</p>
+    <ul>
+      <li><b>Acute palmar fasciitis with polyarthritis:</b> well-described but rare condition associated with certain cancers, mainly adenocarcinomas. Abrupt onset with pain in the metacarpophalangeal and proximal interphalangeal joints of the hands and rapidly evolving contractures of the fingers due to thickening of the palmar (flexor) tendons. A similar syndrome, although less dramatic in onset, can occur in diabetics.</li>
+      <li><b>Paraneoplastic arthritis:</b> may occur as asymmetric disease predominantly affecting the lower extremity joints or symmetric polyarthritis with hand joint involvement. Tumors are often found after the onset of the arthritis, and many patients have a preceding period of malaise or weight loss. Onset is often acute, and patients tend to be older men—features that should raise the specter of an underlying malignancy (or a viral infection such as hepatitis C). In one series, the symptoms resolved with successful therapy for the malignancy and did not recur with relapse of the malignancy. Malignancy-associated arthritis may be initially responsive to NSAIDs and to treatment of the primary neoplasm.</li>
+      <li><b>Dermatomyositis and necrotizing myopathy:</b> well-described associations with neoplasms and may include joint pain and arthritis as part of the clinical presentation.</li>
+    </ul>
+
+    <p class="w-note">Quick pattern recall — tap each card to test yourself:</p>
+    <div class="flip-grid">
+      <div class="flip"><div class="front">Child with severe joint pain &amp; fever mimicking juvenile systemic inflammatory arthritis</div><div class="back">Acute leukemia (consider before labeling systemic juvenile arthritis).</div></div>
+      <div class="flip"><div class="front">Episodic dramatic oligoarthritis &amp; tenosynovitis mimicking acute gout flares</div><div class="back">Hairy cell leukemia; responds to glucocorticoids and may abate with remission of the leukemia.</div></div>
+      <div class="flip"><div class="front">Abrupt MCP/PIP pain with rapidly evolving finger contractures</div><div class="back">Acute palmar fasciitis with polyarthritis (mainly adenocarcinomas; slower mimic in diabetics).</div></div>
+      <div class="flip"><div class="front">Acute arthritis in an older man after malaise or weight loss</div><div class="back">Evaluate for underlying malignancy (or viral infection such as hepatitis C).</div></div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Clinical Alert · Immune Checkpoint Inhibitors</p>
+      <p>Immune checkpoint inhibitors, increasingly used to treat various malignancies, are now well recognized to elicit severe, autoimmune, inflammatory, organ-targeted reactions including <strong>myositis</strong>, <strong>polymyalgia rheumatica</strong>, and <strong>polyarthritis</strong>.</p>
+    </aside>
+
+    <div class="reveal" data-q="A 67-year-old man presents with 3 weeks of malaise, weight loss, and acute asymmetric lower extremity arthritis. Name two broad underlying causes these features should prompt you to evaluate, and note one drug class in cancer patients that can independently trigger polyarthritis, myositis, or polymyalgia rheumatica.">
+      <p>Acute arthritis in an older man preceded by malaise or weight loss should raise the specter of an <strong>underlying malignancy</strong> (or a viral infection such as <strong>hepatitis C</strong>). In patients treated for cancer, <strong>immune checkpoint inhibitors</strong> are well recognized to elicit severe, autoimmune, inflammatory, organ-targeted reactions including myositis, polymyalgia rheumatica, and polyarthritis.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Aguilar C et al: Bone and joint disease in sickle cell disease. Hematol Oncol Clin North Am 19:929, 2005.</li>
+      <li>Botek G et al: Charcot neuroarthropathy: An often overlooked complication of diabetes. Cleve Clin J Med 77:593, 2010.</li>
+      <li>Dallos T et al: Idiopathic hand osteoarthritis vs haemochromatosis arthropathy: A clinical, functional and radiographic study. Rheumatology 52:910, 2013.</li>
+      <li>Guggenbuhl P et al: Miscellaneous non-inflammatory musculoskeletal conditions. Haemochromatosis: The bone and the joint. Best Pract Res Clin Rheumatol 25:649, 2011.</li>
+      <li>Kedar E, Gardner GC: Lipid-associated rheumatologic syndromes. Rheum Dis Clin North Am 39:481, 2013.</li>
+      <li>Killinger Z et al: Arthropathy in acromegaly. Rheum Dis Clin North Am 36:713, 2010.</li>
+      <li>Pineda C, Martínez-Lavín M: Hypertrophic osteoarthropathy: What a rheumatologist should know about this uncommon condition. Rheum Dis Clin North Am 39:383, 2013.</li>
+      <li>Stephan SR et al: Pigmented villonodular synovitis. A comprehensive review and proposed treatment algorithm. JBJS Rev 4:1, 2016.</li>
+      <li>Vanderhave KL et al: Musculoskeletal care of the hemophiliac patient. J Am Acad Orthop Surg 20:553, 2012.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 386 · TREATMENT">
+[
+  {"q": "What is the primary goal in treating hypertrophic osteoarthropathy (HOA)?", "a": "Identify and treat the associated disorder—tumor removal or effective chemotherapy, or antibiotic therapy and drainage for a chronic pulmonary infection—which may make HOA symptoms and signs disappear completely."},
+  {"q": "Which symptomatic therapies can relieve HOA when the underlying cause is not yet eradicated?", "a": "Vagotomy or percutaneous block of the vagus nerve provides symptomatic relief in some patients, and NSAIDs or analgesics may help control symptoms."},
+  {"q": "What superseded term refers to complex regional pain syndrome, type 1?", "a": "Reflex sympathetic dystrophy syndrome."},
+  {"q": "What four clinical features characterize complex regional pain syndrome, type 1?", "a": "Pain (sometimes with swelling) usually of a distal extremity, variable vasomotor instability, trophic skin changes, and rapid development of bony demineralization."},
+  {"q": "How does Tietze syndrome differ from costochondritis in age, sex, and joint level?", "a": "Tietze syndrome usually begins before age 40, affects both sexes equally, typically involves a single 2nd or 3rd costochondral joint, and features painful swelling. Costochondritis occurs at age &gt;40 years, more often in women, and tends to affect the 3rd, 4th, and 5th costochondral joints."},
+  {"q": "How is slipping rib syndrome reproduced on physical examination?", "a": "It usually involves the tenth or lower ribs and causes pain below the rib cage that can be reproduced or exacerbated by gently hooking the examiner’s fingers around the rib and exerting mild caudal traction."},
+  {"q": "Which metabolic bone disorder causes rib pain that can mimic anterior chest wall syndromes, and what suggests it?", "a": "Osteomalacia, which may occur with or without documented microfractures and is suggested by very low vitamin D levels and nuclear bone imaging."},
+  {"q": "Why should clinicians avoid overdiagnosing costochondritis or Tietze syndrome in acute chest pain?", "a": "Both syndromes may superficially mimic cardiac or pulmonary-vascular causes of pain, and many patients are tender to overly vigorous palpation of the costochondral joints."},
+  {"q": "Why does finding a muscle tender point not by itself establish myofascial pain syndrome?", "a": "Notably, tender point sites in muscles are also present in pain-free patients; palpation should reproduce or accentuate the patient’s pain pattern."},
+  {"q": "Which myofascial tender point mimics sciatica, and which mimics coronary pain?", "a": "A tender point in the gluteus medius refers pain down the leg and can mimic sciatica; a tender point medial to the scapula can radiate to the anterior chest or arm and mimic coronary pain."},
+  {"q": "Where do tender points in the upper trapezius/erector neck muscle and infraspinatus refer pain?", "a": "Posterior neck (erector neck muscle or upper trapezius) points refer to the head (persistent headaches lasting days); infraspinatus points refer over the lateral deltoid and down the outside of the arm into the hand."},
+  {"q": "How is the ethyl chloride spray-and-stretch technique performed for myofascial pain?", "a": "First spray an agent such as ethyl chloride from the tender point toward the area of referred pain, then stretch the muscle; the maneuver may need to be repeated several times."},
+  {"q": "Which chronic widespread syndrome and accompanying symptom should be evaluated when myofascial pain seems to generalize?", "a": "Previously unrecognized generalized fibromyalgia (Chap. 385); specifically address abnormal or nonrestorative sleep, as fatigue and “brain fog” are often present."},
+  {"q": "What chromosomal pathway is commonly involved in pigmented villonodular synovitis (PVNS)?", "a": "Clonal chromosomal translocations often involving the colony stimulating factor-1 (CSF-1) pathway, which regulates proliferation and maturation of mononuclear cells and macrophages and provides a therapeutic target."},
+  {"q": "What are the signature MRI and synovial fluid findings in PVNS?", "a": "Gradient echo MRI reveals a synovial mass lesion of low signal intensity typical of tissue containing hemosiderin; joint fluid may contain blood (often dark red or almost black) and lipid-containing macrophages."},
+  {"q": "What major delayed complication can result from joint irradiation for PVNS?", "a": "Delayed malignant transformation; open or arthroscopic synovectomy is the treatment when needed, and CSF-1 pathway activated kinase inhibition has demonstrated efficacy."},
+  {"q": "What distinguishes synovial osteochondromatosis from synovial chondromatosis?", "a": "Synovial chondromatosis features multiple focal metaplastic cartilage growths that form loose bodies in the synovium or tendon sheath; once calcification and ossification of loose bodies occur, it is called synovial osteochondromatosis."},
+  {"q": "How does synovial sarcoma’s typical anatomic location and pain profile differ from PVNS?", "a": "Synovial sarcoma usually occurs in young male adults as a slowly growing deep-seated mass <em>near</em> a large joint (seldom within it), without much pain; it requires biopsy to distinguish from PVNS."},
+  {"q": "What is the hallmark joint presentation of hairy cell leukemia?", "a": "Episodic inflammatory oligoarthritis and tenosynovitis mimicking acute gout flares; episodes respond to glucocorticoids and may abate with remission of the leukemia."},
+  {"q": "What distinguishes acute palmar fasciitis with polyarthritis from its diabetic mimic?", "a": "It is associated mainly with adenocarcinomas and presents abruptly with MCP and PIP joint pain plus rapidly evolving finger contractures from palmar flexor tendon thickening; a similar syndrome in diabetics is less dramatic in onset."}
+]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 386 · TREATMENT">
+[
+  {
+    "q": "A 56-year-old man with a chronic pulmonary abscess develops painful hypertrophic osteoarthropathy (HOA). He takes NSAIDs for 2 weeks with only modest pain relief. Which approach offers the highest likelihood that the symptoms and signs of HOA will disappear completely?",
+    "options": [
+      "Escalating to a higher-dose analgesic regimen alone",
+      "Adding local glucocorticoid injections to the painful joints",
+      "Antibiotic therapy for the chronic pulmonary infection with drainage of the infected site",
+      "Immediate surgical vagotomy without treating the pulmonary focus"
+    ],
+    "answer": 2,
+    "explain": "The primary goal in HOA is to identify and treat the associated disorder; antibiotic therapy and drainage of a chronic pulmonary infection (or removal/effective chemotherapy of a tumor) may lead to complete disappearance of HOA symptoms and signs. Vagotomy or percutaneous vagal block and NSAIDs/analgesics offer symptomatic relief, not eradication of the underlying driver."
+  },
+  {
+    "q": "Six weeks after distal radius immobilization, a patient reports severe distal limb pain with intermittent swelling, mottled vasomotor instability, trophic skin changes, and patchy bone loss on radiography. Which statement accurately describes this disorder?",
+    "options": [
+      "Formerly called reflex sympathetic dystrophy syndrome, it is now termed complex regional pain syndrome, type 1, and causes rapid bony demineralization",
+      "It is now classified as localized fibromyalgia and spares adjacent bone mineral density",
+      "It is synonymous with hypertrophic osteoarthropathy and resolves after vagus nerve block",
+      "It represents acute palmar fasciitis with polyarthritis requiring immediate screening for adenocarcinoma"
+    ],
+    "answer": 0,
+    "explain": "Reflex sympathetic dystrophy syndrome is now called complex regional pain syndrome, type 1, characterized by distal extremity pain (sometimes with swelling), variable vasomotor instability, trophic skin changes, and rapid bony demineralization (Chap. 451). Acute palmar fasciitis with polyarthritis specifically causes abrupt MCP/PIP pain and rapidly evolving flexor tendon finger contractures."
+  },
+  {
+    "q": "A 29-year-old man presents with 1 week of gradual anterior chest pain worsened by deep inspiration and coughing, localized to a single tender, visibly swollen second costochondral junction. Which clinical profile best fits this presentation?",
+    "options": [
+      "Costochondritis, which characteristically causes visible swelling in women over age 40 at the fifth rib",
+      "Slipping rib syndrome, which typically involves the second costochondral articulation",
+      "Rheumatoid arthritis, which presents most often as isolated swelling of a single costochondral joint",
+      "Tietze syndrome, which usually begins before age 40, affects both sexes equally, and favors a single second or third costochondral joint"
+    ],
+    "answer": 3,
+    "explain": "When restricted from general costochondritis, Tietze syndrome manifests with painful swelling—usually of one joint (the second or third costochondral joint), before age 40, affecting both sexes equally. Costochondritis is observed in patients aged &gt;40 years, more often in women, and favors the third, fourth, and fifth costochondral joints. Slipping rib syndrome involves the tenth or lower ribs."
+  },
+  {
+    "q": "A 43-year-old woman complains of recurrent pain below the right rib cage. Which physical examination maneuver best reproduces slipping rib syndrome?",
+    "options": [
+      "Firmly compressing the second and third costochondral articulations during forced expiration",
+      "Gently hooking the examiner’s fingers around the tenth or lower rib and exerting mild caudal traction",
+      "Palpating medial to the scapula to provoke radiation into the anterior chest wall",
+      "Asking the patient to rotate the thorax against resistance while inspecting for a vesicular rash"
+    ],
+    "answer": 1,
+    "explain": "Slipping rib syndrome usually involves the tenth or lower ribs and causes pain below the rib cage that can be reproduced or exacerbated by gently hooking the examiner’s fingers around the rib and exerting mild caudal traction. Firm anterior palpation risks false-positive tenderness in acute chest pain, while thoracic herpes zoster should be inspected for skin lesions."
+  },
+  {
+    "q": "A 61-year-old man presents to the emergency department with acute anterior chest pain. Deep palpation over the third and fourth costochondral junctions elicits wincing and tenderness. What is the most critical diagnostic pitfall here?",
+    "options": [
+      "Overdiagnosing costochondritis or Tietze syndrome, because many patients are tender to overly vigorous palpation and acute cardiopulmonary pain may be mimicked",
+      "Failing to immediately inject local glucocorticoids into the sternomanubrial joint",
+      "Ordering immediate nuclear bone imaging to rule out acute costochondritis before assessing the heart",
+      "Assuming the tenderness establishes ankylosing spondylitis without checking for other clinical features"
+    ],
+    "answer": 0,
+    "explain": "Both costochondritis and Tietze syndrome may superficially mimic cardiac or pulmonary-vascular causes of pain, and many patients are tender to overly vigorous palpation of the costochondral joints. Avoid overdiagnosing these syndromes in acute chest pain before evaluating urgent cardiopulmonary etiologies. Nuclear bone imaging helps suggest osteomalacia (with very low vitamin D levels), not acute costochondritis; inflammatory arthritides are distinguished by additional clinical features."
+  },
+  {
+    "q": "A 64-year-old housebound woman presents with diffuse rib pain that initially mimicked costochondritis. Radiography does not confirm a fracture. Which pair of investigations best suggests osteomalacia as the cause?",
+    "options": [
+      "Gradient echo MRI of the sternum and synovial fluid cytology",
+      "Electrocardiogram and serum uric acid level",
+      "Very low vitamin D levels and nuclear bone imaging",
+      "Plain chest radiograph alone and local glucocorticoid injection"
+    ],
+    "answer": 2,
+    "explain": "Patients with osteomalacia may have significant rib pain with or without documented microfractures; this can be suggested by documenting very low vitamin D levels and nuclear bone imaging. Gradient echo MRI detects hemosiderin in PVNS, whereas local glucocorticoid injection treats costochondritis/Tietze syndrome rather than identifying metabolic bone disease."
+  },
+  {
+    "q": "A 38-year-old woman who works long hours at a computer develops chronic aching pain radiating to the anterior chest and down her arm. Palpation of a tender point medial to the scapula reproduces her symptoms. Which clinical pattern does this represent?",
+    "options": [
+      "Infraspinatus myofascial referral mimicking lateral epicondylitis",
+      "Medial scapular myofascial tender point referral capable of mimicking coronary pain",
+      "Gluteus medius tender point referral mimicking sciatica",
+      "Xiphoidalgia radiating to the anterior neck"
+    ],
+    "answer": 1,
+    "explain": "A tender point medial to the scapula can radiate to the anterior chest or arm in a distribution that can mimic coronary pain. By contrast, an infraspinatus point refers over the lateral deltoid and down the outside of the arm into the hand, while a gluteus medius point refers down the leg and mimics sciatica."
+  },
+  {
+    "q": "During outpatient treatment of myofascial pain syndrome involving the upper trapezius with persistent headaches, which sequence correctly applies the spray-and-stretch technique described in the chapter?",
+    "options": [
+      "Inject 1% lidocaine directly into the distant scalp headache site and immobilize the neck",
+      "Apply ultrasound strictly to the distant headache site while avoiding stretching of the trapezius",
+      "Spray ethyl chloride from the distant headache site back toward the spine without moving the muscle",
+      "Spray an agent such as ethyl chloride from the tender point toward the area of referred pain and then stretch the muscle, repeating several times if needed"
+    ],
+    "answer": 3,
+    "explain": "The chapter describes spraying an agent such as ethyl chloride from the tender point toward the area of referred pain and then stretching the muscle, repeated several times as needed. Sprays directed backward without stretching or therapy limited only to the distant headache site miss the tender point. Other helpful options include 1% lidocaine injection into the tender point site (often at least transient relief), massage, ultrasound to the affected area, and posture/resting-position adjustments."
+  },
+  {
+    "q": "A 28-year-old woman has a 2-year history of mild, intermittent knee swelling, pain, and catching. Aspiration yields dark red, almost black blood with lipid-containing macrophages. Gradient echo MRI shows a synovial mass of markedly low signal intensity. Which statement about this disorder is true?",
+    "options": [
+      "It is PVNS (driven often by CSF-1 pathway translocations); joint irradiation has worked in some patients but carries a risk of delayed malignant transformation",
+      "It is synovial chondromatosis, characterized by multiple focal metaplastic cartilage growths without hemosiderin",
+      "It is synovial sarcoma, which requires immediate amputation prior to any tissue biopsy",
+      "It is synovial osteochondromatosis, which commonly presents with bloody dark red joint fluid and CSF-1 translocations"
+    ],
+    "answer": 0,
+    "explain": "PVNS peaks in the third decade (slightly more common in women), causes insidious monoarticular swelling/catching with dark red or almost black bloody fluid containing lipid-laden macrophages, shows low signal from hemosiderin on gradient echo MRI, and commonly exhibits CSF-1 pathway translocations. Open or arthroscopic synovectomy and CSF-1 pathway kinase inhibition are treatments; irradiation may cause delayed malignant transformation. Synovial chondromatosis/osteochondromatosis forms metaplastic cartilage loose bodies (which may calcify/ossify on radiograph) rather than hemosiderin-laden villous masses."
+  },
+  {
+    "q": "A 24-year-old man presents with a slowly growing, deep-seated mass just lateral to the knee that causes surprisingly little pain. Plain radiographs show small foci of calcification in the mass. Which next step is essential?",
+    "options": [
+      "Reassure the patient and monitor conservatively because juxta-articular lesions with minimal pain are usually benign",
+      "Assume benign PVNS and proceed directly to arthroscopic synovectomy",
+      "Obtain a biopsy to confirm or exclude synovial sarcoma and distinguish it from PVNS",
+      "Start empiric systemic glucocorticoids for presumed paraneoplastic arthritis"
+    ],
+    "answer": 2,
+    "explain": "Synovial sarcoma occurs most often in young male adults as a slowly growing deep-seated mass near a large joint (seldom within it), without much pain, and may contain small foci of calcification. Diagnosis is made by biopsy and must be distinguished from PVNS before definitive wide resection, chemotherapy, and radiation therapy (5-year survival ~25% to ≥60% by stage). Assuming benign disease or starting empiric glucocorticoids delays definitive treatment."
+  },
+  {
+    "q": "A 59-year-old man with pancytopenia presents with dramatic, episodic inflammatory oligoarthritis and tenosynovitis closely mimicking acute gout flares. Which underlying neoplasia has a peculiar tendency to produce this exact presentation, and how does it typically respond?",
+    "options": [
+      "Chronic myeloid leukemia; it almost always produces dramatic episodic gout-like flares",
+      "Acute leukemia in adults; it commonly mimics juvenile systemic inflammatory arthritis and spares tenosynovium",
+      "Paraneoplastic palmar fasciitis; it presents primarily with isolated lower-extremity gout-like flares",
+      "Hairy cell leukemia; episodes respond to glucocorticoids and may abate with remission of the leukemia"
+    ],
+    "answer": 3,
+    "explain": "Hairy cell leukemia has a peculiar tendency to cause episodic inflammatory oligoarthritis and tenosynovitis mimicking acute gout flares; these respond to potent anti-inflammatory therapy with glucocorticoids and may abate with remission of the leukemia. By contrast, acute leukemia in children mimics juvenile systemic inflammatory arthritis, adult CML/AML rarely infiltrate the synovium, and acute palmar fasciitis with polyarthritis causes abrupt MCP/PIP pain with rapidly evolving finger contractures."
+  },
+  {
+    "q": "A 68-year-old woman presents with abrupt onset of painful MCP and PIP joints accompanied by rapidly evolving finger contractures due to thickening of the palmar (flexor) tendons. What is the strongest clinical association for this rare syndrome?",
+    "options": [
+      "Chronic diabetic palmar flexor tendon thickening, which typically has an abrupt onset and rapid progression",
+      "Certain cancers, mainly adenocarcinomas (acute palmar fasciitis with polyarthritis); a similar, less dramatic syndrome occurs in diabetics",
+      "Paraneoplastic arthritis, which presents mainly as asymmetric lower-extremity disease in older men without tendon contractures",
+      "Immune checkpoint inhibitor–induced polyarthritis, which characteristically causes palmar tendon contractures"
+    ],
+    "answer": 1,
+    "explain": "Acute palmar fasciitis with polyarthritis is associated with certain cancers, mainly adenocarcinomas, producing abrupt MCP/PIP pain and rapidly evolving finger contractures from palmar flexor tendon thickening. Diabetes mellitus can cause a similar syndrome, although less dramatic in onset—making abrupt progression a red flag for carcinoma. By contrast, immune checkpoint inhibitors trigger myositis, polymyalgia rheumatica, and polyarthritis rather than palmar flexor tendon contractures."
+  }
+]
+      </script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

@@ -1,0 +1,2911 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 360 · Introduction to the Immune System — Part 11</title>
+<meta name="description" content="Foundations of human innate and adaptive immunity: key definitions, CD surface antigens, pattern recognition receptors, TLR pathways, inflammasomes, innate effector cells, cytokines, chemokines, and the complement system.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+  #w-prr-matcher .prr-pane[hidden],
+  #w-ilc-matcher .ilc-pane[hidden] { display: none; }
+  #w-prr-matcher .prr-filter-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px 12px;
+    margin: 10px 0;
+  }
+  #w-prr-matcher .prr-flabel,
+  #w-ilc-matcher .prr-flabel,
+  #w-complement-cascade .prr-flabel {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+    min-width: 84px;
+  }
+  #w-prr-matcher .prr-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 10px;
+    margin-top: 10px;
+  }
+  #w-prr-matcher .prr-card {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    border-radius: 2px;
+    padding: 10px 12px;
+    min-width: 0;
+  }
+  #w-prr-matcher .prr-card[data-loc="endolysosome"] { border-left-color: var(--info); border-left-style: dashed; }
+  #w-prr-matcher .prr-card[data-loc="cytoplasm"] { border-left-color: var(--warn); border-left-style: double; }
+  #w-prr-matcher .prr-card-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 4px 8px;
+    margin-bottom: 4px;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    color: var(--muted);
+  }
+  #w-prr-matcher .prr-fam { color: var(--accent); font-weight: 600; }
+  #w-prr-matcher .prr-name { font-family: var(--font-display); font-size: 1.02rem; font-weight: 600; color: var(--ink); margin-bottom: 4px; }
+  #w-prr-matcher .prr-detail { font-size: 0.88rem; color: var(--ink-soft); line-height: 1.38; }
+  #w-prr-matcher .prr-actions,
+  #w-ilc-matcher .prr-actions,
+  #w-complement-cascade .prr-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 12px;
+  }
+  #w-prr-matcher .prr-q,
+  #w-ilc-matcher .prr-q { font-size: 1.05rem; margin-top: 4px; }
+  #w-prr-matcher .prr-count,
+  #w-prr-matcher .prr-score { margin: 8px 0 4px; }
+  #w-prr-matcher .prr-prompt { margin: 8px 0 12px; }
+
+  /* SVG schematics: strictly CSS vars, high contrast in both light and dark */
+  #w-tlr-pathway .tlr-svg,
+  #w-ilc-matcher .ilc-svg,
+  #w-complement-cascade .comp-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin: 12px 0;
+    background: var(--bg);
+    border: 1px solid var(--line);
+    border-radius: 2px;
+  }
+  #w-tlr-pathway .tlr-band { fill: var(--surface-2); fill-opacity: 0.5; stroke: var(--line); stroke-dasharray: 4 3; stroke-width: 1; }
+  #w-tlr-pathway .tlr-nuc { fill: var(--accent-soft); fill-opacity: 0.35; }
+  #w-tlr-pathway .tlr-band-label { fill: var(--muted); font-family: var(--font-mono); font-size: 9px; letter-spacing: 0.06em; }
+  #w-tlr-pathway .tlr-edge,
+  #w-ilc-matcher .ilc-edge,
+  #w-complement-cascade .comp-edge {
+    fill: none;
+    stroke: var(--line-strong);
+    stroke-width: 1.6;
+    transition: opacity 0.18s ease, stroke 0.18s ease;
+  }
+  #w-tlr-pathway .tlr-dash { stroke-dasharray: 5 3; }
+  #w-tlr-pathway .tlr-edge.is-active,
+  #w-ilc-matcher .ilc-edge.is-active,
+  #w-complement-cascade .comp-edge.is-active { stroke: var(--accent); stroke-width: 2.8; opacity: 1; }
+  #w-tlr-pathway .tlr-edge.is-dim,
+  #w-ilc-matcher .ilc-edge.is-dim,
+  #w-complement-cascade .comp-edge.is-dim { opacity: 0.25; }
+
+  #w-tlr-pathway .tlr-node rect,
+  #w-ilc-matcher .ilc-node rect,
+  #w-complement-cascade .comp-node rect {
+    fill: var(--surface);
+    stroke: var(--line-strong);
+    stroke-width: 1.4;
+    transition: opacity 0.18s ease, fill 0.18s ease, stroke 0.18s ease;
+  }
+  #w-tlr-pathway .tlr-node.is-active rect,
+  #w-ilc-matcher .ilc-node.is-active rect,
+  #w-complement-cascade .comp-node.is-active rect {
+    fill: var(--accent-soft);
+    stroke: var(--accent);
+    stroke-width: 2.2;
+  }
+  #w-tlr-pathway .tlr-node.is-dim,
+  #w-ilc-matcher .ilc-node.is-dim,
+  #w-complement-cascade .comp-node.is-dim { opacity: 0.36; }
+
+  #w-tlr-pathway .tlr-t1,
+  #w-complement-cascade .comp-t1,
+  #w-ilc-matcher .ilc-label { fill: var(--ink); font-family: var(--font-body); font-size: 11px; font-weight: 600; }
+  #w-tlr-pathway .tlr-t2,
+  #w-complement-cascade .comp-t2 { fill: var(--ink-soft); font-family: var(--font-body); font-size: 9.5px; }
+  #w-tlr-pathway .tlr-readout,
+  #w-ilc-matcher .ilc-readout,
+  #w-complement-cascade .tlr-readout { margin-top: 8px; }
+  #w-tlr-pathway .tlr-meta,
+  #w-ilc-matcher .tlr-meta,
+  #w-complement-cascade .tlr-meta { margin: 4px 0; font-size: 0.92rem; color: var(--ink-soft); }
+  #w-complement-cascade .comp-check {
+    margin-top: 14px;
+    padding-top: 12px;
+    border-top: 1px dashed var(--line-strong);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    #w-tlr-pathway .tlr-edge,
+    #w-tlr-pathway .tlr-node rect,
+    #w-ilc-matcher .ilc-edge,
+    #w-ilc-matcher .ilc-node rect,
+    #w-complement-cascade .comp-edge,
+    #w-complement-cascade .comp-node rect { transition: none; }
+  }
+</style>
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch360-s1.js"></script>
+</head>
+<body data-root=".." data-ch="360" data-section="ch360-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 360</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 3</span>
+    </p>
+    <h1>Introduction to the Immune System</h1>
+    <div class="folio-meta">
+      <span>Introduction to the Immune System</span>
+      <span>Barton F. Haynes, Kelly A. Cuttle, Anthony S. Fauci</span>
+      <span>105 min read</span>
+      <span>3 figures</span>
+      <span>8 tables</span>
+    </div>
+    <p class="folio-lede">Innate pattern recognition and adaptive antigen specificity operate as one coupled circuit, separating harmless self and barrier microbiomes from pathogenic threats while driving inflammatory, autoimmune, and autoinflammatory disease when control fails. Mastering these receptors, cytokines, effector cells, and complement cascades underpins bedside diagnosis across infectious, rheumatologic, atherosclerotic, and neurodegenerative disorders.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Distinguish innate from adaptive immunity, and autoimmune from autoinflammatory diseases, by receptor genetics, effector cells, and tolerance mechanisms.</li>
+        <li>Classify major pattern recognition receptors (TLRs, RLRs, NLRs, CLRs) by cellular compartment, microbial or self ligand, and adapter signaling pathway (MyD88/TIRAP vs. TRIF/TRAM).</li>
+        <li>Connect monocytes-macrophages, dendritic cells, innate lymphoid cells (ILC1–3, LTi, NK, NK T), and granulocytes to the specific adaptive T- and B-cell responses they recruit.</li>
+        <li>Interpret activating versus inhibitory NK-cell and Fcγ receptor signaling motifs (ITAM vs. ITIM) and match CD markers, cytokines, and chemokine receptors to immune cell functions.</li>
+        <li>Trace the convergence of the classic, MBL, and alternative complement pathways onto C3 and the C5–C9 membrane attack complex, linking each arm to opsonization, inflammation, and lysis.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>Normal immunity combines three defining properties: a diverse antigen-receptor repertoire, immune memory, and immunologic tolerance to self-tissues and benign microbiomes.</li>
+        <li>Germline-encoded <dfn data-tip="Pattern recognition receptors: host proteins that detect conserved microbial structures (PAMPs) or host danger signals.">PRRs</dfn> sense conserved virulence structures (PAMPs) and cell-stress signals; nucleic-acid sensing and inflammasome variants drive monogenic SLE-like and autoinflammatory syndromes.</li>
+        <li>Dendritic cells are the most potent classical APCs, bridging early innate recognition (via TLR signaling and costimulatory CD80/CD86 upregulation) to antigen-specific T- and B-cell immunity.</li>
+        <li>Innate lymphoid cells mirror adaptive lymphocytes without rearranging antigen receptors: NK cells mirror CD8 CTLs, while ILC1, ILC2, and ILC3 mirror CD4 T<sub>H</sub>1, T<sub>H</sub>2, and T<sub>H</sub>17 subsets.</li>
+        <li>Classic (C1q/immune complex), MBL (mannose/MASP1–2), and alternative (C3/factor B/factor D) complement pathways all cleave C3 and converge on the terminal C5–C9 membrane attack complex.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="definitions">
+    <h2>Definitions</h2>
+    <p>Start with the shared vocabulary of immunology before tracing pathways. Use the tabs below to scan terms in four functional groups, then flip the quick-contrast cards to lock in high-yield distinctions.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Arms, Disease &amp; Tolerance">
+        <ul>
+          <li><i>Adaptive immune system</i>—recently evolved system of immune responses mediated by T and B lymphocytes. Immune responses by these cells are based on specific antigen recognition by clonotypic receptors that are products of genes that rearrange during development and throughout the life of the organism. Additional cells of the adaptive immune system include various types of antigen-presenting cells (APCs).</li>
+          <li><i>Autoimmune diseases</i>—diseases such as systemic lupus erythematosus and rheumatoid arthritis in which cells of the adaptive immune system such as autoreactive T and B cells become overreactive and produce pathogenic T-cell and antibody responses.</li>
+          <li><i>Autoinflammatory diseases</i>—hereditary disorders such as hereditary periodic fevers (HPFs) characterized by recurrent episodes of severe inflammation and fever due to mutations in controls of the innate inflammatory response, i.e., the inflammasome (see below and Table 360-5). Patients with HPFs also have rashes and serosal and joint inflammation, and some can have neurologic symptoms. Autoinflammatory diseases are different from autoimmune diseases in that evidence for activation of adaptive immune cells such as autoreactive B cells is not present.</li>
+          <li><i>Crystallopathies</i>—nanoparticle- or microparticle-sized deposits of crystals, misfolded proteins, or airborne particulate matter that can stimulate the inflammasome and initiate inflammation and tissue damage.</li>
+          <li><i>Innate immune system</i>—ancient immune recognition system of host cells bearing germline-encoded pattern recognition receptors (PRRs) that recognize pathogens and trigger a variety of mechanisms of pathogen elimination. Cells of the innate immune system include NK cell lymphocytes, monocytes/macrophages, DCs, neutrophils, basophils, eosinophils, tissue mast cells, and epithelial cells.</li>
+          <li><i>Tolerance</i>—B- and T-cell nonresponsiveness to antigens that results from encounter with foreign or self-antigens by B and T lymphocytes in the absence of expression of APC co-stimulatory molecules. Tolerance to antigens may be induced and maintained by multiple mechanisms either centrally (B-cell deletion in the thymus for T cells or bone marrow for B cells) or peripherally (by cell deletion or anergy at sites throughout the peripheral immune system).</li>
+          <li><i>Trained immunity</i>—the epigenetic, transcriptional, and functional reprogramming of innate immune cells to adapt to previous encounters with pathogens and respond to a second challenge in an altered manner.</li>
+        </ul>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>In the <i>Tolerance</i> definition, the book prints <span class="book-as-printed">B-cell deletion in the thymus for T cells or bone marrow for B cells</span>; central tolerance deletes self-reactive <strong>T cells</strong> in the thymus (negative selection) and B cells in the bone marrow.</p>
+          <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/37982696/">May et al., Journal of Immunology 2024 (PMID 37982696)</a>
+        </aside>
+      </div>
+
+      <div class="tab" data-label="Cells &amp; Effectors">
+        <ul>
+          <li><i>Antigen-presenting cells (APCs)</i>—a group of immune cells that process antigens to mediate both adaptive immune responses and the maintenance of peripheral tolerance. Classical APCs include dendritic cells, macrophages, and B cells.</li>
+          <li><i>B lymphocytes</i>—bone marrow–derived lymphocytes that express surface immunoglobulin (the BCR for antigen) and secrete specific antibody after interaction with antigen.</li>
+          <li><i>B regulatory cells</i>—a population of suppressive B cells that aid in the inhibition of inflammation through the release of cytokines such as interleukin-(IL) 10.</li>
+          <li><i>CD4 T cell</i>—T lymphocyte subset that participates in adaptive immunity and helps B cells make antibody.</li>
+          <li><i>CD8 T cell</i>—cytotoxic T lymphocyte subset that kills tumor cells and cells infected with pathogens.</li>
+          <li><i>Dendritic cells</i>—myeloid and/or lymphoid lineage APCs of the adaptive immune system. Immature dendritic cells (DCs), or DC precursors, are key components of the innate immune system by responding to infections with production of high levels of cytokines. DCs are key initiators of innate immune responses via cytokine production and mediators of adaptive immune responses via presentation of antigen to T lymphocytes.</li>
+          <li><i>Innate lymphoid cells (ILCs)</i>—lymphocytes that do not express the type of diversified antigen receptors on T cell and B cells. ILC1s, ILC2s, and ILC3s are tissue resident cells and functionally may be analogous to CD4 T<sub>H</sub>1, T<sub>H</sub>2, and T<sub>H</sub>17 cells, respectively.</li>
+          <li><i>Natural killer (NK) cells</i>—a type of ILC that kills target cells expressing few or no human leukocyte antigen (HLA) class I molecules, such as malignantly transformed cells and virally infected cells. NK cells express receptors that inhibit killer cell function when self-MHC class I is present. Innate NK cells mirror the cytolytic functions of CD8 cytotoxic T cells of the adaptive immune system.</li>
+          <li><i>NK T cells</i>—innate-like lymphocytes that use an invariant T-cell receptor (TCR)-α chain combined with a limited set of TCR-β chains and coexpress receptors commonly found on NK cells. NK T cells recognize lipid antigens of bacterial, viral, fungal, and protozoal infectious agents.</li>
+          <li><i>T lymphocytes</i>—thymus-derived lymphocytes that mediate adaptive cellular immune responses including T helper, T regulatory, and cytotoxic T lymphocyte effector cell functions.</li>
+          <li><i>T-cell exhaustion</i>—state of T cells when the persistence of antigen disrupts memory T-cell function, resulting in defects in memory T-cell responses. Most frequently occurs in malignancies and in chronic viral infections such as HIV-1 and hepatitis C.</li>
+        </ul>
+      </div>
+
+      <div class="tab" data-label="Receptors &amp; Recognition">
+        <ul>
+          <li><i>Antibody</i>—B cell–produced molecules encoded by genes that rearrange during B-cell development consisting of immunoglobulin heavy and light chains that together form the central component of the B-cell receptor (BCR) for antigen. Antibody can exist as B cell–surface antigen-recognition molecules or as secreted molecules in plasma and other body fluids.</li>
+          <li><i>B-cell receptor (BCR) for antigen</i>—complex of surface molecules that rearrange during postnatal B-cell development, made up of surface immunoglobulin (Ig) and associated Ig αβ chain molecules that recognize nominal antigen via Ig heavy- and light-chain variable regions, and signal the B cell to terminally differentiate to make antigen-specific antibody.</li>
+          <li><i>CD classification of human lymphocyte differentiation antigens</i>—the development of monoclonal antibody technology led to the discovery of a large number of new leukocyte surface molecules. From a series of International Workshop on Leukocyte Differentiation Antigens has come the cluster of differentiation (CD) classification of leukocyte antigens.</li>
+          <li><i>Co-stimulatory molecules</i>—molecules of APCs (such as B7-1, B7-2, or CD40) that lead to T-cell activation when bound by ligands on activated T cells (such as CD28 or CD40 ligand).</li>
+          <li><i>Ig fragment crystallizable (Fc) receptors (Rs)</i>—receptors found on the surface of certain cells including B cells, natural killer (NK) cells, macrophages, neutrophils, and mast cells. Fc receptors bind to the Fc domains of antibodies that have attached to invading pathogen-infected cells. FcRs stimulate cytotoxic cells to destroy microbe-infected cells through antibody-dependent cell-mediated cytotoxicity (ADCC). Examples of important FcRs include CD16 (FcγRIIIa), CD23 (FcεR), CD32 (FcγRII), CD64 (FcγRI), and CD89 (FcαR).</li>
+          <li><i>Pathogen-associated molecular patterns (PAMPs)</i>—invariant molecular structures expressed by large groups of microorganisms that are recognized by host cellular PRRs in the mediation of innate immunity.</li>
+          <li><i>Pattern recognition receptors (PRR)</i>—germline-encoded receptors expressed by cells of the innate immune system that recognize PAMPs.</li>
+          <li><i>TCR for antigen</i>—complex of surface molecules that rearrange during postnatal T-cell development made up of clonotypic TCR-α and -β chains that are associated with the CD3 complex composed of invariant γ, δ, ε, ζ, and η chains. TCR-α and -β chains recognize peptide fragments of protein antigen physically bound in APC MHC class I or II molecules, leading to signaling via the CD3 complex to mediate effector functions.</li>
+        </ul>
+      </div>
+
+      <div class="tab" data-label="T-Cell Subsets">
+        <ul>
+          <li><i>T follicular helper T cells (TFH)</i>—CD4 T cells regulated by bcl-6 in B-cell follicle germinal centers that produce IL-4 and IL-21 and drive B-cell differentiation and affinity maturation in peripheral lymphoid tissues such as lymph node and spleen.</li>
+          <li><i>T<sub>H</sub>1 T cells</i>—CD4 helper T-cell subset regulated by transcription factor T-bet that produces interferon (IFN)-γ, IL-2, and TNF-β and participates in cell-mediated immunity.</li>
+          <li><i>T<sub>H</sub>2 T cells</i>—CD4 helper T-cell subset regulated by transcription factors STAT6 and GATA3 that produces IL-4, IL-5, IL-6, IL-9, IL-10, and IL-13 and regulates antibody and eosinophil responses.</li>
+          <li><i>T regulatory cells (Treg)</i>—CD4 or CD8 T cells regulated by the transcription factor forkhead box P3 (FOXP3) that play roles in modulating immune responses to prevent harmful immune activation. Treg cells that prevent autoimmunity can arise in the thymus (thymic Tregs) after exposure to self-antigens on thymic epithelial cells or can arise outside the thymus and are called peripheral Tregs. Intestinal Tregs are essential to preventing pathogenic immune responses to the gut microbiome, thus preventing intestinal inflammation.</li>
+          <li><i>T<sub>H</sub>9 T cells</i>—CD4 T cells regulated by the transcription factor PU.1 that secrete IL-9 and enhance inflammation in atopic disease and inflammatory bowel disease as well as mediate antitumor immunity.</li>
+          <li><i>T<sub>H</sub>13 T cells</i>—T follicular helper cells (TFH) regulated by the GATA3 transcription factor that produce IL-4, IL-5, and IL-13. T<sub>H</sub>13 TFH induce high-affinity IgE antibody responses that cause anaphylactic reactions to allergens.</li>
+          <li><i>T<sub>H</sub>17 T cells</i>—CD4 T cells regulated by the transcription factor RORγt that secrete IL-17, IL-22, and IL-26 and play roles in autoimmune inflammatory disorders as well as defend against bacterial and fungal pathogens.</li>
+        </ul>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>The book prints <span class="book-as-printed">T<sub>H</sub>13 T cells</span>; this IgE-driving T follicular helper subset is designated <strong>T<sub>FH</sub>13</strong> cells (co-expressing BCL6 and GATA3), matching the Figure 360-2 caption.</p>
+          <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/31371561/">Gowthaman et al., Science 2019 (PMID 31371561)</a>
+        </aside>
+      </div>
+
+      <div class="tab" data-label="Molecules &amp; Processes">
+        <ul>
+          <li><i>Antigens</i>—foreign or self-molecules that are recognized by the adaptive and innate immune systems resulting in immune cell triggering, T-cell activation, and/or B-cell antibody production.</li>
+          <li><i>Apoptosis</i>—the process of programmed cell death whereby signaling through “death receptors” on the surface of cells (e.g., tumor necrosis factor [TNF] receptors, CD95) leads to signaling cascades that involve activation of the caspase family of molecules and leads to DNA cleavage and cell death. Apoptosis, which does not lead to induction of inordinate inflammation, is to be contrasted with cell necrosis, which does lead to induction of inflammatory responses.</li>
+          <li><i>Autophagy</i>—lysosomal degradation pathway mechanism of cells to dispose of intracellular debris and damaged organelles. Autophagy by cells of the innate immune system is used to control intracellular infectious agents such as mycobacteria, in part by initiation of phagosome maturation and enhancing major histocompatibility complex (MHC) class II antigen presentation to CD4 T cells.</li>
+          <li><i>Chemokines</i>—soluble molecules that direct and determine immune cell movement and circulation pathways.</li>
+          <li><i>Complement</i>—cascading series of plasma enzymes and effector proteins that function to lyse pathogens and/or target them to be phagocytized by neutrophils and monocyte/macrophage lineage cells of the reticuloendothelial system.</li>
+          <li><i>Cytokines</i>—soluble proteins that interact with specific cellular receptors that are involved in the regulation of the growth and activation of immune cells and mediate normal or pathologic inflammatory and immune responses.</li>
+          <li><i>Inflammasome</i>—large cytoplasmic complexes of intracellular proteins that link the sensing of microbial products and cellular stress to the proteolytic activation of IL-1β and IL-18 inflammatory cytokines. Activation of molecules in the inflammasome is a key step in the response of the innate immune system for intracellular recognition of microbial and other danger signals in both health and pathologic states.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="flip-grid">
+      <div class="flip"><div class="front">Autoimmune vs. Autoinflammatory</div><div class="back">Autoimmune diseases (SLE, RA) reflect overreactive adaptive T and B cells producing pathogenic responses; autoinflammatory diseases (HPFs) stem from innate inflammasome dysregulation without autoreactive B-cell activation.</div></div>
+      <div class="flip"><div class="front">Apoptosis vs. Necrosis</div><div class="back">Apoptosis uses death receptors (TNF receptors, CD95) and caspases for programmed DNA cleavage without inordinate inflammation; necrosis induces inflammatory responses.</div></div>
+      <div class="flip"><div class="front">Trained Immunity vs. T-Cell Exhaustion</div><div class="back">Trained immunity is epigenetic and transcriptional reprogramming of innate cells for altered repeat responses; T-cell exhaustion is defective memory T-cell function from persistent antigen (e.g., HIV-1, HCV, malignancy).</div></div>
+      <div class="flip"><div class="front">TFH vs. T<sub>H</sub>13</div><div class="back">TFH cells (bcl-6) secrete IL-4 and IL-21 in germinal centers to drive B-cell maturation; T<sub>H</sub>13 TFH cells (GATA3) secrete IL-4, IL-5, and IL-13 to induce high-affinity IgE linked to anaphylaxis.</div></div>
+      <div class="flip"><div class="front">T<sub>H</sub>1 vs. T<sub>H</sub>2 vs. T<sub>H</sub>17</div><div class="back">T<sub>H</sub>1 (T-bet): IFN-γ, IL-2, TNF-β. T<sub>H</sub>2 (STAT6/GATA3): IL-4, IL-5, IL-6, IL-9, IL-10, IL-13. T<sub>H</sub>17 (RORγt): IL-17, IL-22, IL-26.</div></div>
+      <div class="flip"><div class="front">NK Cell vs. NK T Cell</div><div class="back">NK cells lack rearranged antigen receptors and kill low–MHC-I targets; NK T cells carry an invariant TCR-α chain with limited TCR-β chains and recognize microbial lipid antigens.</div></div>
+    </div>
+
+    <div class="reveal" data-q="A young patient has recurrent fevers, rash, serositis, and joint inflammation without autoantibodies or evidence of autoreactive B cells. Which disease category applies, and which intracellular complex is implicated?">
+      <p><strong>Autoinflammatory disease</strong> (such as a hereditary periodic fever). Unlike autoimmune diseases (e.g., SLE, rheumatoid arthritis), it arises from mutations controlling the innate inflammatory response—specifically the <strong>inflammasome</strong>, which proteolytically activates IL-1β and IL-18—without adaptive autoreactive B-cell activation.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="introduction">
+    <h2>Introduction</h2>
+    <p>The human immune system has evolved over millions of years from both invertebrate and vertebrate organisms to develop sophisticated defense mechanisms that protect the host from microbes and their virulence factors. The normal immune system rests on three key properties:</p>
+
+    <div class="cards">
+      <div class="card"><span class="tag">Property 1</span><h4>Diverse Repertoire</h4><p>A highly diverse repertoire of antigen receptors that enables recognition of a nearly infinite range of pathogens.</p></div>
+      <div class="card"><span class="tag">Property 2</span><h4>Immune Memory</h4><p>Immune memory, to mount rapid recall immune responses.</p></div>
+      <div class="card"><span class="tag">Property 3</span><h4>Immunologic Tolerance</h4><p>Immunologic tolerance, to avoid immune damage to self-tissues.</p></div>
+    </div>
+
+    <p>From invertebrates, humans have inherited the innate immune system, an ancient defense system that uses germline-encoded proteins to recognize pathogens. Cells of the innate immune system, such as macrophages, DCs, and NK lymphocytes, recognize PAMPs that are highly conserved among many microbes and use a diverse set of PRR molecules. Important components of the recognition of microbes by the innate immune system include recognition by germline-encoded host molecules, recognition of key microbe virulence factors but not recognition of self-molecules, and nonrecognition of benign foreign molecules or microbes such as are found in mucosal or other barrier microbiomes.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Innate Immune System (Invertebrate Heritage)</h4>
+        <ul>
+          <li>Germline-encoded host PRR proteins recognizing conserved PAMPs</li>
+          <li>Targets key microbe virulence factors while sparing self-molecules and benign barrier microbiomes</li>
+          <li>May kill pathogens directly or, in concert with DCs, slow infection and recruit adaptive immunity</li>
+          <li>Can undergo <em>trained immunity</em>: epigenetic, transcriptional, and functional changes that yield adapted (enhanced or reduced) innate cell responses to repeat encounters with pathogens</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Adaptive Immune System (Vertebrates Only)</h4>
+        <ul>
+          <li>Antigen receptors on T and B lymphocytes generated by gene rearrangements</li>
+          <li>Individual T or B cells express unique surface antigen receptors specifically recognizing diverse environmental infectious agents</li>
+          <li>Coupled with tolerance (nonreactivity) mechanisms to self-antigens or nonpathogenic microbes (<a href="ch361-s1.html">Chap. 361</a>)</li>
+          <li>Brings both specificity and immune memory to vertebrate host defenses</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>This chapter describes the cellular components, key molecules (Table 360-1), and mechanisms that make up the innate and adaptive immune systems and describes how adaptive immunity is recruited to the defense of the host by innate immune responses. An appreciation of the cellular and molecular bases of innate and adaptive immune responses is critical to understanding the pathogenesis of inflammatory, autoimmune, infectious, and immunodeficiency diseases, as well as a wide range of diseases associated with inflammation such as atherosclerotic cardiovascular disease and neurodegenerative diseases.</p>
+
+    <div class="reveal" data-q="How can innate immune cells mount an enhanced or reduced response to a repeat pathogen encounter without rearranging antigen-receptor genes?">
+      <p>Through <strong>trained immunity</strong>: innate immune cells undergo epigenetic, transcriptional, and functional reprogramming after an initial encounter with a pathogen, allowing adapted responses upon a second challenge—distinct from adaptive clonal memory generated by gene rearrangements on T and B lymphocytes.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="the-innate-immune-system">
+    <h2>The Innate Immune System</h2>
+    <p>All multicellular organisms, including humans, have developed the use of surface and intracellular germline-encoded molecules that recognize pathogens. Because of the myriad of human pathogens, host molecules of the human innate immune system sense “danger signals” and either recognize PAMPs, the common molecular structures shared by many pathogens, or recognize host cell molecules produced in response to infection such as heat shock proteins and fragments of the extracellular matrix.</p>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Why Pathogens Cannot Easily Evade PAMPs</p>
+      <p>PAMPs must be conserved structures vital to pathogen virulence and survival, such as bacterial endotoxin, so that pathogens cannot mutate molecules of PAMPs to evade human innate immune responses.</p>
+    </aside>
+
+    <p>PRRs are host proteins of the innate immune system that recognize PAMPs as host danger signal molecules (Tables 360-2 and 360-3). Thus, recognition of pathogen molecules by hematopoietic and nonhematopoietic cell types leads to activation/production of the complement cascade, cytokines, or antimicrobial peptides as effector molecules. In addition, pathogen PAMPs as host danger signal molecules activate DCs to mature and to express molecules on the DC surface that optimize antigen presentation to respond to foreign antigens.</p>
+
+    <p class="w-note">Use Table 360-1 as a reference atlas of human leukocyte CD markers—scan by family, distribution, and ligand. Scroll horizontally on narrow screens or click <strong>Expand</strong> for full-screen view.</p>
+    <div class="table-block" id="table-360-1">
+      <p class="table-cap"><span class="t-label">Table 360-1</span><span class="t-title">Human Leukocyte Surface Antigens—The CD Classification of Leukocyte Differentiation Antigens</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th>SURFACE ANTIGEN (OTHER NAMES)</th>
+      <th>FAMILY</th>
+      <th>MOLECULAR MASS, kDa</th>
+      <th>DISTRIBUTION</th>
+      <th>LIGAND(S)</th>
+      <th>FUNCTION</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>CD1a (T6, HTA-1)</td>
+      <td>Ig</td>
+      <td>49</td>
+      <td>CD, cortical thymocytes, Langerhans type of DCs</td>
+      <td>TCRγδ T cells, NK T cells</td>
+      <td rowspan="4">CD1 molecules present lipid antigens of intracellular bacteria such as <i>Mycobacterium leprae</i> and <i>M. tuberculosis</i> to TCRγδT cells or NK T cells</td>
+      </tr>
+      <tr>
+      <td>CD1b</td>
+      <td>Ig</td>
+      <td>45</td>
+      <td>CD, cortical thymocytes, Langerhans type of DCs</td>
+      <td>TCRγδ T cells, NK T cells</td>
+      </tr>
+      <tr>
+      <td>CD1c</td>
+      <td>Ig</td>
+      <td>43</td>
+      <td>DC, cortical thymocytes, subset of B cells, Langerhans type of DCs</td>
+      <td>TCRγδ T cells, NK T cells</td>
+      </tr>
+      <tr>
+      <td>CD1d</td>
+      <td>Ig</td>
+      <td>37</td>
+      <td>Cortical thymocytes, intestinal epithelium, Langerhans type of DCs</td>
+      <td>TCRγδ T cells, NK T cells</td>
+      </tr>
+      <tr>
+      <td>CD2 (T12, LFA-2)</td>
+      <td>Ig</td>
+      <td>50</td>
+      <td>T, NK</td>
+      <td>CD58, CD48, CD59, CD15</td>
+      <td>Alternative T-cell activation, T-cell anergy, T-cell cytokine production, T- or NK-mediated cytolysis, T-cell apoptosis, cell adhesion</td>
+      </tr>
+      <tr>
+      <td>CD3 (T3, Leu-4)</td>
+      <td>Ig</td>
+      <td>γ:25–28, δ:21–28, ε:20–25, η:21–22, ζ:16</td>
+      <td>T, NK T</td>
+      <td>Associates with the TCR</td>
+      <td>T-cell activation and function; ζ is the signal transduction component of the CD3 complex</td>
+      </tr>
+      <tr>
+      <td>CD4 (T4, Leu-3)</td>
+      <td>Ig</td>
+      <td>55</td>
+      <td>T, myeloid</td>
+      <td>MHC-II, HIV gp120, IL-16, SABP</td>
+      <td>T-cell selection, T-cell activation, signal transduction with p56<i>lck</i>, primary receptor for HIV-1</td>
+      </tr>
+      <tr>
+      <td>CD7 (3A1, Leu-9)</td>
+      <td>Ig</td>
+      <td>40</td>
+      <td>T, NK</td>
+      <td>K-12 (CD7L)</td>
+      <td>T- and NK-cell signal transduction and regulation of IFN-γ, TNF-α production</td>
+      </tr>
+      <tr>
+      <td>CD8 (T8, Leu-2)</td>
+      <td>Ig</td>
+      <td>34</td>
+      <td>T, subset of NK</td>
+      <td>MHC-I</td>
+      <td>T-cell selection, T-cell activation, signal transduction with p56<i>lck</i></td>
+      </tr>
+      <tr>
+      <td>CD14 (LPS-receptor)</td>
+      <td>LRG</td>
+      <td>53–55</td>
+      <td>M, G (weak), not by myeloid progenitors</td>
+      <td>Endotoxin (lipopolysaccharide), lipoteichoic acid, PI</td>
+      <td>TLR4 mediates with LPS and other PAMP activation of innate immunity</td>
+      </tr>
+      <tr>
+      <td>CD16a (FcγRIIIa)</td>
+      <td>Ig</td>
+      <td>50–80</td>
+      <td>NK, macrophages, neutrophils</td>
+      <td>Fc portion of IgG</td>
+      <td>Mediates phagocytosis and ADCC</td>
+      </tr>
+      <tr>
+      <td>CD19 B4</td>
+      <td>Ig</td>
+      <td>95</td>
+      <td>B (except plasma cells), FDC</td>
+      <td>Not known</td>
+      <td>Associates with CD21 and CD81 to form a complex involved in signal transduction in B-cell development, activation, and differentiation</td>
+      </tr>
+      <tr>
+      <td>CD20 (B1)</td>
+      <td>Unassigned</td>
+      <td>33–37</td>
+      <td>B (except plasma cells)</td>
+      <td>Not known</td>
+      <td>Cell signaling, may be important for B-cell activation and proliferation</td>
+      </tr>
+      <tr>
+      <td>CD21 (B2, CR2, EBV-R, C3dR)</td>
+      <td>RCA</td>
+      <td>145</td>
+      <td>Mature B, FDC, subset of thymocytes</td>
+      <td>C3d, C3dg, iC3b, CD23, EBV</td>
+      <td>Associates with CD19 and CD81 to form a complex involved in signal transduction in B-cell development, activation, and differentiation; Epstein-Barr virus receptor</td>
+      </tr>
+      <tr>
+      <td>CD22 (BL-CAM)</td>
+      <td>Ig</td>
+      <td>130–140</td>
+      <td>Mature B</td>
+      <td>CDw75</td>
+      <td>Cell adhesion, signaling through association with p72<i>sky</i>, p53/56<i>lyn</i>, PI3 kinase, SHP1, fLCγ</td>
+      </tr>
+      <tr>
+      <td>CD23 (FcεRII, B6, Leu-20, BLAST-2)</td>
+      <td>C-type lectin</td>
+      <td>45</td>
+      <td>B, M, FDC</td>
+      <td>IgE, CD21, CD11b, CD11c</td>
+      <td>Regulates IgE synthesis, cytokine release by monocytes</td>
+      </tr>
+      <tr>
+      <td>CD28</td>
+      <td>Ig</td>
+      <td>44</td>
+      <td>T, plasma cells</td>
+      <td>CD80, CD86</td>
+      <td>Co-stimulatory for T-cell activation; involved in the decision between T-cell activation and anergy</td>
+      </tr>
+      <tr>
+      <td>CD32a (FcγRIIa)</td>
+      <td>Ig</td>
+      <td>40</td>
+      <td>NK, macrophages, neutrophils</td>
+      <td>Fc portion of IgG</td>
+      <td>Mediates phagocytosis and ADCC</td>
+      </tr>
+      <tr>
+      <td>CD40</td>
+      <td>TNFR</td>
+      <td>48–50</td>
+      <td>B, DC, EC, thymic epithelium, MP, cancers</td>
+      <td>CD154 (CD40L)</td>
+      <td>B-cell activation, proliferation, and differentiation; formation of GCs; isotype switching; rescue from apoptosis</td>
+      </tr>
+      <tr>
+      <td>CD45 (LCA, T200, B220)</td>
+      <td>PTP</td>
+      <td>180, 200, 210, 220</td>
+      <td>All leukocytes</td>
+      <td>Galectin-1, CD2, CD3, CD4</td>
+      <td>T and B activation, thymocyte development, signal transduction, apoptosis</td>
+      </tr>
+      <tr>
+      <td>CD45RA</td>
+      <td>PTP</td>
+      <td>210, 220</td>
+      <td>Subset T, medullary thymocytes, “naive” T</td>
+      <td>Galectin-1, CD2, CD3, CD4</td>
+      <td>Isoforms of CD45 containing exon 4 (A), restricted to a subset of T cells</td>
+      </tr>
+      <tr>
+      <td>CD45RB</td>
+      <td>PTP</td>
+      <td>200, 210, 220</td>
+      <td>All leukocytes</td>
+      <td>Galectin-1, CD2, CD3, CD4</td>
+      <td>Isoforms of CD45 containing exon 5 (B)</td>
+      </tr>
+      <tr>
+      <td>CD45RC</td>
+      <td>PTP</td>
+      <td>210, 220</td>
+      <td>Subset T, medullary thymocytes, “naive” T</td>
+      <td>Galectin-1, CD2, CD3, CD4</td>
+      <td>Isoforms of CD45 containing exon 6 (C), restricted to a subset of T cells</td>
+      </tr>
+      <tr>
+      <td>CD45RO</td>
+      <td>PTP</td>
+      <td>180</td>
+      <td>Subset T, cortical thymocytes, “memory” T</td>
+      <td>Galectin-1, CD2, CD3, CD4</td>
+      <td>Isoforms of CD45 containing no differentially spliced exons, restricted to a subset of T cells</td>
+      </tr>
+      <tr>
+      <td>CD64 (FcγRI)</td>
+      <td>Ig</td>
+      <td>45–55</td>
+      <td>Macrophages and monocytes</td>
+      <td>Fc portion of IgG</td>
+      <td>Mediates phagocytosis and ADCC</td>
+      </tr>
+      <tr>
+      <td>CD80 (B7-1, BB1)</td>
+      <td>Ig</td>
+      <td>60</td>
+      <td>Activated B and T, MP, DC</td>
+      <td>CD28, CD152 (CTLA-4)</td>
+      <td>Co-regulator of T-cell activation; signaling through CD28 stimulates and through CD152 inhibits T-cell activation</td>
+      </tr>
+      <tr>
+      <td>CD86 (B7-2, B70)</td>
+      <td>Ig</td>
+      <td>80</td>
+      <td>Subset B, DC, EC, activated T, thymic epithelium</td>
+      <td>CD28, CD152 (CTLA-4)</td>
+      <td>Co-regulator of T-cell activation; signaling through CD28 stimulates and through CD152 inhibits T-cell activation</td>
+      </tr>
+      <tr>
+      <td>CD89 (FCαR)</td>
+      <td>Ig</td>
+      <td>55–100</td>
+      <td>Neutrophils, eosinophils, monocytes, and MP</td>
+      <td>Fc portion of IgG</td>
+      <td>Mediates phagocytosis and ADCC of IgA-coated pathogens</td>
+      </tr>
+      <tr>
+      <td>CD95 (APO-1, Fas)</td>
+      <td>TNFR</td>
+      <td>43</td>
+      <td>Activated T and B</td>
+      <td>Fas ligand</td>
+      <td>Mediates apoptosis</td>
+      </tr>
+      <tr>
+      <td>CD112 (nekton-2, PVRL2)</td>
+      <td>Ig</td>
+      <td>62</td>
+      <td>Epithelial cells, endothelial cells, other tissues</td>
+      <td>DNAM-1 (CD226), TIGIT</td>
+      <td>T-cell activation (DNAM-1), T-cell inhibition (TIGIT)</td>
+      </tr>
+      <tr>
+      <td>CD134 (OX40)</td>
+      <td>TNFR</td>
+      <td>48</td>
+      <td>Activated T</td>
+      <td>OX40L (CD252)</td>
+      <td>T-cell survival, cytokine stimulation</td>
+      </tr>
+      <tr>
+      <td>CD137 (4-1BB)</td>
+      <td>TNFR</td>
+      <td>19</td>
+      <td>Activated T, DCs, B, NK</td>
+      <td>CD137L (41BBL)</td>
+      <td>T-cell co-stimulation</td>
+      </tr>
+      <tr>
+      <td>CD155 (PVR)</td>
+      <td>Ig</td>
+      <td>50–65</td>
+      <td>DCs, NK, epithelial cells</td>
+      <td>TIGIT, CD96, DNAM-1</td>
+      <td>T-cell inhibition (TIGIT, CD96), T-cell activation (DNAM-1)</td>
+      </tr>
+      <tr>
+      <td>CD223 (LAG-3)</td>
+      <td>Ig</td>
+      <td>57</td>
+      <td>NK, B, activated T</td>
+      <td>MHC class II</td>
+      <td>T-cell inhibition</td>
+      </tr>
+      <tr>
+      <td>CD226 (DNAM-1)</td>
+      <td>Ig</td>
+      <td>65</td>
+      <td>NK, monocytes, T</td>
+      <td>CD112, CD155</td>
+      <td>T-cell activation (CD112), T-cell activation (CD155)</td>
+      </tr>
+      <tr>
+      <td>CD252 (OX40L)</td>
+      <td>TNFR</td>
+      <td>16–25</td>
+      <td>Antigen-presenting cells, endothelial cells</td>
+      <td>OX40</td>
+      <td>T-cell survival, cytokine stimulation</td>
+      </tr>
+      <tr>
+      <td>CD272 (BTLA)</td>
+      <td>Ig</td>
+      <td>16</td>
+      <td>Activated T</td>
+      <td>HVEM</td>
+      <td>T-cell inhibition</td>
+      </tr>
+      <tr>
+      <td>CD274 (PD-L1)</td>
+      <td>Ig</td>
+      <td>40</td>
+      <td>T, NK, myeloid, B, tumor cells</td>
+      <td>PD-1 (CD279)</td>
+      <td>Inhibit TCR activation</td>
+      </tr>
+      <tr>
+      <td>CD278 (ICOS)</td>
+      <td>Ig</td>
+      <td>55–60</td>
+      <td>Activated T</td>
+      <td>ICOSL</td>
+      <td>T-cell activation</td>
+      </tr>
+      <tr>
+      <td>CD357 (GTTR)</td>
+      <td>TNFR</td>
+      <td>41</td>
+      <td>Activated T, Tregs</td>
+      <td>GITRL</td>
+      <td>T-cell activation</td>
+      </tr>
+      <tr>
+      <td>CD152 (CTLA-4)</td>
+      <td>Ig</td>
+      <td>30–33</td>
+      <td>Activated T</td>
+      <td>CD80, CD86</td>
+      <td>Inhibits T-cell proliferation</td>
+      </tr>
+      <tr>
+      <td>CD154 (CD40L)</td>
+      <td>TNF</td>
+      <td>33</td>
+      <td>Activated CD4+ T, subset CD8+ T, NK, M, basophil</td>
+      <td>CD40</td>
+      <td>Co-stimulatory for T-cell activation, B-cell proliferation and differentiation</td>
+      </tr>
+      <tr>
+      <td>CD279 (PD-1)</td>
+      <td>Ig</td>
+      <td>50–55</td>
+      <td>B, T, TFH</td>
+      <td>PD-L1 (CD274), PD-L2 (CD273)</td>
+      <td>Inhibits T-cell proliferation</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: ADCC, antibody-dependent cell-mediated cytotoxicity; BTLA, band T lymphocyte attenuators; CTLA, cytotoxic T lymphocyte–associated protein; DC, dendritic cells; DNAM-1, DNAX accessory molecule-1; EBV, Epstein-Barr virus; EC, endothelial cells; ECM, extracellular matrix; Fcγ RIII, low-affinity IgG receptor isoform A; FDC, follicular dendritic cells; G, granulocytes; GC, germinal center; GITR, glucocorticoid-induced TNFR-related protein; GPI, glycosyl phosphatidylinositol; HTA, human thymocyte antigen; HVEM, herpesvirus entry mediator; ICOS, inducible T-cell co-stimulator; Ig, immunoglobulin; IgG, immunoglobulin G; LAG-3, lymphocyte-activation gene 3; LCA, leukocyte common antigen; LPS, lipopolysaccharide; MHC-I, major histocompatibility complex class I; MP, macrophages; Mr, relative molecular mass; NK, natural killer cells; P, platelets; PBT, peripheral blood T cells; PD-1, programmed cell death-1; PI, phosphatidylinositol; PI3K, phosphatidylinositol 3-kinase; PLC, phospholipase C; PTP, protein tyrosine phosphatase; PVR, polio virus receptor; PVRL2, polio virus receptor-related 2; RCA, regulators of complement activation; SABP, seminal actin binding protein; TCR, T-cell receptor; TFH, T follicular helper cells; TIGIT, T-cell immunoreceptor with Ig and ITIM domains; TNF, tumor necrosis factor; TNFR, tumor necrosis factor receptor. Note: For an expanded list of cluster of differentiation (CD) human antigens, see <i>Harrison’s Online</i> at <i>accessmedicine.com</i>; and for a full list of CD human antigens from the most recent Human Workshop on Leukocyte Differentiation Antigens (VII), D Mason, P Andre, A Bensussan, et al (eds): <i>Leucocyte Typing VII</i>. Oxford: Oxford University Press, 2002. Source: Compiled from T Kishimoto et al (eds): <i>Leukocyte Typing VI</i>. New York: Garland Publishing, 1997; R Brines et al: Immunol Today 18S:1, 1997; and D Mason et al: CD antigens 2002. Blood 99:3877, 2002.</p>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>In the CD89 (FCαR) row, the book prints ligand <span class="book-as-printed">Fc portion of IgG</span>; CD89 (FcαRI) is the myeloid IgA Fc receptor and binds the <strong>Fc portion of IgA</strong>. Typography in the table also prints <span class="book-as-printed">nekton-2</span> (CD112), <span class="book-as-printed">GTTR</span> (CD357), and <span class="book-as-printed">band T lymphocyte attenuators</span> (BTLA) for <strong>nectin-2</strong>, <strong>GITR</strong>, and <strong>B and T lymphocyte attenuator</strong> (and CD22 prints <span class="book-as-printed">p72<i>sky</i></span> / <span class="book-as-printed">fLCγ</span> for p72<i>syk</i> / PLCγ).</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/23201915/">Ben Mkaddem et al., Autoimmunity Reviews 2013 (PMID 23201915)</a> · <a class="source" href="https://www.ncbi.nlm.nih.gov/gene/5819">NCBI Gene: NECTIN2</a> · <a class="source" href="https://www.ncbi.nlm.nih.gov/gene/8784">TNFRSF18</a> · <a class="source" href="https://www.ncbi.nlm.nih.gov/gene/151888">BTLA</a>
+    </aside>
+    <div class="table-block" id="table-360-2">
+      <p class="table-cap"><span class="t-label">Table 360-2</span><span class="t-title">Major Components of the Innate Immune System</span></p>
+      <table class="data">
+      <tbody>
+      <tr>
+      <th scope="row">Pattern recognition receptors (PRRs)</th>
+      <td>Toll-like receptors (TLRs), C-type lectin receptors (CLRs), retinoic acid–inducible gene (RIG)-1-like receptors (RLRs), and NOD-like receptors (NLRs)</td>
+      </tr>
+      <tr>
+      <th scope="row">Antimicrobial peptides</th>
+      <td>α-Defensins, β-defensins, cathelin, protegrin, granulysin, histatin, secretory leukoprotease inhibitor, and probiotics</td>
+      </tr>
+      <tr>
+      <th scope="row">Cells</th>
+      <td>Macrophages, dendritic cells, innate lymphoid cells (ILC1, ILC2, ILC3, NK cells, lymphoid tissue inducer [LTi] cells), mucosal-associated invariant T (MAIT) cells, NK-T cells, neutrophils, eosinophils, mast cells, basophils, and epithelial cells</td>
+      </tr>
+      <tr>
+      <th scope="row">Complement components</th>
+      <td>Classic and alternative complement pathway, and proteins that bind complement components</td>
+      </tr>
+      <tr>
+      <th scope="row">Cytokines</th>
+      <td>Autocrine, paracrine, endocrine cytokines that mediate host defense and inflammation, as well as recruit, direct, and regulate adaptive immune responses</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviation: NK, natural killer.</p>
+    </div>
+
+    <div class="flip-grid">
+      <div class="flip"><div class="front">CD28 ↔ CD80 / CD86</div><div class="back">Co-stimulatory activation pair (T cell CD28 with B7-1/B7-2 on APCs); decides between T-cell activation and anergy.</div></div>
+      <div class="flip"><div class="front">CD152 (CTLA-4) ↔ CD80 / CD86</div><div class="back">Inhibitory checkpoint sharing the same B7 ligands; signaling through CTLA-4 inhibits T-cell activation and proliferation.</div></div>
+      <div class="flip"><div class="front">CD40 ↔ CD154 (CD40L)</div><div class="back">T–B and T–APC pair driving B-cell activation, germinal center formation, isotype switching, and rescue from apoptosis.</div></div>
+      <div class="flip"><div class="front">CD279 (PD-1) ↔ CD274 (PD-L1)</div><div class="back">Inhibitory axis on B, T, and TFH cells engaging PD-L1 (or PD-L2/CD273) on myeloid, lymphoid, and tumor cells to inhibit TCR activation.</div></div>
+      <div class="flip"><div class="front">CD45RA vs. CD45RO</div><div class="back">CD45RA (exon 4, 210/220 kDa) marks “naive” T cells; CD45RO (no differentially spliced exons, 180 kDa) marks “memory” T cells.</div></div>
+      <div class="flip"><div class="front">CD19 / CD21 / CD81 Complex</div><div class="back">B-cell signal-transduction co-receptor complex; CD21 (CR2) binds C3d/C3dg/iC3b, CD23, and serves as the Epstein-Barr virus receptor.</div></div>
+    </div>
+
+    <div class="reveal" data-q="A CD80/CD86-expressing dendritic cell encounters an activated T cell. What determines whether the outcome is stimulation or inhibition?">
+      <p>Which T-cell counter-receptor binds CD80 (B7-1) or CD86 (B7-2): signaling through <strong>CD28</strong> stimulates T-cell activation (preventing anergy), whereas signaling through <strong>CD152 (CTLA-4)</strong> inhibits T-cell activation and proliferation.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pattern-recognition">
+    <h2>Pattern Recognition</h2>
+    <p>Major PRR families of proteins include transmembrane proteins, such as the Toll-like receptors (TLRs) and C-type lectin receptors (CLRs), and cytoplasmic proteins, such as the retinoic acid–inducible gene (RIG)-1-like receptors (RLRs) and NOD-like receptors (NLRs) (Table 360-4).</p>
+    <p class="w-note"><em>Printed cross-reference note:</em> The parenthetical cites <span class="book-as-printed">Table 360-4</span>, which covers nucleic acid–sensing gene variants; the PRR families and ligands themselves appear in <a href="#table-360-3">Table 360-3</a>.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Soluble Opsonizing PRRs</h4>
+        <ul>
+          <li><strong>Collectins:</strong> collagenous glycoproteins with C-type lectin domains, including the serum protein mannose-binding lectin (MBL).</li>
+          <li><strong>Pentraxins:</strong> such as C-reactive protein and serum amyloid P.</li>
+          <li><strong>Macrophage scavenger receptors:</strong> together with collectins and pentraxins, all opsonize (coat) bacteria for phagocytosis by macrophages and can also activate the complement cascade to lyse bacteria.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Integrins &amp; Adhesion Signaling</h4>
+        <ul>
+          <li>Cell-surface adhesion molecules affecting attachment between cells and the extracellular matrix.</li>
+          <li>Mediate signal transduction reflecting the chemical composition of the cell environment.</li>
+          <li>For example, integrins signal after cells bind bacterial lipopolysaccharide (LPS) and activate phagocytic cells to ingest pathogens.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>Multiple connections link the innate and adaptive immune systems:</p>
+    <ol class="steps">
+      <li><b>LPS-binding protein to CD14</b>A plasma protein, LPS-binding protein, that binds and transfers LPS to the macrophage LPS receptor, CD14.</li>
+      <li><b>Toll-like receptors (TLRs)</b>The human family of proteins called Toll-like receptor proteins (TLRs), some of which are associated with CD14, bind LPS, and signal epithelial cells, DCs, and macrophages to produce cytokines and upregulate cell-surface molecules that signal the initiation of adaptive immune responses (Fig. 360-1, Table 360-3).</li>
+      <li><b>Intracellular microbial sensors (NLRs &amp; RLRs)</b>Families of intracellular microbial sensors called NLRs and RLRs.</li>
+    </ol>
+
+    <p>Proteins in the Toll family can be expressed on macrophages, DCs, and B cells as well as on a variety of nonhematopoietic cell types, including respiratory epithelial cells. Eleven TLRs have been identified in humans (Table 360-3). Upon ligation, TLRs activate a series of intracellular events that lead to the killing of bacteria- and viral-infected cells as well as to the recruitment and ultimate activation of antigen-specific T and B lymphocytes (Fig. 360-1).</p>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · TLR4 in Shock and Asthma</p>
+      <p>Importantly, signaling by massive amounts of LPS through TLR4 leads to the release of high levels of cytokines that mediate LPS-induced shock. Mutations in TLR4 proteins in mice protect from LPS shock, and TLR mutations in humans can protect from LPS-induced inflammatory diseases such as LPS-induced asthma.</p>
+    </aside>
+
+    <p>Table 360-4 lists diseases caused by gene variants in nucleic acid–sensing Toll family and related receptors.</p>
+
+    <p class="w-note">Type in the auto-generated search box on Table 360-3 below to filter receptors by compartment (e.g., <em>Endolysosome</em>), ligand (e.g., <em>dsRNA</em>), or pathogen origin.</p>
+    <div class="table-block" id="table-360-3">
+      <p class="table-cap"><span class="t-label">Table 360-3</span><span class="t-title">Pattern Recognition Receptors (PRRs) and Their Ligands</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th>PRR</th>
+      <th>LOCALIZATION</th>
+      <th>LIGAND</th>
+      <th>ORIGIN OF THE LIGAND</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr class="group-row"><th colspan="4" scope="colgroup">TLR</th></tr>
+      <tr>
+      <td>TLR1</td>
+      <td>Plasma membrane</td>
+      <td>Triacyl lipoprotein</td>
+      <td>Bacteria</td>
+      </tr>
+      <tr>
+      <td>TLR2</td>
+      <td>Plasma membrane</td>
+      <td>Lipoprotein</td>
+      <td>Bacteria, viruses, parasite, self</td>
+      </tr>
+      <tr>
+      <td>TLR3</td>
+      <td>Endolysosome</td>
+      <td>dsRNA</td>
+      <td>Virus</td>
+      </tr>
+      <tr>
+      <td>TLR4</td>
+      <td>Plasma membrane</td>
+      <td>LPS</td>
+      <td>Bacteria, viruses, self</td>
+      </tr>
+      <tr>
+      <td>TLR5</td>
+      <td>Plasma membrane</td>
+      <td>Flagellin</td>
+      <td>Bacteria</td>
+      </tr>
+      <tr>
+      <td>TLR6</td>
+      <td>Plasma membrane</td>
+      <td>Diacyl lipoprotein</td>
+      <td>Bacteria, viruses</td>
+      </tr>
+      <tr>
+      <td>TLR7 (human TLR8)</td>
+      <td>Endolysosome</td>
+      <td>ssRNA</td>
+      <td>Virus, bacteria, self</td>
+      </tr>
+      <tr>
+      <td>TLR9</td>
+      <td>Endolysosome</td>
+      <td>CpG-DNA</td>
+      <td>Virus, bacteria, protozoa, self</td>
+      </tr>
+      <tr>
+      <td>TLR10</td>
+      <td>Endolysosome</td>
+      <td>Unknown</td>
+      <td>Unknown</td>
+      </tr>
+      <tr>
+      <td>TLR11</td>
+      <td>Plasma membrane</td>
+      <td>Profilin-like molecule</td>
+      <td>Protozoa</td>
+      </tr>
+      <tr class="group-row"><th colspan="4" scope="colgroup">RLR</th></tr>
+      <tr>
+      <td>RIG-I</td>
+      <td>Cytoplasm</td>
+      <td>Short dsRNA, triphosphate dsRNA</td>
+      <td>RNA viruses, DNA virus</td>
+      </tr>
+      <tr>
+      <td>MDA5</td>
+      <td>Cytoplasm</td>
+      <td>Long dsRNA</td>
+      <td>RNA viruses (Picornaviridae)</td>
+      </tr>
+      <tr>
+      <td>LGP2</td>
+      <td>Cytoplasm</td>
+      <td>Unknown</td>
+      <td>RNA viruses</td>
+      </tr>
+      <tr class="group-row"><th colspan="4" scope="colgroup">NLR</th></tr>
+      <tr>
+      <td>NOD1</td>
+      <td>Cytoplasm</td>
+      <td>iE-DAP</td>
+      <td>Bacteria</td>
+      </tr>
+      <tr>
+      <td>NOD2</td>
+      <td>Cytoplasm</td>
+      <td>MDP</td>
+      <td>Bacteria</td>
+      </tr>
+      <tr class="group-row"><th colspan="4" scope="colgroup">CLR</th></tr>
+      <tr>
+      <td>Dectin-1</td>
+      <td>Plasma membrane</td>
+      <td>β<sup>2</sup>-Glucan</td>
+      <td>Fungi</td>
+      </tr>
+      <tr>
+      <td>Dectin-2</td>
+      <td>Plasma membrane</td>
+      <td>β<sup>2</sup>-Glucan</td>
+      <td>Fungi</td>
+      </tr>
+      <tr>
+      <td>MINCLE</td>
+      <td>Plasma membrane</td>
+      <td>SAP130</td>
+      <td>Self, fungi</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: CLR, C-type lectin receptors; dsRNA, double-strand RNA; iE-DAP, D-glutamyl-meso-diaminopimelic acid moiety; LGP2, Laboratory of Genetics and Physiology 2 protein encoded by the gene <i>DHX58</i>; MDA5, melanoma differentiation-associated protein 5; MDP, MurNAc-L-Ala-D-isoGln, also known as muramyl dipeptide; MINCLE, macrophage-inducible C-type lectin; NLR, NOD-like receptor; NOD, NOTCH protein domain; RIG, retinoic acid–inducible gene; RLR, RIG-like receptors; SAP130, Sin-3 associated protein 130; TLR, Toll-like receptor. Source: Reproduced with permission from O Takeuchi: Pattern recognition receptors and inflammation. Cell 140:805, 2010.</p>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>For both Dectin-1 and Dectin-2, the book prints ligand <span class="book-as-printed">β<sup>2</sup>-Glucan</span>; <strong>Dectin-1</strong> recognizes <strong>β-glucans</strong>, whereas <strong>Dectin-2</strong> recognizes <strong>α-mannans</strong>.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/21677049/">Saijo &amp; Iwakura, International Immunology 2011 (PMID 21677049)</a>
+    </aside>
+    <div class="widget" id="w-prr-matcher">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>PRR Compartment &amp; Ligand Classifier</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Interactive explorer and rapid check built directly from Table 360-3 (18 PRRs across 4 families).</p>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-360-1">
+      <img src="../assets/img/ch360/fig360-1.png" alt="Schematic diagram of TLR signaling pathways across the plasma membrane (CD14, TLR4, TLR2/TLR1, TLR2/TLR6, TLR5, TLR10, TLR11) and endosomes (TLR3, TLR7 or TLR8, TLR9), labeled with ligands (LPS, triacylated and diacylated lipopeptides, flagellin, unknown, dsRNA, ssRNA, CpG). Solid arrows route signals through MYD88, TIRAP, TRIF, TRAM, IRAK, TRAF-6, MAPK, IRF3, and NF-κB, and dashed arrows show translocation of IRF3 (IFN-β) and NF-κB (inflammatory cytokines and/or chemokines) into the nucleus." width="1170" height="855">
+      <figcaption><b>Figure 360-1</b> Overview of major TLR signaling pathways. All TLRs signal through MYD88, with the exception of TLR3. TLR4 and the TLR2 subfamily (TLR1, TLR2, TLR6) also engage TIRAP (Toll-interleukin 1 receptor domain-containing adapter protein). TLR3 signals through TRIF (Toll-interleukin 1 receptor domain-containing adapter-inducing interferon-β). TRIF is also used in conjunction with TRAM (TRIF-related adaptor molecule) in the TLR4-MYD88-independent pathway. Dashed arrows indicate translocation into the nucleus. dsRNA, double-strand RNA; IFN, interferon; IRF3, interferon regulatory factor 3; LPS, lipopolysaccharide; MAPK, mitogen-activated protein kinases; NF-κB, nuclear factor-κB; ssRNA, single-strand RNA; TLR, Toll-like receptor. (Reproduced with permission from D Van Duin et al: Triggering TLR signaling in vaccination. Trends Immunol 27:49, 2006.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Separate the sensors by compartment first: plasma membrane TLRs (TLR1, TLR2, TLR4, TLR5, TLR6, TLR10, TLR11) detect extracellular ligands, while endosomal TLRs (TLR3, TLR7/8, TLR9) detect nucleic acids. Follow the solid arrows through the proximal adapter—<strong>MYD88</strong> (all except TLR3), <strong>TIRAP</strong> (TLR4 and TLR2 subfamily), or <strong>TRIF/TRAM</strong> (TLR3 and the MYD88-independent TLR4 branch)—and trace the dashed arrows across the nuclear envelope to see whether transcription drives <em>IFN-β</em> (IRF3) or <em>inflammatory cytokines/chemokines</em> (NF-κB). Note that this diagram labels TLR11 with flagellin, whereas Table 360-3 lists a protozoal profilin-like molecule.</p>
+      </aside>
+    </figure>
+
+    <div class="widget" id="w-tlr-pathway">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Interactive TLR Signaling Circuit</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Select a receptor to highlight its compartment, ligand, adapter complex, and nuclear transcriptional output from Figure 360-1.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Which single TLR signals independently of MYD88, and which TLR engages both MYD88-dependent and MYD88-independent pathways?">
+      <p><strong>TLR3</strong> is the sole exception that bypasses MYD88 completely, signaling strictly through <strong>TRIF</strong> (to activate IRF3/IFN-β). <strong>TLR4</strong> uniquely engages <em>both</em> pathways: MYD88 + TIRAP (driving IRAK/TRAF-6, MAPK, and NF-κB) and TRAM + TRIF (its MYD88-independent branch).</p>
+    </div>
+
+    <div class="table-block" id="table-360-4">
+      <p class="table-cap"><span class="t-label">Table 360-4</span><span class="t-title">Diseases Caused by Gene Variants in Nucleic Acid-Sensing Receptors and Related Proteins</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th>GENE</th>
+      <th>PROTEIN</th>
+      <th>CHANGE IN FUNCTION</th>
+      <th>LOCATION</th>
+      <th>LIGAND OR PARTNER</th>
+      <th>AUTOIMMUNE OR AUTOINFLAMMATORY DISEASE IN OMIM</th>
+      <th>OMIM NUMBER</th>
+      <th>LUPUS SUSCEPTIBILITY ALLELES</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td><i>DNASE1</i></td>
+      <td>DNASE1</td>
+      <td><i>LOF</i></td>
+      <td>Extracellular</td>
+      <td>dsDNA (NETs)</td>
+      <td>SLE</td>
+      <td>152700</td>
+      <td>Yes</td>
+      </tr>
+      <tr>
+      <td><i>DNASE1L3</i></td>
+      <td>DNASE1L3</td>
+      <td><i>LOF</i></td>
+      <td>Extracellular</td>
+      <td>Nucleosomes exposed on microparticles or apoptotic bodies</td>
+      <td>SLE16</td>
+      <td>614420</td>
+      <td>Yes</td>
+      </tr>
+      <tr>
+      <td><i>TLR7</i></td>
+      <td>TLR7</td>
+      <td><i>GOF</i></td>
+      <td>Endosomal</td>
+      <td>ssRNA, 2′3′cGMP</td>
+      <td>SLE 17</td>
+      <td>301080</td>
+      <td>Yes</td>
+      </tr>
+      <tr>
+      <td><i>TLR9</i></td>
+      <td>TLR9</td>
+      <td>–</td>
+      <td>Endosomal</td>
+      <td>CpG dsDNA</td>
+      <td>N/A</td>
+      <td>–</td>
+      <td>No</td>
+      </tr>
+      <tr>
+      <td><i>MyD88</i></td>
+      <td>MyD88</td>
+      <td>–</td>
+      <td>Endosomal</td>
+      <td>TLRs</td>
+      <td>N/A (GOF)</td>
+      <td>–</td>
+      <td>No</td>
+      </tr>
+      <tr>
+      <td rowspan="2"><i>ADA2</i></td>
+      <td rowspan="2">ADA2</td>
+      <td rowspan="2"><i>LOF</i></td>
+      <td rowspan="2">Endolysosomal</td>
+      <td rowspan="2">Adenosine,<br>2′-deoxyadenosine</td>
+      <td>Sneddon syndrome</td>
+      <td>182410</td>
+      <td rowspan="2">No</td>
+      </tr>
+      <tr>
+      <td>Vasculitis, autoinflammation, immunodeficiency, and hematologic defects syndrome (DADA2)</td>
+      <td>615688</td>
+      </tr>
+      <tr>
+      <td><i>DNASE2</i></td>
+      <td>DNASE2</td>
+      <td><i>LOF</i></td>
+      <td>Lysosomal</td>
+      <td>Exogenous DNA</td>
+      <td>Autoinflammatory-pancytopenia syndrome</td>
+      <td>619858</td>
+      <td>No</td>
+      </tr>
+      <tr>
+      <td rowspan="4"><i>TREX1</i></td>
+      <td rowspan="4">TREX1</td>
+      <td rowspan="4"><i>LOF</i></td>
+      <td rowspan="4">Cytoplasmic</td>
+      <td rowspan="4">DNA (retroviral/retrotransposon)</td>
+      <td>AGS 1</td>
+      <td>225750</td>
+      <td rowspan="4">Yes</td>
+      </tr>
+      <tr>
+      <td>Chilblain lupus</td>
+      <td>610448</td>
+      </tr>
+      <tr>
+      <td>Vasculopathy, retinal, with cerebral leukoencephalopathy and systemic manifestations</td>
+      <td>192315</td>
+      </tr>
+      <tr>
+      <td>Susceptibility to SLE</td>
+      <td>152700</td>
+      </tr>
+      <tr>
+      <td><i>TMEM173</i></td>
+      <td>STING</td>
+      <td><i>LOF</i></td>
+      <td>Cytoplasmic</td>
+      <td>cGAMP and excess DNA</td>
+      <td>STING-associated vasculopathy, infantile-onset</td>
+      <td>615934</td>
+      <td>Yes</td>
+      </tr>
+      <tr>
+      <td><i>CGAS</i></td>
+      <td>cGAS</td>
+      <td>–</td>
+      <td>Cytoplasmic</td>
+      <td>Cytosolic DNA</td>
+      <td>N/A (GOF)</td>
+      <td>–</td>
+      <td>No</td>
+      </tr>
+      <tr>
+      <td rowspan="2"><i>SAMHD1</i></td>
+      <td rowspan="2">SAMHD1</td>
+      <td rowspan="2"><i>LOF</i></td>
+      <td rowspan="2">Cytoplasmic</td>
+      <td rowspan="2">dNTPs</td>
+      <td>Chilblain lupus?</td>
+      <td>614415</td>
+      <td rowspan="2">Yes</td>
+      </tr>
+      <tr>
+      <td>AGS 5</td>
+      <td>612952</td>
+      </tr>
+      <tr>
+      <td><i>RNASEH2A</i></td>
+      <td>RNASEH2A</td>
+      <td><i>LOF</i></td>
+      <td>Cytoplasmic</td>
+      <td>RNA in RNA-DNA hybrids</td>
+      <td>AGS 4</td>
+      <td>610333</td>
+      <td>Yes</td>
+      </tr>
+      <tr>
+      <td><i>RNASEH2B</i></td>
+      <td>RNASEH2B</td>
+      <td><i>LOF</i></td>
+      <td>Cytoplasmic</td>
+      <td>RNA in RNA-DNA hybrids</td>
+      <td>AGS 2</td>
+      <td>610181</td>
+      <td>Yes</td>
+      </tr>
+      <tr>
+      <td><i>RNASEH2C</i></td>
+      <td>RNASEH2C</td>
+      <td><i>LOF</i></td>
+      <td>Cytoplasmic</td>
+      <td>RNA in RNA-DNA hybrids</td>
+      <td>AGS 3</td>
+      <td>610329</td>
+      <td>Yes</td>
+      </tr>
+      <tr>
+      <td rowspan="2"><i>IFIH1</i></td>
+      <td rowspan="2">MDA5</td>
+      <td rowspan="2"><i>GOF</i></td>
+      <td rowspan="2">Cytoplasmic</td>
+      <td rowspan="2">Long dsRNA</td>
+      <td>AGS 7</td>
+      <td>615846</td>
+      <td rowspan="2">Yes</td>
+      </tr>
+      <tr>
+      <td>Singleton-Merten syndrome 1</td>
+      <td>182250</td>
+      </tr>
+      <tr>
+      <td><i>RIGI</i></td>
+      <td>DDX58</td>
+      <td><i>GOF</i></td>
+      <td>Cytoplasmic</td>
+      <td>Short dsRNA</td>
+      <td>Singleton-Merten syndrome 2</td>
+      <td>616298</td>
+      <td>No</td>
+      </tr>
+      <tr>
+      <td><i>MAVS</i></td>
+      <td>MAVS</td>
+      <td>–</td>
+      <td>Cytoplasmic</td>
+      <td>–</td>
+      <td>N/A (GOF)</td>
+      <td>–</td>
+      <td>No</td>
+      </tr>
+      <tr>
+      <td><i>AIM2</i></td>
+      <td>AIM2</td>
+      <td>–</td>
+      <td>Cytoplasmic</td>
+      <td>Cytosolic dsDNA</td>
+      <td>N/A</td>
+      <td>–</td>
+      <td>No</td>
+      </tr>
+      <tr>
+      <td><i>IFI16</i></td>
+      <td>IFI16</td>
+      <td>–</td>
+      <td>Nuclear</td>
+      <td>Viral DNA or damaged self-DNA</td>
+      <td>N/A (GOF)</td>
+      <td>–</td>
+      <td>No</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Note: See the online catalogue of human genes and genetic disorders (OMIM) at https://omim.org. Abbreviations: GOF, gain of function; LOF, loss of function; N/A, not applicable; SLE, systemic lupus erythematosus. Source: Reproduced with permission from CG Vinuesa CG et al: Innate virus-sensing pathways in B cell systemic autoimmunity. Science 380:478, 2023.</p>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>For <i>TMEM173</i> (<i>STING1</i>), the book prints <span class="book-as-printed">LOF</span> for STING-associated vasculopathy, infantile-onset (SAVI, OMIM 615934); SAVI is caused by <strong>gain-of-function (GOF)</strong> mutations leading to constitutive STING activation and type I interferon production.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/25029335/">Liu et al., N Engl J Med 2014 (PMID 25029335)</a>
+    </aside>
+    <p>Two other families of cytoplasmic PRRs are the NLRs and the RLRs. These families, unlike the TLRs, are composed primarily of soluble intracellular proteins that scan host cell cytoplasm for intracellular pathogens (Tables 360-2 and 360-3).</p>
+
+    <aside class="callout def">
+      <p class="callout-title">Inflammasomes &amp; Crystallopathies</p>
+      <p>The intracellular microbial sensors, NLRs, after triggering, form large cytoplasmic complexes termed <strong>inflammasomes</strong>, which are aggregates of molecules including NOD-like receptor pyrin (NLRP) proteins (Table 360-5). Inflammasomes activate inflammatory caspases and IL-1β in the presence of nonbacterial danger signals (cell stress) and bacterial PAMPs. Inflammasomes are activated upon sensing of PAMPs.</p>
+      <p><strong>Crystallopathies</strong> are diseases caused by tissue crystal deposition such as monosodium urate that can activate the inflammasome and, in the case of urate deposition, can lead to gout with arthritis or renal disease.</p>
+    </aside>
+
+    <p>Mutations in inflammasome proteins can lead to chronic inflammation in a group of periodic febrile diseases called autoinflammatory syndromes. Polymorphisms in inflammasome components can either protect or enhance risk of infections or autoimmune/autoinflammatory diseases (Table 60-4).</p>
+    <p class="w-note"><em>Printed cross-reference note:</em> The parenthetical prints <span class="book-as-printed">Table 60-4</span>; inflammasome component polymorphisms appear in <a href="#table-360-5">Table 360-5</a>.</p>
+
+    <div class="reveal" data-q="A patient with hereditary cold-induced urticaria and periodic fever has a gain-of-function NLRP3 mutation, while another presents with acute gouty podagra from monosodium urate crystals. How do these two conditions converge mechanistically?">
+      <p>Both drive inflammation through the <strong>inflammasome</strong>, activating inflammatory caspases and <strong>IL-1β</strong>. In autoinflammatory syndromes (e.g., CAPS from <em>NLRP3</em> GoF), germline mutations trigger constitutive or inappropriate inflammasome activation; in crystallopathies (e.g., gout), tissue deposition of monosodium urate acts as a nonbacterial danger signal activating the inflammasome.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="effector-cells-of-innate-immunity" data-toc="Innate Effectors">
+    <h2>Effector Cells of Innate Immunity</h2>
+    <p>Cells of the innate immune system and their roles in the first line of host defense are listed in Table 360-6. Equally important as their roles in the mediation of innate immune responses are the roles that each cell type plays in recruiting T and B lymphocytes of the adaptive immune system to engage in specific pathogen responses.</p>
+
+    <h3>Monocytes-Macrophages</h3>
+    <p>Monocytes arise from precursor cells within bone marrow (Fig. 360-2) and circulate with a half-life ranging from <strong>1 to 3 days</strong>. Monocytes leave the peripheral circulation via capillaries and migration into a vast extravascular cellular pool. Tissue macrophages arise from monocytes that have migrated out of the circulation and by in situ proliferation of macrophage precursors in tissue.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Tissue Macrophage Niches</h4>
+        <ul>
+          <li>Lymph node, spleen, bone marrow</li>
+          <li>Perivascular connective tissue</li>
+          <li>Serous cavities (peritoneum, pleura)</li>
+          <li>Skin connective tissue</li>
+          <li>Lung (<em>alveolar macrophages</em>) &amp; Liver (<em>Kupffer cells</em>)</li>
+          <li>Bone (<em>osteoclasts</em>), central nervous system (<em>microglia cells</em>), &amp; Synovium (<em>type A lining cells</em>)</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Effector Mediators &amp; Surface Receptors</h4>
+        <ul>
+          <li>Toxic microbicidal products: hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>) and nitric oxide (NO)</li>
+          <li>Inflammatory mediators attracting neutrophils: prostaglandins; leukotrienes; platelet activating factor; cytokines (IL-1, TNF-α, IL-6, IL-12); chemokines (Tables 360-7 and 360-8)</li>
+          <li>Lineage-specific CD14 (LPS receptor), Fc region of IgG receptors, activated complement receptors, and cytokine receptors (Table 360-7)</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>In general, monocytes-macrophages are on the first line of defense associated with innate immunity and ingest and destroy microorganisms through the release of toxic products such as hydrogen peroxide (H<sub>2</sub>O<sub>2</sub>) and nitric oxide (NO). Although monocytes-macrophages were originally thought to be the major APCs of the immune system, it is now clear that cell types called dendritic cells are the most potent and effective classical APCs in the body (see below).</p>
+
+    <ol class="steps">
+      <li><b>Clearance &amp; effector killing</b>Monocytes-macrophages mediate innate immune effector functions such as destruction of antibody-coated bacteria, tumor cells, or even normal hematopoietic cells in certain types of autoimmune cytopenias.</li>
+      <li><b>Infection &amp; apoptosis</b>Monocytes-macrophages ingest bacteria or are infected by viruses, and in doing so, they frequently undergo programmed cell death or <i>apoptosis</i>.</li>
+      <li><b>DC cross-presentation</b>Macrophages that are infected by intracellular infectious agents are recognized by DCs as infected and apoptotic cells and are phagocytosed by DCs. In this manner, DCs “cross-present” infectious agent antigens of macrophages to T cells.</li>
+      <li><b>Cytokine-mediated lysis</b>Activated macrophages can also mediate antigen-nonspecific lytic activity and eliminate cell types such as tumor cells in the absence of antibody. This activity is largely mediated by cytokines (i.e., TNF-α and IL-1).</li>
+    </ol>
+
+    <p class="w-note">Table 360-5 catalogs monogenic inflammasomopathies (top) plus infectious and polygenic autoimmune/autoinflammatory inflammasome polymorphisms. Scroll sideways or tap <strong>Expand</strong> for full view.</p>
+    <div class="table-block" id="table-360-5">
+      <p class="table-cap"><span class="t-label">Table 360-5</span><span class="t-title">Mutations in Innate Inflammasome Molecules Associated with Clinical Disease</span></p>
+      <table class="data wide-cols">
+      <tbody>
+      <tr class="group-row"><th colspan="5" scope="colgroup">Inherited Inflammasomopathies</th></tr>
+      <tr>
+      <th>MUTATED GENE</th>
+      <th>DISEASE</th>
+      <th>INHERITED PATTERN AND EFFECT</th>
+      <th>PHENOTYPE</th>
+      <th>PREDOMINANT EFFECTOR CELLS</th>
+      </tr>
+      <tr>
+      <td><i>NLRP1</i></td>
+      <td>NLRP1-associated autoinflammation with arthritis and dyskeratosis</td>
+      <td>Autosomal dominant GoF</td>
+      <td>Hyperkeratotic ulcerative skin lesions, fever, arthritis, ANA</td>
+      <td>Keratinocytes</td>
+      </tr>
+      <tr>
+      <td><i>NLRP3</i></td>
+      <td>Cryopyrin-associated periodic syndromes (CAPS)</td>
+      <td>Autosomal dominant GoF</td>
+      <td>Spectrum from cold-induced urticaria and fever to CNS inflammation and bone overgrowth</td>
+      <td>Monocytes, granulocytes (neutrophils), chondrocytes</td>
+      </tr>
+      <tr>
+      <td><i>NLRC4</i></td>
+      <td>Autoinflammatory infantile fever with enterocolitis (AIFEC)</td>
+      <td>Autosomal dominant GoF</td>
+      <td>Recurrent MAS, enterocolitis, cold-induced fever and urticaria, CNS inflammation</td>
+      <td>Monocytes/macrophages</td>
+      </tr>
+      <tr>
+      <td><i>MEFV</i></td>
+      <td>Familial Mediterranean fever (FMF)</td>
+      <td>Autosomal recessive LoF or gene-dosage-dependent autosomal dominant GoF</td>
+      <td>Fever, serositis, rash, SAA amyloidosis</td>
+      <td>Neutrophils, monocytes, serosal and synovial fibroblasts</td>
+      </tr>
+      <tr class="group-row"><th colspan="5" scope="colgroup">Genetic Polymorphisms in Inflammasome Components and Human Infectious Diseases</th></tr>
+      <tr>
+      <th>INFECTIOUS AGENT/DISEASE</th>
+      <th>GENE</th>
+      <th>VARIANT ID</th>
+      <th>EFFECT ON INFLAMMASOME ACTIVATION</th>
+      <th>ASSOCIATION</th>
+      </tr>
+      <tr>
+      <td><i>Candida albicans</i> (recurrent vulvovaginal candidiasis)</td>
+      <td><i>NLRP3</i></td>
+      <td>rs74163773</td>
+      <td>Increased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td><i>Chlamydia trachomatis</i></td>
+      <td><i>NLRP3</i></td>
+      <td>rs12065526</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>HCV</td>
+      <td><i>NLRP3</i></td>
+      <td>rs1539019; rs35829419</td>
+      <td>Unknown; increased</td>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td rowspan="2">HIV-1</td>
+      <td><i>NLRP3</i></td>
+      <td>rs10754558</td>
+      <td>Increased</td>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td><i>IFI16</i></td>
+      <td>rs1417806</td>
+      <td>Increased</td>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td rowspan="2">HPV</td>
+      <td><i>NLRP1</i></td>
+      <td>rs11651270</td>
+      <td>Increased</td>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td><i>NLRP3</i></td>
+      <td>rs10754558</td>
+      <td>Increased</td>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td>HSV-2</td>
+      <td><i>IFI16</i></td>
+      <td>rs2276404</td>
+      <td>Increased</td>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td>HTLV</td>
+      <td><i>NLRP3</i></td>
+      <td>rs10754558</td>
+      <td>Increased</td>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td>Microbial infection in lungs</td>
+      <td><i>NLRC4</i></td>
+      <td>rs212704</td>
+      <td>Decreased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td><i>Mycobacterium leprae</i></td>
+      <td><i>NLRP1</i></td>
+      <td>rs2670660, rs12150220<br>rs2137722</td>
+      <td>Increased<br>(Haplotype)</td>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td rowspan="4"><i>Mycobacterium tuberculosis</i></td>
+      <td rowspan="2"><i>NLRP3</i></td>
+      <td>rs10754558</td>
+      <td>Increased</td>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td>rs10754558</td>
+      <td>Increased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td><i>CARD8</i></td>
+      <td>rs6509365</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td><i>NLRC4</i></td>
+      <td>rs385076</td>
+      <td>Decreased</td>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td><i>Plasmodium vivax</i></td>
+      <td><i>NLRP1</i></td>
+      <td>rs12150220</td>
+      <td>Increased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>Renal parenchymal infections</td>
+      <td><i>NLRP3</i></td>
+      <td>rs4612666</td>
+      <td>Increased</td>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td rowspan="2"><i>Streptococcus pneumoniae</i></td>
+      <td><i>NLRP1</i></td>
+      <td>rs11651270</td>
+      <td>Increased</td>
+      <td rowspan="2">Risk</td>
+      </tr>
+      <tr>
+      <td><i>CARD8</i></td>
+      <td>rs2043211</td>
+      <td>Increased</td>
+      </tr>
+      <tr>
+      <td rowspan="2"><i>Trypanosoma cruzi</i></td>
+      <td><i>NLRP1</i></td>
+      <td>rs11691270</td>
+      <td>Increased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td><i>CASP1</i></td>
+      <td>rs501192</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr class="group-row"><th colspan="5" scope="colgroup">Genetic Polymorphisms in Inflammasome Components and Autoimmune in Polygenic Autoinflammatory Diseases</th></tr>
+      <tr>
+      <td>Addison disease</td>
+      <td><i>NLRP1</i></td>
+      <td>rs12150220</td>
+      <td>Increased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td rowspan="3">Ankylosing spondylitis</td>
+      <td><i>NLRP3</i></td>
+      <td>rs4612666</td>
+      <td>Increased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td><i>MEFV</i></td>
+      <td>rs224204</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td><i>CARD8</i></td>
+      <td>rs2043211</td>
+      <td>Increased</td>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td rowspan="2">Autoimmune thyroiditis</td>
+      <td><i>NLRP1</i></td>
+      <td>rs12150220, rs2670660</td>
+      <td>Increased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td><i>AIM2</i></td>
+      <td>rs855873</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td rowspan="2">Behçet disease</td>
+      <td><i>AIM2</i></td>
+      <td>rs855873</td>
+      <td>Unknown</td>
+      <td rowspan="2">Risk</td>
+      </tr>
+      <tr>
+      <td><i>IFI16</i></td>
+      <td>rs6940</td>
+      <td>Decreased</td>
+      </tr>
+      <tr>
+      <td>Celiac disease</td>
+      <td><i>NLRP3</i></td>
+      <td>rs35829419</td>
+      <td>Increased</td>
+      <td>Protection; risk</td>
+      </tr>
+      <tr>
+      <td rowspan="10">IBD: Crohn’s disease (CD) and ulcerative colitis (UC)</td>
+      <td rowspan="6"><i>NLRP3</i></td>
+      <td rowspan="2">rs35829419</td>
+      <td>Increased</td>
+      <td>Risk (men)</td>
+      </tr>
+      <tr>
+      <td>Increased</td>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td>rs10754558</td>
+      <td>Increased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>rs10925019</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>rs4925648</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>rs4353135, rs55646866; rs4266924, rs6672995, rs10733113</td>
+      <td>Decreased; unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td><i>MEFV</i></td>
+      <td>rs182674, rs224217, rs224225, rs224224, rs224223, rs224222</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td rowspan="3"><i>CARD8</i></td>
+      <td rowspan="2">rs2043211</td>
+      <td rowspan="2">Increased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td>rs1972619</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>HS purpura</td>
+      <td><i>MEFV</i></td>
+      <td>rs3743930</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>Kawasaki disease</td>
+      <td><i>NLRP1</i></td>
+      <td>rs11651270, rs8079034, rs3744717, rs11078571, rs16954813, rs8079727</td>
+      <td>Increased (haplotype)</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td rowspan="3">Multiple sclerosis</td>
+      <td rowspan="2"><i>NLRP3</i></td>
+      <td>rs3806265, rs10754557</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>rs35829419</td>
+      <td>Increased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td><i>NLRC4</i></td>
+      <td>rs479333</td>
+      <td>Decreased</td>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td>PFAPA</td>
+      <td><i>CARD8</i></td>
+      <td>rs140826611</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td rowspan="5">Psoriasis</td>
+      <td><i>NLRP1</i></td>
+      <td>rs8079034</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td rowspan="2"><i>NLRP3</i></td>
+      <td>rs3806265, rs10754557</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>rs10733113</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td><i>CARD8</i></td>
+      <td>rs2043211</td>
+      <td>Increased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td><i>AIM2</i></td>
+      <td>rs2276405</td>
+      <td>Unknown</td>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td rowspan="3">Psoriatic JIA</td>
+      <td rowspan="2"><i>NLRP3</i></td>
+      <td>rs4353135</td>
+      <td>Decreased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>rs3806265</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td><i>MEFV</i></td>
+      <td>rs224204</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td rowspan="5">Rheumatoid arthritis</td>
+      <td><i>NLRP1</i></td>
+      <td>rs878329</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td rowspan="3"><i>NLRP3</i></td>
+      <td>rs35829419</td>
+      <td>Increased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>rs10754558</td>
+      <td>Increased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>rs10159239, rs4925648, rs4925659</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td><i>CASP5</i></td>
+      <td>rs9651713</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>SLE</td>
+      <td><i>NLRP1</i></td>
+      <td>rs12150220, rs2670660</td>
+      <td>Increased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>Systemic sclerosis</td>
+      <td><i>NLRP1</i></td>
+      <td>rs8182352</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td rowspan="3">Type 1 diabetes</td>
+      <td rowspan="2"><i>NLRP1</i></td>
+      <td>rs12150220</td>
+      <td>Increased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>rs2670660, rs11651270</td>
+      <td>Increased</td>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td><i>NLRP3</i></td>
+      <td>rs10754558</td>
+      <td>Increased</td>
+      <td>Protection</td>
+      </tr>
+      <tr>
+      <td rowspan="5">Vitiligo</td>
+      <td rowspan="5"><i>NLRP1</i></td>
+      <td>rs12150220</td>
+      <td>Increased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>rs2670660</td>
+      <td>Increased</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>rs8182352</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>rs6502867</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      <tr>
+      <td>rs1008588</td>
+      <td>Unknown</td>
+      <td>Risk</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Note: Mutated gene and respective syndrome name are reported for inflammasomopathies, as well as inheritance pattern and effect of mutations, clinical phenotype, and predominant disease effector cells. Inflammasome variants previously associated with infectious agents and/or diseases are briefly resumed from literature (<i>https://www.ncbi.nlm.nih.gov/pubmed</i>). Significantly associated polymorphisms were grouped according to the infectious agent/disease. Infectious agent or disease (in alphabetical order), gene name (gene), identification number of polymorphism (ID), resulting effect on inflammasome activation (“increased,” “decreased,” or “unknown”), cohort origin (cohort) and eventually specifications (severity, etc.), sample size (n), and type (case/control or cases only), association result (“risk” or “protection”), and respective reference are reported. Abbreviations: ANA, antinuclear antibodies; CNS, central nervous system; GoF, gain-of-function; HCV, hepatitis C virus; HIV, human immunodeficiency virus; HPV, human papillomavirus; HS, Henoch-Schönlein; HSV, herpes simplex virus; HTLV, human T-lymphotropic virus; IBD, inflammatory bowel disease; JIA, juvenile idiopathic arthritis; LoF, loss-of-function; MAS, macrophage activation syndrome; PFAPA, periodic fever with aphthous stomatitis, pharyngitis, and cervical adenitis; SAA, serum amyloid A; SLE, systemic lupus erythematosus. Source: Reproduced with permission from FP Fernandes et al: Inflammasome genetics and complex diseases: A comprehensive review. Eur J Hum Genet 28:1307, 2020.</p>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>For <i>MEFV</i> (FMF), the table prints <span class="book-as-printed">Autosomal recessive LoF or gene-dosage-dependent autosomal dominant GoF</span>; FMF-associated <i>MEFV</i> variants act as <strong>gain-of-function</strong> mutations in the pyrin inflammasome. For <i>Trypanosoma cruzi</i> (<i>NLRP1</i>), the table prints <span class="book-as-printed">rs11691270</span>; the reported missense variant is <strong>rs11651270</strong>.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/32601469/">Park et al., Nature Immunology 2020 (PMID 32601469)</a> · <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/29438387/">Clipman et al., PLoS One 2018 (PMID 29438387)</a>
+    </aside>
+    <div class="reveal" data-q="How can an intracellular pathogen that infects and kills a macrophage still be presented to activate antigen-specific T cells?">
+      <p>Infected macrophages frequently undergo <strong>apoptosis</strong>; dendritic cells recognize these infected, apoptotic macrophages, phagocytose them, and <strong>“cross-present”</strong> the macrophage-contained microbial antigens to T cells.</p>
+    </div>
+
+    <h3>Dendritic Cells</h3>
+    <p>Human DCs contain several subsets, including myeloid DCs and plasmacytoid DCs. The maturation of DCs is regulated through cell-to-cell contact and soluble factors, and DCs attract immune effectors through secretion of chemokines.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Myeloid DCs (TLR4)</h4>
+        <ul>
+          <li>Can differentiate into either macrophages-monocytes or tissue-specific DCs</li>
+          <li>Two types in Table 360-6: <em>interstitial</em> (lung, heart, kidney; strong IL-12 &amp; IL-10) and <em>Langerhans-derived</em> (skin epithelia, thymic medulla, lymph node T-cell zones; strong IL-12)</li>
+          <li>TLR4 expressed on monocytoid DCs</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Plasmacytoid DCs (TLR7–9)</h4>
+        <ul>
+          <li>Potent producers of TLR-7 dependent type I IFN (e.g., IFN-α) in response to free virus and virus-infected cells</li>
+          <li>Antiviral IFN-α activates NK cell killing of pathogen-infected cells and activates CD8 T cells to mature into antipathogen cytotoxic (killer) T cells</li>
+          <li>TLR7–9 expressed in plasmacytoid DCs</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>When DCs come in contact with bacterial products, viral proteins, or host proteins released as danger signals from distressed host cells (Fig. 360-2), infectious agent molecules bind to various TLRs and activate DCs to release cytokines and chemokines that drive cells of the innate immune system to become activated to respond to invading organisms, and recruit T and B cells of the adaptive immune system to respond.</p>
+    <p>Following contact with pathogens, both plasmacytoid and myeloid DCs produce chemokines that attract helper and cytotoxic T cells, B cells, polymorphonuclear cells, and naïve and memory T cells as well as regulatory T cells to ultimately dampen the immune response once the pathogen is controlled.</p>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Bridging Innate to Adaptive Immunity</p>
+      <p>TLR engagement on DCs upregulates <strong>MHC class II</strong>, <strong>B7-1 (CD80)</strong>, and <strong>B7-2 (CD86)</strong>, which enhance DC-specific antigen presentation and induce cytokine production. Thus, DCs are important bridges between early (innate) and later (adaptive) immunity.</p>
+    </aside>
+
+    <p>DCs also modulate and determine the types of immune responses induced by pathogens via the TLRs expressed on DCs (TLR7–9 in plasmacytoid DCs, TLR4 on monocytoid DCs) and via the TLR adapter proteins that are induced to associate with TLRs (Fig. 360-1, Table 360-1). In addition, other PRRs, such as C-type lectins, NLRs, and mannose receptors, upon ligation by pathogen products, activate cells of the adaptive immune system and, like TLR stimulation, by a variety of factors, determine the type and quality of the adaptive immune response that is triggered.</p>
+    <p class="w-note"><em>Printed cross-reference note:</em> <a href="#table-360-1">Table 360-1</a> catalogs leukocyte CD antigens (such as CD14, CD80, and CD86); TLRs and their ligands appear in <a href="#table-360-3">Table 360-3</a>.</p>
+
+    <div class="reveal" data-q="Which two key families of changes occur on a dendritic cell after TLR ligation to turn it into an effective bridge to naïve T cells?">
+      <p>First, it upregulates antigen-presentation and co-stimulatory surface molecules—<strong>MHC class II, B7-1 (CD80), and B7-2 (CD86)</strong>. Second, it secretes <strong>cytokines and chemokines</strong> (e.g., IFN-α from plasmacytoid DCs, IL-12/IL-10 from myeloid DCs) that recruit T, B, NK, and regulatory cells and shape the type of adaptive response triggered.</p>
+    </div>
+
+    <div class="table-block" id="table-360-6">
+      <p class="table-cap"><span class="t-label">Table 360-6</span><span class="t-title">Cells of the Innate Immune System and Their Major Roles in Triggering Adaptive Immunity</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th>CELL TYPE</th>
+      <th>MAJOR ROLE IN INNATE IMMUNITY</th>
+      <th>MAJOR ROLE IN ADAPTIVE IMMUNITY</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Macrophages</td>
+      <td>Phagocytose and kill bacteria; produce antimicrobial peptides; bind LPS; produce inflammatory cytokines</td>
+      <td>Produce IL-1 and TNF-α to upregulate lymphocyte adhesion molecules and chemokines to attract antigen-specific lymphocyte. Produce IL-12 to recruit T<sub>H</sub>1 T helper cell responses; upregulate co-stimulatory and MHC molecules to facilitate T and B lymphocyte recognition and activation. Macrophages and dendritic cells, after LPS signaling, upregulate co-stimulatory molecules B7-1 (CD80) and B7-2 (CD86) that are required for activation of pathogen-specific T cells. There are also Toll-like proteins on B cells and dendritic cells that, after LPS ligation, induce CD80 and CD86 on these cells for T-cell antigen presentation.</td>
+      </tr>
+      <tr>
+      <td>Plasmacytoid dendritic cells (DCs) of lymphoid lineage</td>
+      <td>Produce large amounts of interferon-α (IFN-α), which has antitumor and antiviral activity, and are found in T-cell zones of lymphoid organs; they circulate in blood</td>
+      <td>IFN-α is a potent activator of macrophage and mature DCs to phagocytose invading pathogens and present pathogen antigens to T and B cells.</td>
+      </tr>
+      <tr>
+      <td>Myeloid DCs are of two types: interstitial and Langerhans-derived</td>
+      <td>Interstitial DCs are strong producers of IL-12 and IL-10 and are located in T-cell zones of lymphoid organs, circulate in blood, and are present in the interstices of the lung, heart, and kidney; Langerhans DCs are strong producers of IL-12; are located in T-cell zones of lymph nodes, skin epithelia, and the thymic medulla; and circulate in blood</td>
+      <td>Interstitial DCs are potent activators of macrophage and mature DCs to phagocytose invading pathogens and present pathogen antigens to T and B cells.</td>
+      </tr>
+      <tr>
+      <td>ILC1 cells</td>
+      <td>Weakly cytotoxic, dependent on T-bet transcription factor, first line of defense against viruses and bacteria</td>
+      <td>Produce IFN-γ to recruit CD4 T<sub>H</sub>1 T cells</td>
+      </tr>
+      <tr>
+      <td>ILC2 cells</td>
+      <td>Mediate innate responses to parasites/helminths, repair damaged tissues by producing amphiregulin</td>
+      <td>Produce IL-4, IL-5, IL-13; recruit CD4 T<sub>H</sub>2 T cells</td>
+      </tr>
+      <tr>
+      <td>ILC3 cells</td>
+      <td>Innate immune response to extracellular bacteria and gut microbiome</td>
+      <td>Produce IL-22, IL-17, GM-CSF, lymphotoxin; recruit CD4 T<sub>H</sub>17 T cells</td>
+      </tr>
+      <tr>
+      <td>Lymphoid tissue inducer (LTi) cells</td>
+      <td>Critical for formation of secondary lymphoid tissue during embryogenesis</td>
+      <td>Produce lymphotoxin for lymph node and Peyer’s patch development in which adaptive immune responses occur</td>
+      </tr>
+      <tr>
+      <td>Natural killer (NK) cells</td>
+      <td>Kill foreign and host cells that have low levels of MHC+ self-peptides. Express NK receptors that inhibit NK function in the presence of high expression of self-MHC.</td>
+      <td>Produce TNF-α and IFN-γ, which recruit T<sub>H</sub>1 helper T-cell responses</td>
+      </tr>
+      <tr>
+      <td>NK-T cells</td>
+      <td>Lymphocytes with both T-cell and NK surface markers that recognize lipid antigens of intracellular bacteria such as <i>Mycobacterium tuberculosis</i> by CD1 molecules and kill host cells infected with intracellular bacteria</td>
+      <td>Produce IL-4 to recruit T<sub>H</sub>2 helper T-cell responses, IgG1 and IgE production</td>
+      </tr>
+      <tr>
+      <td>Neutrophils</td>
+      <td>Phagocytose and kill bacteria, produce antimicrobial peptides</td>
+      <td>Produce nitric oxide synthase and nitric oxide, which inhibit apoptosis in lymphocytes and can prolong adaptive immune responses</td>
+      </tr>
+      <tr>
+      <td>Eosinophils</td>
+      <td>Kill invading parasites</td>
+      <td>Produce IL-5, which recruits Ig-specific antibody responses</td>
+      </tr>
+      <tr>
+      <td>Mast cells and basophils</td>
+      <td>Release TNF-α, IL-6, and IFN-γ in response to a variety of bacterial PAMPs</td>
+      <td>Produce IL-4, which recruits T<sub>H</sub>2 helper T cell responses, and recruit IgG1- and IgE-specific antibody responses</td>
+      </tr>
+      <tr>
+      <td>Epithelial cells</td>
+      <td>Produce antimicrobial peptides; tissue-specific epithelia produce mediator of local innate immunity; e.g., lung epithelial cells produce surfactant proteins (proteins within the collectin family) that bind and promote clearance of lung-invading microbes</td>
+      <td>Produces TGF-β, which triggers IgA-specific antibody responses</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: GM-CSF, granulocyte-macrophage colony-stimulating factor; IL-4, IL-5, IL-6, IL-10, and IL-12, interleukin 4, 5, 6, 10, and 12, respectively; ILC, innate lymphoid cell; MHC, major histocompatibility complex: LPS, lipopolysaccharide; PAMP, pathogen-associated molecular patterns; TGF, transforming growth factor; T<sub>H</sub>, helper T cell; TNF-α, tumor necrosis factor-alpha. Source: Reproduced with permission from R Medzhitov, CA Janeway: Curr Opinion Immunol 9:4-9; 1997.</p>
+    </div>
+    <h3>Innate Lymphoid Cells</h3>
+    <p>ILCs are comprised of ILC1, ILC2, ILC3, lymphoid tissue inducer (LTi), and NK cells. ILC1, ILC2, ILC3, and LTi are primarily tissue resident cells. ILCs develop from a common lymphoid precursor in the bone marrow and then differentiate into one of five ILC types—ILC1, ILC2, ILC3, LTi, or NK cells—based on their development (Fig. 360-3A) and function (Fig. 360-3B).</p>
+
+    <div class="widget" id="w-ilc-matcher">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>ILC Lineage &amp; Adaptive Mirror Lab</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Compare all five ILC lineages (NK, ILC1, ILC2, ILC3, LTi) by transcription factor, secreted mediators, target threat, and adaptive T-cell counterpart (<a href="#fig-360-3">Figures 360-3A/B</a> &amp; Table 360-6).</p>
+      </div>
+    </div>
+
+    <div class="cards two">
+      <div class="card"><span class="tag">T-bet · Type 1</span><h4>NK Cells &amp; ILC1s</h4><p>NK cells and ILC1s depend on T-bet transcription factor for their development and function and produce IFN-γ. NK cells are innate analogues to CD8 cytotoxic T cells in that they both mediate granzyme and perforin-based cytotoxic cell activity. ILC1s mirror CD4 T<sub>H</sub>1 lymphocytes and react to intracellular pathogens such as viruses and to tumors.</p></div>
+      <div class="card"><span class="tag">GATA3 / RORα · Type 2</span><h4>ILC2s</h4><p>ILC2s are the analogues of T<sub>H</sub>2 CD4 T cells and are dependent on GATA3 and RORα factors and produce type 2 cytokines, such as IL-5 and IL-13. ILC2s respond to extracellular parasites and allergens.</p></div>
+      <div class="card"><span class="tag">RORγt · Type 3</span><h4>ILC3s</h4><p>ILC3s and LTi cells are dependent on transcription factor retinoic acid receptor-related orphan receptor γt (RORγt) and produce IL-17. ILC3s are analogues of CD4 T<sub>H</sub>17 lymphocytes and attack extracellular pathogens such as bacteria and fungi.</p></div>
+      <div class="card"><span class="tag">RORγt · Organogenesis</span><h4>Lymphoid Tissue Inducer (LTi)</h4><p>LTi cells are critical for the formation of lymph nodes and Peyer’s patches in gut during fetal development (Fig. 360-3B).</p></div>
+    </div>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Gut Microbiome Tolerance</p>
+      <p>In the intestine, a critical function of the immune system is not only to quickly respond to pathogens but also to ignore benign microorganisms or environmental antigens. Inability to prevent immune responses to the gut microbiome can be a factor in the cause of inflammatory bowel diseases (Chap. 337). In healthy individuals, a subset of RORγt+ ILCs, possibly ILC3s, stimulate naïve CD4 T cells to differentiate into peripheral Tregs that suppress immune responses to microbiome organisms.</p>
+    </aside>
+
+    <figure class="fig" id="fig-360-2">
+      <img src="../assets/img/ch360/fig360-2.png" alt="Branching lineage diagram starting from a stem cell giving rise to granulocytes (neutrophilic, eosinophilic, or basophilic), monocyte/macrophage, dendritic cell, and a lymphoid precursor that yields T cells, plasmacytoid dendritic cells, natural killer cells, and B cells, with arrows to labeled effector outputs. T cells divide into CD8+ cytotoxic T cells and CD4+ T cells, which differentiate into seven subsets labeled with transcription factors (GATA3, Bcl6, Tbet, GATA3, RORγt, PU 1, Fox3p), secreted cytokines (IL-13, IL-21, IFN-γ, IL-4/IL-5/IL-13, IL-17/IL-22, IL-9, IL-10/TGF-β), and downstream roles." width="1448" height="1708">
+      <figcaption><b>Figure 360-2</b> Model of immune effector cell development. Hematopoietic stem cells differentiate into T cells, antigen-presenting dendritic cells, natural killer cells, macrophages, granulocytes, or B cells. Foreign antigen is processed by dendritic cells, macrophages, and B cells, and peptide fragments of foreign antigen are presented to CD4+ and/or CD8+ T cells. CD8+ T-cell activation leads to induction of cytotoxic T lymphocyte (CTL) or killer T-cell generation, as well as induction of cytokine-producing CD8+ cytotoxic T cells. Granulocytes (neutrophils, eosinophils, or basophils) are effector cells of the innate immune system and mediate anti-infectious agent activity by cytokine production, infectious agent killing, or both. T<sub>H</sub>1 CD4+ T cells play an important role in defense against intracellular microbes and help in the generation of CD8+ cytotoxic T cells. T<sub>H</sub>2 CD4+ T cells producing interferon (IFN) γ or interleukin (IL) 4, IL-5, or IL-13 regulate Ig class switching and determine the type of antibody produced. T<sub>H</sub>17 cells secrete IL-17 and IL-22, T<sub>H</sub>9 cells secrete IL-9, and TFH13 cells secrete IL-4, IL-5, and IL-13. T<sub>H</sub>17 and T<sub>H</sub>9 CD4 T cells are linked to mediation of autoimmune disease, and TFH13 cells are linked to IgE-mediated anaphylaxis. CD4+ T regulatory cells produce IL-10 and transforming growth factor (TGF)-β and downregulate T- and B-cell responses once the microbe has been eliminated. Each of the types of CD4+ T cells are regulated by different transcription factors, and the key transcription factors are shown in the circles above each CD4+ T-cell type.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Follow the branching tree downward from the hematopoietic stem cell (top): innate granulocytes, monocyte/macrophage, and myeloid DCs split on the left, while the lymphoid precursor yields T cells, plasmacytoid DCs, NK cells, and B cells. Along the bottom row, read each CD4<sup>+</sup> T-cell subset vertically as a triad: <strong>master transcription factor</strong> (circle above) → <strong>signature cytokines</strong> → <strong>effector or disease role</strong>.</p>
+      </aside>
+      <aside class="beyond" data-kind="correction" data-label="Correction">
+        <p>The caption prints <span class="book-as-printed">T<sub>H</sub>2 CD4+ T cells producing interferon (IFN) γ or interleukin (IL) 4, IL-5, or IL-13</span>; <strong>IFN-γ</strong> is a hallmark <strong>T<sub>H</sub>1</strong> cytokine, whereas T<sub>H</sub>2 cells produce IL-4, IL-5, and IL-13. In the artwork itself, read cautiously: granulocytes are mislabeled <span class="book-as-printed">IFN-α antigen presentation</span>, the bottom labels <span class="book-as-printed">Cytotoxic T-cell responses</span> (under T<sub>FH</sub>/IL-21) and <span class="book-as-printed">B-cell affinity maturation in germinal centers</span> (under T<sub>H</sub>1/IFN-γ) appear transposed relative to the text and Table 360-7, and <span class="book-as-printed">Fox3p</span> should read <strong>FOXP3</strong>.</p>
+        <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/34943905/">Waśkiel-Burnat et al., Cells 2021 (PMID 34943905)</a> · <a class="source" href="https://www.ncbi.nlm.nih.gov/gene/50943">NCBI Gene: FOXP3 (50943)</a>
+      </aside>
+    </figure>
+
+    <p class="w-note">Table 360-7 is a searchable reference catalog of cytokines, receptors, sources, targets, and biologic activities (including chemokines). Filter by cytokine name, receptor (e.g., <em>gp130</em>, <em>common γ</em>, <em>CCR5</em>), or target cell.</p>
+    <div class="table-block" id="table-360-7">
+      <p class="table-cap"><span class="t-label">Table 360-7</span><span class="t-title">Cytokines and Cytokine Receptors</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th>CYTOKINE</th>
+      <th>RECEPTOR</th>
+      <th>CELL SOURCE</th>
+      <th>CELL TARGET</th>
+      <th>BIOLOGIC ACTIVITY</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>IL-1α, β</td>
+      <td>Type I IL-1r, type II IL-1r</td>
+      <td>Monocytes/macrophages, B cells, fibroblasts, most epithelial cells including thymic epithelium, endothelial cells</td>
+      <td>All cells</td>
+      <td>Upregulates adhesion molecule expression, neutrophil and macrophage emigration, mimics shock, fever, upregulates hepatic acute-phase protein production, facilitates hematopoiesis</td>
+      </tr>
+      <tr>
+      <td>IL-2</td>
+      <td>IL-2r α, β, common γ</td>
+      <td>T cells</td>
+      <td>T cells, B cells, NK cells, monocytes-macrophages</td>
+      <td>Promotes T-cell activation and proliferation, B-cell growth, NK-cell proliferation and activation, enhanced monocyte/macrophage cytolytic activity</td>
+      </tr>
+      <tr>
+      <td>IL-3</td>
+      <td>IL-3r, common β</td>
+      <td>T cells, NK cells, mast cells</td>
+      <td>Monocytes-macrophages, mast cells, eosinophils, bone marrow progenitors</td>
+      <td>Stimulates hematopoietic progenitors</td>
+      </tr>
+      <tr>
+      <td>IL-4</td>
+      <td>IL-4r α, common γ</td>
+      <td>T cells, mast cells, basophils</td>
+      <td>T cells, B cells, NK cells, monocytes-macrophages, neutrophils, eosinophils, endothelial cells, fibroblasts</td>
+      <td>Stimulates T<sub>H</sub>2 helper T-cell differentiation and proliferation; stimulates B-cell Ig class switch to IgG1 and IgE anti-inflammatory action on T cells, monocytes; produced by T follicular helper cells in B-cell germinal centers that stimulate B-cell maturation</td>
+      </tr>
+      <tr>
+      <td>IL-5</td>
+      <td>IL-5r α, common γ</td>
+      <td>T cells, mast cells, eosinophils</td>
+      <td>Eosinophils, basophils, murine B cells</td>
+      <td>Regulates eosinophil migration and activation</td>
+      </tr>
+      <tr>
+      <td>IL-6</td>
+      <td>IL-6r, gp130</td>
+      <td>Monocytes-macrophages, B cells, fibroblasts, most epithelium including thymic epithelium, endothelial cells</td>
+      <td>T cells, B cells, epithelial cells, hepatocytes, monocytes-macrophages</td>
+      <td>Induces acute-phase protein production, T- and B-cell differentiation and growth, myeloma cell growth, and osteoclast growth and activation</td>
+      </tr>
+      <tr>
+      <td>IL-7</td>
+      <td>IL-7r α, common γ</td>
+      <td>Bone marrow, thymic epithelial cells</td>
+      <td>T cells, B cells, bone marrow cells</td>
+      <td>Differentiates B-, T-, and NK-cell precursors, activates T and NK cells</td>
+      </tr>
+      <tr>
+      <td>IL-8</td>
+      <td>CXCR1, CXCR2</td>
+      <td>Monocytes-macrophages, T cells, neutrophils, fibroblasts, endothelial cells, epithelial cells</td>
+      <td>Neutrophils, T cells, monocytes-macrophages, endothelial cells, basophils</td>
+      <td>Induces neutrophil, monocyte, and T-cell migration, induces neutrophil adherence to endothelial cells and histamine release from basophils, and stimulates angiogenesis; suppresses proliferation of hepatic precursors</td>
+      </tr>
+      <tr>
+      <td>IL-9</td>
+      <td>IL-9r α, common γ</td>
+      <td>T cells</td>
+      <td>Bone marrow progenitors, B cells, T cells, mast cells</td>
+      <td>Induces mast cell proliferation and function, synergizes with IL-4 in IgG and IgE production and T-cell growth, activation, and differentiation</td>
+      </tr>
+      <tr>
+      <td>IL-10</td>
+      <td>IL-10r</td>
+      <td>Monocytes-macrophages, T cells, B cells, keratinocytes, mast cells</td>
+      <td>Monocytes-macrophages, T cells, B cells, NK cells, mast cells</td>
+      <td>Inhibits macrophage proinflammatory cytokine production, downregulates cytokine class II antigen and B7-1 and B7-2 expression, inhibits differentiation of T<sub>H</sub>1 helper T cells, inhibits NK cell function, stimulates mast cell proliferation and function, B-cell activation, and differentiation</td>
+      </tr>
+      <tr>
+      <td>IL-11</td>
+      <td>IL-11r α, gp130</td>
+      <td>Bone marrow stromal cells</td>
+      <td>Megakaryocytes, B cells, hepatocytes</td>
+      <td>Induces megakaryocyte colony formation and maturation, enhances antibody responses, stimulates acute-phase protein production</td>
+      </tr>
+      <tr>
+      <td>IL-12 (35-kDa and 40-kDa subunits)</td>
+      <td>IL-12r</td>
+      <td>Activated macrophages, dendritic cells, neutrophils</td>
+      <td>T cells, NK cells</td>
+      <td>Induces T<sub>H</sub>1 T helper cell formation and lymphokine-activated killer cell formation; increases CD8+ CTL cytolytic activity; ↓IL-17, ↑IFN-γ</td>
+      </tr>
+      <tr>
+      <td>IL-13</td>
+      <td>IL-13r/IL-4r α</td>
+      <td>T cells (T<sub>H</sub>2)</td>
+      <td>Monocytes-macrophages, B cells, endothelial cells, keratinocytes</td>
+      <td>Upregulates VCAM-1 and C-C chemokine expression on endothelial cells and B-cell activation and differentiation, and inhibits macrophage proinflammatory cytokine production</td>
+      </tr>
+      <tr>
+      <td>IL-14</td>
+      <td>Unknown</td>
+      <td>T cells</td>
+      <td>Normal and malignant B cells</td>
+      <td>Induces B-cell proliferation, inhibits antibody secretion, and expands selected B-cell subgroups</td>
+      </tr>
+      <tr>
+      <td>IL-15</td>
+      <td>IL-15r α, common γ, IL2r β</td>
+      <td>Monocytes-macrophages, epithelial cells, fibroblasts</td>
+      <td>T cells, NK cells</td>
+      <td>Promotes T-cell activation and proliferation, angiogenesis, and NK cells</td>
+      </tr>
+      <tr>
+      <td>IL-16</td>
+      <td>CD4</td>
+      <td>Mast cells, eosinophils, CD8+ T cells, respiratory epithelium</td>
+      <td>CD4+ T cells, monocytes-macrophages, eosinophils</td>
+      <td>Promotes chemoattraction of CD4+ T cells, monocytes, and eosinophils; inhibits HIV-1 replication; inhibits T-cell activation through CD3/T-cell receptor</td>
+      </tr>
+      <tr>
+      <td>IL-17</td>
+      <td>IL-17r</td>
+      <td>CD4+ T cells</td>
+      <td>Fibroblasts, endothelium, epithelium, macrophages</td>
+      <td>Enhances cytokine/chemokine secretion; promotes delayed-type reactions</td>
+      </tr>
+      <tr>
+      <td>IL-18</td>
+      <td>IL-18r (IL-1R-related protein)</td>
+      <td>Keratinocytes, macrophages</td>
+      <td>T cells, B cells, NK cells</td>
+      <td>Upregulates IFN-γ production, enhances NK cell cytotoxicity</td>
+      </tr>
+      <tr>
+      <td>IL-21</td>
+      <td>IL-δγ chain/IL-21R</td>
+      <td>CD4 T cells</td>
+      <td>NK cells</td>
+      <td>Downregulates NK cell–activating molecules, NKG2D/DAP10; produced by T follicular helper cells in B-cell germinal centers that stimulate B-cell maturation</td>
+      </tr>
+      <tr>
+      <td>IL-22</td>
+      <td>IL-22 R1/IL-10R2</td>
+      <td>DC, T cells</td>
+      <td>Epithelial cells</td>
+      <td>Innate responses against bacterial pathogens; promotes hepatocyte survival</td>
+      </tr>
+      <tr>
+      <td>IL-23</td>
+      <td>IL-12Rb1/IL23R</td>
+      <td>Macrophages, other cell types</td>
+      <td>T cells</td>
+      <td>Opposite effects of IL-12 (↑IL-17, ↑IFN-γ)</td>
+      </tr>
+      <tr>
+      <td>IL-24</td>
+      <td>IL-20R1/IL-20R2<br>IL-22R1/IL-20R2</td>
+      <td>Macrophages,<br>T<sub>H</sub>2 cells</td>
+      <td>Nonhematopoietic cells such as fibroblasts</td>
+      <td>Promotes wound healing</td>
+      </tr>
+      <tr>
+      <td>IL-25 (also called IL-17E)</td>
+      <td>IL-17RB</td>
+      <td>CD4 T cells, mast cells</td>
+      <td>Fibroblasts, endothelium, epithelium, macrophages</td>
+      <td>Proinflammatory; induces cytokine production</td>
+      </tr>
+      <tr>
+      <td>IL-26</td>
+      <td>IL-20R1/IL-10R2</td>
+      <td>T<sub>H</sub>1, T<sub>H</sub>17 T cells, synovial cells</td>
+      <td>Epithelial cells</td>
+      <td>Proinflammatory; induces cytokine production</td>
+      </tr>
+      <tr>
+      <td>IL-27</td>
+      <td>gp130t<br>wsx-1</td>
+      <td>Myeloid cells such as macrophages and DCs</td>
+      <td>T cells</td>
+      <td>Collaborates with other cytokines to activate T-cell differentiation</td>
+      </tr>
+      <tr>
+      <td>IL-28A (IFN-λ2)</td>
+      <td>IFN-λ receptor 1, IL-28Rα, IL-10Rβ</td>
+      <td>Myeloid lineage cells; epithelial cells</td>
+      <td>Epithelial cells</td>
+      <td>Enhanced clearance of viral infections</td>
+      </tr>
+      <tr>
+      <td>IL-28B (IFN-λ3)</td>
+      <td>IFN-λ receptor 1, IL-28Rα, IL-10Rβ</td>
+      <td>Myeloid lineage cells; epithelial cells</td>
+      <td>Epithelial cells</td>
+      <td>Enhanced clearance of viral infections</td>
+      </tr>
+      <tr>
+      <td>IL-29 (IFN-λ1)</td>
+      <td>IFN-λ receptor 1, IL-28Rα, IL-10Rβ</td>
+      <td>Myeloid lineage cells; epithelial cells</td>
+      <td>Epithelial cells</td>
+      <td>Enhanced clearance of viral infections</td>
+      </tr>
+      <tr>
+      <td>IL-30 (p28 of IL-27)</td>
+      <td>IL-27Rα;<br>gp130+wsx-1</td>
+      <td>Activated macrophages and DCs; epithelial malignancies</td>
+      <td>Monocytes</td>
+      <td>Anti-inflammatory cytokines; upregulation of breast and prostate cancer metastasis</td>
+      </tr>
+      <tr>
+      <td>IL-31</td>
+      <td>IL-31RA/<br>oncostatin MRβ</td>
+      <td>Eosinophils, CD4 T cells</td>
+      <td>Epithelial cells, monocytes</td>
+      <td>Pruritis, proinflammatory</td>
+      </tr>
+      <tr>
+      <td>IL-32 (NK4)</td>
+      <td>?</td>
+      <td>Monocytes, T cells, NK cells, epithelial cells</td>
+      <td>Monocytes, macrophages, bone marrow stroma</td>
+      <td>Angiogenesis, IL-2 production in bone marrow, proinflammatory</td>
+      </tr>
+      <tr>
+      <td>IL-33 (NF-HEV; IL-1 F11)</td>
+      <td>ST-2</td>
+      <td>Endothelial cells, epithelial cells, fibroblasts, mucosal epithelium</td>
+      <td>T cells, mast cells eosinophils, basophils, ILC2s</td>
+      <td>Alarmin cytokine, proinflammatory</td>
+      </tr>
+      <tr>
+      <td>IL-34 (C16of77)</td>
+      <td>CSF-1R, PTP-E, CD138</td>
+      <td>Neurons, Treg, myeloid cells</td>
+      <td></td>
+      <td>Anti-inflammatory myeloid cell proliferation</td>
+      </tr>
+      <tr>
+      <td>IL-35</td>
+      <td>IL-12Rβ2/<br>IL-12Rβ2, gp130/<br>gp130, IL-12Rb2/<br>gp130</td>
+      <td>Tregs, Bregs</td>
+      <td>Macrophages, T cells</td>
+      <td>Prevents T<sub>H</sub>1 and T<sub>H</sub>17 proliferation; induced Treg/Breg proliferation/anti-inflammatory</td>
+      </tr>
+      <tr>
+      <td>IL-36α<br>IL36β<br>IL36γ<br>IL36RA<br>(IL-1 F5)</td>
+      <td>IL-36R</td>
+      <td>Keratocytes<br>Mucosal epithelial cells<br>Monocytes-macrophages<br>Langerhans cells<br>CD4 T cells</td>
+      <td>Epithelial cells, macrophages, DCs, T cells, B cells, plasma cells</td>
+      <td>T<sub>H</sub> responses, proinflammatory</td>
+      </tr>
+      <tr>
+      <td>IL-38<br>IL-10 F10</td>
+      <td>IL-1R, IL-36R, IL-1RA PL1</td>
+      <td>Epithelial cells, B cells</td>
+      <td>Epithelial cells, macrophages, DCs, T cells, B cells, plasma cells</td>
+      <td>Blocks IL-36; anti-inflammatory</td>
+      </tr>
+      <tr>
+      <td>IL-39</td>
+      <td>?</td>
+      <td>Macrophages, DCs, B cells</td>
+      <td>Neutrophils</td>
+      <td>Proinflammatory</td>
+      </tr>
+      <tr>
+      <td>IL-40</td>
+      <td>?</td>
+      <td>B cells, bone marrow/stroma</td>
+      <td>B cells</td>
+      <td>Involved in IgA production, B-cell homeostasis and development</td>
+      </tr>
+      <tr>
+      <td>IFN-α</td>
+      <td>Type I interferon receptor</td>
+      <td>All cells</td>
+      <td>All cells</td>
+      <td>Promotes antiviral activity; stimulates T-cell, macrophage, and NK-cell activity; direct antitumor effects; upregulates MHC class I antigen expression; used therapeutically in viral and autoimmune conditions</td>
+      </tr>
+      <tr>
+      <td>IFN-β</td>
+      <td>Type I interferon receptor</td>
+      <td>All cells</td>
+      <td>All cells</td>
+      <td>Antiviral activity; stimulates T-cell, macrophage, and NK-cell activity; direct antitumor effects; upregulates MHC class I antigen expression; used therapeutically in viral and autoimmune conditions</td>
+      </tr>
+      <tr>
+      <td>IFN-γ</td>
+      <td>Type II interferon receptor</td>
+      <td>T cells, NK cells</td>
+      <td>All cells</td>
+      <td>Regulates macrophage and NK-cell activations; stimulates immunoglobulin secretion by B cells; induction of class II histocompatibility antigens; T<sub>H</sub>1 T-cell differentiation</td>
+      </tr>
+      <tr>
+      <td>TNF-α</td>
+      <td>TNFrI, TNFrII</td>
+      <td>Monocytes-macrophages, mast cells, basophils, eosinophils, NK cells, B cells, T cells, keratinocytes, fibroblasts, thymic epithelial cells</td>
+      <td>All cells except erythrocytes</td>
+      <td>Fever, anorexia, shock, capillary leak syndrome, enhanced leukocyte cytotoxicity, enhanced NK-cell function, acute phase protein synthesis, proinflammatory cytokine induction</td>
+      </tr>
+      <tr>
+      <td>TNF-β</td>
+      <td>TNFrI, TNFrII</td>
+      <td>T cells, B cells</td>
+      <td>All cells except erythrocytes</td>
+      <td>Cell cytotoxicity, lymph node and spleen development</td>
+      </tr>
+      <tr>
+      <td>LT-β</td>
+      <td>LTβR</td>
+      <td>T cells</td>
+      <td>All cells except erythrocytes</td>
+      <td>Cell cytotoxicity, normal lymph node development</td>
+      </tr>
+      <tr>
+      <td>G-CSF</td>
+      <td>G-CSFr; gp130</td>
+      <td>Monocytes-macrophages, fibroblasts, endothelial cells, thymic epithelial cells, stromal cells</td>
+      <td>Myeloid cells, endothelial cells</td>
+      <td>Regulates myelopoiesis; enhances survival and function of neutrophils; clinical use in reversing neutropenia after cytotoxic chemotherapy</td>
+      </tr>
+      <tr>
+      <td>GM-CSF</td>
+      <td>GM-CSFr, common β</td>
+      <td>T cells, monocytes-macrophages, fibroblasts, endothelial cells, thymic epithelial cells</td>
+      <td>Monocytes-macrophages, neutrophils, eosinophils, fibroblasts, endothelial cells</td>
+      <td>Regulates myelopoiesis; enhances macrophage bactericidal and tumoricidal activity; mediator of dendritic cell maturation and function; upregulates NK-cell function; clinical use in reversing neutropenia after cytotoxic chemotherapy</td>
+      </tr>
+      <tr>
+      <td>M-CSF</td>
+      <td>M-CSFr (<i>c-fms</i> protooncogene)</td>
+      <td>Fibroblasts, endothelial cells, monocytes-macrophages, T cells, B cells, epithelial cells including thymic epithelium</td>
+      <td>Monocytes-macrophages</td>
+      <td>Regulates monocyte-macrophage production and function</td>
+      </tr>
+      <tr>
+      <td>LIF</td>
+      <td>LIFr-α; gp130</td>
+      <td>Activated T cells, bone marrow stromal cells, thymic epithelium</td>
+      <td>Megakaryocytes, monocytes, hepatocytes, possibly lymphocyte subpopulations</td>
+      <td>Induces hepatic acute-phase protein production; stimulates macrophage differentiation; promotes growth of myeloma cells and hematopoietic progenitors; stimulates thrombopoiesis</td>
+      </tr>
+      <tr>
+      <td>OSM</td>
+      <td>OSMr; LIFr; gp130</td>
+      <td>Activated monocytes-macrophages and T cells, bone marrow stromal cells, some breast carcinoma cell lines, myeloma cells</td>
+      <td>Neurons, hepatocytes, monocytes-macrophages, adipocytes, alveolar epithelial cells, embryonic stem cells, melanocytes, endothelial cells, fibroblasts, myeloma cells</td>
+      <td>Induces hepatic acute-phase protein production; stimulates macrophage differentiation; promotes growth of myeloma cells and hematopoietic progenitors; stimulates thrombopoiesis; stimulates growth of Kaposi’s sarcoma cells</td>
+      </tr>
+      <tr>
+      <td>SCF</td>
+      <td>SCFr (<i>c-kit</i> protooncogene)</td>
+      <td>Bone marrow stromal cells and fibroblasts</td>
+      <td>Embryonic stem cells, myeloid and lymphoid precursors, mast cells</td>
+      <td>Stimulates hematopoietic progenitor cell growth, mast cell growth; promotes embryonic stem cell migration</td>
+      </tr>
+      <tr>
+      <td>TGF-β<br>(3 isoforms)</td>
+      <td>Type I, II, III TGF-β receptor</td>
+      <td>Most cell types</td>
+      <td>Most cell types</td>
+      <td>Downregulates T-cell, macrophage, and granulocyte responses; stimulates synthesis of matrix proteins; stimulates angiogenesis</td>
+      </tr>
+      <tr>
+      <td>Lymphotactin/<br>SCM-1</td>
+      <td>XCR1</td>
+      <td>NK cells, mast cells, double-negative thymocytes, activated CD8+ T cells</td>
+      <td>T cells, NK cells</td>
+      <td>Chemoattractant for lymphocytes; only known chemokine of C class</td>
+      </tr>
+      <tr>
+      <td>MCP-1</td>
+      <td>CCR2</td>
+      <td>Fibroblasts, smooth-muscle cells, activated PBMCs</td>
+      <td>Monocytes-macrophages, NK cells, memory T cells, basophils</td>
+      <td>Chemoattractant for monocytes, activated memory T cells, and NK cells; induces granule release from CD8+ T cells and NK cells; potent histamine-releasing factor for basophils; suppresses proliferation of hematopoietic precursors; regulates monocyte protease production</td>
+      </tr>
+      <tr>
+      <td>MCP-2</td>
+      <td>CCR1, CCR2</td>
+      <td>Fibroblasts, activated PBMCs</td>
+      <td>Monocytes-macrophages, T cells, eosinophils, basophils, NK cells</td>
+      <td>Chemoattractant for monocytes, memory and naïve T cells, eosinophils,? NK cells; activates basophils and eosinophils; regulates monocyte protease production</td>
+      </tr>
+      <tr>
+      <td>MCP-3</td>
+      <td>CCR1, CCR2</td>
+      <td>Fibroblasts, activated PBMCs</td>
+      <td>Monocytes-macrophages, T cells, eosinophils, basophils, NK cells, dendritic cells</td>
+      <td>Chemoattractant for monocytes, memory and naïve T cells, dendritic cells, eosinophils,? NK cells; activates basophils and eosinophils; regulates monocyte protease production</td>
+      </tr>
+      <tr>
+      <td>MCP-4</td>
+      <td>CCR2, CCR3</td>
+      <td>Lung, colon, small intestinal epithelial cells, activated endothelial cells</td>
+      <td>Monocytes-macrophages, T cells, eosinophils, basophils</td>
+      <td>Chemoattractant for monocytes, T cells, eosinophils, and basophils</td>
+      </tr>
+      <tr>
+      <td>Eotaxin</td>
+      <td>CCR3</td>
+      <td>Pulmonary epithelial cells, heart</td>
+      <td>Eosinophils, basophils</td>
+      <td>Potent chemoattractant for eosinophils and basophils; induces allergic airways disease; acts in concert with IL-5 to activate eosinophils; antibodies to eotaxin inhibit airway inflammation</td>
+      </tr>
+      <tr>
+      <td>TARC</td>
+      <td>CCR4</td>
+      <td>Thymus, dendritic cells, activated T cells</td>
+      <td>T cells, NK cells</td>
+      <td>Chemoattractant for T and NK cells</td>
+      </tr>
+      <tr>
+      <td>MDC</td>
+      <td>CCR4</td>
+      <td>Monocytes-macrophages, dendritic cells, thymus</td>
+      <td>Activated T cells</td>
+      <td>Chemoattractant for activated T cells; inhibits infection with T-cell tropic HIV-1</td>
+      </tr>
+      <tr>
+      <td>MIP-1α</td>
+      <td>CCR1, CCR5</td>
+      <td>Monocytes-macrophages, T cells</td>
+      <td>Monocytes-macrophages, T cells, dendritic cells, NK cells, eosinophils, basophils</td>
+      <td>Chemoattractant for monocytes, T cells, dendritic cells, and NK cells, and weak chemoattractant for eosinophils and basophils; activates NK-cell function; suppresses proliferation of hematopoietic precursors; necessary for myocarditis associated with coxsackievirus infection; inhibits infection with monocytotropic HIV-1</td>
+      </tr>
+      <tr>
+      <td>MIP-1β</td>
+      <td>CCR5</td>
+      <td>Monocytes-macrophages, T cells</td>
+      <td>Monocytes-macrophages, T cells, NK cells, dendritic cells</td>
+      <td>Chemoattractant for monocytes, T cells, and NK cells; activates NK-cell function; inhibits infection with monocytotropic HIV-1</td>
+      </tr>
+      <tr>
+      <td>RANTES</td>
+      <td>CCR1, CCR2, CCR5</td>
+      <td>Monocytes-macrophages, T cells, fibroblasts, eosinophils</td>
+      <td>Monocytes-macrophages, T cells, NK cells, dendritic cells, eosinophils, basophils</td>
+      <td>Chemoattractant for monocytes-macrophages, CD4+, CD45Ro+ T cells, CD8+ T cells, NK cells, eosinophils, and basophils; induces histamine release from basophils; inhibits infections with monocytotropic HIV-1</td>
+      </tr>
+      <tr>
+      <td>LARC/MIP-3α/<br>Exodus-1</td>
+      <td>CCR6</td>
+      <td>Dendritic cells, fetal liver cells, activated T cells</td>
+      <td>T cells, B cells</td>
+      <td>Chemoattractant for lymphocytes</td>
+      </tr>
+      <tr>
+      <td>ELC/MIP-3β</td>
+      <td>CCR7</td>
+      <td>Thymus, lymph node, appendix</td>
+      <td>Activated T cells and B cells</td>
+      <td>Chemoattractant for B and T cells; receptor upregulated on EBV-infected B cells and HSV-infected T cells</td>
+      </tr>
+      <tr>
+      <td>I-309/TCA-3</td>
+      <td>CCR8</td>
+      <td>Activated T cells</td>
+      <td>Monocytes-macrophages, T cells</td>
+      <td>Chemoattractant for monocytes; prevents glucocorticoid-induced apoptosis in some T-cell lines</td>
+      </tr>
+      <tr>
+      <td>SLC/TCA-4/<br>Exodus-2</td>
+      <td>CCR7</td>
+      <td>Thymic epithelial cells, lymph node, appendix, and spleen</td>
+      <td>T cells</td>
+      <td>Chemoattractant for T lymphocytes; inhibits hematopoiesis</td>
+      </tr>
+      <tr>
+      <td>DC-CK1/PARC</td>
+      <td>Unknown</td>
+      <td>Dendritic cells in secondary lymphoid tissues</td>
+      <td>Naïve T cells</td>
+      <td>May have a role in induction of immune responses</td>
+      </tr>
+      <tr>
+      <td>TECK</td>
+      <td>CCR9</td>
+      <td>Dendritic cells, thymus, liver, small intestine</td>
+      <td>T cells, monocytes-macrophages, dendritic cells</td>
+      <td>Thymic dendritic cell–derived cytokine, possibly involved in T-cell development</td>
+      </tr>
+      <tr>
+      <td>GRO-α/MGSA</td>
+      <td>CXCR2</td>
+      <td>Activated granulocytes, monocyte-macrophages, and epithelial cells</td>
+      <td>Neutrophils, epithelial cells,? endothelial cells</td>
+      <td>Neutrophil chemoattractant and activator; mitogenic for some melanoma cell lines; suppresses proliferation of hematopoietic precursors; angiogenic activity</td>
+      </tr>
+      <tr>
+      <td>GRO-β/MIP-2α</td>
+      <td>CXCR2</td>
+      <td>Activated granulocytes and monocyte-macrophages</td>
+      <td>Neutrophils and? endothelial cells</td>
+      <td>Neutrophil chemoattractant and activator; angiogenic activity</td>
+      </tr>
+      <tr>
+      <td>NAP-2</td>
+      <td>CXCR2</td>
+      <td>Platelets</td>
+      <td>Neutrophils, basophils</td>
+      <td>Derived from platelet basic protein; neutrophil chemoattractant and activator</td>
+      </tr>
+      <tr>
+      <td>IP-10</td>
+      <td>CXCR3</td>
+      <td>Monocytes-macrophages, T cells, fibroblasts, endothelial cells, epithelial cells</td>
+      <td>Activated T cells, tumor-infiltrating lymphocytes,? endothelial cells,? NK cells</td>
+      <td>IFN-γ-inducible protein that is a chemoattractant for T cells; suppresses proliferation of hematopoietic precursors</td>
+      </tr>
+      <tr>
+      <td>MIG</td>
+      <td>CXCR3</td>
+      <td>Monocytes-macrophages, T cells, fibroblasts</td>
+      <td>Activated T cells, tumor-infiltrating lymphocytes</td>
+      <td>IFN-γ-inducible protein that is a chemoattractant for T cells; suppresses proliferation of hematopoietic precursors</td>
+      </tr>
+      <tr>
+      <td>SDF-1</td>
+      <td>CXCR4</td>
+      <td>Fibroblasts</td>
+      <td>T cells, dendritic cells,? basophils,? endothelial cells</td>
+      <td>Low-potency, high-efficacy T-cell chemoattractant; required for B lymphocyte development; prevents infection of CD4+, CXCR4+ cells by T-cell tropic HIV-1</td>
+      </tr>
+      <tr>
+      <td>Fractalkine</td>
+      <td>CX3CR1</td>
+      <td>Activated endothelial cells</td>
+      <td>NK cells, T cells, monocytes-macrophages</td>
+      <td>Cell-surface chemokine/mucin hybrid molecule that functions as a chemoattractant, leukocyte activator, and cell adhesion molecule</td>
+      </tr>
+      <tr>
+      <td>PF-4</td>
+      <td>Unknown</td>
+      <td>Platelets, megakaryocytes</td>
+      <td>Fibroblasts, endothelial cells</td>
+      <td>Chemoattractant for fibroblasts; suppresses proliferation of hematopoietic precursors; inhibits endothelial cell proliferation and angiogenesis</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: B7-1, CD80; B7-2, CD86; Breg, regulatory B cells; CCR, CC-type chemokine receptor; CXCR, CXC-type chemokine receptor; DC, dendritic cell; DC-CK, dendritic cell chemokine; EBV, Epstein-Barr virus; ELC, EB11 ligand chemokine (MIP-1b); G-CSF, granulocyte colony-stimulating factor; GM-CSF, granulocyte-macrophage colony-stimulating factor; GRP, growth-related peptide; HSV, herpes simplex virus; IFN, interferon; Ig, immunoglobulin; IL, interleukin; IP-10, IFN-γ-inducible protein-10; LARC, liver- and activation-regulated chemokine; LIF, leukemia inhibitory factor; MCP, monocyte chemotactic protein; M-CSF, macrophage colony-stimulating factor; MDC, macrophage-derived chemokine; MGSA, melanoma growth-stimulating activity; MHC, major histocompatibility complex; MIG, monokine induced by IFN-γ; MIP, macrophage inflammatory protein; NAP, neutrophil-activating protein; NK, natural killer; OSM, oncostatin M; PARC, pulmonary- and activation-regulated chemokine; PBMC, peripheral blood mononuclear cells; PF, platelet factor; RANTES, regulated on activation, normally T cell–expressed and –secreted; SCF, stem cell factor; SDF, stromal cell–derived factor; SLC, secondary lymphoid tissue chemokine; TARC, thymus- and activation-regulated chemokine; TCA, T-cell activation protein; TECK, thymus-expressed chemokine; TGF, transforming growth factor; T<sub>H</sub>1 and T<sub>H</sub>2, helper T cell subsets; TNF, tumor necrosis factor; Treg, regulatory T cells; VCAM, vascular cell adhesion molecule. Sources: Data from JS Sundy et al: Appendix B, in Inflammation, Basic Principles and Clinical Correlates, 3rd ed. J Gallin, R Snyderman (eds). Philadelphia, Lippincott Williams and Wilkins, 1999; J Ye et al: Frontiers in Pharmacology 11; HM Lazear et al: Immunity 43:15, 2015; J Catalan-Dibene et al: J Interferon and Cytokine Research 38:423, 2018.</p>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The table prints IL-21 receptor as <span class="book-as-printed">IL-δγ chain/IL-21R</span> and IL-38 synonym as <span class="book-as-printed">IL-10 F10</span>; these refer to the <strong>common γ chain</strong> (<i>IL2RG</i> / IL-2Rγ) paired with IL-21R and to <strong>IL-1F10</strong> (<i>IL1F10</i>).</p>
+      <a class="source" href="https://www.ncbi.nlm.nih.gov/gene/3561">NCBI Gene: IL2RG (3561)</a> · <a class="source" href="https://www.ncbi.nlm.nih.gov/gene/84639">NCBI Gene: IL38 / IL1F10 (84639)</a>
+    </aside>
+    <h4>NK Cell Surface Markers, Killing Modes, &amp; Receptor Balance</h4>
+    <p>NK cells express surface receptors for the Fc portion of IgG (FcR) (CD16) and for NCAM-I (CD56), and many NK cells express T lineage markers, particularly CD2, CD7, and CD8, and proliferate in response to IL-2. NK cells arise in both bone marrow and thymic microenvironments.</p>
+
+    <div class="compare">
+      <div>
+        <h4>ADCC (Antibody-Dependent)</h4>
+        <p>ADCC is the binding of an opsonized (antibody-coated) target cell to an Fc receptor-bearing effector cell via the Fc region of antibody, resulting in target cell lysis.</p>
+      </div>
+      <div>
+        <h4>NK Cell Cytotoxicity (Antibody-Independent)</h4>
+        <p>NK cell cytotoxicity is the MHC-unrestricted, non-antibody-mediated killing of target cells, which are usually malignant cell types, transplanted foreign cells, or virus-infected cells. Thus, NK cell cytotoxicity may play an important role in immune surveillance and destruction of malignant and virus-infected host cells.</p>
+      </div>
+    </div>
+
+    <aside class="callout note">
+      <p class="callout-title">Clinical Correlation · Chédiak-Higashi Syndrome</p>
+      <p>NK cell hyporesponsiveness is also observed in patients with <i>Chédiak-Higashi syndrome</i>, an autosomal recessive disease associated with fusion of cytoplasmic granules and defective degranulation of neutrophil lysosomes.</p>
+    </aside>
+
+    <p>NK cells have a variety of surface receptors that have inhibitory or activating functions (Table 360-9). NK cell signaling is, therefore, a highly coordinated series of inhibiting and activating signals that prevent NK cells from responding to uninfected, nonmalignant self-cells; however, they are activated to attack malignant and virally infected cells (Fig. 360-4). Recent evidence suggests that NK cells, although not possessing rearranging immune recognition genes, may be able to mediate recall for NK cell responses to viruses and for immune responses such as contact hypersensitivity.</p>
+
+    <div class="cards two">
+      <div class="card"><span class="tag">Ig Superfamily</span><h4>KIRs (Killer Cell Ig-Like Receptors)</h4><p>Many have HLA class I ligands and carry either two (KIR2D) or three (KIR3D) extracellular immunoglobulin domains (D). Inhibitory KIRs have a long (L) cytoplasmic tail and immunoreceptor tyrosine-based inhibitory motif (ITIM) (KIRDL); activating KIRs have a short (S) cytoplasmic tail (KIRDS). NK cell inactivation by KIRs is a central mechanism to prevent damage to normal host cells. Genetic studies demonstrate association of KIRs with viral infection outcome, or outcomes in autoimmune or malignant diseases (Table 360-10).</p></div>
+      <div class="card"><span class="tag">Ig Superfamily</span><h4>NCRs (Natural Cytotoxicity Receptors)</h4><p>Include NKp46, NKp30, and NKp44. These receptors help to mediate NK cell activation against target cells. Their ligands on target cells comprise molecules of pathogens such as influenza, cytomegalovirus, and malaria, as well as host molecules expressed on tumor cells.</p></div>
+      <div class="card"><span class="tag">Hematopoietic Receptors</span><h4>SLAM Family Receptors</h4><p>Signaling lymphocytic activating molecule (SLAM) family receptors are expressed on hematopoietic cells, with SLAMF2 (CD48), SLAMF4 (2B4), and SLAMF7/CD2-like receptor activating cytotoxic cells (CRACCs) the most prominent on NK cells (Table 360-9).</p></div>
+      <div class="card"><span class="tag">CD3+ Invariant TCR-α</span><h4>NK T Cells</h4><p>Some NK cells express CD3 and invariant TCR-α chains and are termed <i>NK T cells</i>. TCRs of NK T cells recognize lipid molecules of intracellular bacteria when presented in the context of CD1 molecules on APCs. Upon activation, NK T cells secrete effector cytokines such as IL-4 and IFN-γ. This recognition of intracellular bacteria such as <i>Listeria monocytogenes</i> and <i>Mycobacterium tuberculosis</i> leads to induction of activation of DCs and is thought to be an important innate defense mechanism against these organisms.</p></div>
+    </div>
+
+    <div class="reveal" data-q="What structural feature distinguishes an inhibitory KIR from an activating KIR, and why does this matter for immune surveillance of virally infected or malignant cells?">
+      <p><strong>Cytoplasmic tail length and motif:</strong> inhibitory KIRs (<strong>KIRDL</strong>) have a <em>long</em> tail containing an immunoreceptor tyrosine-based inhibitory motif (<strong>ITIM</strong>) that binds self-HLA class I and prevents NK killing of normal host cells. Activating KIRs (<strong>KIRDS</strong>) have a <em>short</em> tail. When viruses or tumors reduce self-MHC class I, inhibitory KIR signaling drops and activating signals trigger lysis.</p>
+    </div>
+
+    <div class="table-block" id="table-360-8">
+      <p class="table-cap"><span class="t-label">Table 360-8</span><span class="t-title">CC, CXC<sub>1</sub>, CX<sub>3</sub>, C<sub>1</sub>, and XC Families of Chemokines and Chemokine Receptors</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th>CHEMOKINE RECEPTOR</th>
+      <th>CHEMOKINE LIGANDS</th>
+      <th>CELL TYPES</th>
+      <th>DISEASE CONNECTION</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>CCR1</td>
+      <td>CCL3 (MIP-1α), CCL5 (RANTES), CCL7 (MCP-3), CCL14 (HCC1)</td>
+      <td>T cells, monocytes, eosinophils, basophils</td>
+      <td>Rheumatoid arthritis, multiple sclerosis</td>
+      </tr>
+      <tr>
+      <td>CCR2</td>
+      <td>CCL2 (MCP-1), CCL8 (MCP-2), CCL7 (MCP-3), CCL13 (MCP-4), CCL16 (HCC4)</td>
+      <td>Monocytes, dendritic cells (immature), memory T cells</td>
+      <td>Atherosclerosis, rheumatoid arthritis, multiple sclerosis, resistance to intracellular pathogens, type 2 diabetes mellitus</td>
+      </tr>
+      <tr>
+      <td>CCR3</td>
+      <td>CCL11 (eotaxin), CCL13 (eotaxin-2), CCL7 (MCP-3), CCL5 (RANTES), CCL8 (MCP-2), CCL13 (MCP-4)</td>
+      <td>Eosinophils, basophils, mast cells, T<sub>H</sub>2, platelets</td>
+      <td>Allergic asthma and rhinitis</td>
+      </tr>
+      <tr>
+      <td>CCR4</td>
+      <td>CCL17 (TARC), CCL22 (MDC)</td>
+      <td>T cells (T<sub>H</sub>2), dendritic cells (mature), basophils, macrophages, platelets</td>
+      <td>Parasitic infection, graft rejection, T-cell homing to skin</td>
+      </tr>
+      <tr>
+      <td>CCR5</td>
+      <td>CCL3 (MIP-1α), CCL4 (MIP-1α), CCL5 (RANTES), CCL11 (eotaxin), CCL14 (HCC1), CCL16 (HCC4)</td>
+      <td>T cells, monocytes</td>
+      <td>HIV-1 co-receptor (T cell–tropic strains), transplant rejection</td>
+      </tr>
+      <tr>
+      <td>CCR6</td>
+      <td>CCL20 (MIP-3α, LARC)</td>
+      <td>T cells (T regulatory and memory), B cells, dendritic cells</td>
+      <td>Mucosal humoral immunity, allergic asthma, intestinal T-cell homing</td>
+      </tr>
+      <tr>
+      <td>CCR7</td>
+      <td>CCL19 (ELC), CCL21 (SLC)</td>
+      <td>T cells, dendritic cells (mature)</td>
+      <td>Transport of T cells and dendritic cells to lymph nodes, antigen presentation, and cellular immunity</td>
+      </tr>
+      <tr>
+      <td>CCR8</td>
+      <td>CCL1 (1309)</td>
+      <td>T cells (T<sub>H</sub>2), monocytes, dendritic cells</td>
+      <td>Dendritic cell migration to lymph node, type 2 cellular immunity, granuloma formation</td>
+      </tr>
+      <tr>
+      <td>CCR9</td>
+      <td>CCL25 (TECK)</td>
+      <td>T cells, IgA+ plasma cells</td>
+      <td>Homing of T cells and IgA+ plasma cells to the intestine, inflammatory bowel disease</td>
+      </tr>
+      <tr>
+      <td>CCR10</td>
+      <td>CCL27 (CTACK), CCL28 (MEC)</td>
+      <td>T cells</td>
+      <td>T-cell homing to intestine and skin</td>
+      </tr>
+      <tr>
+      <td>CXCR1</td>
+      <td>CXCL8 (interleukin-8), CXCL6 (GCP2)</td>
+      <td>Neutrophils, monocytes</td>
+      <td>Inflammatory lung disease, COPD</td>
+      </tr>
+      <tr>
+      <td>CXCR2</td>
+      <td>CXCL8, CXCL1 (GROα), CXCL2 (GROα), CXCL3 (GROα), CXCL5 (ENA-78), CXCL6</td>
+      <td>Neutrophils, monocytes, microvascular endothelial cells</td>
+      <td>Inflammatory lung disease, COPD, angiogenic for tumor growth</td>
+      </tr>
+      <tr>
+      <td>CXCR3-A</td>
+      <td>CXCL9 (MIG), CXCL10 (IP-10), CXCL11 (I-TAC)</td>
+      <td>Type 1 helper cells, mast cells, mesangial cells</td>
+      <td>Inflammatory skin disease, multiple sclerosis, transplant rejection</td>
+      </tr>
+      <tr>
+      <td>CXCR3-B</td>
+      <td>CXCL4 (PF4), CXCL9 (MIG), CXCL10 (IP-10), CXCL11 (I-TAC)</td>
+      <td>Microvascular endothelial cells, neoplastic cells</td>
+      <td>Angiostatic for tumor growth</td>
+      </tr>
+      <tr>
+      <td>CXCR4</td>
+      <td>CXCL12 (SDF-1)</td>
+      <td>Widely expressed</td>
+      <td>HIV-1 co-receptor (T cell–tropic), tumor metastases, hematopoiesis</td>
+      </tr>
+      <tr>
+      <td>CXCR5</td>
+      <td>CXCL13 (BCA-1)</td>
+      <td>B cells, follicular helper T cells</td>
+      <td>Formation of B-cell follicles</td>
+      </tr>
+      <tr>
+      <td>CXCR6</td>
+      <td>CXCL16 (SR-PSOX)</td>
+      <td>CD8+ T cells, natural killer cells, and memory CD4+ T cells</td>
+      <td>Inflammatory liver disease, atherosclerosis (CXCL16)</td>
+      </tr>
+      <tr>
+      <td>CX<sub>3</sub>CR1</td>
+      <td>CX3CL1 (fractalkine)</td>
+      <td>Macrophages, endothelial cells, smooth-muscle cells</td>
+      <td>Atherosclerosis</td>
+      </tr>
+      <tr>
+      <td>XCR1</td>
+      <td>XCL1 (lymphotactin), XCL2</td>
+      <td>T cells, natural killer cells</td>
+      <td>Rheumatoid arthritis, IgA nephropathy, tumor response</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: BCA-1, B-cell chemoattractant 1; COPD, chronic obstructive pulmonary disease; CTACK, cutaneous T cell–attracting chemokine; ELC, Epstein-Barr I1-ligand chemokine; ENA, epithelial cell–derived neutrophil-activating peptide; GCP, granulocyte chemotactic protein; GRO, growth-regulated oncogene; HCC, hemofiltrate chemokine; IP-10, interferon inducible 10; I-TAC, interferon-inducible T-cell alpha chemoattractant; LARC, liver- and activation-regulated chemokine; MCP, monocyte chemoattractant protein; MDC, macrophage-derived chemokine; MEC, mammary-enriched chemokine; MIG, monokine induced by interferon-γ; MIP, macrophage inflammatory protein; PF, platelet factor; SDF, stromal cell–derived factor; SLC, secondary lymphoid-tissue chemokine; SR-PSOX, scavenger receptor for phosphatidylserine-containing oxidized lipids; TARC, thymus- and activation-regulated chemokine; TECK, thymus-expressed chemokine; T<sub>H</sub>2, type 2 helper T cells. Source: From IF Charo, RM Ranshohoff: The many roles of chemokines and chemokine receptors in inflammation. N Engl J Med 354:610, 2006. Copyright © (2006) Massachusetts Medical Society. Reprinted with permission from Massachusetts Medical Society.</p>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>Four ligand labels contain printed errors: CCR3 lists <span class="book-as-printed">CCL13 (eotaxin-2)</span> (eotaxin-2 is <strong>CCL24</strong>; CCL13 is MCP-4); CCR5 lists <span class="book-as-printed">CCL4 (MIP-1α)</span> (CCL4 is <strong>MIP-1β</strong>); CCR8 lists <span class="book-as-printed">CCL1 (1309)</span> (<strong>I-309</strong>); and CXCR2 lists <span class="book-as-printed">CXCL2 (GROα), CXCL3 (GROα)</span> (<strong>GROβ</strong> and <strong>GROγ</strong>, respectively).</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/39851534/">Greenman et al., Cells 2025 (PMID 39851534)</a> · <a class="source" href="https://www.ncbi.nlm.nih.gov/gene/6351">NCBI Gene: CCL4</a> · <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/31121182/">Vila-Caballer et al., J Mol Cell Cardiol 2019 (PMID 31121182)</a> · <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/19274094/">Egesten et al., PLoS One 2009 (PMID 19274094)</a>
+    </aside>
+    <p>The receptors for the Fc portion of IgG (FcγRs) are present on NK cells, B cells, macrophages, neutrophils, and mast cells and mediate interactions of IgG with antibody-coated target cells, such as virally infected cells. Antibody-NK interaction via antibody Fc and NK cell FcR links the adaptive and innate immune systems and regulates the mediation of IgG antibody effector functions such as ADCC.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Activation FcγRs (ITAM)</h4>
+        <ul>
+          <li><strong>FcγRI (CD64)</strong>, <strong>FcγRIIa (CD32a)</strong>, and <strong>FcγRIIIa (CD16a)</strong></li>
+          <li>Characterized by an immunoreceptor tyrosine-based activating motif (<strong>ITAM</strong>) sequence</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Inhibitory FcγRs (ITIM)</h4>
+        <ul>
+          <li><strong>FcγRIIb (CD32b)</strong></li>
+          <li>Contains an immunoreceptor tyrosine-based inhibitory motif (<strong>ITIM</strong>) sequence</li>
+        </ul>
+      </div>
+    </div>
+    <p>There is evidence that dysregulation in IgG-FcγR interactions plays roles in arthritis, multiple sclerosis, and systemic lupus erythematosus.</p>
+
+    <div class="reveal" data-q="Which Fcγ receptor provides the inhibitory brake against excessive IgG-mediated effector activation, and what intracellular motif distinguishes it from FcγRI, FcγRIIa, and FcγRIIIa?">
+      <p><strong>FcγRIIb (CD32b)</strong> is the inhibitory receptor, carrying an immunoreceptor tyrosine-based inhibitory motif (<strong>ITIM</strong>). By contrast, activating FcγRs—<strong>FcγRI (CD64)</strong>, <strong>FcγRIIa (CD32a)</strong>, and <strong>FcγRIIIa (CD16a)</strong>—carry an immunoreceptor tyrosine-based activating motif (<strong>ITAM</strong>).</p>
+    </div>
+    <h3>Neutrophils, Eosinophils, and Basophils</h3>
+    <p>Granulocytes are present in nearly all forms of inflammation and are amplifiers and effectors of innate immune responses (Fig. 360-2). Unchecked accumulation and activation of granulocytes can lead to host tissue damage, as seen in neutrophil- and eosinophil-mediated <i>systemic necrotizing vasculitis</i>. Granulocytes are derived from stem cells in bone marrow. Each type of granulocyte (neutrophil, eosinophil, or basophil) is derived from a different subclass of progenitor cell that is stimulated to proliferate by colony-stimulating factors (Table 360-6). During terminal maturation of granulocytes, class-specific nuclear morphology and cytoplasmic granules appear that allow for histologic identification of granulocyte type.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Neutrophils (CD16a · CD35)">
+        <p>Neutrophils express Fc receptor IIIa for IgG (CD16a) as well as receptors for activated complement components (C3b or CD35). Upon interaction of neutrophils with antibody-coated (opsonized) bacteria or immune complexes, azurophilic granules (containing myeloperoxidase, lysozyme, elastase, and other enzymes) and specific granules (containing lactoferrin, lysozyme, collagenase, and other enzymes) are released, and microbicidal superoxide radicals (O<sub>2</sub><sup>–</sup>) are generated at the neutrophil surface. The generation of superoxide leads to inflammation by direct injury to tissue and by alteration of macromolecules such as collagen and DNA.</p>
+      </div>
+      <div class="tab" data-label="Eosinophils (Helminths · Dual Role)">
+        <p>Eosinophils are potent cytotoxic effector cells for various parasitic organisms. In <i>Nippostrongylus brasiliensis</i> helminth infection, eosinophils are important cytotoxic effector cells for removal of these parasites. Key to regulation of eosinophil cytotoxicity to <i>N. brasiliensis</i> worms are antigen-specific T helper cells that produce IL-4, thus providing an example of regulation of innate immune responses by adaptive immunity antigen-specific T cells. Intracytoplasmic contents of eosinophils, such as major basic protein, eosinophil cationic protein, and eosinophil-derived neurotoxin, are capable of directly damaging tissues and may be responsible in part for the organ system dysfunction in the <i>hypereosinophilic syndromes</i> (Chap. 67). Because the eosinophil granule contains anti-inflammatory types of enzymes (histaminase, arylsulfatase, phospholipase D), eosinophils may also downregulate or terminate ongoing inflammatory responses.</p>
+      </div>
+      <div class="tab" data-label="Basophils &amp; Mast Cells (IgE · C3a/C5a)">
+        <p>Basophils and tissue mast cells are potent reservoirs of cytokines such as IL-4 and can respond to bacteria and viruses with cytokine production through multiple TLRs expressed on their surface. Mast cells and basophils can also mediate antipathogen immunity through the binding of antibodies. This is a particularly important host defense mechanism against parasitic diseases. Basophils express high-affinity surface receptors for IgE (FcεRII) (CD23) and, upon cross-linking of basophil-bound IgE by antigen, can release histamine, eosinophil chemotactic factor of anaphylaxis, and neutral proteases—all mediators of allergic immediate (anaphylaxis) hypersensitivity responses.</p>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>The book prints <span class="book-as-printed">high-affinity surface receptors for IgE (FcεRII) (CD23)</span>; the high-affinity IgE receptor on basophils and mast cells is <strong>FcεRI</strong>, whereas <strong>FcεRII (CD23)</strong> is the <strong>low-affinity</strong> IgE receptor.</p>
+          <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/36737596/">McDonnell et al., Annual Review of Immunology 2023 (PMID 36737596)</a>
+        </aside>
+        <p>In addition, basophils express surface receptors for activated complement components (C3a, C5a), through which mediator release can be directly effected. Thus, basophils, like most cells of the immune system, can be activated in the service of host defense against pathogens, or they can be activated for mediator release and cause pathogenic responses in allergic and inflammatory diseases. For further discussion of tissue mast cells, see <a href="ch366-s1.html">Chap. 366</a>.</p>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-360-3">
+      <img src="../assets/img/ch360/fig360-3.png" alt="Two-panel schematic (Panel A, top; Panel B, bottom). Panel A shows ILC lineage differentiation from CLP through CILP to NKP (NK) and CHILP to LTiP (LTi) and ILCP (ILC1, ILC2, ILC3), with arrows labeled by transcription factors (NFIL3, ID2, TOX, TCF-1, ETS1, GATA3, PLZF, T-BET, EOMES, RUNX3, ROR α, Bci11B, ROR γT, AHR). Panel B maps NK and ILC1, ILC2, LTi, and ILC3 cells across columns titled Stimuli, Mediators, and Immune function to their activating stimuli, effector mediators (IFN-γ, granzymes, perforin; IL-4, IL-5, IL-13, IL-9, AREG; RANK, lymphotoxin, TNF, IL-17, IL-22; IL-22, IL-17, GM-CSF, lymphotoxin), and immune functions (Type 1 immunity, Type 2 immunity, formation of secondary lymphoid structures, Type 3 immunity)." width="1453" height="2232">
+      <figcaption><b>Figure 360-3</b> Development and function of innate lymphoid cells (ILCs). A. ILC development, mainly based on mouse ILC differentiation paths, is schematized. ILCs develop from common innate lymphoid progenitors (CILPs), which themselves differentiate from common lymphoid progenitors (CLPs). CILPs can differentiate into natural killer (NK) cell precursor (NKP) cells or into common helper innate lymphoid progenitors (CHILPs), which themselves give rise to lymphoid tissue inducer progenitors (LTiPs) and innate lymphoid cell precursors (ILCPs). LTiPs differentiate into lymphoid tissue inducers (LTis) and ILCPs into ILC1, ILC2, or ILC3. Each stage of differentiation is dependent on the expression of the indicated transcription factors: NFIL3 (nuclear factor IL-3 induced), Id2 (inhibitor of DNA binding 2), TOX (thymocyte selection-associated high mobility group box protein), TCF-1 (T-cell factor 1), ETS1 (avian erythroblastosis virus E26 homolog-1), GATA3 (GATA binding protein 3), PLZF (promyelocytic leukemia zinc finger), T-bet (T-box transcription factor), Eomes (eomesodermin), RUNX3 (runt-related transcription factor 3), RORα (RAR-related orphan receptor α), Bcl11b (B cell lymphoma/ leukemia 11B), RORγt (RAR-related orphan receptor γt), and AHR (Aryl hydrocarbon receptor). It has been shown in humans that ILC1 subsets may originate from precursors other than ILCPs, but the identity of these precursors remains unknown at this time. B. Some of the most well-known immune functions of each ILC subset are shown: NK cells and ILC1s react to intracellular pathogens, such as viruses, and to tumors; ILC2s respond to large extracellular parasites and allergens; ILC3s combat extracellular microbes, such as bacteria and fungi; and Lutes are involved in the formation of secondary lymphoid structures. For each ILC subset, effector molecules that can be produced upon activation are indicated AREG, amphiregulin; RANK, receptor activation of nuclear factor kB; RANK-L, RANK-ligand. (Reproduced with permission from E Vivier et al: Innate lymphoid cells: 10 years on. Cell 174:1054, 2018.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Start in <strong>Panel A (top)</strong> at the common lymphoid progenitor (CLP) and note the early branch point below CILP: <em>NKP</em> gives rise to cytotoxic NK cells (T-bet/Eomes), whereas <em>CHILP</em> splits into LTiP (→ LTi) and ILCP (→ ILC1, ILC2, ILC3). Then drop to <strong>Panel B (bottom)</strong> and read across each row from <em>Stimuli</em> → <em>Mediators</em> → <em>Immune function</em> to match each ILC subset to Type 1, Type 2, secondary lymphoid tissue formation, or Type 3 immunity. <em>Printed typo note:</em> in the caption, <span class="book-as-printed">Lutes</span> should read <strong>LTis</strong> (lymphoid tissue inducers); in Panel A, <span class="book-as-printed">Bci11B</span> should read <strong>Bcl11b</strong>.</p>
+      </aside>
+    </figure>
+
+    <div class="reveal" data-q="How can eosinophils both drive organ damage in hypereosinophilic syndromes and help terminate ongoing inflammation?">
+      <p>Their granules carry opposing sets of proteins: <strong>cytotoxic proteins</strong> (major basic protein, eosinophil cationic protein, eosinophil-derived neurotoxin) directly damage tissues, whereas <strong>anti-inflammatory enzymes</strong> (histaminase, arylsulfatase, phospholipase D) may downregulate or terminate ongoing inflammatory responses.</p>
+    </div>
+
+    <h3>The Complement System</h3>
+    <p>The complement system, an important soluble component of the innate immune system, is a series of plasma enzymes, regulatory proteins, and proteins that are activated in a cascading fashion, resulting in cell lysis. The series of enzymes of the complement system are <strong>serine proteases</strong>. There are four pathways of the complement system (Fig. 360-5):</p>
+
+    <div class="widget" id="w-complement-cascade">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Complement Pathway Convergence Circuit</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Trace the classic, MBL, and alternative initiating pathways as they converge on C3 and the terminal C5–C9 membrane attack complex.</p>
+      </div>
+    </div>
+
+    <div class="cards two">
+      <div class="card"><span class="tag">Immune Complexes</span><h4>Classic Activation Pathway</h4><p>Activated by antigen/antibody immune complexes binding to <strong>C1q</strong> (linking the innate and adaptive immune systems via specific antibody in the immune complex). Proceeds via C1, C4, and C2 to cleavage and activation of C3.</p></div>
+      <div class="card"><span class="tag">Terminal Mannose</span><h4>MBL Activation Pathway</h4><p>Activated by microbes with terminal mannose groups on the surface of bacteria and viruses. MBL (a serum collectin) substitutes MBL-associated serine proteases (<strong>MASPs</strong>) 1 and 2 for C1q, C1r, and C1s to activate C4.</p></div>
+      <div class="card"><span class="tag">Antibody-Independent</span><h4>Alternative Activation Pathway</h4><p>Activated by binding of C3 directly to pathogens (microbes) and “altered self” such as tumor cells. Proceeds via <strong>factor D, C3, and factor B</strong> to cleavage and activation of C3. In the renal glomerular inflammatory disease <strong>IgA nephropathy</strong>, IgA activates the alternative complement pathway and causes glomerular damage and decreased renal function.</p></div>
+      <div class="card"><span class="tag">Common Final Arm</span><h4>Terminal Pathway (MAC)</h4><p>The three pathways of complement activation all converge on the final common terminal pathway. C3 cleavage by each pathway results in activation of <strong>C5, C6, C7, C8, and C9</strong>, resulting in the membrane attack complex that physically inserts into the membranes of target cells or bacteria and lyses them.</p></div>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Three Functional Consequences of Complement Activation</p>
+      <p>C3 activation fragments, when bound to target surfaces such as bacteria and other foreign antigens, are critical for opsonization (coating by antibody and complement) in preparation for phagocytosis. Thus, complement activation is a critical component of innate immunity for responding to microbial infection. The functional consequences of complement activation by the three initiating pathways and the terminal pathway are shown in Fig. 360-5. In general, cleavage products of complement components:</p>
+      <ul>
+        <li>Facilitate microbe or damaged cell <strong>clearance</strong> (C1q, C4, C3)</li>
+        <li>Promote activation and enhancement of <strong>inflammation</strong> (anaphylatoxins, C3a, C5a)</li>
+        <li>Promote microbe or opsonized cell <strong>lysis</strong> (membrane attack complex)</li>
+      </ul>
+    </aside>
+
+    <div class="reveal" data-q="A renal biopsy reveals IgA nephropathy with complement-mediated glomerular injury. Which complement pathway does IgA trigger, and which proteins drive C3 cleavage in that arm compared with the classic pathway?">
+      <p>In IgA nephropathy, IgA activates the <strong>alternative complement pathway</strong> (antibody-independent on pathogens/altered self), which cleaves and activates C3 via <strong>factor D, C3, and factor B</strong>—in contrast to the classic pathway’s immune-complex binding to <strong>C1q</strong> and activation via <strong>C1, C4, and C2</strong>.</p>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 360 · Introduction to the Immune System">
+      [
+        {"q": "What are the three defining properties of the normal human immune system?", "a": "A highly diverse repertoire of antigen receptors, immune memory for rapid recall responses, and immunologic tolerance to avoid damage to self-tissues."},
+        {"q": "What defines <i>trained immunity</i>?", "a": "Epigenetic, transcriptional, and functional reprogramming of innate immune cells after a pathogen encounter, altering their response to a second challenge without rearranging antigen-receptor genes."},
+        {"q": "How do autoinflammatory diseases differ from autoimmune diseases?", "a": "Autoinflammatory disorders (e.g., hereditary periodic fevers) stem from innate inflammasome dysregulation without autoreactive B-cell activation; autoimmune diseases (e.g., SLE, RA) arise from overreactive adaptive T and B cells."},
+        {"q": "Why must PAMPs such as bacterial endotoxin be vital to pathogen virulence and survival?", "a": "So that pathogens cannot easily mutate those conserved structures to evade host germline-encoded pattern recognition receptors (PRRs)."},
+        {"q": "How does apoptosis differ from cell necrosis in its inflammatory consequence?", "a": "Apoptosis is caspase-mediated programmed cell death (e.g., via TNF receptors or CD95) that does not induce inordinate inflammation, whereas necrosis triggers inflammatory responses."},
+        {"q": "What is the role of autophagy in innate immunity against intracellular bacteria such as mycobacteria?", "a": "It is a lysosomal degradation pathway that promotes phagosome maturation and enhances MHC class II antigen presentation to CD4 T cells."},
+        {"q": "What distinguishes T-cell exhaustion from immunologic tolerance?", "a": "T-cell exhaustion occurs when persistent antigen (e.g., HIV-1, HCV, malignancy) disrupts memory T-cell function; tolerance is antigen nonresponsiveness induced centrally or peripherally (e.g., lacking APC co-stimulation)."},
+        {"q": "Which CD molecules form the B-cell co-receptor complex, and which binds Epstein-Barr virus?", "a": "CD19, CD21, and CD81 form the B-cell signal-transduction complex; CD21 (CR2) binds C3d, C3dg, iC3b, CD23, and serves as the Epstein-Barr virus receptor."},
+        {"q": "How do CD45RA and CD45RO distinguish T-cell subsets?", "a": "CD45RA (210, 220 kDa; contains exon 4) marks “naive” T cells and medullary thymocytes; CD45RO (180 kDa; no differentially spliced exons) marks “memory” T cells and cortical thymocytes."},
+        {"q": "What happens when CD80 (B7-1) or CD86 (B7-2) binds CD28 versus CD152 (CTLA-4)?", "a": "Signaling through CD28 co-stimulates T-cell activation (preventing anergy), whereas signaling through CD152 (CTLA-4) inhibits T-cell activation and proliferation."},
+        {"q": "Which CD molecule is the LPS receptor that works with TLR4, and which cells express it?", "a": "CD14 (53–55 kDa, LRG family), expressed on monocytes/macrophages and weakly on granulocytes (not myeloid progenitors), binds LPS transferred by LPS-binding protein."},
+        {"q": "What is the function of CD40–CD154 (CD40L) interaction?", "a": "It drives T-cell co-stimulation, B-cell activation, proliferation, and differentiation, germinal center formation, isotype switching, and rescue from apoptosis."},
+        {"q": "Name the three families of soluble or cell-associated PRR/adhesion molecules besides TLRs, RLRs, NLRs, and CLRs that opsonize bacteria and/or activate complement.", "a": "Collectins (including serum mannose-binding lectin [MBL]), pentraxins (C-reactive protein, serum amyloid P), and macrophage scavenger receptors."},
+        {"q": "Which TLRs reside in the endolysosome rather than the plasma membrane, and what ligands do they sense?", "a": "TLR3 (dsRNA), TLR7/human TLR8 (ssRNA), TLR9 (CpG-DNA), and TLR10 (unknown ligand)."},
+        {"q": "Which cytosolic RLRs distinguish short versus long viral dsRNA?", "a": "RIG-I recognizes short dsRNA and triphosphate dsRNA; MDA5 recognizes long dsRNA (e.g., Picornaviridae)."},
+        {"q": "What bacterial peptidoglycan motifs activate NOD1 and NOD2?", "a": "NOD1 senses iE-DAP (D-glutamyl-meso-diaminopimelic acid moiety); NOD2 senses MDP (muramyl dipeptide)."},
+        {"q": "Which TLR signals independently of MYD88, and which TLR engages both MYD88-dependent and MYD88-independent branches?", "a": "TLR3 signals strictly through TRIF without MYD88. TLR4 uses both MYD88/TIRAP and the MYD88-independent TRAM/TRIF pathway."},
+        {"q": "Which cytokines are proteolytically activated by the inflammasome?", "a": "IL-1β and IL-18, linking intracellular sensing of microbial products, cell stress, and crystals (e.g., monosodium urate) to inflammation."},
+        {"q": "Name the four inherited inflammasomopathies and their mutated genes listed in Table 360-5.", "a": "<i>NLRP1</i> (autoinflammation with arthritis and dyskeratosis), <i>NLRP3</i> (CAPS), <i>NLRC4</i> (AIFEC), and <i>MEFV</i> (familial Mediterranean fever)."},
+        {"q": "What is the circulating half-life of monocytes, and what are the specialized macrophages of lung, liver, bone, CNS, and synovium?", "a": "Half-life is 1–3 days; alveolar macrophages (lung), Kupffer cells (liver), osteoclasts (bone), microglia (CNS), and type A lining cells (synovium)."},
+        {"q": "How do dendritic cells initiate adaptive T-cell responses to intracellular pathogens infecting macrophages?", "a": "DCs phagocytose infected apoptotic macrophages and “cross-present” their microbial antigens to T cells."},
+        {"q": "Contrast the hallmark TLR profile and primary cytokine of plasmacytoid DCs versus myeloid DCs.", "a": "Plasmacytoid DCs express TLR7–9 and secrete high levels of antiviral IFN-α; myeloid DCs express TLR4 and strongly produce IL-12 (and IL-10 in interstitial DCs)."},
+        {"q": "Match ILC1, ILC2, ILC3, and NK cells to their master transcription factor and adaptive T-cell analogue.", "a": "NK (T-bet/Eomes) ↔ CD8 CTL; ILC1 (T-bet) ↔ T<sub>H</sub>1; ILC2 (GATA3/RORα) ↔ T<sub>H</sub>2; ILC3 (RORγt) ↔ T<sub>H</sub>17."},
+        {"q": "What unique developmental role do lymphoid tissue inducer (LTi) cells play?", "a": "Dependent on RORγt, LTi cells produce lymphotoxin to drive fetal formation of lymph nodes and Peyer’s patches."},
+        {"q": "How do RORγt+ ILCs (possibly ILC3s) help maintain intestinal tolerance to the gut microbiome?", "a": "They stimulate naïve CD4 T cells to differentiate into peripheral Tregs that suppress immune responses to commensal microbiome organisms."},
+        {"q": "What distinguishes inhibitory KIRs from activating KIRs structurally?", "a": "Inhibitory KIRs (KIRDL) have a long cytoplasmic tail containing an ITIM motif (HLA class I-mediated inhibition); activating KIRs (KIRDS) have a short cytoplasmic tail."},
+        {"q": "Name the three natural cytotoxicity receptors (NCRs) and three prominent NK-cell SLAM family receptors.", "a": "NCRs: NKp46, NKp30, NKp44. SLAM family: SLAMF2 (CD48), SLAMF4 (2B4), and SLAMF7 (CRACC)."},
+        {"q": "Which Fcγ receptors contain ITAM activating motifs versus an ITIM inhibitory motif?", "a": "Activating (ITAM): FcγRI (CD64), FcγRIIa (CD32a), and FcγRIIIa (CD16a). Inhibitory (ITIM): FcγRIIb (CD32b)."},
+        {"q": "Which chemokine receptors serve as co-receptors for HIV-1, and which chemokines block them?", "a": "CCR5 (monocytotropic; blocked by CCL3/MIP-1α, CCL4/MIP-1β, CCL5/RANTES) and CXCR4 (T cell–tropic; ligand CXCL12/SDF-1)."},
+        {"q": "What are the three major functional outcomes of complement activation and their key effectors?", "a": "Microbe/damaged cell clearance (C1q, C4, C3), inflammation via anaphylatoxins (C3a, C5a), and membrane lysis via the terminal membrane attack complex (C5–C9)."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 360 · Introduction to the Immune System">
+      [
+        {
+          "q": "An infant has a genetic defect completely abolishing MYD88 function. Which Toll-like receptor can still directly trigger nuclear transcription via its sole canonical adapter protein?",
+          "options": [
+            "TLR1/TLR2 heterodimer",
+            "TLR5",
+            "TLR3",
+            "TLR9"
+          ],
+          "answer": 2,
+          "explain": "Figure 360-1 emphasizes that all TLRs signal through MYD88 <i>except</i> TLR3, which binds endosomal dsRNA and signals exclusively through TRIF to induce IRF3 translocation and IFN-β. TLR1/2/6, TLR5, and TLR9 require MYD88."
+        },
+        {
+          "q": "A 6-year-old boy presents with recurrent episodes of fever, cold-induced urticaria, CNS inflammation, and bony overgrowth. Extensive testing shows elevated acute-phase reactants but negative autoantibodies and no autoreactive B cells. Which defect best explains his illness?",
+          "options": [
+            "Autosomal dominant gain-of-function mutation in <i>NLRP3</i>",
+            "Loss-of-function mutation in <i>DNASE1</i> impairing extracellular NET clearance",
+            "Loss of central thymic deletion of self-reactive CD4 T cells",
+            "Defective fusion of neutrophil cytoplasmic granules with impaired degranulation"
+          ],
+          "answer": 0,
+          "explain": "Cold-induced urticaria, fever, CNS inflammation, and bone overgrowth without autoantibodies define cryopyrin-associated periodic syndromes (CAPS), an inherited inflammasomopathy caused by autosomal dominant <i>NLRP3</i> gain-of-function (Table 360-5). <i>DNASE1</i> LoF causes autoimmune SLE (Table 360-4), defective thymic deletion disrupts adaptive tolerance, and defective granule fusion/degranulation describes Chédiak-Higashi syndrome."
+        },
+        {
+          "q": "A child with early-onset vasculopathy, chilblain-like skin lesions, and Aicardi-Goutières syndrome (AGS 1) is found to have a loss-of-function variant in a cytoplasmic enzyme that degrades retroviral/retrotransposon DNA. Which gene is mutated?",
+          "options": [
+            "<i>RNASEH2B</i>",
+            "<i>ADA2</i>",
+            "<i>IFIH1</i>",
+            "<i>TREX1</i>"
+          ],
+          "answer": 3,
+          "explain": "Per Table 360-4, <i>TREX1</i> LoF impairs clearance of cytoplasmic retroviral/retrotransposon DNA and causes AGS 1 (OMIM 225750), chilblain lupus, retinal vasculopathy with cerebral leukoencephalopathy, and SLE susceptibility. <i>RNASEH2B</i> causes AGS 2 (RNA-DNA hybrids), <i>ADA2</i> causes Sneddon syndrome/DADA2, and <i>IFIH1</i> (MDA5) GoF causes AGS 7 and Singleton-Merten syndrome 1."
+        },
+        {
+          "q": "A patient with gram-negative bacteremia develops septic shock driven by massive bacterial LPS signaling. Which sequence correctly links plasma LPS delivery to intracellular cytokine gene transcription?",
+          "options": [
+            "LPS → TLR3 (endosome) → TRIF alone → IRF3 → IFN-β",
+            "LPS → LPS-binding protein → CD14 → TLR4 → MYD88/TIRAP → IRAK/TRAF-6 → NF-κB",
+            "LPS → NOD2 (cytoplasm) → inflammasome → IL-18 cleavage only",
+            "LPS → Dectin-1 → CD21/CD81 → germinal center switch"
+          ],
+          "answer": 1,
+          "explain": "LPS-binding protein transfers bacterial LPS to macrophage CD14, which cooperates with plasma-membrane TLR4. TLR4 engages MYD88/TIRAP (driving IRAK/TRAF-6, MAPK, and NF-κB inflammatory cytokines/chemokines) as well as its MYD88-independent TRAM/TRIF arm (Fig. 360-1). TLR3 responds strictly to viral dsRNA via TRIF alone, and NOD2 recognizes bacterial MDP in the cytoplasm."
+        },
+        {
+          "q": "A tumor cell downregulates surface HLA class I molecules to evade CD8+ cytotoxic T-cell recognition. Which NK-cell receptor change explains why the tumor becomes susceptible to NK-cell lysis?",
+          "options": [
+            "Activation of CD32b (FcγRIIb) ITIM signaling",
+            "Engagement of CD152 (CTLA-4) by tumor CD80",
+            "Loss of inhibitory KIRDL (ITIM) signaling relative to activating receptors such as KIRDS and NCRs",
+            "Increased CD1d-mediated lipid antigen presentation to NKp46"
+          ],
+          "answer": 2,
+          "explain": "Normal host cells express high self-HLA class I, which binds long-tailed inhibitory KIRs (KIRDL, containing ITIMs) to restrain NK cells. When tumors lose HLA class I, inhibitory KIR signaling falls and activating receptors (e.g., short-tailed KIRDS, NCRs NKp46/NKp30/NKp44, SLAMs) tip the balance toward cytolysis. FcγRIIb is inhibitory (ITIM) and CTLA-4 inhibits T cells."
+        },
+        {
+          "q": "Which chemokine receptor is crucial for transporting mature dendritic cells and T cells into lymph nodes for antigen presentation, and what are its ligands?",
+          "options": [
+            "CCR3 — CCL11 (eotaxin)",
+            "CCR7 — CCL19 (ELC) and CCL21 (SLC)",
+            "CCR9 — CCL25 (TECK)",
+            "CXCR5 — CXCL13 (BCA-1)"
+          ],
+          "answer": 1,
+          "explain": "Table 360-8 identifies CCR7 (ligands CCL19/ELC and CCL21/SLC) as responsible for transport of T cells and mature DCs to lymph nodes for antigen presentation and cellular immunity. CCR3 recruits eosinophils/basophils/TH2 cells, CCR9 homes T cells and IgA+ plasma cells to the intestine, and CXCR5 forms B-cell follicles."
+        },
+        {
+          "q": "Which mouse-derived ILC developmental trajectory correctly accounts for the origin of lymphoid tissue inducer (LTi) cells responsible for fetal lymph node and Peyer’s patch organogenesis?",
+          "options": [
+            "CLP → CILP → CHILP → LTiP → LTi (RORγt-dependent)",
+            "CLP → CILP → NKP → LTi (Eomes-dependent)",
+            "CLP → CILP → CHILP → ILCP → LTi (T-bet-dependent)",
+            "Myeloid stem cell → interstitial DC → LTi (PU.1-dependent)"
+          ],
+          "answer": 0,
+          "explain": "Figure 360-3A maps CLP → CILP → CHILP → LTiP → LTi (requiring RORγt). NKP generates NK cells (T-bet/Eomes), whereas ILCP generates ILC1, ILC2, and ILC3—not LTi cells."
+        },
+        {
+          "q": "Which pairing of leukocyte surface antigen and biologic function is accurate according to Table 360-1?",
+          "options": [
+            "CD20 (B1) — plasma-cell–exclusive receptor for C3d and EBV",
+            "CD45RO — expressed on naive medullary thymocytes with exon 4 (A)",
+            "CD16a (FcγRIIIa) — inhibits ADCC through an ITIM sequence",
+            "CD1a–d — present lipid antigens of <i>M. leprae</i> and <i>M. tuberculosis</i> to TCRγδ T cells or NK T cells"
+          ],
+          "answer": 3,
+          "explain": "Table 360-1 groups CD1a–d as Ig-family molecules presenting lipid antigens of intracellular bacteria (e.g., <i>M. leprae</i>, <i>M. tuberculosis</i>) to TCRγδ T cells or NK T cells. CD20 is absent on plasma cells (and CD21, not CD20, is the C3d/EBV receptor), CD45RO marks memory T cells with no spliced exons (CD45RA contains exon 4), and CD16a is an <i>activating</i> (ITAM) FcγR mediating phagocytosis and ADCC."
+        },
+        {
+          "q": "In experimental <i>Nippostrongylus brasiliensis</i> helminth infection, efficient parasite clearance by eosinophils requires IL-4 produced by antigen-specific T helper cells. What immunologic principle does this illustrate?",
+          "options": [
+            "Innate PRRs bypassing T-cell help via crystallopathy activation",
+            "Complement anaphylatoxins replacing adaptive antibodies",
+            "Adaptive immunity (antigen-specific T cells) regulating an innate effector cell",
+            "Negative feedback termination of eosinophils by arylsulfatase and histaminase"
+          ],
+          "answer": 2,
+          "explain": "IL-4 from antigen-specific T helper cells regulating eosinophil cytotoxicity is explicitly highlighted as an example of <i>adaptive immunity regulating innate immune effector responses</i>. Histaminase, arylsulfatase, and phospholipase D are anti-inflammatory granule enzymes that help dampen ongoing inflammation rather than drive parasite killing."
+        },
+        {
+          "q": "A patient’s biopsy shows macrophages infected by an intracellular bacterium undergoing apoptosis. How do these infected cells still generate a robust adaptive T-cell response?",
+          "options": [
+            "Apoptotic macrophages release CD14 to directly bind naive T-cell TCRs",
+            "Dendritic cells phagocytose infected apoptotic macrophages and cross-present their antigens to T cells",
+            "Neutrophils phagocytose macrophages and undergo somatic BCR rearrangement",
+            "Apoptosis induces necrotizing inflammation that replaces the need for MHC molecules"
+          ],
+          "answer": 1,
+          "explain": "Macrophages infected with intracellular organisms frequently undergo apoptosis; DCs—the most potent classical APCs—recognize and phagocytose these infected apoptotic cells and cross-present their microbial antigens to T cells. Apoptosis avoids inordinate inflammation, unlike necrosis, and neutrophils do not rearrange BCR genes."
+        },
+        {
+          "q": "A newly recruited tissue-resident innate lymphocyte lacks rearranged TCR/BCR genes, depends on GATA3 and RORα, and secretes IL-5, IL-13, and amphiregulin during helminth infection. Which cell is it, and what is its adaptive counterpart?",
+          "options": [
+            "ILC1; CD4 T<sub>H</sub>1 cell",
+            "NK cell; CD8 cytotoxic T cell",
+            "ILC3; CD4 T<sub>H</sub>17 cell",
+            "ILC2; CD4 T<sub>H</sub>2 cell"
+          ],
+          "answer": 3,
+          "explain": "ILC2s rely on GATA3/RORα, secrete IL-4/IL-5/IL-13 (and amphiregulin for tissue repair per Table 360-6 and Fig. 360-3B), combat extracellular parasites and allergens, and mirror CD4 T<sub>H</sub>2 cells. ILC1/NK are T-bet–dependent Type 1 effectors, and ILC3s are RORγt-dependent Type 3 effectors."
+        },
+        {
+          "q": "Why do patients with acute gouty arthritis and patients with <i>NLRP1</i>-associated autoinflammation share a common downstream innate effector mechanism?",
+          "options": [
+            "Both activate the inflammasome to drive caspase-mediated IL-1β activation",
+            "Both require CD1-restricted lipid presentation to NK T cells",
+            "Both activate complement C1q via IgE immune complexes",
+            "Both rely on RIG-I recognition of short cytosolic dsRNA"
+          ],
+          "answer": 0,
+          "explain": "Monosodium urate crystals (a crystallopathy) and mutated NLRP proteins both activate cytoplasmic inflammasomes, triggering inflammatory caspases and IL-1β release. CD1 presents intracellular bacterial lipids (e.g., <i>M. tuberculosis</i>) to NK T cells, and RIG-I senses short viral dsRNA."
+        },
+        {
+          "q": "A healthy individual maintains tolerance to commensal gut bacteria despite constant mucosal exposure. Which innate-to-adaptive mechanism described in this section prevents pathologic intestinal inflammation?",
+          "options": [
+            "NK-cell killing of epithelial cells bearing intact self-MHC class I",
+            "RORγt+ ILCs (possibly ILC3s) driving naïve CD4 T cells into peripheral Tregs",
+            "Neutrophil superoxide release eliminating IgA+ plasma cells",
+            "Eosinophil major basic protein lysing commensal bacteria in Peyer’s patches"
+          ],
+          "answer": 1,
+          "explain": "In the healthy intestine, RORγt+ ILCs (possibly ILC3s) stimulate naïve CD4 T cells to differentiate into peripheral Tregs that suppress immune responses to the gut microbiome; failure of this regulation contributes to IBD (Chap. 337). High self-MHC class I <i>inhibits</i> NK cells rather than triggering killing."
+        },
+        {
+          "q": "During an acute viral infection, which dendritic cell subset serves as the premier TLR7–9–expressing source of antiviral IFN-α that activates both NK cells and CD8 cytotoxic T cells?",
+          "options": [
+            "Langerhans-derived myeloid DCs",
+            "Interstitial myeloid DCs of the kidney",
+            "Plasmacytoid dendritic cells",
+            "Follicular B-cell CD21+ stromal cells"
+          ],
+          "answer": 2,
+          "explain": "Plasmacytoid DCs express TLR7–9 and produce large amounts of type I IFN (IFN-α) in response to free virus and virus-infected cells, activating NK-cell killing and CD8 cytotoxic T-cell maturation. Myeloid DCs (interstitial and Langerhans-derived) strongly express TLR4 and produce IL-12 (and IL-10 for interstitial DCs)."
+        },
+        {
+          "q": "A 29-year-old man with IgA nephropathy presents with hematuria and progressive renal dysfunction. Which complement cascade is activated by IgA in his glomeruli, and which components drive C3 cleavage there?",
+          "options": [
+            "Alternative pathway — factor D, C3, and factor B",
+            "Classic pathway — C1q, C1r, and C1s",
+            "MBL pathway — MASPs 1 and 2",
+            "Terminal pathway — direct IgA cleavage of C9 without C3"
+          ],
+          "answer": 0,
+          "explain": "In IgA nephropathy, IgA activates the antibody-independent alternative complement pathway, which cleaves C3 via factor D, C3, and factor B. Immune complexes activate classic C1q/C1/C4/C2; terminal mannose activates MBL with MASP1/2; and the terminal pathway (C5–C9) requires prior C3 cleavage."
+        }
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

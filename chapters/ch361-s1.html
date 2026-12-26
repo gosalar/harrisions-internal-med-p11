@@ -1,0 +1,1340 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 361 · Mechanisms of Regulation and Dysregulation of the Immune System — Part 11</title>
+<meta name="description" content="Interactive guide to T- and B-cell immunoregulation, immune checkpoints, CAR T therapy, monogenic and acquired autoimmunity, monoclonal antibodies, and inflammaging (Harrison's Ch. 361).">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch361-s1.js"></script>
+<style>
+  #w-synapse-atlas .syn-mode,
+  #w-checkpoint-explorer .cp-filters,
+  #w-car-builder .car-tabs,
+  #w-monogenic-sorter .ms-cats,
+  #w-mab-matcher .mm-filters,
+  #w-aging-timeline .ag-stages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  #w-synapse-atlas .syn-pair-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 155px), 1fr));
+    gap: 8px;
+    margin-top: 10px;
+  }
+  #w-synapse-atlas .syn-pair-btn {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+    padding: 8px 10px;
+    min-height: 44px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    font-size: 13.5px;
+    text-align: left;
+    cursor: pointer;
+    min-width: 0;
+  }
+  #w-synapse-atlas .syn-pair-btn[aria-pressed="true"] {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    color: var(--ink);
+    font-weight: 600;
+  }
+  #w-synapse-atlas .syn-pair-btn small {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    color: var(--muted);
+    font-weight: 400;
+  }
+  #w-synapse-atlas .syn-pair-btn[data-pol="stim"] { border-left: 3px solid var(--good); }
+  #w-synapse-atlas .syn-pair-btn[data-pol="inhib"] { border-left: 3px solid var(--bad); }
+  #w-synapse-atlas .syn-pair-btn[data-pol="sig1"] { border-left: 3px solid var(--info); }
+
+  #w-checkpoint-explorer .cp-search {
+    width: 100%;
+    max-width: 340px;
+    min-height: 44px;
+    padding: 8px 12px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+  }
+  #w-checkpoint-explorer .cp-list {
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+    max-height: 290px;
+    overflow-y: auto;
+    border: 1px solid var(--line);
+    background: var(--surface);
+  }
+  #w-checkpoint-explorer .cp-list li {
+    display: grid;
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1.1fr) auto auto;
+    gap: 8px;
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--line);
+    font-size: 13.5px;
+    align-items: center;
+  }
+  #w-checkpoint-explorer .cp-list li:last-child { border-bottom: 0; }
+  #w-checkpoint-explorer .cp-tag {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    padding: 2px 6px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface-2);
+    color: var(--ink-soft);
+    white-space: nowrap;
+  }
+  @media (max-width: 640px) {
+    #w-checkpoint-explorer .cp-list li {
+      grid-template-columns: minmax(0, 1fr) auto;
+    }
+    #w-checkpoint-explorer .cp-list .cp-agent { grid-column: 1 / 2; color: var(--ink-soft); }
+    #w-checkpoint-explorer .cp-list .cp-tag { grid-column: 2 / 3; justify-self: end; }
+  }
+
+  #w-checkpoint-case .cc-step {
+    padding: 12px;
+    border: 1px solid var(--line);
+    background: var(--surface);
+    margin-bottom: 12px;
+  }
+  #w-checkpoint-case .cc-step:last-child { margin-bottom: 0; }
+  #w-checkpoint-case .cc-stem {
+    margin: 0 0 10px;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  #w-checkpoint-case .cc-opts {
+    display: grid;
+    gap: 8px;
+  }
+  #w-checkpoint-case .cc-opts button {
+    min-height: 44px;
+    padding: 10px 12px;
+    border: 1px solid var(--line-strong);
+    border-radius: var(--radius);
+    background: var(--surface);
+    color: var(--ink);
+    font: inherit;
+    font-size: 14px;
+    text-align: left;
+    cursor: pointer;
+  }
+  #w-checkpoint-case .cc-opts button[aria-pressed="true"] {
+    background: var(--accent-soft);
+    border-color: var(--accent);
+    font-weight: 600;
+  }
+
+  #w-monogenic-sorter .ms-card {
+    padding: 14px;
+    border: 1px solid var(--line-strong);
+    border-left: 4px solid var(--accent);
+    background: var(--surface);
+    margin-bottom: 12px;
+  }
+  #w-monogenic-sorter .ms-gene {
+    font-family: var(--font-display);
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 4px 0 6px;
+    color: var(--ink);
+  }
+  #w-monogenic-sorter .ms-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px;
+    margin-bottom: 8px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    color: var(--muted);
+  }
+  #w-monogenic-sorter .ms-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 10px;
+  }
+
+  #w-mab-matcher .mm-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 245px), 1fr));
+    gap: 10px;
+    margin-top: 10px;
+  }
+  #w-mab-matcher .mm-card {
+    padding: 12px;
+    border: 1px solid var(--line-strong);
+    border-top: 3px solid var(--accent);
+    background: var(--surface);
+    min-width: 0;
+  }
+  #w-mab-matcher .mm-card[data-kind="trap"] { border-top-color: var(--info); }
+  #w-mab-matcher .mm-card[data-kind="safety"] { border-top-color: var(--warn); }
+  #w-mab-matcher .mm-card h5 {
+    margin: 4px 0;
+    font-family: var(--font-display);
+    font-size: 1.02rem;
+    color: var(--ink);
+  }
+  #w-mab-matcher .mm-card p {
+    margin: 4px 0 0;
+    font-size: 13.5px;
+    line-height: 1.45;
+    color: var(--ink-soft);
+  }
+  #w-mab-matcher .mm-kicker {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+
+  #w-car-builder .car-specs {
+    display: grid;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  #w-car-builder .car-spec {
+    padding: 8px 10px;
+    border-left: 3px solid var(--line-strong);
+    background: var(--surface);
+    font-size: 14px;
+  }
+  #w-car-builder .car-spec strong {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    color: var(--muted);
+    margin-bottom: 2px;
+  }
+  #w-aging-timeline .ag-pills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 10px 0;
+  }
+  #w-aging-timeline .ag-panel {
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    background: var(--surface);
+    font-size: 14.5px;
+    line-height: 1.5;
+  }
+  #w-synapse-atlas .w-svg text,
+  #w-car-builder .w-svg text,
+  #w-aging-timeline .w-svg text {
+    fill: var(--ink);
+    font-family: var(--font-body);
+  }
+  #w-synapse-atlas .w-svg .svg-muted,
+  #w-car-builder .w-svg .svg-muted,
+  #w-aging-timeline .w-svg .svg-muted {
+    fill: var(--muted);
+    font-family: var(--font-mono);
+  }
+  #w-synapse-atlas .step-readout {
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-left: 3px solid var(--accent);
+    background: var(--surface);
+    margin-top: 10px;
+    font-size: 14.5px;
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body data-root=".." data-ch="361" data-section="ch361-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 361</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 1</span>
+    </p>
+    <h1>Mechanisms of Regulation and Dysregulation of the Immune System</h1>
+    <div class="folio-meta">
+      <span>Mechanisms of Regulation and Dysregulation of the Immune System</span>
+      <span>Barton F. Haynes, Kelly A. Cuttle, Anthony S. Fauci</span>
+      <span>60 min read</span>
+      <span>3 figures</span>
+      <span>5 tables</span>
+    </div>
+    <p class="folio-lede">Immune homeostasis sits on a narrow bridge between host defense and self-injury—both excessive activation and immune underactivity drive clinical disease. Understanding co-stimulatory checkpoints, engineered T cells, tolerance failures, and inflammaging lets an internist anticipate cancer immunotherapy toxicities, interpret autoantibodies, and select targeted biologics.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Distinguish central from peripheral tolerance mechanisms and predict the outcome of Signal 1 (peptide–MHC/TCR) with versus without Signal 2 (CD28–B7).</li>
+        <li>Compare the molecular attenuation pathways and clinical blockade mechanisms of CTLA-4, PD-1, and PD-L1, including immune-related adverse events (irAEs) and resistance.</li>
+        <li>Contrast conventional TCR-based redirection with chimeric antigen receptor (CAR) T-cell design (anti-CD19, NY-ESO, BCMA) and next-generation TRUCK strategies.</li>
+        <li>Classify monogenic immune-dysregulation syndromes (Table 361-1) and match targeted biologic modalities (Table 361-5) to their immune targets and autoimmune or malignant indications.</li>
+        <li>Explain the paradox of aging immunity (“inflammaging”), including thymic atrophy, adipocyte-derived cytokines, and age-linked severity of respiratory viral cytokine release syndromes.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>Balanced immunity (<em>immune homeostasis</em>) prevents infection and malignancy without triggering autoimmunity; paradoxically, immune underactivity can cause both immunodeficiency and autoimmunity.</li>
+        <li>T-cell fate requires Signal 1 (antigen/MHC) plus Signal 2 (CD28–B7); CTLA-4 outcompetes CD28 for B7-1/B7-2, whereas PD-1 recruits SHP2 to dephosphorylate CD28 and marks exhausted T cells.</li>
+        <li>Checkpoint blockade targets regulatory molecules on <em>host</em> T cells (and NK cells) rather than the tumor directly, inducing durable regressions (e.g., ~50% in melanoma with dual CTLA-4 + PD-1 blockade) at the cost of barrier-site and endocrine irAEs.</li>
+        <li>CAR T cells fuse an antibody scFv to intracellular CD3ζ (printed CD3z in Fig. 361-3) and co-stimulatory motifs (CD28 or 4-1BB), bypassing MHC restriction and achieving 70–90% complete response rates in B-cell malignancies.</li>
+        <li>Autoimmunity (~5% prevalence) arises from broken central or peripheral checkpoints—often Treg/FOXP3/CTLA-4 dysfunction—and can be treated by restoring tolerance via biologics or emerging CAR Treg therapy; aging couples innate/adaptive decline with adipocyte-driven thymic involution (~90% replaced after ~50 years).</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="definitions" data-toc="Definitions">
+    <h2>Definitions</h2>
+    <p class="w-note">Tap any specimen card below to flip between the term and Harrison’s exact definition. Switch tabs to move from core homeostasis concepts to tumor-immunity terminology.</p>
+    <div class="tabs">
+      <div class="tab" data-label="Homeostasis &amp; Tolerance">
+        <div class="flip-grid">
+          <div class="flip"><div class="front"><em>Anergy</em></div><div class="back">A reversible tolerance mechanism in which the T or B cell is in an unresponsive state following an antigen encounter but remains alive.</div></div>
+          <div class="flip"><div class="front"><em>Co-stimulation of T cells</em></div><div class="back">A secondary signal that T cells require for activation following presentation of peptide antigen by major histocompatibility complex (MHC) molecules to TCRs on either CD4 or CD8 T cells. A prime mediator of co-stimulation is the T cell CD28 molecule binding to B7-1 (CD80, CD86) on antigen-presenting cells.</div></div>
+          <div class="flip"><div class="front"><em>Cytokines</em></div><div class="back">Soluble proteins that interact with specific cellular receptors that are involved in the regulation of the growth and activation of immune cells and mediate normal and pathologic inflammatory and immune responses.</div></div>
+          <div class="flip"><div class="front"><em>Immune homeostasis</em></div><div class="back">Balanced protective immunity that does not overreact to pathogens and harm the host, and immunity that is not deficient and does not predispose the host to harmful infections or malignancies.</div></div>
+          <div class="flip"><div class="front"><em>T-cell exhaustion</em></div><div class="back">State of T cells when the persistence of antigen disrupts memory T-cell function, resulting in defects in memory T-cell responses. Most frequently occurs in malignancies and in chronic viral infections such as HIV-1 and hepatitis C.</div></div>
+          <div class="flip"><div class="front"><em>T regulatory cells (Tregs)</em></div><div class="back">CD4 or CD8 T cells regulated by the transcription factor FOXP3 that play roles in downmodulating B- and T-cell responses in peripheral lymphoid tissues to prevent deleterious immune activation that can lead to autoimmune diseases.</div></div>
+        </div>
+      </div>
+      <div class="tab" data-label="Tumor Immunity &amp; Therapy">
+        <div class="flip-grid">
+          <div class="flip"><div class="front"><em>Chimeric antigen receptor T cells (CAR T)</em></div><div class="back">Synthetic hybrid receptors created by recombinant techniques that combine an extracellular domain, usually derived from an antibody single-chain variable fragment (scFv), with intracellular signaling domains from activating co-stimulatory molecules (from endogenous T-cell receptors [TCRs], CD28, or 4-1BB) that allow for retargeting of T cells to antigens on malignant cells.</div></div>
+          <div class="flip"><div class="front"><em>Checkpoint inhibition therapy</em></div><div class="back">A form of cancer immunotherapy whereby antibodies against T-cell or antigen-presenting cell regulators of immune cell inhibition are used to activate cytotoxic T cells to kill tumor cells.</div></div>
+          <div class="flip"><div class="front"><em>Immunoediting</em></div><div class="back">Process of immunity selecting clones of cancer cells with reduced immunogenicities resulting in tumor escape.</div></div>
+          <div class="flip"><div class="front"><em>Natural killer cells</em></div><div class="back">Lymphocytes with cytotoxic potential for host cells with non-self-antigens, such as cells infected with pathogens or tumor cells expressing tumor-specific neoantigens.</div></div>
+          <div class="flip"><div class="front"><em>Tumor-infiltrating lymphocytes</em></div><div class="back">Lymphocytes that infiltrate tumors that may be in the exhausted state and upon which checkpoint inhibition therapy works.</div></div>
+          <div class="flip"><div class="front"><em>Tumor neoantigens</em></div><div class="back">Molecules in malignant cells that develop mutations that create non-self-antigens that are recognized by host T cells as non-self and against which tumor-infiltrating CD4 and CD8 T cells respond to reject the tumor.</div></div>
+        </div>
+      </div>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>In <em>Co-stimulation of T cells</em>, the book prints <span class="book-as-printed">binding to B7-1 (CD80, CD86) on antigen-presenting cells</span>; it should read <strong>B7-1 (CD80) and B7-2 (CD86)</strong>, as stated correctly later in this chapter and in Figure 361-1.</p>
+      <a class="source" href="https://www.cancer.gov/publications/dictionaries/cancer-terms/def/cd80">CD80 (B7-1), NCI Dictionary of Cancer Terms</a>
+    </aside>
+  </section>
+
+  <section class="sec" id="introduction" data-toc="Introduction">
+    <h2>Introduction</h2>
+    <aside class="callout key">
+      <p class="callout-title">Core Principle · Immune Homeostasis</p>
+      <p>Immune homeostasis is the maintenance of balanced immunity that protects the host and prevents dysregulated immunity that predisposes the host to immunodeficiency, autoimmunity, malignancy, or harmful immune responses to infectious agents.</p>
+    </aside>
+    <div class="compare">
+      <div>
+        <h4>Overactivity</h4>
+        <p>Overactivity of innate and adaptive immunity leads to autoimmunity and/or inflammatory diseases.</p>
+      </div>
+      <div>
+        <h4>Underactivity</h4>
+        <p>Underactivity of immune responses can lead to both immune deficiency and autoimmunity.</p>
+      </div>
+    </div>
+    <p>Disruption of immune homeostasis contributes either directly or indirectly to many forms of disease. Thus, a major goal of immunotherapy is to either maintain immune homeostasis or reestablish immune balance in diseases of immune dysregulation.</p>
+    <p>This is an important time in the study of the biology of the immune system. Remarkable opportunities for development of new treatments for immune-mediated and malignant diseases have been provided by five convergent advances:</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Platform</span><h4>High-Throughput Genome Sequencing</h4><p>Maps monogenic and polygenic determinants of immune dysregulation.</p></div>
+      <div class="card"><span class="tag">Platform</span><h4>Full Genome Transcriptome Analysis</h4><p>Profiles transcriptional states across lymphocyte subsets and exhaustion.</p></div>
+      <div class="card"><span class="tag">Platform</span><h4>Proteomics</h4><p>Defines protein signaling pathways and inflammatory mediators.</p></div>
+      <div class="card"><span class="tag">Platform</span><h4>Metabolomics</h4><p>Maps metabolic signatures governing immune-cell activation and exhaustion.</p></div>
+      <div class="card"><span class="tag">Ecosystem</span><h4>Human Microbiome</h4><p>Realization of the importance of the human microbiome to immune system homeostasis.</p></div>
+    </div>
+    <p>The emerging concept is that the immune system itself can be manipulated to be used as a therapeutic intervention for cancer and also can be safely manipulated for control of autoimmune disease. Moreover, new data are emerging that immune dysregulation is involved in the pathogenesis of diseases not traditionally thought of as immune-related, such as neurodegenerative diseases and atherosclerotic cardiovascular disease, and that the normal process of aging is associated with inflammatory processes.</p>
+    <p>Thus, a new frontier of medicine is to understand basic regulatory mechanisms of the innate and adaptive immune system with the goal of learning specific rules of immune system regulation, such that eventually the immune system can be “tuned” to safely stay in the zone of immune homeostasis and, at the same time, effectively protect against emerging and reemerging infectious diseases or eliminate malignancies as they arise. Moreover, when inflammatory or autoimmune diseases arise, effective strategies of immune regulation can be developed to safely treat them.</p>
+    <aside class="callout note">
+      <p class="callout-title">Chapter Roadmap</p>
+      <p>Thus, this chapter builds on <a href="ch360-s1.html">Chap. 360</a>, Introduction to the Immune System, to discuss T- and B-cell immunoregulation, to highlight recent successes in translating basic immunologic research into treatments of various hematopoietic and solid tumors, and to discuss mechanisms of immune dysregulation in autoimmunity and aging.</p>
+    </aside>
+    <div class="reveal" data-q="Can immune underactivity ever produce autoimmunity—not just infection or malignancy? Explain how that fits immune homeostasis.">
+      <p><strong>Yes.</strong> Underactivity of regulatory or clearance pathways (as shown later in Table 361-1 for Treg, recombinase, complement, or debris-clearance defects) breaks immune homeostasis, producing <strong>both</strong> immune deficiency and autoimmunity. Keeping immunity “tuned” inside the zone of balance prevents both extremes.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="mechanisms-of-regulation-of-t-cell" data-toc="T-Cell Activation">
+    <h2>Mechanisms of Regulation of T-cell Activation</h2>
+    <aside class="callout key">
+      <p class="callout-title">Key Rule · Two Signals &amp; Two Safeguards</p>
+      <p>Key roles of T cells are to respond to and eliminate cells bearing foreign antigens and to ignore cells expressing self-antigens. To respond to foreign antigens, stimulating cells must deliver an activating co-stimulating signal in addition to TCR ligation. To avoid responding to cells bearing self-antigens, T cells must also maintain immune tolerance.</p>
+    </aside>
+    <div class="compare">
+      <div>
+        <h4>Central T-Cell Tolerance</h4>
+        <p>Central T-cell tolerance is maintained by autoreactive T-cell deletion in the thymus.</p>
+      </div>
+      <div>
+        <h4>Peripheral T-Cell Tolerance</h4>
+        <p>Peripheral tolerance is either by cell apoptosis or anergy (cell intrinsic mechanisms), or maintained by extrinsic mechanism suppression by immune modulating cells such as regulatory T cells (Treg) (see section below, “Mechanisms of Immune Dysregulation in Autoimmune Disease”).</p>
+      </div>
+    </div>
+    <p>Thus, T-cell activation is an integral component of the adaptive immune response to pathogens as well as to tumor neoantigens.</p>
+    <div class="compare">
+      <div>
+        <h4>Signal 1 Alone (Peptide–MHC)</h4>
+        <p>One T-cell signal is delivered by antigen peptide presented in the context of MHC (<a href="ch360-s1.html">Chap. 360</a>). However, in the absence of a co-stimulating signal, the T cell will not be activated by peptide MHC alone but rather will become <dfn data-tip="A reversible tolerance state in which a live T or B cell remains unresponsive after encountering antigen.">anergic</dfn> or unresponsive.</p>
+      </div>
+      <div>
+        <h4>Signal 1 + Signal 2 (Co-stimulation)</h4>
+        <p>A second co-stimulatory signal is needed for T-cell activation, resulting in cytoskeletal remodeling, production of cytokines, and cell survival and differentiation.</p>
+      </div>
+    </div>
+    <p>In addition to the TCR/CD3 complex (<a href="ch360-s1.html">Chap. 360</a>), T cells express a complex array of co-stimulatory as well as inhibitory molecules that bind to their respective receptors on the surface of antigen-presenting cells (APCs) and orchestrate both initiation and control of T-cell activation to maintain immune homeostasis (Fig. 361-1, and see <a href="ch360-s1.html">Chap. 360</a>, Table 360-1). Of these, CD28, cytotoxic T lymphocyte antigen 4 (CTLA-4), and programmed cell death protein 1 (PD-1) and their ligands were among the first to be recognized to be central to control of T-cell activation.</p>
+    <aside class="callout def">
+      <p class="callout-title">The CD28 Ig Superfamily Subfamily</p>
+      <p>The CD28 molecule is a member of the immunoglobulin (Ig) superfamily and is the original member of a subfamily of co-stimulatory or inhibitory molecules on the surface of T cells that includes CTLA-4, inducible T-cell costimulator (ICOS), PD-1, T-cell immunoreceptor with Ig and ITIM domains (TIGIT), and B- and T-cell attenuator (BTLA) (Fig. 361-1). CD28 stimulates intracellular signaling through AKT and PI3 kinase, resulting in induction of NF-κB, AP-1, and NFAT, which are all critical for T-cell activation and differentiation (<a href="ch360-s1.html">Chap. 360</a>, Fig. 360-7). CTLA-4 and PD-1 are CD28 subfamily members that control T-cell activation by inhibiting the stimulating activity of CD28 and other T-cell co-stimulatory molecules.</p>
+    </aside>
+    <figure class="fig" id="fig-361-1">
+      <img src="../assets/img/ch361/fig361-1.png" alt="Two opposing cell membranes labeled &quot;T cell&quot; (blue, left) and &quot;APC, tumor, or other cells&quot; (green, right) connected across the interface by red, blue, and purple receptor–ligand shapes. Pairs drawn in red/purple are CD28–B7-2 (CD86)/B7-1 (CD80), TCR–MHC Class I or II, ICOS (CD278)–ICOS-L (CD275), OX40 (CD134)–OX40L (CD252), GITR (CD357)–GITRL, CD40–CD40L (CD154), 4-1BB (CD137; printed &quot;4-IBB&quot;)–4-1BBL (CD137L; printed &quot;4-IBBL&quot;), and DNAM-1(CD226)–CD155/CD112. Pairs drawn in blue/purple (or connecting to red ligands) are CTLA4 (CD152)–B7-2 (CD86)/B7-1 (CD80) (crossing lines with CD28), PD1 (CD279)–PD-L1 (CD274; printed &quot;PD-LI&quot;)/PD-L2 (CD273), TIM-3–Phosphatidylserine/Galectin-9, BTLA-4 (CD272)–HVEM, TIGIT–CD155/CD112 (crossing lines with DNAM-1), and LAG-3 (CD223)–MHC Class II." width="875" height="731">
+      <figcaption><b>Figure 361-1</b> Regulatory stimulating or inhibiting molecules on T cells or antigen-presenting cells (APCs), tumor cells, or other cells.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Scan top to bottom across the synapse between the T cell (left) and the APC, tumor, or other cell (right): red T-cell receptors drive activation (CD28, TCR, ICOS, OX40, GITR, CD40, 4-1BB, DNAM-1), whereas blue receptors inhibit (CTLA4, PD1, TIM-3, BTLA-4, TIGIT, LAG-3). Notice the <strong>crossing lines</strong> where an inhibitory and activating receptor compete for the same ligands: CTLA4 vs CD28 on B7-1/B7-2, and TIGIT vs DNAM-1 on CD155/CD112.</p>
+      </aside>
+    </figure>
+
+    <div class="widget" id="w-synapse-atlas">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Synapse Atlas</span>
+        <h4>Interactive T-Cell Receptor–Ligand &amp; Checkpoint Blockade Simulator</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Inspect the receptor–ligand pairs shown in Figure 361-1, then step through the CTLA-4 and PD-1 attenuation and blockade states from Figure 361-2B.</p>
+      </div>
+    </div>
+
+    <div class="compare">
+      <div>
+        <h4>CTLA-4 (Negative Regulator)</h4>
+        <p>CTLA-4 is a key negative regulator of T-cell activation that downmodulates the T-cell response to antigen by interaction with its ligands, B7-1 and B7-2, to control unchecked T-cell proliferation. CTLA-4 is upregulated following TCR engagement with MHC/peptide, thus dampening TCR signaling by competing with CD28 binding to B7 ligands (B7-1 [CD80] and B7-2 [CD86]) on APCs by virtue of higher affinity of CTLA-4 for B7 ligands. In this manner, T cells respond to foreign antigen but are prevented from damaging host tissues due to overexuberant responses (Fig. 361-2A). CTLA-4 thus mediates its dampening effect on T-cell activation by competing with T-cell CD28 binding to B7 receptors, as well as through the suppressive effect of CTLA-4-positive Tregs. The human <i>CTLA4</i> gene is just one of several genes in which monogenetic mutations are associated with decreased Treg function and autoimmune syndromes (Table 361-1).</p>
+      </div>
+      <div>
+        <h4>PD-1 (Inhibitory &amp; Exhaustion Marker)</h4>
+        <p>PD-1 is also a major inhibitory molecule of T-cell activation by interaction with its ligands PD-L1 and PD-L2 on APCs (Fig. 361-1). While initially thought to be a cell death receptor, PD-1 is expressed upon activation of T and B cells and is also a marker of T follicular helper CD4+ T cells in B-cell germinal centers. PD-1 acts to dampen T-cell activation by dephosphorylation of CD28 via the Src homology region 2–containing protein tyrosine phosphatase 2 (SHP2).</p>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Double-Edged Role · T-Cell Exhaustion</p>
+      <p>Although a marker of immune cell activation, PD-1 is also a marker for exhausted T cells. T-cell exhaustion is an important mechanism of maintaining immune homeostasis and preventing host tissue T-cell damage, but also leads to immune dysfunction in the setting of chronic antigenic stimulation such as occurs in chronic viral diseases (HIV-1, hepatitis C) and in cancer. Chronic viral diseases and tumors lead to transcriptional and metabolic signatures that define the exhausted T-cell state. T-cell exhaustion has been a major roadblock to overcome for successful cancer immunotherapy.</p>
+    </aside>
+
+    <figure class="fig" id="fig-361-2">
+      <img src="../assets/img/ch361/fig361-2.png" alt="Two-panel schematic (A and B). Panel A shows an APC membrane opposing a T-cell membrane: CTLA4 has a flat-headed bar labeled &quot;Competitive inhibition&quot; pointing to CD28 (bound to B7-1/B7-2, printed &quot;P7-2&quot; in the artwork), TCR binds pMHC, and PD-1 binds PD-L1/PD-L2. Intracellular arrows show CD28 pointing to &quot;PI3K and AKT signaling,&quot; TCR pointing to &quot;Ca²⁺ and MAPK signaling,&quot; SHP2 at PD-1 with flat-headed inhibitory bars to TCR and CD28, and blue flat-headed inhibitory bars from CTLA4 (&quot;Cell intrinsic signaling?&quot;) and PD-1 (&quot;Other signaling?&quot;). Panel B shows two horizontal three-step rows headed &quot;Activation,&quot; &quot;Attenuation,&quot; and &quot;Therapy&quot;: top row, T cell with APC (Activation: TCR–pMHC and CD28–B7-1/B7-2; Attenuation: CTLA4 bound to B7-1/B7-2; Therapy: anti-CTLA4 bound to CTLA4 with CD28 bound to B7-1/B7-2 and T cell labeled &quot;Enhanced effector activity&quot;); bottom row, T cell with Tumor cell (Activation: TCR–pMHC and unbound PD-1; Attenuation: PD-1 bound to PD-L1; Therapy: anti-PD-1 bound to PD-1 and anti-PD-L1 bound to PD-L1, with T cell labeled &quot;Enhanced effector activity&quot;)." width="1502" height="552">
+      <figcaption><b>Figure 361-2</b> Molecular mechanisms of CTLA-4 and PD-1 attenuation of T-cell activation and schematic of the molecular mechanisms of action of CTLA-4 and PD-1 blockade. A. Schematic of the molecular interactions and downstream signaling induced by ligation of CTLA-4 and PD-1 by their respective ligands. The possibility of additional downstream cell-intrinsic signaling mechanisms is highlighted for both CTLA-4 and PD-1. B. The stepwise progression of T-cell activation, attenuation by normal regulatory mechanisms, and release of such negative regulation by therapeutic intervention using anti-CTLA-4 or anti-PD-1 antibodies is outlined. (Reprinted from Cancer Discovery, 2018,8/9, 1069–1086, SC Wei et al: Fundamental Mechanisms of Immune Checkpoint Blockade Therapy, with permission from AACR.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p><strong>Panel A</strong> maps intracellular control: CD28 drives PI3K/AKT and TCR drives Ca²⁺/MAPK; CTLA4 competitively blocks CD28 from B7-1/B7-2, while PD-1 recruits SHP2 to directly blunt TCR and CD28 signaling (with “?” bars noting possible additional cell-intrinsic signals). <strong>Panel B</strong> contrasts <em>where</em> blockade acts: anti-CTLA4 restores CD28–B7 binding at the <strong>APC</strong>, whereas anti-PD-1 and anti-PD-L1 interrupt PD-1–PD-L1 ligation at the <strong>tumor cell</strong>.</p>
+      </aside>
+    </figure>
+
+    <div class="reveal" data-q="How do CTLA-4 and PD-1 differ in the exact molecular mechanism by which they blunt CD28-mediated T-cell activation?">
+      <p><strong>CTLA-4</strong> acts primarily through <em>higher-affinity competition</em> against CD28 for B7-1 (CD80) and B7-2 (CD86) on APCs (plus Treg-mediated suppression). <strong>PD-1</strong> binds PD-L1/PD-L2 and recruits the tyrosine phosphatase <strong>SHP2</strong> to directly <em>dephosphorylate CD28</em> (and blunt TCR signaling, Fig. 361-2A).</p>
+    </div>
+
+    <div class="table-block" id="table-361-1">
+      <p class="table-cap"><span class="t-label">Table 361-1</span><span class="t-title">Monogenetic Mutations That Lead to Immune Dysregulation and Autoimmunity</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th scope="col">MUTATIONS AND FUNCTIONAL DEFICITS</th>
+      <th scope="col">DISEASES OR SYNDROME</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td><strong>RAG1, RAG2</strong>; lymphopenia with recombinase deficiency</td>
+      <td>Severe combined immune deficiency (Omenn’s syndrome) with autoreactive T cells</td>
+      </tr>
+      <tr>
+      <td><strong>Fas, FasL, CASP10</strong>; apoptosis defects</td>
+      <td>Autoimmune lymphoproliferative disease</td>
+      </tr>
+      <tr>
+      <td><strong>AIRE, deletion chromosome 22q11.2</strong>; decrease in central tolerance</td>
+      <td><strong>Ch. 22q11.2:</strong> DiGeorge’s syndrome with autoimmune T cells<br><strong>AIRE:</strong> autoimmunity, polyneuropathy, candidiasis, ectodermal dysplasia (APECED syndrome)</td>
+      </tr>
+      <tr>
+      <td><strong>FOXP3, CD25, CTLA-4, LRBA</strong>; decrease in peripheral immune tolerance with decrease in Treg function</td>
+      <td><strong>FOXP3:</strong> IPEX syndrome (immune dysregulation, polyendocrinopathy, enteropathy, X-linked)<br><strong>CD25:</strong> enteropathy, dermatitis, autoimmunity, susceptibility to infections<br><strong>CTLA-4:</strong> associated with multiple autoimmune syndromes<br><strong>LRBA:</strong> infant with enteritis; hypogammaglobulinemia, autoimmune cytopenias</td>
+      </tr>
+      <tr>
+      <td><strong>STAT-1, STAT-3</strong>; modulation of type 1 interferons</td>
+      <td><strong>STAT-1 deficiency:</strong> decreased IFN-γ, susceptible to TB<br><strong>STAT-1 gain of function:</strong> chronic mucocutaneous candidiasis with autoimmune diseases<br><strong>STAT-3 deficiency:</strong> hyper-IgE syndrome (Job’s syndrome)<br><strong>STAT-3 gain of function:</strong> lymphopenia, autoimmune cytopenias, diabetes, enteropathy</td>
+      </tr>
+      <tr>
+      <td><strong>C1q, C1r/s, C2, C4</strong>; complement deficiencies</td>
+      <td>Systemic lupus erythematosus (SLE)</td>
+      </tr>
+      <tr>
+      <td><strong>FcγRII, FcγRIII, C-reactive protein, complement receptor for C3bi (ITGAM or compliment receptor 3), COPA, tripeptidyl peptidase</strong>; lack of removal of cell debris</td>
+      <td><strong>FcγII, FcγIII, CRP, complement receptor for C3bi:</strong> systemic lupus erythematosus<br><strong>COPA:</strong> autoimmune lung, renal, joint disease<br><strong>Tripeptidyl peptidase II:</strong> susceptibility to bacterial, viral, and fungal pathogens</td>
+      </tr>
+      <tr>
+      <td><strong>Phosphoinositide-3-kinase delta (PI3Kδ), phospho-lipase Cγ2, protein kinase Cδ (PKCδ) deficiency, protein kinase Cδ (PKCδ) deficiency</strong>; hyperactivation of lymphocytes</td>
+      <td><strong>PI3Kδ:</strong> lymphoproliferation, respiratory infections, hypogammaglobulinemia<br><strong>Phospholipase Cγ2:</strong> cold urticaria, antibody deficiency, autoimmunity<br><strong>PKCδ:</strong> early-onset SLE with decreased B-cell apoptosis, autoantibody-mediated renal disease and lymphoproliferation</td>
+      </tr>
+      <tr>
+      <td><strong>Activation-induced cytidine deaminase (AID)</strong>; class-impaired B-cell development</td>
+      <td>Hyper IgM syndrome type 2, low IgA, IgG, recurrent bacterial switch recombination; infections, autoimmune cytopenias, SLE</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: APECED, autoimmune polyendocrinopathy-candidiasis-ectodermal dystrophy; AIRE, autoimmune regulator; COPA, gene encodes the non-clathrin-coated vesicular coat protein, COP-alpha; CTLA-4, cytotoxic T lymphocyte associated protein-4; FcγR, Fcγ receptor; FOXP3, forkhead box P3; IFN, interferon; ITGAM, integrin alpha M; LRBA, lipopolysaccharide (LPS)-responsive and beige-like anchor protein; RAG, recombinase activating gene; STAT, signal transducer and activator of transcription; TB, tuberculosis; Treg, T regulatory cell. Source: B Grimbacher et al: The crossroads of autoimmunity and immunodeficiency: Lessons from polygenic traits and monogenic defects. J Allergy Clin Immunol 137:3, 2016.</p>
+    </div>
+
+    <div class="reveal" data-q="In Table 361-1, why do both complement deficiencies (C1q, C1r/s, C2, C4) and FcγR/CRP/ITGAM defects converge on systemic lupus erythematosus (SLE)?">
+      <p>Table 361-1 groups <strong>FcγRII, FcγRIII, C-reactive protein, and complement receptor for C3bi (ITGAM)</strong> under <strong>lack of removal of cell debris</strong>, alongside the separate <strong>complement deficiencies</strong> row (<strong>C1q, C1r/s, C2, C4</strong>), both linked to SLE.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="checkpoint-inhibition-therapy-for-cancer" data-toc="Checkpoint Therapy">
+    <h2>Checkpoint Inhibition Therapy for Cancer</h2>
+    <p>The field of immune checkpoint therapy has joined surgery, radiation, chemotherapy, and targeted therapy as a mainstay for cancer therapy. There are now an extensive number of therapeutic monoclonal antibodies approved by the U.S. Food and Drug Administration (FDA), initially starting with melanoma in 2011–2014 and now available for a wide range of malignancies including kidney, lung, liver, head and neck, and gastric tumors (Table 361-2).</p>
+
+    <div class="stats" aria-label="Key checkpoint therapy figures">
+      <div class="stat"><span class="n">2011</span><span class="l">First FDA approval (ipilimumab, melanoma)</span></div>
+      <div class="stat"><span class="n">~50%</span><span class="l">Melanoma regression with anti-PD-1 + anti-CTLA-4</span></div>
+      <div class="stat"><span class="n">32</span><span class="l">FDA approval entries in Table 361-2 (through Dec 2023)</span></div>
+      <div class="stat"><span class="n">3</span><span class="l">Common barrier irAE sites (skin, lung, GI)</span></div>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">Paradigm Shift · Host-Targeted Therapy</p>
+      <p>Both CTLA-4 and PD-1 blockade have proved remarkably successful in treating a number of tumors, but only in a fraction of patients. Because each receptor ligand pair regulates distinct T-cell inhibitory pathways, combination therapy using anti-PD-1 and anti-CTLA-4 antibodies has been especially useful and has induced significant tumor regression in ~50% of melanoma patients. What is different in the use of checkpoint inhibitor antibodies is that the therapy is not targeted to the tumor per se, but rather is targeted to immunoregulatory molecules on host T cells. Moreover, therapy is not targeted to specific molecules on tumors, but rather is targeted to release exhausted tumor-infiltrating T cells (TILs) to be activated to kill tumor cells by removing immune regulatory inhibition.</p>
+    </aside>
+
+    <h3>How Anti-CTLA-4 Induces Tumor Rejection</h3>
+    <p>CTLA-4 induces tumor rejection by a number of mechanisms:</p>
+    <ol class="steps">
+      <li><b>Direct blockade of CD28 competition</b>First, anti-CTLA-4 antibody mediates direct blockade of CTLA-4 competition with CD28 for B7-1 and B7-2 co-stimulatory ligands, thus allowing CD28-mediated T-cell activation (Fig. 361-2B). Tumor cells do not express B7 molecules; thus, CTLA-4 blockade likely occurs in tumor-draining lymph nodes where exhausted T cells interact with APCs presenting tumor neoantigens to T cells.</li>
+      <li><b>Depletion or reduction in Treg suppression</b>A second mechanism of CTLA-4 blockade–induced tumor rejection is depletion or reduction in suppressive effects of Tregs. Suppressive effect of Tregs include secretion of immunosuppressive cytokines such as transforming growth factor (TGF)-β or interleukin- (IL) 10 or by direct inhibition of T-cell proliferation and/or cytolytic activity.</li>
+      <li><b>Remodeling of the TCR repertoire</b>A third potential mechanism of anti-CTLA-4 blockade is remodeling and broadening of the peripheral TCR repertoire for tumor antigens. Evidence suggests that the effects of anti-CTLA-4 antibody are restricted primarily to tumor neoantigen-specific CD8 T cells within the tumor microenvironment and not to T cells in lymph nodes or spleen.</li>
+    </ol>
+
+    <div class="widget" id="w-checkpoint-explorer">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Approval Ledger</span>
+        <h4>FDA Checkpoint Blockade Filter &amp; Target Breakdown (Table 361-2)</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Filter the 32 FDA approval entries from Table 361-2 by molecular target or approval era to see how indications expanded from CTLA-4 (2011) to PD-1, PD-L1, and LAG-3 combinations (through December 2023).</p>
+      </div>
+    </div>
+
+    <div class="table-block" id="table-361-2">
+      <p class="table-cap"><span class="t-label">Table 361-2</span><span class="t-title">Summary of the Tumor Types for Which Immune Checkpoint Blockade Therapies Are Approved by the U.S. Food and Drug Administration (FDA)</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th scope="col">TUMOR TYPE</th>
+      <th scope="col">THERAPEUTIC AGENT</th>
+      <th scope="col">TARGET</th>
+      <th scope="col">FDA APPROVAL YEAR</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr><td>Melanoma</td><td>Ipilimumab</td><td>CTLA-4</td><td>2011</td></tr>
+      <tr><td>Melanoma</td><td>Nivolumab</td><td>PD-1</td><td>2014</td></tr>
+      <tr><td>Melanoma</td><td>Pembrolizumab</td><td>PD-1</td><td>2014</td></tr>
+      <tr><td>Non-small-cell lung cancer</td><td>Nivolumab</td><td>PD-1</td><td>2015</td></tr>
+      <tr><td>Non-small-cell lung cancer</td><td>Pembrolizumab</td><td>PD-1</td><td>2015</td></tr>
+      <tr><td>Melanoma (<em>BRAF</em> wild-type)</td><td>Ipilimumab + nivolumab</td><td>CTLA-4 + PD-1</td><td>2015</td></tr>
+      <tr><td>Melanoma (adjuvant)</td><td>Ipilimumab</td><td>CTLA-4</td><td>2015</td></tr>
+      <tr><td>Renal cell carcinoma</td><td>Nivolumab</td><td>PD-1</td><td>2015</td></tr>
+      <tr><td>Hodgkin’s lymphoma</td><td>Nivolumab</td><td>PD-1</td><td>2016</td></tr>
+      <tr><td>Urothelial carcinoma</td><td>Atezolizumab</td><td>PD-L1</td><td>2016</td></tr>
+      <tr><td>Head and neck squamous cell carcinoma</td><td>Nivolumab</td><td>PD-1</td><td>2016</td></tr>
+      <tr><td>Head and neck squamous cell carcinoma</td><td>Pembrolizumab</td><td>PD-1</td><td>2016</td></tr>
+      <tr><td>Melanoma (any <em>BRAF</em> status)</td><td>Ipilimumab + nivolumab</td><td>CTLA-4 + PD-1</td><td>2016</td></tr>
+      <tr><td>Non-small-cell lung cancer</td><td>Atezolizumab</td><td>PD-L1</td><td>2016</td></tr>
+      <tr><td>Hodgkin’s lymphoma</td><td>Pembrolizumab</td><td>PD-1</td><td>2017</td></tr>
+      <tr><td>Merkel cell carcinoma</td><td>Avelumab</td><td>PD-L1</td><td>2017</td></tr>
+      <tr><td>Urothelial carcinoma</td><td>Avelumab</td><td>PD-L1</td><td>2017</td></tr>
+      <tr><td>Urothelial carcinoma</td><td>Durvalumab</td><td>PD-L1</td><td>2017</td></tr>
+      <tr><td>Urothelial carcinoma</td><td>Nivolumab</td><td>PD-1</td><td>2017</td></tr>
+      <tr><td>Urothelial carcinoma</td><td>Pembrolizumab</td><td>PD-1</td><td>2017</td></tr>
+      <tr><td>MSI-high or MMR-deficient solid tumors of any histology</td><td>Pembrolizumab</td><td>PD-1</td><td>2017</td></tr>
+      <tr><td>MSI-high, MMR-deficient metastatic colorectal cancer</td><td>Nivolumab</td><td>PD-1</td><td>2017</td></tr>
+      <tr><td>Pediatric melanoma</td><td>Ipilimumab</td><td>CTLA-4</td><td>2017</td></tr>
+      <tr><td>Hepatocellular carcinoma</td><td>Nivolumab</td><td>PD-1</td><td>2017</td></tr>
+      <tr><td>Gastric and gastroesophageal carcinoma</td><td>Pembrolizumab</td><td>PD-1</td><td>2017</td></tr>
+      <tr><td>Non-small-cell lung cancer</td><td>Durvalumab</td><td>PD-L1</td><td>2018</td></tr>
+      <tr><td>Renal cell carcinoma</td><td>Ipilimumab + nivolumab</td><td>CTLA-4 + PD-1</td><td>2018</td></tr>
+      <tr><td>Endometrial cancer</td><td>Dostarlimab</td><td>PD-1</td><td>2021</td></tr>
+      <tr><td>Melanoma</td><td>Relatlimab + nivolumab</td><td>LAG-3 + PD-1</td><td>2022</td></tr>
+      <tr><td>Liver cancer</td><td>Tremelimumab</td><td>CTLA-4</td><td>2022</td></tr>
+      <tr><td>Merkle cell cancer</td><td>Retifanlimab</td><td>PD-1</td><td>2023</td></tr>
+      <tr><td>Nasopharyngeal carcinoma, esophageal squamous cell carcinoma</td><td>Toripalimab</td><td>PD-1</td><td>2023</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note">Note: A summary of the tumor indications, therapeutic agents, and year of FDA approval for immune checkpoint blockade therapies. FDA approval includes regular approval and accelerated approval granted as of December 2023. Ipilimumab is an anti-CTLA-4 antibody. Nivolumab and pembrolizumab are anti-PD-1 antibodies. Atezolizumab, avelumab, and durvalumab are anti-PD-L1 antibodies. Tumor type reflects the indications for which treatment has been approved. Only the first FDA approval granted for each broad tissue type or indication for each therapeutic agent is noted. In cases where multiple therapies received approval for the same tumor type in the same year, agents are listed alphabetically. Abbreviations: BRAF, v-raf murine sarcoma viral oncogene, homolog B1; MMR, mismatch repair; MSI, microsatellite instability. Source: Reprinted from Cancer Discovery, 2018,8/9, 1069–1086, WC Spencer et al: Fundamental mechanisms of immune checkpoint blockade therapy, with permission from AACR.</p>
+    </div>
+    <aside class="beyond" data-kind="correction" data-date="2022-10" data-label="Correction · 2022">
+      <p>The table lists <span class="book-as-printed">Liver cancer | Tremelimumab | CTLA-4 | 2022</span> without a partner agent; FDA approved tremelimumab (Imjudo) in October 2022 <strong>in combination with durvalumab</strong> for adult patients with unresectable hepatocellular carcinoma, not as monotherapy.</p>
+      <a class="source" href="https://www.accessdata.fda.gov/drugsatfda_docs/nda/2022/761289Orig1s000lbl.pdf">Imjudo (tremelimumab-actl) Prescribing Information, FDA, 2022</a>
+    </aside>
+
+    <div class="tabs">
+      <div class="tab" data-label="PD-1 &amp; PD-L1 Blockade">
+        <p>PD-1 blockade by PD-1 antibody also induces tumor regression by reversing T-cell exhaustion, leading to enhanced T-cell killing of tumor cells. Optimal PD-1 antibody-mediated checkpoint inhibition is seen when infiltrating CD8 T cells are present in the tumor microenvironment and reversal of the exhausted T-cell state can occur in situ. PD-1 blockade can also act by reversal of metabolic reprogramming of exhausted T cells, leading to enhanced cytolytic T-cell effector function.</p>
+        <p>Antibodies to the primary PD-1 receptor, PD-L1, are also sufficient to induce reversal of T-cell exhaustion and induce tumor killing and are approved by the FDA for treatment of non-small-cell lung cancer (Table 361-2). PD-L1 is induced on tumor cells by T<sub>H</sub>1 cytokines, which may explain anti-PD-L1 efficacy since T<sub>H</sub>1 cytokines drive cytotoxic T-cell responses (<a href="ch360-s1.html">Chap. 360</a>). Efficacy of anti-PD-L1 may also be due in part to mediation of antibody-dependent cellular cytotoxicity (ADCC) killing of tumor cells (<a href="ch360-s1.html">Chap. 360</a>).</p>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>The book prints <span class="book-as-printed">Antibodies to the primary PD-1 receptor, PD-L1</span>; PD-L1 is the primary <strong>ligand</strong> of the inhibitory receptor PD-1, not a PD-1 receptor.</p>
+          <a class="source" href="https://www.cancer.gov/publications/dictionaries/cancer-terms/def/pd-l1">PD-L1, NCI Dictionary of Cancer Terms</a>
+        </aside>
+      </div>
+      <div class="tab" data-label="Tumor Escape &amp; Resistance">
+        <p>Tumor cells express neoantigens that are targets for T-cell recognition in the tumor microenvironment. Immune pressure within the tumor microenvironment can select for tumor cells that present few or mutated neoantigens and thus escape ongoing antitumor immunity.</p>
+        <p>Moreover, a low number of tumor-infiltrating lymphocytes, tumor microenvironment production of immunosuppressive indoleamine 2,3-dioxygenase (IDO), and tumor infiltration with either myeloid-derived suppressor cells or Tregs can also limit checkpoint blockade therapy.</p>
+      </div>
+      <div class="tab" data-label="Next-Gen &amp; mRNA Vaccines">
+        <p>Other strategies for improving the immunoregulation of antitumor responses include combinations of anti-PD-1, anti-CTLA-4, or anti-PD-L1 antibodies with other checkpoint inhibitors (see <a href="ch360-s1.html">Chap. 360</a>, Table 360-1, and Fig. 361-1). For example, engagement of the ICOS pathway enhances the efficacy of CTLA-4 blockade in animal models of cancer immunotherapy. T-cell immunoglobulin and mucin-domain containing-3 (TIM-3), TIGIT, or lymphocyte-activation gene 3 (LAG-3) inhibition has been suggested to enhance checkpoint inhibition and augment CD8 tumor cell killing. A new transcription factor, thymocyte-selection-associated high mobility box (TOX), has been defined as a key controller of CD8 T-cell exhaustion. Thus, TOX inhibition could synergize with checkpoint inhibition therapy to reverse the T-cell exhaustion state. The combination of checkpoint inhibition with other cancer treatments including chemotherapy, radiation, tumor signaling pathway inhibitors, and epigenetic modulators is being tested.</p>
+        <p>Modified mRNAs have revolutionized the field of infectious disease vaccine development, and this technology is now being applied to cancer vaccine development. Tumor neoantigens are being sequenced from individual patients, and mRNAs that encode them are being studied for their ability to boost antitumor CD8 T-cell responses. Messenger RNAs that encode individualized tumor antigens are being tested with checkpoint inhibitors such as pembrolizumab (anti-PD-1) or with traditional chemotherapy.</p>
+      </div>
+      <div class="tab" data-label="NK Cells &amp; NKG2A">
+        <p>Anti-PD-L1 antibodies also mediate antitumor effects by ADCC, which utilizes natural killer (NK) effector cells (<a href="ch360-s1.html">Chap. 360</a>). Indeed, a number of checkpoint inhibitor molecules have been found to be expressed on NK cells including CTLA-4, PD-1, LAG-3, TIGIT, and TIM-3 (Fig. 361-1; see also <a href="ch360-s1.html">Chap. 360</a>, Table 360-1). A new field of work is to target NK cells with existing checkpoint inhibitors and with antibodies against an NK-specific inhibitory molecule, NKG2A, that are designed release NK cells to kill tumor cells. One such anti-NKG2A antibody, monalizumab, has entered human clinical trials. NK cells also express natural cytotoxicity-activating receptors including NKp30, NKp44, and NKp46 receptors (<a href="ch360-s1.html">Chap. 360</a>). Engagement of natural cytotoxicity-activating receptors in concert with the NK FcγRIII (CD16) and antibody against a tumor antigen also can enhance NK cell targeting of tumor antigens and is in preclinical development.</p>
+      </div>
+    </div>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Immune-Related Adverse Events (irAEs)</p>
+      <p>An important consequence of checkpoint blockade for cancer treatment is the frequent occurrence of immune-related adverse events (irAEs). Clinically, irAEs occur most often at skin, lungs, and the gastrointestinal (GI) tract—barrier sites to invading antigens. Colitis is among the most common irAE. Endocrinopathies with organ-specific autoantibodies such as antithyroid or antipituitary antibodies have also been reported. While the pathophysiology of irAEs is not fully known, it is likely that both checkpoint inhibitor–released autoimmunity with decreased inhibition of Treg cell function and bystander activation of immune cells with nonspecific inflammation contribute to checkpoint inhibitor side effects. The makeup of the gut microbiome can affect the efficacy of checkpoint inhibition therapy, and in addition, certain microbiome bacterial strains are associated with the occurrence of irAEs.</p>
+    </aside>
+
+    <div class="widget" id="w-checkpoint-case">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Clinical Decision</span>
+        <h4>Checkpoint Blockade &amp; irAE Reasoning Walkthrough</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Work through two concise bedside reasoning prompts grounded directly in Chapter 361 mechanisms.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Because tumor cells do not express B7-1 or B7-2, where is anti-CTLA-4 blockade thought to relieve competition with CD28—and how does that differ from optimal PD-1 blockade?">
+      <p>Anti-CTLA-4 blockade likely occurs in <strong>tumor-draining lymph nodes</strong> where exhausted T cells encounter APCs presenting tumor neoantigens with B7-1/B7-2. In contrast, optimal anti-PD-1 blockade occurs <strong>in situ within the tumor microenvironment</strong>, reversing exhaustion in infiltrating CD8 T cells.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="chimeric-antigen-receptor-t-cells" data-toc="CAR T Cells">
+    <h2>Chimeric Antigen Receptor T Cells</h2>
+    <p>Chimeric antigen receptor (CAR) T cells are synthetic hybrid receptors created by recombinant techniques that combine an extracellular domain, usually derived from an antibody single-chain variable fragment (scFv), with intracellular signaling domains from activating co-stimulatory molecules (from endogenous TCRs, CD28, or 4-1BB) that allow for retargeting of T cells to antigens on malignant cells (Fig. 361-3).</p>
+
+    <div class="stats" aria-label="CAR T therapy highlights">
+      <div class="stat"><span class="n">70–90%</span><span class="l">Complete response rates with anti-CD19 CAR T in B-cell malignancies</span></div>
+      <div class="stat"><span class="n">3</span><span class="l">Clinical antigen targets discussed (CD19, NY-ESO, BCMA)</span></div>
+      <div class="stat"><span class="n">CD3z</span><span class="l">Intracellular TCR signaling motif paired with CD28 or 4-1BB</span></div>
+    </div>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Hematologic · B-Cell</span>
+        <h4>Anti-CD19 CAR T Cells</h4>
+        <p>A CAR T cell targeting the CD19 molecule on malignant B cells provided the first and most promising therapeutic results in the treatment of B-cell malignancies, with complete response rates of 70–90%.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Sarcoma</span>
+        <h4>NY-ESO–Targeted CAR T</h4>
+        <p>CAR T cells targeting the NY-ESO antigen on sarcoma cells have induced remissions in patients with synovial cell sarcoma.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Myeloma</span>
+        <h4>Anti-BCMA CAR T Cells</h4>
+        <p>CAR T cells targeting B-cell maturation antigen (BCMA) on myeloma cells have also induced clinical responses.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Next Generation · TRUCKs &amp; mRNA</span>
+        <h4>Universal CAR T, Cytokine Delivery &amp; mRNA Boost</h4>
+        <p>The CAR T-cell strategy is being developed for targeting solid tumors and modified as universal CAR T cells to overcome the need for MHC matching with T CAR recipients. One such strategy is to modify T cells to release cytokine, express co-stimulatory ligands, or secrete checkpoint-blocking single-chain variable fragment (scFvs). The next generation of CAR T cells are known as T cells redirected for universal cytokine-mediated killing (TRUCKs). Cytokine-secreting tumor-specific T cells could harness the adjuvant effect of recombinant cytokines by local delivery to the tumor to decrease cytokine side effects of excess inflammation, termed cytokine release syndrome, that can be seen with CAR T-cell therapy. Messenger RNAs that encode for tumor antigens are now being combined with CAR T cells with specificity for the same tumor antigens to expand tumor-specific CAR T cells and amplify their therapeutic effect.</p>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-361-3">
+      <img src="../assets/img/ch361/fig361-3.png" alt="Two-panel schematic (A and B). Panel A shows a T cell (pink) opposing a cancer cell (green) with two receptor interactions side by side: a T-cell receptor (TCR) binding an NY-ESO antigen on an Antigen MHC complex, and an Anti-CD19 CAR (chimeric antigen receptor) binding CD19 (labeled &quot;CAR antigen&quot;). Panel B shows a CAR T cell opposing a B cell cancer cell with an upward curved arrow beside &quot;Output&quot; bullet items (&quot;Killing,&quot; &quot;Proliferation,&quot; &quot;Cytokines&quot;); a zoomed-in inset of the CAR labels, from top (extracellular) to bottom (intracellular), &quot;Target antigen: CD19,&quot; &quot;anti-CD19 scFV,&quot; &quot;costim. motif (CD28 or 4-1BB),&quot; and &quot;TCR signaling motif (CD3z).&quot;" width="727" height="679">
+      <figcaption><b>Figure 361-3</b> Platforms for redirecting T cells to cancer. A. T-cell receptors (TCRs; e.g., anti-NY-ESOI) or chimeric antigen receptors (CARs; e.g., anti-CD19 CAR). B. CAR structure includes an extracellular antigen recognition domain fused to intracellular TCR signaling domains (CD3z) and co-stimulatory domains (e.g., CD28 or 4-1BB). (Reproduced with permission from WA Lim, CH June: The principles of engineering immune cells to treat cancer. Cell 168:724, 2017.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p><strong>Panel A</strong> contrasts recognition modes: a native <strong>TCR</strong> sees peptide antigen (such as NY-ESO) only when held by an <strong>MHC complex</strong>, whereas an <strong>anti-CD19 CAR</strong> binds intact surface CD19 directly. <strong>Panel B</strong> zooms inside the engineered receptor from top to bottom—extracellular target-binding <code>anti-CD19 scFV</code>, transmembrane stalk, intracellular co-stimulatory motif (<code>CD28</code> or <code>4-1BB</code>), and TCR signaling motif (<code>CD3z</code>)—driving killing, proliferation, and cytokine output.</p>
+      </aside>
+    </figure>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The caption prints <span class="book-as-printed">anti-NY-ESOI</span>; the cancer-testis antigen is <strong>NY-ESO-1</strong> (<code>anti-NY-ESO-1</code>).</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3518519/">NY-ESO-1 expression in sarcomas, PMC, 2012</a>
+    </aside>
+
+    <div class="widget" id="w-car-builder">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · CAR Architecture</span>
+        <h4>TCR vs Conventional CAR vs Universal / TRUCK Platform Lab</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Switch engineering platforms to compare antigen recognition, intracellular signaling domains, and clinical trade-offs from Chapter 361 and Figure 361-3.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="What major toxic side effect of excess inflammation limits CAR T-cell therapy, and how do TRUCKs attempt to lower that risk?">
+      <p>Excess inflammation during CAR T-cell therapy produces <strong>cytokine release syndrome</strong>. <strong>TRUCKs</strong> (T cells redirected for universal cytokine-mediated killing) deliver recombinant cytokines <em>locally</em> inside the tumor to harness their adjuvant effect while aiming to reduce systemic cytokine side effects.</p>
+    </div>
+
+  </section>
+
+  <section class="sec" id="mechanisms-of-immune-dysregulation-in" data-toc="Autoimmune Disease">
+    <h2>Mechanisms of Immune Dysregulation in Autoimmune Disease</h2>
+    <p>Autoimmune diseases occur in ~5% of people and are caused by immune dysregulation from breakdowns in immune tolerance. A complex array of immune checkpoints is involved in the maintenance of immune homeostasis and, when mutated, can result in autoimmune syndromes (Table 361-1 and Table 361-3).</p>
+
+    <div class="stats" aria-label="Autoimmunity prevalence figures">
+      <div class="stat"><span class="n">~5%</span><span class="l">People affected by autoimmune diseases</span></div>
+      <div class="stat"><span class="n">~50%</span><span class="l">Untreated HIV-1–infected individuals with serum autoantibodies or clinical autoimmunity</span></div>
+      <div class="stat"><span class="n">4</span><span class="l">Treg-linked monogenic genes highlighted in text (FOXP3, CD25, CTLA-4, LRBA)</span></div>
+    </div>
+
+    <div class="compare">
+      <div>
+        <h4>Central Tolerance</h4>
+        <p>Central tolerance for deletion of autoreactive T cells or modification of their TCRs occurs in the thymus, and for B cells with self-reactive B-cell receptors, central deletion occurs in bone marrow.</p>
+      </div>
+      <div>
+        <h4>Peripheral Tolerance</h4>
+        <p>Peripheral tolerance occurs in lymph nodes, spleen, and tissue-associated lymphoid tissue such as gastrointestinal tract Peyer’s patches. The sites and modes of peripheral tolerance are varied and reflect the complex cellular and cytokine interactions that occur in mediation of T- and B-cell adaptive immunity (<a href="ch360-s1.html">Chap. 360</a>).</p>
+      </div>
+    </div>
+
+    <aside class="callout def">
+      <p class="callout-title">Deletion, Anergy &amp; Treg Suppression</p>
+      <p>While B- and T-cell deletion by immune cell apoptosis can occur in the periphery, peripheral tolerance can also occur with cell inactivation termed <i>anergy</i>, a state of immune unresponsiveness following contact with antigen. T- and B-cell responses are also dampened in the periphery by Tregs producing TGF-β and IL-10. The result of immune dysregulation in autoimmune disease is the production of a myriad of antibodies against self-antigens (autoantibodies), many of which are pathogenic for the clinical manifestations of the autoimmune disease (Table 361-4).</p>
+    </aside>
+
+    <div class="table-block" id="table-361-3">
+      <p class="table-cap"><span class="t-label">Table 361-3</span><span class="t-title">Immune Tolerance Checkpoints in T- and B-Cell Immunity</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th scope="col">CENTRAL TOLERANCE</th>
+      <th scope="col">PERIPHERAL TOLERANCE</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <th scope="col">THYMUS</th>
+      <th scope="col">PERIPHERAL LYMPHOID TISSUES</th>
+      </tr>
+      <tr><td>– TCR editing by V(D)J</td><td>– B- and T-cell anergy and inhibitory signaling (CTLA-4, PD-1, and other checkpoint molecules)</td></tr>
+      <tr><td>– Thymic negative selection</td><td>– TCR or BCR induction of BIM</td></tr>
+      <tr><td>– T-cell anergy and inhibitory signaling</td><td>– T-cell competition for IL-2, IL-7, IL-15, and peptide-MHC</td></tr>
+      <tr><td>– T regulatory cell differentiation</td><td>– B-cell competition for survival cytokine BAFF</td></tr>
+      <tr><td></td><td>– T-cell growth dependence on CD28 ligands and other co-stimulatory molecules</td></tr>
+      <tr><td></td><td>– Elimination of antigen-bearing dendritic cells by activated T cells producing perforin or FasL</td></tr>
+      <tr><td></td><td>– Suppression of T- and B-cell responses by T regulatory cells and TGF-β, IL-10</td></tr>
+      <tr><td></td><td>– T-cell death by FasL</td></tr>
+      <tr><td></td><td>– Regulation of T follicular helper cell differentiation and function</td></tr>
+      <tr>
+      <th scope="col">BONE MARROW</th>
+      <td>– B-cell growth dependence on BCR ligands</td>
+      </tr>
+      <tr><td>– Immature B cell maturation arrest</td><td>– B-cell growth dependence on TCR ligands</td></tr>
+      <tr><td>– BCR editing by V(D)J recombination</td><td>– B-cell death by FasL on T cells</td></tr>
+      <tr><td>– Immature B cell deletion</td><td>– BCR modulation of plasma cell differentiation</td></tr>
+      <tr><td></td><td>– BCR-induced death of germinal center B cells</td></tr>
+      <tr><td></td><td>– Germinal center B-cell dependence on T follicular helper cells (CD40L, IL-21)</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: BAFF, B cell activating factor; BCR, B-cell receptor; BIM, Bcl-2-like protein 11; FasL, Fas ligand that binds to the death receptor; IL, interleukin; MHC, major histocompatibility complex; TCR, T cell receptor; TGF-β, transforming growth factor beta; V(D)J, variable, diversity, joining regions of antibody V region. Source: Adapted from CG Goodnow: Multistep pathogenesis of autoimmune disease. Cell 130:25, 2007.</p>
+    </div>
+
+    <h3>Monogenic Treg Defects &amp; Peripheral Tolerance Failure</h3>
+    <p>Tregs are CD4 or CD8 T cells that downmodulate B- and T-cell responses in peripheral lymphoid tissues to prevent autoimmune diseases, and the transcriptional regulator FOXP3 is centrally involved in the establishment of the Treg phenotype. Mutations in genes that lead to loss of Tregs or their function result in autoimmune and inflammatory syndromes (Table 361-1).</p>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">X-Linked · Treg Master Regulator</span>
+        <h4>FOXP3 → IPEX</h4>
+        <p>Mutations in FOXP3 lead to an X-linked syndrome characterized by immune dysregulation, polyendocrinopathy, and enteropathy (IPEX).</p>
+      </div>
+      <div class="card">
+        <span class="tag">IL-2 Receptor α</span>
+        <h4>CD25 Deficiency</h4>
+        <p>Similarly, mutations in the CD25 (IL-2 receptor α) molecule expressed on Tregs lead to enteropathy, dermatitis, other manifestations of autoimmunity, and susceptibility to infections.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Checkpoint Inhibitor</span>
+        <h4>CTLA-4 Mutations</h4>
+        <p>Mutations in the checkpoint inhibitor T-cell molecule CTLA-4—also expressed on Tregs—lead to loss of Treg function and result in multiple autoimmune syndromes in humans depending on the CTLA-4 mutation. In mice, knockout of the <i>ctla4</i> gene leads to massive uncontrolled lymphoproliferation and early death.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Infantile Syndrome</span>
+        <h4>LRBA Mutations</h4>
+        <p>Finally, mutations in the lipopolysaccharide (lipopolysaccharide-responsive and beige-like anchor [LRBA]) protein cause a syndrome in infants characterized by enteritis, hypogammaglobulinemia, and autoimmune cytopenias.</p>
+      </div>
+    </div>
+
+    <div class="widget" id="w-monogenic-sorter">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Pathway Classifier</span>
+        <h4>Monogenic Mutation &amp; Tolerance Checkpoint Sorter (Table 361-1)</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Assign each gene or defect from Table 361-1 to its functional immune-dysregulation category and verify the linked disease phenotype.</p>
+      </div>
+    </div>
+
+    <aside class="callout note">
+      <p class="callout-title">Chronic Viral Perturbation · HIV-1</p>
+      <p>Chronic viral infections can perturb Treg number and function. In HIV-1 infection, chronic antigenic stimulation leads to shifts in the B-cell repertoire toward an autoimmune permissive state, with increased numbers of autoreactive B cells and decreased CD4+ Tregs leading to serum autoantibodies or clinical manifestations of autoimmune disease in ~50% of untreated HIV-1-infected individuals.</p>
+    </aside>
+
+    <h3>Restoring Tolerance: Biologics &amp; Treg Cellular Therapy</h3>
+    <p>In addition to checkpoint inhibition for cancer immunotherapy, monoclonal antibodies can be used for immune modulation to correct dysregulated immunity in autoimmune diseases to restore normal levels of immunoregulatory tolerance control. Monoclonal therapies have been developed and successfully used for the treatment of autoimmune and inflammatory diseases (Table 361-5).</p>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">B-Cell &amp; Co-Stimulation Blockade</span>
+        <h4>Anti-CD20 &amp; CTLA-4-Fc</h4>
+        <p>Some of the monoclonal antibodies such as anti-CD20 (rituximab) have also been used for the treatment of B-cell malignancies. CTLA-4-Fc has been developed to prevent CD28-induced T-cell activation, resulting in immune suppression for rheumatoid arthritis (RA) and transplantation.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Cytokine &amp; Trafficking Blockade</span>
+        <h4>TNF-α, α4 Integrin &amp; IL-17</h4>
+        <p>TNF-α has been shown to play a central role in RA pathogenesis, and anti-TNF-α antibodies have been successful in treatment of RA and are approved for other autoimmune syndromes including other forms of arthritis, inflammatory bowel disease, and psoriasis. Antibodies against α4 integrin block the migration of α4β7+ T cells to the gastrointestinal tract and are used to treat inflammatory bowel disease (IBD). The T<sub>H</sub>17 cytokine IL-17 has been found to be overproduced in psoriasis, and monoclonal anti-IL-17 antibody therapy for psoriasis is now approved by the FDA (Chap. 60).</p>
+      </div>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">Emerging Strategy · Autologous &amp; CAR Treg Cellular Therapy</p>
+      <p>Tregs are therapeutic candidates for restoring immune tolerance in autoimmune and autoinflammatory diseases, with the prospect of reducing or replacing immunosuppressive drugs. Like CAR T cells, Treg therapy involves expanding autologous Treg cells in vitro and reinfusing them into individuals with autoimmune or inflammatory diseases. To make Treg therapy more targeted for suppression of antigen-specific immune responses, CAR T technology is being used to redirect Tregs to pathogenic T and B cells. Treg cellular therapy is in human clinical trials for the treatment of graft-versus-host disease in the setting of transplantation and for prevention of progression of type 1 diabetes mellitus (Chap. 416).</p>
+    </aside>
+
+    <div class="reveal" data-q="How does redirecting Tregs with CAR T technology improve upon unmanipulated polyclonal Treg infusion for autoimmune disease?">
+      <p>Polyclonal expanded Tregs suppress broadly; <strong>CAR-redirected Tregs</strong> target suppression specifically to <em>antigen-specific</em> pathogenic T and B cells—aiming to restore immune tolerance while reducing or replacing general immunosuppressive drugs.</p>
+    </div>
+
+    <p class="w-note">Use the live filter box inside Table 361-4 below to search any autoantigen or disease (for example, <em>APS-1</em>, <em>Lambert-Eaton</em>, <em>SLE</em>, <em>thyroid</em>, or <em>cytokines</em>).</p>
+    <div class="table-block" id="table-361-4">
+      <p class="table-cap"><span class="t-label">Table 361-4</span><span class="t-title">Recombinant or Purified Autoantigens Recognized by Autoantibodies Associated with Human Autoimmune Disorders</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th scope="col">AUTOANTIGEN</th>
+      <th scope="col">AUTOIMMUNE DISEASES</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <th colspan="2">Cell- or Organ-Specific Autoimmunity</th>
+      </tr>
+      <tr><td>Acetylcholine receptor</td><td>Myasthenia gravis</td></tr>
+      <tr><td>Actin</td><td>Chronic active hepatitis, primary biliary cirrhosis</td></tr>
+      <tr><td>Adenine nucleotide translator (ANT)</td><td>Dilated cardiomyopathy, myocarditis</td></tr>
+      <tr><td>β-Adrenoreceptor</td><td>Dilated cardiomyopathy</td></tr>
+      <tr><td>Aromatic L-amino acid decarboxylase</td><td>Autoimmune polyendocrine syndrome type 1 (APS-1)</td></tr>
+      <tr><td>Asialoglycoprotein receptor</td><td>Autoimmune hepatitis</td></tr>
+      <tr><td>Bactericidal/permeability-increasing protein (Bpi)</td><td>Cystic fibrosis vasculitides</td></tr>
+      <tr><td>Calcium-sensing receptor</td><td>Acquired hypoparathyroidism</td></tr>
+      <tr><td>Cholesterol side-chain cleavage enzyme (CYP11a)</td><td>Autoimmune polyglandular syndrome 1</td></tr>
+      <tr><td>Citrullinated proteins</td><td>Rheumatoid arthritis</td></tr>
+      <tr><td>Collagen type IV-α3-chain</td><td>Goodpasture’s syndrome</td></tr>
+      <tr><td>Cytochrome P450 2D6 (CYP2D6)</td><td>Autoimmune hepatitis</td></tr>
+      <tr><td>Desmin</td><td>Crohn’s disease, coronary artery disease</td></tr>
+      <tr><td>Desmoglein 1</td><td>Pemphigus foliaceus</td></tr>
+      <tr><td>Desmoglein 3</td><td>Pemphigus vulgaris</td></tr>
+      <tr><td>F-actin</td><td>Autoimmune hepatitis</td></tr>
+      <tr><td>GM gangliosides</td><td>Guillain-Barré syndrome</td></tr>
+      <tr><td>Glutamate decarboxylase (GAD65)</td><td>Type 1 diabetes, stiff-person syndrome</td></tr>
+      <tr><td>Glutamate receptor (GLUR)</td><td>Rasmussen encephalitis</td></tr>
+      <tr><td>H/K ATPase</td><td>Autoimmune gastritis</td></tr>
+      <tr><td>17-α-Hydroxylase (CYP17)</td><td>Autoimmune polyglandular syndrome 1</td></tr>
+      <tr><td>21-Hydroxylase (CYP21)</td><td>Addison’s disease</td></tr>
+      <tr><td>IA-2 (ICA512)</td><td>Type 1 diabetes</td></tr>
+      <tr><td>Insulin</td><td>Type 1 diabetes, insulin hypoglycemic syndrome (Hirata’s disease)</td></tr>
+      <tr><td>Insulin receptor</td><td>Type B insulin resistance, acanthosis, systemic lupus erythematosus</td></tr>
+      <tr><td>Intrinsic factor type 1</td><td>Pernicious anemia</td></tr>
+      <tr><td>Leukocyte function-associated antigen (LFA-1)</td><td>Treatment-resistant Lyme arthritis</td></tr>
+      <tr><td>Myelin-associated glycoprotein (MAG)</td><td>Polyneuropathy</td></tr>
+      <tr><td>Myelin-basic protein</td><td>Multiple sclerosis, demyelinating diseases</td></tr>
+      <tr><td>Myelin oligodendrocyte glycoprotein (MOG)</td><td>Multiple sclerosis</td></tr>
+      <tr><td>Myosin</td><td>Rheumatic fever</td></tr>
+      <tr><td>p-80-Collin</td><td>Atopic dermatitis</td></tr>
+      <tr><td>Pyruvate dehydrogenase complex-E2 (PDC-E2)</td><td>Primary biliary cirrhosis</td></tr>
+      <tr><td>Sodium iodide symporter (NIS)</td><td>Graves’ disease, autoimmune hypothyroidism</td></tr>
+      <tr><td>SOX-10</td><td>Vitiligo</td></tr>
+      <tr><td>Thyroid and eye muscle shared protein</td><td>Thyroid-associated ophthalmopathy</td></tr>
+      <tr><td>Thyroglobulin</td><td>Autoimmune thyroiditis</td></tr>
+      <tr><td>Thyroid peroxidase</td><td>Autoimmune Hashimoto’s thyroiditis</td></tr>
+      <tr><td>Thyrotropin receptor</td><td>Graves’ disease</td></tr>
+      <tr><td>Tissue transglutaminase</td><td>Celiac disease</td></tr>
+      <tr><td>Transcription coactivator p75</td><td>Atopic dermatitis</td></tr>
+      <tr><td>Tryptophan hydroxylase</td><td>Autoimmune polyglandular syndrome 1</td></tr>
+      <tr><td>Tyrosinase</td><td>Vitiligo, metastatic melanoma</td></tr>
+      <tr><td>Tyrosine hydroxylase</td><td>Autoimmune polyglandular syndrome 1</td></tr>
+      <tr>
+      <th colspan="2">Systemic Autoimmunity</th>
+      </tr>
+      <tr><td>Adrenocorticotropic hormone (ACTH)</td><td>ACTH deficiency</td></tr>
+      <tr><td>Aminoacyl-tRNA histidyl synthetase</td><td>Myositis, dermatomyositis</td></tr>
+      <tr><td>Aminoacyl-tRNA synthetase (several)</td><td>Polymyositis, dermatomyositis</td></tr>
+      <tr><td>Cardiolipin</td><td>Systemic lupus erythematosus, antiphospholipid syndrome</td></tr>
+      <tr><td>Carbonic anhydrase II</td><td>Systemic lupus erythematosus, Sjögren’s syndrome, systemic sclerosis</td></tr>
+      <tr><td>Collagen (multiple types)</td><td>Rheumatoid arthritis, systemic lupus erythematosus, progressive systemic sclerosis</td></tr>
+      <tr><td>Centromere-associated proteins</td><td>Systemic sclerosis</td></tr>
+      <tr><td>DNA-dependent nucleoside-stimulated ATPase</td><td>Dermatomyositis</td></tr>
+      <tr><td>Fibrillarin</td><td>Scleroderma</td></tr>
+      <tr><td>Fibronectin</td><td>Systemic lupus erythematosus, rheumatoid arthritis, morphea</td></tr>
+      <tr><td>Glucose-6-phosphate isomerase</td><td>Rheumatoid arthritis</td></tr>
+      <tr><td>β2-Glycoprotein I (B2-GPI)</td><td>Primary antiphospholipid syndrome</td></tr>
+      <tr><td>Golgin (95, 97, 160, 180) heat shock protein</td><td>Sjögren’s syndrome, systemic lupus erythematosus, rheumatoid arthritis, various immune-related disorders</td></tr>
+      <tr><td>Hemidesmosomal protein 180</td><td>Bullous pemphigoid, herpes gestationis, cicatricial pemphigoid</td></tr>
+      <tr><td>Histone H2A-H2B-DNA</td><td>Systemic lupus erythematosus</td></tr>
+      <tr><td>IgE receptor</td><td>Chronic idiopathic urticaria</td></tr>
+      <tr><td>Keratin-8</td><td>Rheumatoid arthritis</td></tr>
+      <tr><td>Ku-DNA-protein kinase</td><td>Systemic lupus erythematosus</td></tr>
+      <tr><td>Ku-nucleoprotein La phosphoprotein (La 55-B)</td><td>Connective tissue syndrome Sjögren’s syndrome</td></tr>
+      <tr><td>Myeloperoxidase</td><td>Necrotizing and crescentic glomerulonephritis, systemic vasculitis</td></tr>
+      <tr><td>Proteinase 3 (PR3)</td><td>Granulomatosis with polyangiitis (Wegener’s), Churg-Strauss syndrome</td></tr>
+      <tr><td>RNA polymerase I–III (RNP)</td><td>Systemic sclerosis, systemic lupus erythematosus</td></tr>
+      <tr><td>Signal recognition protein (SRP54)</td><td>Polymyositis</td></tr>
+      <tr><td>Topoisomerase-1 (Scl-70)</td><td>Scleroderma, Raynaud’s syndrome</td></tr>
+      <tr><td>Tublin</td><td>Chronic liver disease, visceral leishmaniasis</td></tr>
+      <tr><td>Vimentin</td><td>Systemic autoimmune disease</td></tr>
+      <tr>
+      <th colspan="2">Plasma Protein and Cytokine Autoimmunity</th>
+      </tr>
+      <tr><td>C1 inhibitor</td><td>Autoimmune C1 deficiency</td></tr>
+      <tr><td>C1q</td><td>Systemic lupus erythematosus, membrane proliferative glomerulonephritis</td></tr>
+      <tr><td>Cytokines (IL-1α, IL-1β, IL-6, TNF-α, IFN-γ IL17A, IL-17F, GM-CSF)</td><td>IL-1α, IL-1β: rheumatoid arthritis, systemic sclerosis, systemic lupus erythematosus; IL-6: bacterial infections; IFN-γ: bacterial infections, varicella-zoster virus reactivation; IL-17A, IL-17F: chronic mucocutaneous candidiasis; GM-CSF: pulmonary alveolar proteinosis, fungal infections</td></tr>
+      <tr><td>Factor II, factor V, factor VII, factor VIII, factor IX, factor X, factor XI, thrombin vWF</td><td>Prolonged coagulation time</td></tr>
+      <tr><td>Glycoprotein IIb/IIIg and Ib/IX</td><td>Autoimmune thrombocytopenia purpura</td></tr>
+      <tr><td>IgA</td><td>Immunodeficiency associated with systemic lupus erythematosus, pernicious anemia, thyroiditis, Sjögren’s syndrome, and chronic active hepatitis</td></tr>
+      <tr><td>Oxidized LDL (OxLDL)</td><td>Atherosclerosis</td></tr>
+      <tr>
+      <th colspan="2">Cancer and Paraneoplastic Autoimmunity</th>
+      </tr>
+      <tr><td>Amphiphysin</td><td>Neuropathy, small-cell lung cancer</td></tr>
+      <tr><td>Cyclin B1</td><td>Hepatocellular carcinoma</td></tr>
+      <tr><td>DNA topoisomerase II</td><td>Liver cancer</td></tr>
+      <tr><td>Desmoplakin</td><td>Paraneoplastic pemphigus</td></tr>
+      <tr><td>Gephyrin</td><td>Paraneoplastic stiff-person syndrome</td></tr>
+      <tr><td>Hu proteins</td><td>Paraneoplastic encephalomyelitis</td></tr>
+      <tr><td>Neuronal nicotinic acetylcholine receptor</td><td>Subacute autonomic neuropathy, cancer</td></tr>
+      <tr><td>p53</td><td>Cancer, systemic lupus erythematosus</td></tr>
+      <tr><td>p62 (IGF-II mRNA-binding protein)</td><td>Hepatocellular carcinoma (China)</td></tr>
+      <tr><td>Recoverin</td><td>Cancer-associated retinopathy</td></tr>
+      <tr><td>Ri protein</td><td>Paraneoplastic opsoclonus myoclonus ataxia</td></tr>
+      <tr><td>βIV spectrin</td><td>Lower motor neuron syndrome</td></tr>
+      <tr><td>Synaptotagmin</td><td>Lambert-Eaton myasthenic syndrome</td></tr>
+      <tr><td>Voltage-gated calcium channels</td><td>Lambert-Eaton myasthenic syndrome</td></tr>
+      <tr><td>Yo protein</td><td>Paraneoplastic cerebellar degeneration</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: ATPase, enzymes that catalyze hydrolysis of adenosine; Histone 2A and 2B, core histone proteins at the periphery of the nucleosome; Hu proteins, neuronal molecules; IGF-II, insulin-like growth factor-2; Ku, protein complex for DNA repair; La, Sjogren’s syndrome antigen B (SSB) involved in RNA processing; RI, ribonuclease inhibitor; SOX-10, SRY-related HMG-box-10 transcription factor; Yo antigen, cellular degeneration-related antigen. Source: From A Lernmark et al: J Clin Invest 108:1091, 2001; G Ceppelano et al: Am J Clin Exp Immunol 1:136, 2012; C-L Ku et al: Hum Genet 139:783, 2020.</p>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The table prints <span class="book-as-printed">Glycoprotein IIb/IIIg and Ib/IX</span>; the platelet autoantigen complex in immune thrombocytopenia is <strong>glycoprotein IIb/IIIa</strong> (integrin αIIbβ3), not IIb/IIIg.</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3672858/">Immune Thrombocytopenia, PMC, 2013</a>
+    </aside>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The abbreviations note defines <span class="book-as-printed">RI, ribonuclease inhibitor</span>; the <strong>Ri protein</strong> targeted in paraneoplastic opsoclonus-myoclonus ataxia (anti-Ri / ANNA-2) refers to the neuronal RNA-binding antigens <strong>Nova-1 and Nova-2</strong>.</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC2652648/">Paraneoplastic opsoclonus-myoclonus ataxia, PMC, 2009</a>
+    </aside>
+    <div class="widget" id="w-mab-matcher">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Biologic Atlas</span>
+        <h4>Targeted Biologic Modality &amp; Target Explorer (Table 361-5)</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Filter representative agents from Table 361-5 by therapeutic category (cytokine blockade, lymphocyte/B-cell targets, co-stimulation/trafficking, complement/FcRn, or receptor traps &amp; radioconjugates) to compare mechanisms, indications, and table safety notes.</p>
+      </div>
+    </div>
+
+    <div class="table-block" id="table-361-5">
+      <p class="table-cap"><span class="t-label">Table 361-5</span><span class="t-title">Monoclonal Antibodies Approved for Clinical Use in Autoimmune Disease, Some of Which Are Also Used in Malignancies<sup>a</sup></span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th scope="col">TARGET MOLECULE</th>
+      <th scope="col">FUNCTION</th>
+      <th scope="col">FDA-APPROVED mAbs, TRAPS, AND BISPECIFIC mAbs</th>
+      <th scope="col">AUTOIMMUNE/INFLAMMATORY</th>
+      <th scope="col">MALIGNANCY</th>
+      <th scope="col">OTHER/COMMENTS</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>CD52</td>
+      <td>Marker of T and B lymphocyte subsets</td>
+      <td>Alemtuzumab (Lemtrada)</td>
+      <td>Multiple sclerosis</td>
+      <td>Chronic lymphocytic leukemia</td>
+      <td>Trade name changed from Campath-1H (cancer) to Lemtrada (multiple sclerosis)<br>Humanized IgG1k</td>
+      </tr>
+      <tr>
+      <td rowspan="2">CD25</td>
+      <td rowspan="2">Alpha-chain of the IL-2 receptor</td>
+      <td>Basiliximab (Simulect)</td>
+      <td>Multiple sclerosis</td>
+      <td></td>
+      <td>Basiliximab: chimeric mouse/human IgG1k</td>
+      </tr>
+      <tr>
+      <td>Daclizumab (Zenapax)</td>
+      <td>Transplant rejection</td>
+      <td></td>
+      <td>Daclizumab: humanized IgG1</td>
+      </tr>
+      <tr>
+      <td>CD20</td>
+      <td>Participates in B-cell differentiation</td>
+      <td>Obinutuzumab (Gazyva)<br>Ibritumomab tiuxetan (Zevalin)<br>Tositumomab (Bexxar)<sup>a</sup><br>Ofatumumab (Arzerra) Rituximab (Rituxan)</td>
+      <td>Rheumatoid arthritis</td>
+      <td>B-cell malignancies</td>
+      <td>Obinutuzumab is the first approved glycoengineered IgG1 mAb with enhanced ADCC<br>Rituximab is chimeric mouse/human IgG1k<br>Ibritumomab tiuxetan and tositumomab are radioconjugates that can be used when tumors stop responding to the anti-CD20 mAbs<br>Ibritumomab and tositumomab are mouse IgG2a</td>
+      </tr>
+      <tr>
+      <td>α4 β7 integrin (LPAM)</td>
+      <td>Block immune cell migration</td>
+      <td>Vedolizumab (Entyvio)</td>
+      <td>Ulcerative colitis, Crohn’s disease</td>
+      <td></td>
+      <td>Humanized IgG1</td>
+      </tr>
+      <tr>
+      <td>CD80/CD86</td>
+      <td>Provide co-stimulatory signals necessary for T-cell activation and survival; ligand trap prevents activation of CD28 immune checkpoint resulting in immune suppression</td>
+      <td>Belatacept (Nulojix)<br>Abatacept (Orencia)<br>(both CTLA-4-Fc fusion proteins)</td>
+      <td>Rheumatoid arthritis<br>Transplant rejection</td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>IGF-IR</td>
+      <td>Human IgG1; binds insulin-like growth factor-1 receptor on orbital fibroblasts and decreases inflammatory cytokine production</td>
+      <td>Teprotumumab (Tepezza)</td>
+      <td>Thyroid eye disease</td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>TNF-α</td>
+      <td>Inflammatory cytokine that drives multiple autoimmune diseases<sup>a</sup></td>
+      <td>Adalimumab (Humira)<br>Certolizumab pegol (Cimzia)<br>Golimumab (Simponi)<br>Infliximab (Remicade)<br>Etanercept (Enbrel)<br>There are more than 20 anti-TNF biosimilars in various stages of development.<br>Already approved are infliximab biosimilars (Remsima, Inflectra, Flixabi), etanercept biosimilars (Erelzi, Benepali), and adalimumab biosimilars (Amjevita).<br>This field will change very rapidly as many dossiers are now under regulatory scrutiny.<br>Biosimilars are given a suffix, e.g., etanercept-szzs (Erelzi)</td>
+      <td>Crohn’s disease, ulcerative colitis, RA, juvenile idiopathic arthritis, psoriatic arthritis, ankylosing spondylitis, plaque psoriasis, hidradenitis suppurativa, uveitis</td>
+      <td></td>
+      <td>Not all TNF blockers are approved for all indications<br>Drugs in italics are biosimilars: adalimumab, infliximab, infliximab, <em>Inflectra</em>, <em>adalimumab-atto</em> are IgG1k mAbs; <em>certolizumab pegol</em> is a pegylated Fab fragment; etanercept is a soluble Fc:TNF receptor trap that binds TNF (there is one biosimilar). At least four biosimilar TNF blockers have been approved in the EU (two each for infliximab and etanercept)</td>
+      </tr>
+      <tr>
+      <td>VEGF</td>
+      <td>Cytokine that stimulates vasculogenesis and angiogenesis. Overproduced in some inflammatory disorders and tumors to induce increased blood supply.</td>
+      <td>Bevacizumab (Avastin)<br>Ramucirumab (Cyramza)<br>Aflibercept (Eylea/Zaltrap)<br>Ranibizumab (Lucentis)</td>
+      <td>Age-related macular degeneration, macular edema, diabetic macular edema, diabetic retinopathy</td>
+      <td>Colorectal cancer, nonsquamous NSCLC, breast cancer, glioblastoma, renal cell carcinoma, gastric cancer or gastroesophageal junction adenocarcinoma</td>
+      <td>Bevacizumab and ramucirumab are IgG1 mAbs for cancer therapy (ramucirumab was derived from phage display); ranibizumab is a Fab fragment (single arm binder). It has a short half-life if administered intravenously, but it is stable when locally injected into the eye. Aflibercept is a ligand trap with optical (Eylea) and cancer (Zaltrap) applications.</td>
+      </tr>
+      <tr>
+      <td>IL-4 receptor alpha subunit</td>
+      <td>Receptor that mediates IL-4 and IL-13-induced inflammation</td>
+      <td>Dupilumab (Dupixent)</td>
+      <td>Atopic dermatitis (eczema), steroid-dependent asthma</td>
+      <td></td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>IgE</td>
+      <td>Binds to mast cells, basophils, and other cells that express Fc-epsilon receptor and induces release of inflammatory cytokines</td>
+      <td>Omalizumab (Xolair)</td>
+      <td>Asthma</td>
+      <td></td>
+      <td>IgG1k mAb also used off-label to treat IgE-related conditions (allergic rhinitis, drug allergies, other)</td>
+      </tr>
+      <tr>
+      <td>Alpha-4 integrin</td>
+      <td>Alpha-4 integrin facilitates exit of inflammatory cells from blood into intestine or across the blood-brain barrier</td>
+      <td>Vedolizumab (Entyvio)<br>Natalizumab (Tysabri)</td>
+      <td>Multiple sclerosis, Crohn’s disease, and ulcerative colitis</td>
+      <td></td>
+      <td>IgG4 natalizumab therapy has been associated with PML caused by John Cunningham virus in immunocompromised patients. IgG1k vedolizumab may not be associated with PML.</td>
+      </tr>
+      <tr>
+      <td rowspan="2">Complement C5</td>
+      <td rowspan="2">Inhibits complement cascade</td>
+      <td>Eculizumab (Solaris)</td>
+      <td>Prevents destruction of red blood cells by activated complement (paroxysmal nocturnal hemoglobinuria)</td>
+      <td></td>
+      <td>IgG2/4 mAb</td>
+      </tr>
+      <tr>
+      <td>Pozelimab (Vepoz)</td>
+      <td>Treats complement hyperactivation, angiopathic thrombosis, and protein-losing enteropathy (CHAPLE)</td>
+      <td></td>
+      <td>Pozelimab, IgG4</td>
+      </tr>
+      <tr>
+      <td>FcRn</td>
+      <td>Delivers IgG antibodies to tissues</td>
+      <td>Rozanolixizumab (Rustiggo)</td>
+      <td>Myasthenia gravis</td>
+      <td></td>
+      <td>IgG4. Rozanolixizumab binds to human neonatal Fc receptor (FcRn), thus reducing the concentration of pathogenic IgG autoantibodies.</td>
+      </tr>
+      <tr>
+      <td>IL-1</td>
+      <td>Mutations in cryopyrin lead to overproduction of IL-1 and inflammatory disease; IL-1 also drives other inflammatory diseases</td>
+      <td>Canakinumab (Ilaris)<br>Rilonacept (Arcalyst)<sup>a</sup></td>
+      <td>Rare inflammatory syndromes, active juvenile arthritis, gouty arthritis</td>
+      <td></td>
+      <td>Canakinumab is an IgG1k mAb; rilonacept is an IL-1 trap designed from the IL-1R fused with human mAb Fc region.</td>
+      </tr>
+      <tr>
+      <td>IL-6</td>
+      <td>Overexpression of IL-6 is associated with multiple malignancies</td>
+      <td>Siltuximab (Sylvant)</td>
+      <td></td>
+      <td>Pseudo-malignancy: Castleman’s disease (similar to lymphoma)</td>
+      <td>Murine/human chimeric IgG1κ</td>
+      </tr>
+      <tr>
+      <td>IL-6R (IL-6 receptor)</td>
+      <td>Current approvals based on role of IL-6 in promoting inflammatory autoimmune disease</td>
+      <td>Tocilizumab (Actemra)</td>
+      <td>Rheumatoid arthritis, polyarticular juvenile arthritis, juvenile idiopathic arthritis</td>
+      <td></td>
+      <td>Human/mouse chimeric mAb with initial approval for efficacy in RA after failure of TNF blocker</td>
+      </tr>
+      <tr>
+      <td>BAFF (tumor necrosis factor superfamily member 13b)</td>
+      <td>Role in proliferation and differentiation of B cells</td>
+      <td>Belimumab (Benlysta)</td>
+      <td>Systemic lupus erythematosus</td>
+      <td></td>
+      <td>IgG1-γ/λ</td>
+      </tr>
+      <tr>
+      <td>SLAMF7/CD319</td>
+      <td>SLAMF7 triggers the activation and differentiation of a wide variety of immune cells (innate and adaptive immune response) perhaps primarily mediated by natural killer cells and myeloma cells</td>
+      <td>Elotuzumab (Empliciti)</td>
+      <td></td>
+      <td>Multiple myeloma</td>
+      <td>This IgG1k mAb is thought to activate SLAMF7 receptor and to have a secondary mechanism of mediating ADCC vs multiple myeloma cells</td>
+      </tr>
+      <tr>
+      <td>IL-5</td>
+      <td>Induces differentiation and survival of eosinophils</td>
+      <td>Reslizumab (Cinqair)<br>Mepolizumab (Nucala)</td>
+      <td>Asthma</td>
+      <td></td>
+      <td>Both IgG1k mAbs</td>
+      </tr>
+      <tr>
+      <td>IL-13</td>
+      <td>Inflammatory cytokine</td>
+      <td>Lebrikizumab (Ebglyss)<br>Tralokinumab (Adtralza; Adbry)</td>
+      <td>Atopic dermatitis</td>
+      <td></td>
+      <td>IgG4</td>
+      </tr>
+      <tr>
+      <td>IL-17A</td>
+      <td>Inflammatory cytokine</td>
+      <td>Ixekizumab (Taltz)<br>Secukinumab (Cosentyx)</td>
+      <td>Plaque psoriasis, ankylosing spondylitis</td>
+      <td></td>
+      <td>Ixekizumab is an IgG4; secukinumab is an IgG1k</td>
+      </tr>
+      <tr>
+      <td rowspan="3">IL-23p19</td>
+      <td rowspan="3"></td>
+      <td>Mirikizumab (Omvoh)</td>
+      <td>Ulcerative colitis</td>
+      <td></td>
+      <td>Mirikizumab humanized IgG4</td>
+      </tr>
+      <tr>
+      <td>Risankizumab (Skyrizi)</td>
+      <td>Plaque psoriasis</td>
+      <td></td>
+      <td>Risankizumab humanized IgG4</td>
+      </tr>
+      <tr>
+      <td>Guselkumab (Tremfya)</td>
+      <td>Plaque psoriasis</td>
+      <td></td>
+      <td>Guselkumab humanized IgG4</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note"><sup>a</sup>Approved for use in United States only. Note: An actively updated summary of MAb approvals can be found at www.antibodysociety.org. mAbs can be murine, chimeric (human Fc region), humanized, or human; traps are derived from receptors and compete with natural receptor for binding target; bispecific mAbs are engineered to bind to two different targets simultaneously (usually to bring immune cell into contact with target cell, thereby triggering target cell killing). Antibody-drug conjugate (X): toxin or radioisotope attached to mAb to increase efficacy. Agents approved for use in the United States only are noted; others are approved in both United States and United Kingdom. Abbreviations: ADCC, antibody-dependent cell-mediated cytotoxicity; BAFF, B-cell activating factor; CTLA-4, cytotoxic T-cell lymphocyte-associated protein-4; EU, European Union; Ig, immunoglobulin; FDA, U.S. Food and Drug Administration; IL, interleukin; mAb, monoclonal antibody; NSCLC, non-small-cell lung cancer; PML, progressive multifocal leukoencephalopathy; RA, rheumatoid arthritis; SLAMF7, signaling lymphocyte activation molecule family member 7; TNF, tumor necrosis factor; VEGF, vascular endothelial growth factor. Source: Reproduced with permission from HM Shepard et al: Developments in therapy with monoclonal antibodies and related proteins. Clin Med (Lond) 17:220, 2017.</p>
+    </div>
+    <aside class="beyond" data-kind="correction" data-date="2018-03" data-label="Correction · 2018">
+      <p>The CD25 row lists <span class="book-as-printed">Basiliximab (Simulect) | Multiple sclerosis</span> and <span class="book-as-printed">Daclizumab (Zenapax) | Transplant rejection</span>; basiliximab is approved for <strong>acute renal transplant rejection prophylaxis</strong> (not multiple sclerosis). Daclizumab (Zenapax) was approved for acute renal transplant rejection prophylaxis (orphan designation withdrawn/revoked September 2024), while subcutaneous daclizumab beta (Zinbryta) for multiple sclerosis was withdrawn in March 2018 following serious inflammatory brain disorders.</p>
+      <a class="source" href="https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=109197">Simulect (basiliximab), FDA OOPD</a> ·
+      <a class="source" href="https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=67692">Zenapax (daclizumab), FDA OOPD</a> ·
+      <a class="source" href="https://www.ema.europa.eu/en/medicines/human/referrals/zinbryta">Zinbryta referral, EMA, 2018</a>
+    </aside>
+    <aside class="beyond" data-kind="correction" data-date="2020-08" data-label="Correction · 2020">
+      <p>The CD20 row lists <span class="book-as-printed">Tositumomab (Bexxar)<sup>a</sup></span> and <span class="book-as-printed">Ofatumumab (Arzerra)</span> under rheumatoid arthritis / B-cell malignancies; the FDA withdrew approval for Bexxar’s rituximab-naive relapsed/refractory NHL indication in October 2013 at the manufacturer’s request, and ofatumumab is currently FDA-approved as <strong>Kesimpta</strong> (subcutaneous) for relapsing forms of multiple sclerosis—not rheumatoid arthritis.</p>
+      <a class="source" href="https://www.federalregister.gov/documents/2013/10/23/2013-24840/glaxosmithkline-llc-withdrawal-of-approval-of-the-indication-for-treatment-of-patients-with-relapsed">Bexxar withdrawal notice, Federal Register, Oct 2013</a> ·
+      <a class="source" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/125326s079lbl.pdf">Kesimpta (ofatumumab) Label, FDA, 2024</a>
+    </aside>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>In the TNF-α row, the comments print <span class="book-as-printed">Drugs in italics are biosimilars: adalimumab, infliximab, infliximab, Inflectra, adalimumab-atto</span> (and italicize <em>certolizumab pegol</em>); originator adalimumab, infliximab, and certolizumab pegol are reference products, not biosimilars (and <em>infliximab</em> is duplicated). <strong>Inflectra</strong> (infliximab-dyyb) and <strong>Amjevita</strong> (adalimumab-atto) are FDA-approved biosimilars to Remicade and Humira, respectively.</p>
+      <a class="source" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2016/125544s000lbl.pdf">Inflectra Label, FDA, 2016</a> ·
+      <a class="source" href="https://www.accessdata.fda.gov/drugsatfda_docs/appletter/2016/761024orig1s000ltr.pdf">Amjevita Approval Letter, FDA, 2016</a>
+    </aside>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>Table 361-5 prints <span class="book-as-printed">Eculizumab (Solaris)</span>, <span class="book-as-printed">Pozelimab (Vepoz)</span>, and <span class="book-as-printed">Rozanolixizumab (Rustiggo)</span>; the FDA-approved brand names are <strong>Soliris</strong>, <strong>Veopoz</strong> (pozelimab-bbfg), and <strong>Rystiggo</strong> (rozanolixizumab-noli).</p>
+      <a class="source" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2019/125166s431lbl.pdf">Soliris Label, FDA, 2019</a> ·
+      <a class="source" href="https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=736820">Veopoz, FDA OOPD</a> ·
+      <a class="source" href="https://www.accessdata.fda.gov/scripts/opdlisting/oopd/detailedIndex.cfm?cfgridkey=669918">Rystiggo, FDA OOPD</a>
+    </aside>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The IL-6R row describes tocilizumab (Actemra) as a <span class="book-as-printed">Human/mouse chimeric mAb</span>, and the Alpha-4 integrin row groups <span class="book-as-printed">Vedolizumab (Entyvio)</span> with multiple sclerosis; tocilizumab is a recombinant <strong>humanized</strong> anti-IL-6R IgG1 antibody, and vedolizumab is a humanized IgG1 antibody specific to <strong>α4β7 integrin</strong> (ulcerative colitis and Crohn’s disease, not multiple sclerosis).</p>
+      <a class="source" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/125276s149lbl.pdf">Actemra Label, FDA, 2025</a> ·
+      <a class="source" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2024/761359s000lbl.pdf">Entyvio Label, FDA, 2024</a>
+    </aside>
+
+    <div class="reveal" data-q="Both oncology checkpoint blockade (ipilimumab) and rheumatologic therapy (abatacept/belatacept) exploit the CTLA-4 pathway—yet produce opposite clinical effects. Why?">
+      <p><strong>Anti-CTLA-4 antibody (ipilimumab)</strong> <em>blocks</em> the inhibitory CTLA-4 brake on T cells so CD28 can bind B7-1/B7-2, <strong>activating</strong> antitumor immunity. <strong>CTLA-4-Fc fusion proteins (abatacept, belatacept)</strong> act as a <em>ligand trap</em> for CD80/CD86, preventing CD28 activation and thereby <strong>suppressing</strong> T cells in RA and transplant rejection.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="immune-dysregulation-in-aging" data-toc="Aging &amp; Inflammaging">
+    <h2>Immune Dysregulation in Aging</h2>
+    <aside class="callout key">
+      <p class="callout-title">The Aging Paradox · Decline Plus “Inflammaging”</p>
+      <p>Aging of the immune system in humans is characterized by decline in both innate and adaptive immunity. Aging is also paradoxically associated with a state of chronic inflammation, termed “inflammaging,” with an increased risk of autoimmune disease.</p>
+    </aside>
+
+    <div class="compare">
+      <div>
+        <h4>Innate Immunity Decline</h4>
+        <p>Aging is associated with reduced NK cell function, reduced monocyte/macrophage immune cell expression of toll-like receptors, reduced chemotaxis and phagocytosis, and reduced MHC expression and signaling. Other phagocytic cells such as polymorphonuclear cells are similarly dysfunctional. Dendritic cells in aged individuals are present in reduced numbers with impaired antigen-presenting function and signaling.</p>
+      </div>
+      <div>
+        <h4>Adaptive Immunity Decline</h4>
+        <p>Adaptive immunity is similarly impaired with decreased antibody repertoire breadth, decrease in number of B cells, and decrease in B-cell responses to specific antigens. Similarly, T-cell responses to antigen are decreased, such as to seasonal influenza vaccination.</p>
+      </div>
+    </div>
+
+    <div class="widget" id="w-aging-timeline">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Thymic Atrophy</span>
+        <h4>Thymic Involution &amp; “Inflammaging” Explorer</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Step across life stages to inspect thymocyte replacement by adipocytes, thymosuppressive cytokines, and age-linked respiratory viral cytokine release syndrome.</p>
+      </div>
+    </div>
+
+    <p>Aging is characterized by accumulation of senescent cells in many tissues that secrete inflammatory cytokines, chemokines, and other inflammatory mediators. The best example of the role of enhanced cytokine production in the “inflammaging” syndrome is in thymic atrophy, which is a major event contributing to age-associated immune system decline.</p>
+
+    <div class="stats" aria-label="Thymic involution benchmark">
+      <div class="stat"><span class="n">Puberty</span><span class="l">Onset of progressive thymocyte decline</span></div>
+      <div class="stat"><span class="n">~50 yr</span><span class="l">Age threshold after which replacement reaches ~90%</span></div>
+      <div class="stat"><span class="n">~90%</span><span class="l">Thymocytes replaced by adipocytes in the perivascular space</span></div>
+      <div class="stat"><span class="n">4</span><span class="l">Thymic adipocyte cytokines (LIF, oncostatin M, IL-6, SCF)</span></div>
+    </div>
+
+    <p>During life, the thymus decreases in size and naïve T-cell output decreases; beginning with puberty, thymocytes progressively decrease in number, such that after ~50 years of age, ~90% of thymocytes have been replaced by adipocytes in the thymus perivascular space. Thymic adipocytes produce leukemia inhibitory factor, oncostatin M, IL-6, and stem cell factor (SCF). Administration of these cytokines to young mice induces thymic atrophy, demonstrating that these thymosuppressive cytokines actively induce thymocyte loss. Adipocytes in other sites also produce inflammatory cytokines, contributing to tissue senescence. Finally, respiratory failure due to SARS-CoV-1, Middle Eastern respiratory syndrome, or SARS-CoV-2 infection is associated with a cytokine release syndrome with IL-6 overproduction, which occurs most frequently in older individuals.</p>
+
+    <div class="reveal" data-q="What experimental evidence shows that thymic adipocytes actively cause thymic atrophy rather than passively filling empty space?">
+      <p>Administration of the four thymic adipocyte–derived cytokines—<strong>leukemia inhibitory factor (LIF), oncostatin M, IL-6, and stem cell factor (SCF)</strong>—to young mice <em>actively induces thymic atrophy</em>, demonstrating that these thymosuppressive cytokines directly cause thymocyte loss.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Baker D et al: CAR T therapy beyond cancer: The evolution of a living drug. Nature 619:707, 2023.</li>
+      <li>Burke KP et al: Immune checkpoint receptors in autoimmunity. Curr Opin Immunol 80:102283, 2023.</li>
+      <li>Ferreira LMR et al: Next-generation regulatory T cell therapy Nat Rev Drug Discov 18:749, 2019.</li>
+      <li>Kuchroo JR et al: The double-edged sword: Harnessing PD-1 blockade in tumor and autoimmunity. Sci Immunol 6:65, 2021.</li>
+      <li>Lim WA, June CH: The principles of engineering immune cells to treat cancer. Cell 168:724, 2017.</li>
+      <li>Schildberg FA et al: Coinhibitory pathways in the B7-CD28 ligand-receptor family. Immunity 44:955, 2016.</li>
+      <li>Sharma P, Allison JP: Dissecting the mechanisms of immune checkpoint therapy. Nature Rev Immunol 20:75, 2020.</li>
+      <li>Sharpe A, Pauken KE: The diverse functions of the PD-1 pathway. Nat Rev Immunol 18:153, 2018.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 361 · Immune Regulation &amp; Dysregulation">[
+        {"q": "What defines immune homeostasis?", "a": "Balanced protective immunity that neither overreacts to pathogens to harm the host nor is deficient enough to predispose to harmful infections or malignancies."},
+        {"q": "What happens when a T cell receives Signal 1 (peptide–MHC to TCR) without Signal 2 (co-stimulation)?", "a": "Instead of activating, the T cell becomes anergic (alive but reversibly unresponsive)."},
+        {"q": "Which intracellular signaling pathway does CD28 activate upon binding B7-1/B7-2?", "a": "AKT and PI3 kinase signaling, inducing the transcription factors NF-κB, AP-1, and NFAT."},
+        {"q": "Name the six CD28 Ig-superfamily subfamily members cited in this chapter.", "a": "CD28, CTLA-4, ICOS, PD-1, TIGIT, and BTLA."},
+        {"q": "How does CTLA-4 inhibit T-cell activation?", "a": "It binds B7-1 (CD80) and B7-2 (CD86) with higher affinity than CD28, competing away co-stimulation, and mediates suppression via CTLA-4–positive Tregs."},
+        {"q": "Through which phosphatase does PD-1 dampen T-cell activation?", "a": "SHP2 (Src homology region 2–containing protein tyrosine phosphatase 2), which dephosphorylates CD28."},
+        {"q": "Name two receptor–ligand pairs in Figure 361-1 where an activating and inhibitory T-cell receptor cross-compete for the same ligands.", "a": "CD28 vs CTLA-4 (for B7-1/B7-2) and DNAM-1 vs TIGIT (for CD155/CD112)."},
+        {"q": "Where do anti-CTLA-4 and anti-PD-1 therapies primarily release T-cell inhibition?", "a": "Anti-CTLA-4 likely acts in tumor-draining lymph nodes (where APCs express B7), whereas optimal anti-PD-1 acts in situ within the tumor microenvironment."},
+        {"q": "What melanoma regression rate is reported with combination anti-PD-1 + anti-CTLA-4 therapy?", "a": "Significant tumor regression in ~50% of melanoma patients."},
+        {"q": "Which transcription factor has been defined as a key controller of CD8 T-cell exhaustion?", "a": "TOX (thymocyte-selection-associated high mobility box), whose inhibition could synergize with checkpoint blockade."},
+        {"q": "Name the three resistance factors in the tumor microenvironment that limit checkpoint blockade (besides neoantigen loss).", "a": "Low tumor-infiltrating lymphocytes, immunosuppressive indoleamine 2,3-dioxygenase (IDO), and infiltration by myeloid-derived suppressor cells or Tregs."},
+        {"q": "Which NK-specific inhibitory molecule is targeted by monalizumab in clinical trials?", "a": "NKG2A; NK cells also express CTLA-4, PD-1, LAG-3, TIGIT, and TIM-3 plus activating receptors NKp30, NKp44, and NKp46."},
+        {"q": "At which three clinical barrier sites do immune-related adverse events (irAEs) occur most often?", "a": "Skin, lungs, and gastrointestinal (GI) tract—with colitis among the most common irAEs—plus endocrinopathies with organ-specific autoantibodies."},
+        {"q": "Which structural modules build a conventional CAR receptor?", "a": "An extracellular antibody scFv fused to intracellular TCR signaling (CD3z) and co-stimulatory motifs (CD28 or 4-1BB)."},
+        {"q": "What complete response rate have anti-CD19 CAR T cells achieved in B-cell malignancies?", "a": "70–90%, with additional CAR T responses seen targeting NY-ESO (synovial cell sarcoma) and BCMA (myeloma)."},
+        {"q": "What are TRUCKs in CAR T-cell therapy, and why are they designed?", "a": "T cells redirected for universal cytokine-mediated killing; they deliver cytokines locally to the tumor to capture adjuvant efficacy while reducing systemic cytokine release syndrome."},
+        {"q": "Which two organs mediate central tolerance for T cells and B cells respectively?", "a": "Thymus for T cells (TCR editing, negative selection, Treg differentiation) and bone marrow for B cells (maturation arrest, BCR editing, deletion)."},
+        {"q": "What is the overall population prevalence of autoimmune diseases reported in Chapter 361?", "a": "~5% of people."},
+        {"q": "Match the four Treg-linked monogenic genes to their clinical hallmarks: FOXP3, CD25, CTLA-4, LRBA.", "a": "FOXP3: IPEX syndrome; CD25: enteropathy, dermatitis, autoimmunity, infections; CTLA-4: multiple autoimmune syndromes; LRBA: infantile enteritis, hypogammaglobulinemia, autoimmune cytopenias."},
+        {"q": "What differentiates STAT-1 loss of function from STAT-1 gain of function in Table 361-1?", "a": "Deficiency causes decreased IFN-γ and TB susceptibility; gain of function causes chronic mucocutaneous candidiasis with autoimmune diseases."},
+        {"q": "What autoimmunity rate is reported in untreated HIV-1 infection, and why?", "a": "~50% show serum autoantibodies or clinical manifestations due to chronic antigenic stimulation, autoreactive B-cell shifts, and decreased CD4+ Tregs."},
+        {"q": "What distinguishes natalizumab from vedolizumab in Table 361-5?", "a": "Natalizumab (IgG4, anti-α4 integrin) is associated with JC-virus PML; vedolizumab (anti-α4β7 integrin, gut-homing) may not be associated with PML."},
+        {"q": "How does rozanolixizumab reduce pathogenic IgG autoantibodies in myasthenia gravis?", "a": "It binds the human neonatal Fc receptor (FcRn), reducing circulating concentrations of pathogenic IgG autoantibodies."},
+        {"q": "Which antibody targets in Table 361-5 represent ligand traps rather than standard IgG mAbs?", "a": "Etanercept (soluble Fc:TNF receptor trap), abatacept/belatacept (CTLA-4-Fc), aflibercept (VEGF trap), and rilonacept (IL-1R-Fc trap)."},
+        {"q": "By age ~50 years, what fraction of human thymocytes have been replaced by adipocytes?", "a": "~90% of thymocytes have been replaced by adipocytes in the thymus perivascular space, starting from puberty."},
+        {"q": "Name the four thymosuppressive cytokines produced by thymic adipocytes.", "a": "Leukemia inhibitory factor (LIF), oncostatin M, IL-6, and stem cell factor (SCF); administering them to young mice induces thymic atrophy."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 361 · Immune Regulation &amp; Dysregulation">[
+        {"q": "A naïve CD8 T cell recognizes a tumor peptide presented by MHC class I on an APC lacking B7-1 (CD80) and B7-2 (CD86). What is the most likely fate of this T cell?", "options": ["Vigorous expansion via AKT/PI3K → NFAT signaling", "Reversible unresponsiveness (anergy)", "Immediate PD-1–mediated apoptosis via FASL", "Class-switch recombination via AID"], "answer": 1, "explain": "Without Signal 2 (CD28 binding B7-1/B7-2), Signal 1 alone (peptide–MHC to TCR) fails to induce cytoskeletal remodeling or cytokine production and drives the T cell into reversible anergy. AKT/PI3K activation requires CD28 engagement; AID mediates B-cell class switching, not T-cell priming."},
+        {"q": "During chronic hepatitis C or solid-tumor progression, exhausted CD8 TILs express high PD-1. Which intracellular step directly mediates PD-1 attenuation of T-cell activation?", "options": ["High-affinity blockade of B7-1/B7-2 binding to CD28", "Activation of JAK/STAT-3 signaling", "Recruitment of SHP2 to dephosphorylate CD28", "Release of TGF-β and IL-10 from the tumor cell"], "answer": 2, "explain": "PD-1 binds PD-L1/PD-L2 and recruits the tyrosine phosphatase SHP2 to dephosphorylate CD28 (and dampen TCR signaling). Competitive blockade of B7-1/B7-2 is the mechanism of CTLA-4, not PD-1."},
+        {"q": "A patient with metastatic melanoma receives combination anti-CTLA-4 + anti-PD-1 therapy and achieves marked tumor shrinkage, but develops watery diarrhea and hypothyroidism with antithyroid antibodies. Which statement best describes this therapy and complication?", "options": ["The drugs directly kill tumor cells via HER2; diarrhea reflects chemotherapy mucositis", "Blockade releases host T-cell regulation; barrier-site colitis and endocrine autoimmunity are classic irAEs", "Anti-CTLA-4 binds B7 molecules expressed directly on melanoma cells, causing cross-reactivity", "Gut microbiome composition has no relationship to checkpoint efficacy or irAEs"], "answer": 1, "explain": "Checkpoint inhibitors target host immunoregulatory molecules rather than the tumor directly, inducing regression in ~50% of melanoma patients with dual blockade. irAEs most often affect barrier sites (skin, lungs, GI tract—colitis being among the most common) plus endocrinopathies with organ-specific autoantibodies. Tumor cells do not express B7 molecules, and the gut microbiome affects both efficacy and irAEs."},
+        {"q": "Which combination pairing in Table 361-2 received FDA approval for melanoma in 2022?", "options": ["Ipilimumab + nivolumab (CTLA-4 + PD-1)", "Avelumab + durvalumab (PD-L1 + PD-L1)", "Tremelimumab + toripalimab (CTLA-4 + PD-1)", "Relatlimab + nivolumab (LAG-3 + PD-1)"], "answer": 3, "explain": "Table 361-2 lists relatlimab + nivolumab (targeting LAG-3 + PD-1) as approved for melanoma in 2022. Ipilimumab + nivolumab was approved earlier for melanoma (2015 BRAF wild-type; 2016 any BRAF status) and renal cell carcinoma (2018)."},
+        {"q": "Why does an anti-CD19 CAR T cell circumvent the MHC-matching requirement that restricts an anti-NY-ESO TCR-engineered T cell?", "options": ["Its extracellular domain uses an antibody scFv fused directly to CD3z and CD28 or 4-1BB motifs", "It uses CD40L to bypass MHC presentation", "It lacks intracellular signaling motifs and relies solely on secreted cytokines", "It binds only soluble CD19 secreted by B-cell malignancies"], "answer": 0, "explain": "CARs graft an extracellular antibody scFv onto intracellular TCR (CD3z) and co-stimulatory (CD28 or 4-1BB) domains, enabling direct recognition of surface antigen (such as CD19) without MHC complex presentation—unlike native TCRs recognizing NY-ESO peptides in MHC."},
+        {"q": "A 6-month-old boy presents with refractory enteritis, autoimmune cytopenias, and hypogammaglobulinemia. Based on Table 361-1, which gene mutation best matches this infantile presentation?", "options": ["<em>AIRE</em>", "<em>RAG1</em> / <em>RAG2</em>", "<em>LRBA</em>", "<em>C1q</em>"], "answer": 2, "explain": "Table 361-1 specifies LRBA mutation as causing an infant with enteritis, hypogammaglobulinemia, and autoimmune cytopenias via decreased peripheral tolerance/Treg function. AIRE causes APECED (central tolerance); RAG1/2 causes SCID/Omenn’s syndrome; C1q deficiency predisposes to SLE."},
+        {"q": "A 9-year-old presents with chronic mucocutaneous candidiasis accompanied by autoimmune disease. Which Table 361-1 lesion explains this combination?", "options": ["STAT-1 deficiency", "STAT-1 gain of function", "STAT-3 deficiency (Job’s syndrome)", "AID deficiency (hyper-IgM type 2)"], "answer": 1, "explain": "In Table 361-1, STAT-1 gain of function produces chronic mucocutaneous candidiasis with autoimmune diseases. By contrast, STAT-1 deficiency reduces IFN-γ and causes TB susceptibility; STAT-3 deficiency causes hyper-IgE (Job’s) syndrome."},
+        {"q": "Which autoantibody–disease pair is classified under “Cancer and Paraneoplastic Autoimmunity” in Table 361-4?", "options": ["Collagen type IV-α3-chain — Goodpasture’s syndrome", "Tissue transglutaminase — Celiac disease", "Glycoprotein IIb/IIIg (as printed) — Autoimmune thrombocytopenia purpura", "Voltage-gated calcium channels — Lambert-Eaton myasthenic syndrome"], "answer": 3, "explain": "Voltage-gated calcium channels (and synaptotagmin) causing Lambert-Eaton myasthenic syndrome sit in the Cancer and Paraneoplastic Autoimmunity group of Table 361-4. Collagen IV-α3 and tissue transglutaminase are cell/organ-specific; GPIIb/IIIg (as printed; actually GPIIb/IIIa—see Table 361-4 correction) is listed under plasma protein/cytokine autoimmunity."},
+        {"q": "A patient with severe rheumatoid arthritis is treated with abatacept (Orencia). How does its molecular action compare with ipilimumab?", "options": ["Abatacept acts as a CTLA-4-Fc ligand trap blocking CD80/CD86–CD28 activation, suppressing T cells", "Abatacept blocks CTLA-4 on Tregs to stimulate CD28 proliferation", "Abatacept directly depletes CD20+ B cells via glycoengineered ADCC", "Abatacept binds IL-6 receptor to neutralize inflammatory signaling"], "answer": 0, "explain": "Abatacept (and belatacept) are CTLA-4-Fc fusion ligand traps that bind CD80/CD86 to prevent CD28 co-stimulation—suppressing T cells in RA and transplant rejection. That is the exact opposite of anti-CTLA-4 antibody (ipilimumab), which blocks inhibitory CTLA-4 to activate antitumor T cells."},
+        {"q": "A patient with inflammatory bowel disease requires anti-integrin therapy, and the clinician wishes to minimize the risk of JC virus–associated progressive multifocal leukoencephalopathy (PML). Which Table 361-5 agent is preferred over natalizumab, and why?", "options": ["Eculizumab — inhibits complement C5 activation", "Rituximab — chimeric anti-CD20 antibody", "Vedolizumab — α4β7 integrin–selective IgG1k mAb", "Canakinumab — anti-IL-1β IgG1k mAb"], "answer": 2, "explain": "Table 361-5 notes that IgG4 natalizumab (α4 integrin) is associated with PML from JC virus, whereas vedolizumab (blocking gut-homing α4β7 integrin) may not be associated with PML. The other agents target complement C5, CD20, or IL-1 rather than lymphocyte gut trafficking."},
+        {"q": "Which biologic listed in Table 361-5 lowers pathogenic IgG autoantibody concentrations in myasthenia gravis by targeting the neonatal Fc receptor?", "options": ["Teprotumumab", "Belimumab", "Pozelimab", "Rozanolixizumab"], "answer": 3, "explain": "Rozanolixizumab (IgG4) binds human neonatal Fc receptor (FcRn), reducing pathogenic IgG autoantibody levels in myasthenia gravis. Teprotumumab binds IGF-IR (thyroid eye disease), belimumab targets BAFF (SLE), and pozelimab targets complement C5 (CHAPLE)."},
+        {"q": "Which experimental finding directly links thymic fat replacement to age-related decline in naïve T-cell output?", "options": ["Injecting LIF, oncostatin M, IL-6, and SCF into young mice induces thymic atrophy", "Thymocytes secrete anti-inflammatory IL-10 that dissolves perivascular adipocytes after age 50", "Aged dendritic cells upregulate TLR expression, accelerating thymocyte apoptosis", "Antibody repertoire breadth expands after puberty to compensate for thymic involution"], "answer": 0, "explain": "After ~50 years of age, ~90% of thymocytes are replaced by adipocytes producing LIF, oncostatin M, IL-6, and SCF. Administering these thymosuppressive cytokines to young mice actively induces thymic atrophy. Aging reduces (not increases) TLR expression and antibody repertoire breadth."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

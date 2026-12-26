@@ -1,0 +1,1111 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 385 · Fibromyalgia — Part 11</title>
+<meta name="description" content="Fibromyalgia (Harrison’s 22e Ch 385): 2016 diagnostic criteria calculator, epidemiology, overlapping syndromes, differential diagnosis sorter, testing, neurobiology, and management.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch385-s1.js"></script>
+<style>
+  /* Scoped styles for ch385-s1 Slide Labs — variables only, zero hardcoded colors */
+  #w-criteria-calc .crit-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1.05fr) minmax(0, 1.35fr);
+    gap: 16px;
+    align-items: start;
+  }
+  #w-criteria-calc .crit-panel,
+  #w-ddx-sorter .ddx-panel,
+  #w-tx-selector .tx-panel {
+    min-width: 0;
+  }
+  #w-criteria-calc .crit-presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  #w-criteria-calc .crit-presets .btn {
+    font-size: 0.82rem;
+    padding: 6px 10px;
+  }
+  #w-criteria-calc .body-map-wrap {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    padding: 10px;
+    border-radius: var(--radius);
+  }
+  #w-criteria-calc .body-map-cap {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+    margin: 0 0 6px;
+    text-align: center;
+  }
+  #w-criteria-calc .bm-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-width: 340px;
+    margin: 0 auto;
+  }
+  #w-criteria-calc .bm-silhouette {
+    fill: var(--surface-2);
+    stroke: var(--line-strong);
+    stroke-width: 1.5;
+  }
+  #w-criteria-calc .bm-region-halo {
+    fill: none;
+    stroke: var(--line);
+    stroke-width: 1.4;
+    stroke-dasharray: 4 3;
+    transition: opacity 0.2s ease;
+  }
+  #w-criteria-calc .bm-region-halo.active {
+    stroke: var(--accent);
+    stroke-width: 2;
+    stroke-dasharray: none;
+    fill: var(--accent-soft);
+    fill-opacity: 0.45;
+  }
+  #w-criteria-calc .bm-dot {
+    fill: var(--surface);
+    stroke: var(--line-strong);
+    stroke-width: 1.4;
+  }
+  #w-criteria-calc .bm-dot.on {
+    fill: var(--accent);
+    stroke: var(--ink);
+    stroke-width: 1.5;
+  }
+  #w-criteria-calc .bm-dot.excl.on {
+    fill: var(--warn);
+    stroke: var(--ink);
+  }
+  #w-criteria-calc .bm-label {
+    font-family: var(--font-mono);
+    font-size: 9px;
+    fill: var(--muted);
+  }
+  #w-criteria-calc .bm-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 8px;
+    font-size: 0.78rem;
+    color: var(--ink-soft);
+  }
+  #w-criteria-calc .bm-legend span {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+  }
+  #w-criteria-calc .bm-swatch {
+    width: 10px;
+    height: 10px;
+    display: inline-block;
+    border: 1px solid var(--ink);
+    background: var(--accent);
+    border-radius: 50%;
+  }
+  #w-criteria-calc .bm-swatch.excl {
+    background: var(--warn);
+  }
+  #w-criteria-calc .crit-group {
+    border: 1px solid var(--line);
+    background: var(--surface);
+    padding: 10px 12px;
+    margin-bottom: 10px;
+    border-radius: var(--radius);
+  }
+  #w-criteria-calc .crit-group-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 8px;
+    flex-wrap: wrap;
+  }
+  #w-criteria-calc .crit-group-title {
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--ink);
+  }
+  #w-criteria-calc .crit-group-meta {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--muted);
+  }
+  #w-criteria-calc .crit-group-meta.hit {
+    color: var(--accent);
+    font-weight: 600;
+  }
+  #w-criteria-calc .wpi-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  #w-criteria-calc .wpi-chip {
+    font-size: 0.84rem;
+    line-height: 1.25;
+    padding: 6px 10px;
+    min-height: 36px;
+    border: 1px solid var(--line-strong);
+    background: var(--bg);
+    color: var(--ink);
+    border-radius: var(--radius);
+    cursor: pointer;
+    text-align: left;
+  }
+  #w-criteria-calc .wpi-chip[aria-pressed="true"] {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+  }
+  #w-criteria-calc .wpi-chip.excl[aria-pressed="true"] {
+    background: var(--warn-soft);
+    border-color: var(--warn);
+    color: var(--warn);
+    border-style: dashed;
+    font-weight: 600;
+  }
+  #w-criteria-calc .sss-item {
+    padding: 8px 0;
+    border-top: 1px solid var(--line);
+  }
+  #w-criteria-calc .sss-item:first-of-type {
+    border-top: 0;
+    padding-top: 0;
+  }
+  #w-criteria-calc .sss-label {
+    font-weight: 600;
+    font-size: 0.92rem;
+    margin-bottom: 6px;
+    display: block;
+    color: var(--ink);
+  }
+  #w-criteria-calc .sss-scale {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 5px;
+  }
+  #w-criteria-calc .sss-btn {
+    padding: 6px 4px;
+    font-size: 0.78rem;
+    line-height: 1.2;
+    border: 1px solid var(--line-strong);
+    background: var(--bg);
+    color: var(--ink);
+    border-radius: var(--radius);
+    cursor: pointer;
+    text-align: center;
+  }
+  #w-criteria-calc .sss-btn[aria-pressed="true"] {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: var(--on-accent);
+    font-weight: 600;
+  }
+  #w-criteria-calc .somatic-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+    gap: 8px;
+    margin-top: 8px;
+  }
+  #w-criteria-calc .crit-verdict {
+    margin-top: 14px;
+    border: 2px solid var(--line-strong);
+    background: var(--bg);
+    padding: 12px 14px;
+    border-radius: var(--radius);
+  }
+  #w-criteria-calc .crit-verdict.pass {
+    border-color: var(--good);
+    background: var(--good-soft);
+  }
+  #w-criteria-calc .crit-verdict.fail {
+    border-color: var(--bad);
+    border-style: dashed;
+    background: var(--bad-soft);
+  }
+  #w-criteria-calc .crit-scores {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    margin-bottom: 10px;
+  }
+  #w-criteria-calc .crit-score-box {
+    border: 1px solid var(--line);
+    background: var(--surface);
+    padding: 8px;
+    text-align: center;
+    border-radius: var(--radius);
+  }
+  #w-criteria-calc .crit-score-box .cs-val {
+    font-family: var(--font-mono);
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--ink);
+    display: block;
+    font-variant-numeric: tabular-nums;
+  }
+  #w-criteria-calc .crit-score-box .cs-lbl {
+    font-size: 0.74rem;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+  #w-criteria-calc .crit-rules {
+    list-style: none;
+    padding: 0;
+    margin: 8px 0 0;
+    display: grid;
+    gap: 5px;
+    font-size: 0.9rem;
+  }
+  #w-criteria-calc .crit-rules li {
+    display: flex;
+    gap: 8px;
+    align-items: baseline;
+  }
+  #w-criteria-calc .rule-tag {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 1px 6px;
+    border: 1px solid currentColor;
+    border-radius: var(--radius);
+    flex-shrink: 0;
+  }
+  #w-criteria-calc .rule-tag.met {
+    color: var(--good);
+    background: var(--surface);
+  }
+  #w-criteria-calc .rule-tag.unmet {
+    color: var(--bad);
+    background: var(--surface);
+  }
+
+  /* #w-ddx-sorter */
+  #w-ddx-sorter .ddx-prompt {
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    padding: 14px;
+    margin: 12px 0;
+    border-radius: var(--radius);
+  }
+  #w-ddx-sorter .ddx-progress {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    color: var(--muted);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 8px;
+  }
+  #w-ddx-sorter .ddx-term {
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin: 0 0 10px;
+  }
+  #w-ddx-sorter .ddx-cats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+  #w-ddx-sorter .ddx-list {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 8px;
+  }
+  #w-ddx-sorter .ddx-card {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    padding: 9px 11px;
+    border-radius: var(--radius);
+    font-size: 0.92rem;
+  }
+  #w-ddx-sorter .ddx-card .dc-cat {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: var(--accent);
+    display: block;
+    margin-bottom: 2px;
+  }
+
+  /* #w-tx-selector */
+  #w-tx-selector .tx-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+    margin-top: 12px;
+  }
+  #w-tx-selector .tx-card {
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    padding: 12px;
+    border-radius: var(--radius);
+    min-width: 0;
+  }
+  #w-tx-selector .tx-card.caution {
+    border-color: var(--bad);
+    border-style: dashed;
+    background: var(--bad-soft);
+  }
+  #w-tx-selector .tx-card.trigger {
+    border-color: var(--warn);
+    background: var(--warn-soft);
+  }
+  #w-tx-selector .tx-tag {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    color: var(--accent);
+    display: block;
+    margin-bottom: 4px;
+  }
+  #w-tx-selector .tx-card.caution .tx-tag { color: var(--bad); }
+  #w-tx-selector .tx-card.trigger .tx-tag { color: var(--warn); }
+  #w-tx-selector .tx-card h5 {
+    font-family: var(--font-body);
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0 0 4px;
+    color: var(--ink);
+  }
+  #w-tx-selector .tx-card p {
+    font-size: 0.88rem;
+    margin: 0 0 4px;
+    color: var(--ink-soft);
+  }
+  #w-tx-selector .tx-titrate {
+    margin-top: 10px;
+    padding: 10px 12px;
+    border: 1px solid var(--line);
+    background: var(--bg);
+    border-radius: var(--radius);
+    font-size: 0.88rem;
+  }
+  #w-tx-selector .titrate-steps {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 6px;
+    margin-top: 8px;
+  }
+  #w-tx-selector .titrate-step {
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    padding: 6px 8px;
+    border-radius: var(--radius);
+    font-size: 0.8rem;
+  }
+  #w-tx-selector .titrate-step b {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    color: var(--accent);
+  }
+  #w-tx-selector .case-box {
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    padding: 12px 14px;
+    margin-top: 10px;
+    border-radius: var(--radius);
+  }
+  #w-tx-selector .case-opts {
+    display: grid;
+    gap: 7px;
+    margin-top: 10px;
+  }
+  #w-tx-selector .case-opt {
+    text-align: left;
+    padding: 9px 12px;
+    border: 1px solid var(--line-strong);
+    background: var(--bg);
+    color: var(--ink);
+    border-radius: var(--radius);
+    cursor: pointer;
+    font-size: 0.92rem;
+    line-height: 1.35;
+  }
+  #w-tx-selector .case-opt[aria-pressed="true"].is-right {
+    border-color: var(--good);
+    background: var(--good-soft);
+    color: var(--ink);
+    font-weight: 600;
+  }
+  #w-tx-selector .case-opt[aria-pressed="true"].is-wrong {
+    border-color: var(--bad);
+    border-style: dashed;
+    background: var(--bad-soft);
+    color: var(--ink);
+  }
+
+  @media (max-width: 760px) {
+    #w-criteria-calc .crit-layout {
+      grid-template-columns: 1fr;
+    }
+    #w-criteria-calc .crit-scores {
+      grid-template-columns: 1fr 1fr 1fr;
+    }
+    #w-tx-selector .titrate-steps {
+      grid-template-columns: 1fr 1fr;
+    }
+  }
+  @media (max-width: 420px) {
+    #w-criteria-calc .sss-scale {
+      grid-template-columns: 1fr 1fr;
+    }
+    #w-criteria-calc .crit-scores {
+      grid-template-columns: 1fr;
+    }
+    #w-tx-selector .titrate-steps {
+      grid-template-columns: 1fr;
+    }
+  }
+  @media (pointer: coarse) {
+    #w-criteria-calc .wpi-chip,
+    #w-criteria-calc .sss-btn,
+    #w-tx-selector .case-opt {
+      min-height: 44px;
+    }
+  }
+</style>
+</head>
+<body data-root=".." data-ch="385" data-section="ch385-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 385</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 1</span>
+    </p>
+    <h1>Fibromyalgia</h1>
+    <div class="folio-meta">
+      <span>Fibromyalgia</span>
+      <span>Leslie J. Crofford</span>
+      <span>20 min read</span>
+      <span>1 figure</span>
+      <span>3 tables</span>
+    </div>
+    <p class="folio-lede">Fibromyalgia affects ~2% worldwide and up to 30% of patients with rheumatoid arthritis or systemic lupus erythematosus, making it a routine diagnostic and management challenge in general internal medicine. Recognizing central pain amplification early prevents unnecessary imaging, opioid harm, and ineffective escalation of immunosuppression while redirecting care toward functional recovery.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li><strong>Diagnose</strong> fibromyalgia using the 2016 WPI, SSS, generalized pain, and 3-month duration criteria—and contrast them with the legacy tender-point examination.</li>
+        <li><strong>Recognize</strong> neuropsychological symptoms, chronic overlapping pain syndromes, psychosocial stressors, and comorbid peripheral pain generators that drive disability.</li>
+        <li><strong>Select</strong> a targeted diagnostic workup to rule out common inflammatory, infectious, endocrine, neurologic, psychiatric, and drug-induced mimics while avoiding unnecessary repeat testing and spine MRI.</li>
+        <li><strong>Explain</strong> how central nervous system pathways, genetics, psychophysical findings, and emerging peripheral mechanisms produce hyperalgesia, allodynia, and mood comorbidity.</li>
+        <li><strong>Design</strong> a function-focused management plan integrating education, aerobic exercise, nonpharmacologic therapies, and domain-matched single-agent pharmacotherapy while avoiding strong opioids.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>Fibromyalgia (FM) is a centrally maintained chronic widespread pain syndrome paired with fatigue, unrefreshing sleep, cognitive dysfunction, anxiety, and depression.</li>
+        <li>The 2016 criteria replace tender-point counts with (WPI ≥ 7 and SSS ≥ 5) or (WPI 4–6 and SSS ≥ 9), generalized pain in ≥ 4/5 regions (excluding jaws, chest, and abdomen), and ≥ 3 months of symptoms.</li>
+        <li>Up to 10–30% of patients with degenerative or inflammatory rheumatic diseases develop comorbid FM; distinguishing a peripheral trigger from superimposed central pain guides treatment.</li>
+        <li>Routine labs (ESR/CRP, CBC, TSH) are normal in uncomplicated FM—test selectively to exclude mimics, avoid repeat panels absent new symptoms, and discourage routine spine MRI.</li>
+        <li>Prioritize improved function over pain elimination: build slowly from low-level aerobic exercise, avoid strong opioids, generally discourage tramadol, and use single agents that target multiple symptom domains.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="definition">
+    <h2>Definition</h2>
+    <aside class="callout def">
+      <p class="callout-title">Core Definition · Fibromyalgia (FM)</p>
+      <p>Fibromyalgia (FM) is characterized by chronic widespread musculoskeletal pain and tenderness. Although FM is defined primarily as a pain syndrome, patients also commonly report associated neuropsychological symptoms of fatigue, unrefreshing sleep, cognitive dysfunction, anxiety, and depression.</p>
+    </aside>
+    <p>Patients with FM have an increased prevalence of other syndromes associated with pain and fatigue—collectively referred to as <dfn data-tip="A group of frequently coexisting pain and fatigue syndromes thought to share central nervous system mechanisms.">chronic primary or chronic overlapping pain conditions</dfn>:</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Overlapping</span><h4>Myalgic Encephalitis / CFS</h4><p>Myalgic encephalitis/chronic fatigue syndrome (Chap. 461).</p></div>
+      <div class="card"><span class="tag">Craniofacial</span><h4>Jaw &amp; Headache</h4><p>Temporomandibular disorder and chronic headaches.</p></div>
+      <div class="card"><span class="tag">Visceral</span><h4>GI &amp; Genitourinary</h4><p>Irritable bowel syndrome, interstitial cystitis/painful bladder syndrome, and other pelvic pain syndromes.</p></div>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">myalgic encephalitis/chronic fatigue syndrome</span>; standard consensus nomenclature is <strong>myalgic encephalomyelitis/chronic fatigue syndrome</strong> (ME/CFS).</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/25695122/">Institute of Medicine: Beyond Myalgic Encephalomyelitis/Chronic Fatigue Syndrome, 2015 (PubMed PMID: 25695122)</a>
+    </aside>
+    <p>Available evidence implicates the central nervous system as key to maintaining pain and other core symptoms of FM and related conditions. The presence of FM is associated with substantial negative consequences for physical and social functioning.</p>
+    <div class="reveal" data-q="Why does recognizing FM as one of the chronic overlapping pain conditions matter when a patient with 'pain all over' sits in clinic?">
+      <p>Because FM, temporomandibular disorder, chronic headaches, irritable bowel syndrome, interstitial cystitis/painful bladder syndrome, other pelvic pain syndromes, and myalgic encephalitis/chronic fatigue syndrome are thought to share central nervous system pathways—so recognizing overlapping symptoms helps explain them together, and treatment strategies effective for one condition may help with global symptom management.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="epidemiology">
+    <h2>Epidemiology</h2>
+    <p>Worldwide prevalence is ~2%, remaining similar across world regions and socioeconomic classes, with some variability depending on the method of ascertainment.</p>
+    <div class="stats" aria-label="Key fibromyalgia epidemiology figures">
+      <div class="stat"><span class="n">~2%</span><span class="l">Worldwide prevalence</span></div>
+      <div class="stat"><span class="n">~4%</span><span class="l">Prevalence in women</span></div>
+      <div class="stat"><span class="n">&lt;1%</span><span class="l">Prevalence in men</span></div>
+      <div class="stat"><span class="n">~8:1</span><span class="l">Clinical setting (F:M)</span></div>
+      <div class="stat"><span class="n">3:1</span><span class="l">Population studies (F:M)</span></div>
+      <div class="stat"><span class="n">Up to 30%</span><span class="l">Comorbid in RA or SLE</span></div>
+    </div>
+    <div class="hbars" aria-label="Relative prevalence comparison across populations">
+      <div class="hbar"><span class="lab">Men (general pop.)</span><span class="track"><span class="fill" style="--v:3%"></span><span class="val">&lt;1%</span></span></div>
+      <div class="hbar"><span class="lab">Worldwide overall</span><span class="track"><span class="fill" style="--v:7%"></span><span class="val">~2%</span></span></div>
+      <div class="hbar"><span class="lab">Women (general pop.)</span><span class="track"><span class="fill" style="--v:13%"></span><span class="val">~4%</span></span></div>
+      <div class="hbar"><span class="lab">RA or SLE comorbidity</span><span class="track"><span class="fill" style="--v:100%"></span><span class="val">up to 30%</span></span></div>
+    </div>
+    <p>Cultural factors may play a role in determining whether patients with FM symptoms seek medical attention; however, even in cultures in which secondary gain is not expected to play a significant role, the prevalence of FM remains in this range. In clinical settings, a diagnosis of FM is far more common in women than in men, with a ratio of ~8:1. In population studies, the ratio of women to men is closer to 3:1.</p>
+    <p>The prevalence of FM is much higher in patients with rheumatic diseases such as rheumatoid arthritis or systemic lupus erythematosus, where up to 30% have comorbid FM. Additional risk factors include:</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Risk Factor</span><h4>Sleep disturbances</h4><p>Disrupted sleep increases vulnerability alongside widespread pain.</p></div>
+      <div class="card"><span class="tag">Risk Factor</span><h4>Physical inactivity</h4><p>Deconditioning accompanies higher risk of FM.</p></div>
+      <div class="card"><span class="tag">Risk Factor</span><h4>Overweight or obesity</h4><p>Elevated body weight is an additional recognized risk factor.</p></div>
+    </div>
+    <div class="reveal" data-q="Why is the female-to-male ratio ~8:1 in clinics but closer to 3:1 in population studies?">
+      <p>Care-seeking behavior and cultural factors influence who presents for medical attention and receives a clinical diagnosis, whereas population-based studies ascertain symptoms across the community. Worldwide prevalence stays ~2% even in cultures where secondary gain is not expected to play a significant role.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="clinical-manifestations">
+    <h2>Clinical Manifestations</h2>
+
+    <h3>Pain and Tenderness</h3>
+    <p>At presentation, patients with FM most commonly report “pain all over.” The pain attributable to FM is poorly localized, difficult to ignore, severe in its intensity, and associated with a reduced functional capacity.</p>
+    <aside class="callout key">
+      <p class="callout-title">Operationalizing Widespread Chronic Pain</p>
+      <p>Widespread pain is operationalized as being present both above and below the waist on both sides of the body and involving the axial skeleton (neck, back, or chest). For a diagnosis of FM, pain should have been present most of the day on most days for at least 3 months.</p>
+    </aside>
+
+    <p>The pain of FM is associated with tenderness and increased evoked pain sensitivity. In clinical practice, this elevated sensitivity may be identified by pain induced by the pressure of a blood pressure cuff or skin roll tenderness.</p>
+    <div class="compare">
+      <div>
+        <h4>Legacy Tender-Point Criteria (ACR)</h4>
+        <ul>
+          <li>Examiner uses the thumbnail to exert pressure of ~4 kg/m² (or the amount of pressure leading to blanching of the tip of the thumbnail) on well-defined musculotendinous sites.</li>
+          <li>Previously, the classification criteria of the American College of Rheumatology required that 11 of 18 sites be perceived as painful on exam for a diagnosis of FM.</li>
+          <li>In practice, tenderness is a continuous variable, and strict application of a categorical threshold for diagnosis is not necessary.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>2016 Patient-Reported Criteria (Fig. 385-1)</h4>
+        <ul>
+          <li>Newer criteria eliminate the need for identification of tender points and focus instead on patient-reported clinical symptoms of widespread or multisite pain and neuropsychological symptoms.</li>
+          <li>Perform well in clinical settings in comparison to the older, tender-point criteria.</li>
+          <li>When subjective criteria are applied to populations, the result is an increase in prevalence of FM and a change in the sex ratio (see “Epidemiology,” earlier).</li>
+        </ul>
+      </div>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">~4 kg/m²</span>; tender-point examination applies an approximate force of <strong>4 kg</strong> (commonly cited as ≤4 kg/cm² on dolorimetry), not 4 kg/m².</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/21412381/">Smith et al., Pain Physician 2011;14:E217–245 (PubMed PMID: 21412381)</a>
+    </aside>
+
+    <figure class="fig" id="fig-385-1">
+      <img src="../assets/img/ch385/fig385-1.png" alt="Three-part diagnostic worksheet with (1) front and back body diagrams for the Widespread Pain Index (WPI score 0-19; pain and tenderness during the past week) showing 19 labeled checkbox sites (right and left jaw, shoulder, upper arm, lower arm, hip or buttocks, upper leg, and lower leg, plus chest or breast, abdomen, neck, upper back, and lower back) and a WPI Total (maximum 19) line; (2) front and back body diagrams for generalized pain (do not count jaws, chest, or abdomen) with five circled body regions and checkboxes (Region 1–Region 5: upper and lower limbs on the back view, upper and lower limbs on the front view, and the neck and back on the back view) and a Generalized Pain Total (maximum 5) line; (3) the SSS section (heading printed as &quot;Sympton Severity Score (SSS range 0-12)&quot;) defining four severity levels over the past week (No problem; Slight or mild problem; Moderate problem; Severe problem) and providing 0–3 checkboxes for fatigue, trouble thinking or remembering, and waking up tired (unrefreshed), plus No = 0 / Yes = 1 checkboxes over the past 6 months for pain or cramps in the abdomen, depression, and headache, and a Symptom Severity Score Total (maximum 12) line; and a boxed checklist at bottom left listing the three diagnostic criteria (1. WPI ≥ 7 and SSS ≥ 5 OR WPI 4 to 6 and SSS ≥ 9; 2. Generalized pain: at least 4/5 regions; 3. Have the symptoms in section 3 and pain been present at a similar clinical level for at least 3 months?) and &quot;Fulfills all diagnostic criteria for FM,&quot; each with No/Yes checkboxes." width="1470" height="1059">
+      <figcaption><b>Figure 385-1</b> Fibromyalgia (FM) 2016 diagnostic criteria. (Figure created using data from F Wolfe et al: Semin Arthritis Rheum 46:319, 2016.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Work through the three numbered panels in order: (1) check up to 19 painful sites over the past week for the Widespread Pain Index (WPI), (2) count how many of the 5 major body regions (excluding jaws, chest, and abdomen) are affected to confirm generalized pain (≥ 4/5 regions), and (3) sum the past-week severity ratings (0–3 each) and past-6-month yes/no symptoms (0–1 each) for the Symptom Severity Score (SSS, 0–12). All three boxed criteria at bottom left must be checked “Yes” to fulfill the diagnosis.</p>
+      </aside>
+    </figure>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>In panel 3 of Figure 385-1, the artwork prints <span class="book-as-printed">Sympton Severity Score (SSS range 0-12)</span>; it should read <strong>Symptom Severity Score</strong> (as printed correctly on the total line below).</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/27916278/">Wolfe et al., Semin Arthritis Rheum 2016;46:319–329 (PubMed PMID: 27916278)</a>
+    </aside>
+
+    <div class="widget" id="w-criteria-calc">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>2016 Fibromyalgia Diagnostic Criteria Calculator</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Interactive worksheet built from Figure 385-1. Select painful sites over the past week, rate SSS items, and verify all three criteria.</p>
+      </div>
+    </div>
+
+    <p>Patients with FM often have peripheral pain generators that are thought to serve as triggers for the more widespread pain attributed to central nervous system factors. Identifying them by history and physical examination matters because these conditions are often identified in the differential diagnosis of patients with FM, and a major challenge is to distinguish the ongoing pain of a triggering condition from FM pain that is occurring as a consequence of a comorbid condition and that should itself be treated:</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Common Generators</span><h4>Structural &amp; Inflammatory</h4><p>Arthritis, bursitis, tendinitis, neuropathies, and other inflammatory or degenerative conditions.</p></div>
+      <div class="card"><span class="tag">Subtle Generators</span><h4>Biomechanical Variants</h4><p>Joint hypermobility and scoliosis may serve as more subtle peripheral pain generators.</p></div>
+      <div class="card"><span class="tag">Systemic Triggers</span><h4>Chronic Myalgias</h4><p>Infectious, metabolic, or psychiatric conditions can trigger chronic myalgias and lead to FM.</p></div>
+    </div>
+    <div class="reveal" data-q="A patient has jaw pain, chest pain, and abdominal pain (WPI = 4) plus bilateral thigh pain (WPI = 6 total), SSS = 10, and symptoms for 6 months. Do they meet the 2016 FM criteria?">
+      <p><strong>No—check Criterion 2 (generalized pain).</strong> Even though WPI 6 with SSS 10 satisfies the combined score rule (WPI 4–6 and SSS ≥ 9) and duration is ≥ 3 months, Figure 385-1 excludes jaws, chest, and abdomen from the generalized-pain region count. Only Regions 3 and 4 (left and right lower limbs, 2/5 regions) are involved—short of the required ≥ 4/5 regions.</p>
+    </div>
+
+    <h3>Neuropsychological Symptoms</h3>
+    <p>In addition to widespread pain, FM patients typically report fatigue, stiffness, sleep disturbance, cognitive dysfunction, anxiety, and depression. These symptoms are present to varying degrees in most FM patients but are not present in every patient or at all times in a given patient. Relative to pain, such symptoms may, however, have an equal or even greater impact on function and quality of life.</p>
+    <div class="tabs">
+      <div class="tab" data-label="Fatigue &amp; Stiffness">
+        <p>Fatigue is highly prevalent in patients in primary care who ultimately are diagnosed with FM. Pain, stiffness, and fatigue often are worsened by exercise or unaccustomed activity.</p>
+      </div>
+      <div class="tab" data-label="Sleep Disturbance">
+        <p>The sleep complaints include difficulty falling asleep, difficulty staying asleep, and early-morning awakening. Regardless of the specific complaint, patients awake feeling unrefreshed. Patients with FM may meet criteria for restless legs syndrome and sleep-disordered breathing; frank sleep apnea can also be documented.</p>
+      </div>
+      <div class="tab" data-label="Cognitive Dysfunction">
+        <p>Cognitive issues are characterized as difficulties with attention or concentration, problems with word retrieval, and short-term memory loss. Studies have demonstrated altered cognitive function in these domains in patients with FM, although speed of processing is age appropriate.</p>
+      </div>
+      <div class="tab" data-label="Anxiety &amp; Depression">
+        <p>Symptoms of anxiety and depression are common, and the lifetime prevalence of mood disorders in patients with FM approaches 80%. Although depression is neither necessary nor sufficient for the diagnosis of FM, it is important to screen for major depressive disorders by querying for depressed mood and anhedonia. Analysis of genetic factors that are likely to predispose to FM reveals shared neurobiologic pathways with mood disorders, providing the basis for comorbidity (see later in this chapter).</p>
+      </div>
+    </div>
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Mood Screening &amp; Cognition</p>
+      <p>Lifetime mood disorder prevalence approaches <strong>80%</strong> in FM—always screen for major depressive disorder by asking specifically about depressed mood and anhedonia, even though depression is neither necessary nor sufficient for diagnosing FM.</p>
+    </aside>
+    <div class="reveal" data-q="Which cognitive domain remains age appropriate in patients with FM, and which three domains show altered function in studies?">
+      <p><strong>Speed of processing</strong> remains age appropriate, whereas studies demonstrate altered function in <strong>attention or concentration</strong>, <strong>word retrieval</strong>, and <strong>short-term memory</strong>.</p>
+    </div>
+
+    <h3>Overlapping Syndromes</h3>
+    <p>FM is considered as part of a group of conditions called chronic overlapping pain syndromes because of the propensity to coexist with other syndromes that may share underlying mechanisms. Tap each card to review what a targeted review of systems often uncovers:</p>
+    <div class="flip-grid">
+      <div class="flip"><div class="front">Somatic &amp; Regional Pain</div><div class="back">Headaches, facial/jaw pain, regional myofascial pain particularly involving the neck or back, and arthritis.</div></div>
+      <div class="flip"><div class="front">Visceral Pain</div><div class="back">Visceral pain involving the gastrointestinal tract, bladder, and pelvic or perineal region is often present as well.</div></div>
+    </div>
+    <p>It is important for patients to understand that shared pathways may mediate symptoms and treatment strategies effective for one condition may help with global symptom management.</p>
+
+    <h3>Comorbid Conditions</h3>
+    <p>FM is often comorbid with chronic musculoskeletal, infectious, metabolic, or psychiatric conditions. Whereas FM affects only ~2% of the general population, it occurs in ~10–30% of patients with degenerative or inflammatory rheumatic disorders, likely because these conditions serve as peripheral pain generators to alter central pain-processing pathways. The proposition that there may be an inflammatory or autoimmune etiology for FM in some patients has not been rigorously tested to date.</p>
+    <aside class="callout case">
+      <p class="callout-title">Clinical Scenario · Recognizing Superimposed FM</p>
+      <p>A patient with established rheumatoid arthritis reports worsening diffuse aching in the arms, legs, neck, and lower back—well beyond the joints typically involved in their inflammatory arthritis—accompanied by unrefreshing sleep, fatigue, and diffuse tenderness on exam. It is particularly important for clinicians to recognize when FM emerges so that treatment targets central pain processes rather than continuing to escalate peripheral or inflammatory pain therapies alone.</p>
+    </aside>
+    <div class="reveal" data-q="In this patient with established RA whose pain now extends beyond affected joints alongside unrefreshing sleep, fatigue, and diffuse tenderness, how should your management focus change?">
+      <p>Initiate treatment targeting <strong>central pain processes</strong> (education, exercise, and domain-matched central agents) rather than continuing to escalate peripheral or anti-inflammatory therapies alone—while still managing the underlying RA trigger appropriately.</p>
+    </div>
+    <ol class="steps">
+      <li><b>Pain beyond anatomical boundaries</b>Pain extends outside what could reasonably be explained by the triggering condition.</li>
+      <li><b>Neuropsychological symptoms emerge</b>Fatigue, unrefreshing sleep, cognitive dysfunction, anxiety, or depression develop alongside pain.</li>
+      <li><b>Tenderness on physical examination</b>Evoked sensitivity (e.g., blood pressure cuff pressure or skin roll tenderness) signals central pain amplification—prompting treatment of central pain processes.</li>
+    </ol>
+
+    <h3>Psychosocial Considerations</h3>
+    <p>Symptoms of FM often have their onset and are exacerbated during periods of perceived stress. This pattern may reflect an interaction among central stress physiology, vigilance or anxiety, and central pain-processing pathways. An understanding of current psychosocial stressors will aid in patient management, as many factors that exacerbate symptoms cannot be addressed by pharmacologic approaches.</p>
+    <aside class="callout warn">
+      <p class="callout-title">Trauma &amp; PTSD Screening</p>
+      <p>Furthermore, there is a high prevalence of exposure to previous interpersonal and other forms of violence in patients with FM and related conditions. If posttraumatic stress disorder is an issue, the clinician should be aware of it and consider treatment options.</p>
+    </aside>
+
+    <h3>Functional Impairment</h3>
+    <p>It is crucial to evaluate the impact of FM symptoms on function and role fulfillment. In defining the success of a management strategy, improved function is a key measure. Functional assessment should cover three domains:</p>
+    <div class="cards">
+      <div class="card"><span class="tag">Domain 1</span><h4>Physical</h4><p>Assess capacity for daily physical tasks and activity tolerance.</p></div>
+      <div class="card"><span class="tag">Domain 2</span><h4>Mental</h4><p>Assess impact of cognitive dysfunction, fatigue, anxiety, and mood symptoms on task execution.</p></div>
+      <div class="card"><span class="tag">Domain 3</span><h4>Social</h4><p>Recognition of the ways in which role functioning falls short helps establish concrete treatment goals.</p></div>
+    </div>
+    <div class="reveal" data-q="When judging whether a fibromyalgia treatment plan is working, why must clinicians track role fulfillment alongside pain intensity?">
+      <p>Improved function across physical, mental, and social domains—not complete elimination of pain—is the key measure of management success. Identifying where role functioning falls short also sets realistic, collaborative treatment goals.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="differential-diagnosis">
+    <h2>Differential Diagnosis</h2>
+    <p>Because musculoskeletal pain is such a common complaint, the differential diagnosis of FM is broad. Table 385-1 lists some of the more common conditions that should be considered. Patients with inflammatory causes for widespread pain should be identifiable on the basis of specific history, physical findings, and laboratory or radiographic tests.</p>
+    <div class="table-block" id="table-385-1">
+      <p class="table-cap"><span class="t-label">Table 385-1</span><span class="t-title">Common Conditions in the Differential Diagnosis of Fibromyalgia</span></p>
+      <table class="data">
+      <tbody>
+      <tr class="group-row"><th scope="colgroup">Inflammatory</th></tr>
+      <tr><td>Polymyalgia rheumatica</td></tr>
+      <tr><td>Inflammatory arthritis: rheumatoid arthritis, spondyloarthritides</td></tr>
+      <tr><td>Connective tissue diseases: systemic lupus erythematosus, Sjögren’s syndrome</td></tr>
+      <tr class="group-row"><th scope="colgroup">Infectious</th></tr>
+      <tr><td>Hepatitis C</td></tr>
+      <tr><td>HIV infection</td></tr>
+      <tr><td>Lyme disease</td></tr>
+      <tr><td>Parvovirus B19 infection</td></tr>
+      <tr><td>Epstein-Barr virus infection</td></tr>
+      <tr class="group-row"><th scope="colgroup">Noninflammatory</th></tr>
+      <tr><td>Degenerative joint/spine/disk disease</td></tr>
+      <tr><td>Myofascial pain syndromes</td></tr>
+      <tr><td>Bursitis, tendinitis, repetitive strain injuries</td></tr>
+      <tr class="group-row"><th scope="colgroup">Endocrine</th></tr>
+      <tr><td>Hypo- or hyperthyroidism</td></tr>
+      <tr><td>Hyperparathyroidism</td></tr>
+      <tr class="group-row"><th scope="colgroup">Neurologic Diseases</th></tr>
+      <tr><td>Multiple sclerosis</td></tr>
+      <tr><td>Neuropathic pain syndromes</td></tr>
+      <tr class="group-row"><th scope="colgroup">Psychiatric Disease</th></tr>
+      <tr><td>Major depressive disorder</td></tr>
+      <tr class="group-row"><th scope="colgroup">Drugs</th></tr>
+      <tr><td>Statins</td></tr>
+      <tr><td>Aromatase inhibitors</td></tr>
+      </tbody>
+      </table>
+    </div>
+    <div class="widget" id="w-ddx-sorter">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Differential Diagnosis Classifier &amp; Filter (Table 385-1)</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Classify all 18 entries from Table 385-1 into their seven diagnostic categories or filter them for quick review.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="laboratory-or-radiographic-testing">
+    <h2>Laboratory or Radiographic Testing</h2>
+    <p>Routine laboratory and radiographic tests yield normal results in FM without comorbidities. Thus, diagnostic testing is focused on identification of other diagnoses and evaluation for pain generators or comorbid conditions (Table 385-2). Most patients with new chronic widespread pain should be assessed for the most common entities in the differential diagnosis.</p>
+    <div class="table-block" id="table-385-2">
+      <p class="table-cap"><span class="t-label">Table 385-2</span><span class="t-title">Laboratory and Radiographic Testing in Patients with Fibromyalgia Symptoms</span></p>
+      <table class="data">
+      <tbody>
+      <tr class="group-row"><th scope="colgroup">Routine</th></tr>
+      <tr><td>Erythrocyte sedimentation rate (ESR) or C-reactive protein (CRP)</td></tr>
+      <tr><td>Complete blood count (CBC)</td></tr>
+      <tr><td>Thyroid-stimulating hormone (TSH)</td></tr>
+      <tr class="group-row"><th scope="colgroup">Guided by History and Physical Examination</th></tr>
+      <tr><td>Complete metabolic panel</td></tr>
+      <tr><td>Antinuclear antibody (ANA)</td></tr>
+      <tr><td>Anti-SSA (anti–Sjögren’s syndrome A) and anti-SSB</td></tr>
+      <tr><td>Rheumatoid factor and anti–cyclic citrullinated peptide (anti-CCP)</td></tr>
+      <tr><td>Creatine phosphokinase (CPK)</td></tr>
+      <tr><td>Viral (e.g., hepatitis C, HIV) and bacterial (e.g., Lyme) serologies</td></tr>
+      <tr><td>Spine and joint radiographs</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note">Source: LM Arnold et al: J Women’s Health 21:231, 2012; MA Fitzcharles et al: J Rheumatol 40:1388, 2013.</p>
+    </div>
+    <div class="compare">
+      <div>
+        <h4>Use Sparingly / When Indicated</h4>
+        <ul>
+          <li>Radiographic testing should be used very sparingly and only for diagnosis of inflammatory arthritis.</li>
+          <li>Order serologies, ANA, RF/anti-CCP, anti-SSA/SSB, CPK, and CMP only when guided by history and physical examination.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Discouraged After Initial Workup</h4>
+        <ul>
+          <li>After the patient has been evaluated thoroughly, repeat testing is discouraged unless the symptom complex changes.</li>
+          <li>Particularly to be discouraged is magnetic resonance imaging (MRI) of the spine unless there are features suggesting inflammatory spine disease or neurologic symptoms.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="reveal" data-q="A patient previously evaluated for uncomplicated FM (normal ESR, CBC, and TSH) returns 6 months later with unchanged widespread pain requesting a repeat autoimmune panel and a spine MRI. What should you do?">
+      <p><strong>Decline repeat testing and spine MRI.</strong> Once a thorough evaluation has been completed, repeat testing is discouraged unless the symptom complex changes. Spine MRI is particularly discouraged unless there are features suggesting inflammatory spine disease or neurologic symptoms.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="genetics-and-physiology">
+    <h2>Genetics and Physiology</h2>
+    <p>As in most complex diseases, it is likely that a number of genes contribute to vulnerability to the development of FM. Taken together, the pathways in which polymorphisms have been identified in FM patients further implicate central factors in mediation of the physiology that leads to the clinical manifestations of FM.</p>
+    <ol class="steps">
+      <li><b>Genetic Vulnerability</b>Genes appear to lie in pathways controlling pain and stress responses, with some genetic underpinnings shared across other chronic pain conditions. Genes associated with metabolism, transport, and receptors of serotonin and other monoamines have been implicated in FM and overlapping conditions, alongside genes associated with other pathways involved in pain transmission.</li>
+      <li><b>Psychophysical Pain Amplification</b>Psychophysical testing of patients with FM has demonstrated altered sensory afferent pain processing and impaired descending noxious inhibitory control leading to <dfn data-tip="Heightened pain response to a stimulus that is normally painful.">hyperalgesia</dfn> and <dfn data-tip="Pain triggered by a stimulus that is normally innocuous (nonpainful).">allodynia</dfn>.</li>
+      <li><b>Functional Brain Imaging</b>Functional MRI and other research imaging procedures clearly demonstrate activation of the brain regions involved in the experience of pain in response to stimuli that are innocuous in study participants without FM.</li>
+      <li><b>Emotional &amp; Cognitive Dimensions</b>Pain perception in FM patients is influenced by the emotional and cognitive dimensions, such as catastrophizing and perceptions of control, providing a solid basis for recommendations for cognitive and behavioral treatment strategies.</li>
+    </ol>
+    <aside class="callout evidence">
+      <p class="callout-title">Emerging Peripheral &amp; Biomarker Research</p>
+      <p>Studies have indicated that some patients meeting criteria for FM may have a small fiber neuropathy. There have also been early reports of a possible autoimmune etiology for changes in the peripheral nervous system in patients with FM. Other studies have identified alterations in expressed gene or metabolic signatures in peripheral blood. These studies raise the possibility that confirmatory diagnostic testing could be developed in the future to assist in the diagnosis of FM.</p>
+    </aside>
+    <div class="reveal" data-q="How do functional MRI findings refute the misconception that fibromyalgia pain is 'not real,' while also supporting cognitive-behavioral therapy?">
+      <p>Functional MRI and other research imaging clearly show activation of brain regions involved in pain during stimuli that are innocuous in people without FM—matching psychophysical evidence of altered afferent processing and impaired descending noxious inhibitory control. Simultaneously, pain perception is shaped by emotional and cognitive dimensions such as catastrophizing and perceptions of control, providing a solid biological basis for cognitive and behavioral treatment strategies.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="approach-to-the-patient">
+    <h2>Approach to the Patient</h2>
+    <h3>Fibromyalgia</h3>
+    <aside class="callout key">
+      <p class="callout-title">Core Management Philosophy</p>
+      <p>FM is common and has an extraordinary impact on the patient’s function and health-related quality of life. Optimal management requires prompt diagnosis and assessment of pain, function, and psychosocial context. Physicians and other health professionals can be helpful in managing some of the symptoms and impact of FM. Developing a partnership with patients is essential for improving the outcome of FM, with a goal of understanding the factors involved, implementing a treatment strategy, and choosing appropriate nonpharmacologic and pharmacologic treatments.</p>
+    </aside>
+    <ol class="steps">
+      <li><b>Prompt Diagnosis &amp; Holistic Assessment</b>Evaluate widespread pain, physical/mental/social function, and psychosocial context (stressors, trauma/PTSD, mood).</li>
+      <li><b>Shared Understanding</b>Partner with the patient to identify triggers, overlapping pain conditions, and central pain physiology before prescribing.</li>
+      <li><b>Integrated Strategy</b>Combine appropriate nonpharmacologic and pharmacologic treatments aimed at functional recovery rather than passive escalation.</li>
+    </ol>
+  </section>
+
+  <section class="sec" id="treatment">
+    <h2>Treatment</h2>
+    <h3>Fibromyalgia</h3>
+
+    <h4>NONPHARMACOLOGIC TREATMENT</h4>
+    <p>Patients with chronic pain, fatigue, and other neuropsychological symptoms require a framework for understanding the symptoms that have such an important impact on their function and quality of life. Explaining the genetics, triggers, and physiology of FM can be an important adjunct in relieving associated anxiety and in reducing the overall cost of health care resources.</p>
+    <div class="compare">
+      <div>
+        <h4>Encourage in Counseling</h4>
+        <ul>
+          <li>Educate patients regarding realistic expectations for treatment.</li>
+          <li>Focus on improved function and quality of life rather than elimination of pain.</li>
+          <li>Strongly encourage behaviors that focus on improved function.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Discourage</h4>
+        <ul>
+          <li>Framing complete elimination of pain as the treatment target.</li>
+          <li>Illness behaviors, such as frequent physician visits.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <div class="tab" data-label="Exercise &amp; Conditioning">
+        <p>Treatment strategies should include physical conditioning, with encouragement to begin at low levels of aerobic exercise and to proceed with slow but consistent advancement. Physical activity and exercise are consistently found to be the most helpful strategies. Exercise programs are helpful in reducing tenderness and enhancing self-efficacy. Patients who have been physically inactive may do best in supervised or water-based programs at the start. Strength training may be recommended after patients reach their aerobic goals.</p>
+      </div>
+      <div class="tab" data-label="FDA-Approved Devices">
+        <p>The U.S. Food and Drug Administration has approved devices including a laser therapy device and a transcutaneous electric nerve stimulation (TENS) device. A large randomized, placebo-controlled trial showed that TENS reduces movement-evoked pain and fatigue.</p>
+      </div>
+      <div class="tab" data-label="Movement &amp; Physical">
+        <p>Meditative movement therapies, such as qigong, yoga, or Tai Chi, may be helpful to manage symptoms. Other defined physical therapies such as acupuncture or hydrotherapy may also be considered.</p>
+      </div>
+      <div class="tab" data-label="Cognitive-Behavioral">
+        <p>Cognitive-behavioral strategies to improve sleep hygiene and reduce illness behaviors can also be helpful in management.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A physically inactive patient with FM asks to begin vigorous resistance training immediately and wonders why their clinician keeps emphasizing low-level aerobic pacing. What explains this sequencing?">
+      <p>Physical activity and exercise are consistently the most helpful strategies, reducing tenderness and enhancing self-efficacy. Inactive patients generally do best starting with low levels of aerobic exercise—often supervised or water-based—advancing slowly and consistently, and adding <strong>strength training after aerobic goals are reached</strong>.</p>
+    </div>
+
+    <h4>PHARMACOLOGIC APPROACHES</h4>
+    <p>It is essential for the clinician to treat any comorbid triggering condition and to clearly delineate for the patient the treatment goals for each medication. For example, glucocorticoids or nonsteroidal anti-inflammatory drugs may be useful for management of inflammatory triggers but are not effective against FM-related symptoms. At present, the treatment approaches that have proved most successful in FM patients target afferent or descending pain pathways. Table 385-3 lists the drugs with demonstrated effectiveness.</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Avoid Strong Opioids &amp; Discourage Tramadol</p>
+      <p>It should be emphasized that <strong>strong opioid analgesics are to be avoided</strong> in patients with FM. These agents have no demonstrated efficacy in FM and are associated with adverse effects that can worsen both symptoms and function. <strong>Tramadol</strong>, an opioid with mild serotonin-noradrenaline reuptake inhibitor activity, has been studied in this population with indication of efficacy, however its use is generally discouraged due to opioid-related adverse effects.</p>
+    </aside>
+
+    <div class="compare">
+      <div>
+        <h4>Pain + Sleep Disturbance</h4>
+        <p>Use of single agents to treat multiple symptom domains is strongly encouraged. When pain and sleep disturbance dominate, choose an agent with both analgesic and sleep-promoting effects: cyclobenzaprine, sedating antidepressants such as amitriptyline, and alpha-2-delta ligands such as gabapentin and pregabalin.</p>
+      </div>
+      <div>
+        <h4>Pain + Fatigue, Anxiety, or Depression</h4>
+        <p>For patients whose pain is associated with fatigue, anxiety, or depression, drugs that have both analgesic and antidepressant/anxiolytic effects, such as duloxetine or milnacipran, may be the best first choice.</p>
+      </div>
+    </div>
+
+    <div class="table-block" id="table-385-3">
+      <p class="table-cap"><span class="t-label">Table 385-3</span><span class="t-title">Pharmacologic Agents Effective for Treatment of Fibromyalgia</span></p>
+      <table class="data">
+      <thead>
+      <tr><th scope="col">DRUG</th><th scope="col">DOSE</th></tr>
+      </thead>
+      <tbody>
+      <tr class="group-row"><th colspan="2" scope="colgroup">Muscle relaxant</th></tr>
+      <tr><td class="indent">Cyclobenzaprine</td><td>10–40 mg daily, at bedtime or in divided doses up to 4×/d</td></tr>
+      <tr class="group-row"><th colspan="2" scope="colgroup">Antidepressants: balanced serotonin-norepinephrine reuptake inhibitors</th></tr>
+      <tr><td class="indent">Amitryptiline<sup>a</sup></td><td>10–50 mg/d; recommended to take at bedtime</td></tr>
+      <tr><td class="indent">Duloxetine<sup>b,c</sup></td><td>60 mg/d; begin at 30 mg/d for 1 week</td></tr>
+      <tr><td class="indent">Milnacipran<sup>b,c</sup></td><td>50 mg bid; titrate over 7 days<sup>d</sup></td></tr>
+      <tr class="group-row"><th colspan="2" scope="colgroup">Anticonvulsants: ligand of the alpha-2-delta subunit of voltage-gated calcium channels</th></tr>
+      <tr><td class="indent">Pregabalin<sup>b</sup></td><td>150–450 mg/d; begin at 75 mg bid for at least 1 week</td></tr>
+      <tr class="group-row"><th colspan="2" scope="colgroup">Analgesic</th></tr>
+      <tr><td class="indent">Tramadol</td><td>37.5 mg tramadol + 325 mg acetaminophen up to 4×/d</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note"><sup>a</sup>RA Moore et al: Cochrane Database Syst Rev 12:CD008242, 2012. <sup>b</sup>Approved by the U.S. Food and Drug Administration. <sup>c</sup>W Hauser et al: Cochrane Database Syst Rev 1:CD010292, 2013. <sup>d</sup>Day 1: 12.5 mg once; days 2–3: 12.5 mg bid; days 4–7: 25 mg bid; after day 7: 50 mg bid. Source: GJ Macfarlane et al: EULAR revised recommendations for the management of fibromyalgia. Ann Rheum Dis 76:318, 2017.</p>
+    </div>
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>Table 385-3 prints <span class="book-as-printed">Amitryptiline</span> and places it under balanced serotonin-norepinephrine reuptake inhibitors; the drug name is spelled <strong>amitriptyline</strong>, and it is a tricyclic antidepressant (though it inhibits serotonin and norepinephrine reuptake).</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/23235657/">Moore et al., Cochrane Database Syst Rev 2012;12:CD008242 (PubMed PMID: 23235657)</a>
+    </aside>
+    <aside class="beyond" data-kind="correction" data-date="2025-08" data-label="Correction · 2025">
+      <p>Table 385-3 marks only duloxetine, milnacipran, and pregabalin as FDA-approved and lists oral cyclobenzaprine (10–40 mg daily); since August 2025, sublingual cyclobenzaprine HCl (Tonmya, 5.6 mg once daily at bedtime; start 2.8 mg on days 1–14) is FDA-approved for fibromyalgia in adults, whereas oral dosing remains off-label.</p>
+      <a class="source" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2025/219428s000lbl.pdf">FDA Prescribing Information: Tonmya (NDA 219428), August 2025</a>
+    </aside>
+
+    <div class="widget" id="w-tx-selector">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Symptom-Domain Therapy Matcher &amp; Clinical Decisions</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Match a patient’s dominant symptom domain to single-agent options from Table 385-3 and practice three next-step decisions.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Bair MJ, Krebs EE: In the clinic: Fibromyalgia. Ann Intern Med 172:ITC33, 2020.</li>
+      <li>Macfarlane GJ et al: EULAR revised recommendations for the management of fibromyalgia. Ann Rheum Dis 76:318, 2017.</li>
+      <li>Wolfe F et al: 2016 Revisions to the 2010/2011 fibromyalgia diagnostic criteria. Semin Arthritis Rheum 46:319, 2016.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 385 · Fibromyalgia">
+      [
+        {"q": "What are the core clinical features defining fibromyalgia (FM)?", "a": "Chronic widespread musculoskeletal pain and tenderness, commonly accompanied by fatigue, unrefreshing sleep, cognitive dysfunction, anxiety, and depression."},
+        {"q": "Which conditions are grouped with FM as chronic primary or chronic overlapping pain conditions?", "a": "Myalgic encephalitis/chronic fatigue syndrome, temporomandibular disorder, chronic headaches, irritable bowel syndrome, interstitial cystitis/painful bladder syndrome, and other pelvic pain syndromes."},
+        {"q": "What is the worldwide prevalence of FM overall, in women, and in men?", "a": "~2% worldwide, ~4% in women, and &lt;1% in men—similar across world regions and socioeconomic classes."},
+        {"q": "How does the female-to-male ratio of FM differ between clinical settings and population studies?", "a": "~8:1 in clinical settings versus closer to 3:1 in population studies, reflecting care-seeking and cultural factors."},
+        {"q": "How common is comorbid FM in patients with rheumatic diseases such as RA or SLE?", "a": "Up to 30% in rheumatoid arthritis or systemic lupus erythematosus (~10–30% across degenerative or inflammatory rheumatic disorders)."},
+        {"q": "Which three additional risk factors for FM are cited under Epidemiology?", "a": "Sleep disturbances, physical inactivity, and overweight or obesity."},
+        {"q": "How is widespread pain operationalized, and how long must it be present for diagnosis?", "a": "Above and below the waist, on both sides of the body, involving the axial skeleton (neck, back, or chest), present most of the day on most days for at least 3 months."},
+        {"q": "What WPI and SSS combinations satisfy Criterion 1 of the 2016 FM diagnostic criteria?", "a": "WPI ≥ 7 and SSS ≥ 5, OR WPI 4 to 6 and SSS ≥ 9 (with symptoms and pain at a similar level for ≥ 3 months)."},
+        {"q": "Which body sites are excluded from the 5-region generalized pain count in the 2016 FM criteria?", "a": "Jaws, chest, and abdomen. Patients still need pain in at least 4 of 5 regions (left/right upper, left/right lower, and axial)."},
+        {"q": "Which three components are scored 0–3 over the past week for the Symptom Severity Score (SSS)?", "a": "Fatigue, trouble thinking or remembering, and waking up tired (unrefreshed), plus 0–1 each over the past 6 months for abdominal pain/cramps, depression, and headache (max 12)."},
+        {"q": "What simple bedside maneuvers can detect evoked pain sensitivity in FM?", "a": "Pain induced by the pressure of a blood pressure cuff or skin roll tenderness (legacy ACR criteria used 11 of 18 tender points with thumbnail-blanching pressure)."},
+        {"q": "Which comorbid sleep disorders should be considered in FM patients who wake unrefreshed?", "a": "Restless legs syndrome, sleep-disordered breathing, and frank sleep apnea."},
+        {"q": "Which cognitive domains are impaired in FM, and which remains age appropriate?", "a": "Attention/concentration, word retrieval, and short-term memory are altered, whereas speed of processing remains age appropriate."},
+        {"q": "What is the lifetime prevalence of mood disorders in FM, and how should clinicians screen for depression?", "a": "Approaches 80%. Query specifically for depressed mood and anhedonia, though depression is neither necessary nor sufficient for FM diagnosis."},
+        {"q": "Which three features signal that FM has emerged in a patient with a comorbid rheumatic disease?", "a": "Pain outside the boundaries of the triggering condition, development of neuropsychological symptoms, and tenderness on physical examination."},
+        {"q": "Which routine tests are recommended for patients presenting with new FM symptoms?", "a": "ESR or CRP, CBC, and TSH—all of which yield normal results in FM without comorbidities."},
+        {"q": "When should repeat testing or spine MRI be ordered after a thorough initial FM evaluation?", "a": "Repeat testing is discouraged unless the symptom complex changes; spine MRI is particularly discouraged unless inflammatory spine disease or neurologic symptoms are present."},
+        {"q": "What psychophysical and functional MRI abnormalities underlie FM hyperalgesia and allodynia?", "a": "Altered sensory afferent pain processing and impaired descending noxious inhibitory control, with brain pain regions activating in response to stimuli that are innocuous in controls."},
+        {"q": "What is the most consistently helpful nonpharmacologic strategy, and when is strength training added?", "a": "Low-level aerobic exercise advanced slowly and consistently (often supervised or water-based initially for inactive patients); strength training is recommended after reaching aerobic goals."},
+        {"q": "Which drug classes should be avoided or discouraged for FM pain, and what is the role of NSAIDs/glucocorticoids?", "a": "Avoid strong opioids (no efficacy; worsen symptoms/function) and generally discourage tramadol. Glucocorticoids and NSAIDs may treat inflammatory triggers but are ineffective for FM symptoms."},
+        {"q": "Which drugs and endocrine disorders appear in the Table 385-1 differential diagnosis of FM?", "a": "Drugs: statins and aromatase inhibitors. Endocrine: hypo- or hyperthyroidism and hyperparathyroidism."},
+        {"q": "Which trauma-related comorbidity occurs at high prevalence in FM and should be screened for?", "a": "Exposure to previous interpersonal and other forms of violence; assess for posttraumatic stress disorder (PTSD) and consider treatment options."},
+        {"q": "Which nonpharmacologic devices have FDA approval for FM, and what did a large RCT show for TENS?", "a": "A laser therapy device and a transcutaneous electric nerve stimulation (TENS) device. A large randomized, placebo-controlled trial showed TENS reduces movement-evoked pain and fatigue."},
+        {"q": "What are the Table 385-3 initial and target doses for duloxetine, pregabalin, and milnacipran?", "a": "Duloxetine: 30 mg/d for 1 week, then 60 mg/d. Pregabalin: begin 75 mg bid for ≥1 week (target 150–450 mg/d). Milnacipran: day 1: 12.5 mg once; days 2–3: 12.5 mg bid; days 4–7: 25 mg bid; after day 7: 50 mg bid."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 385 · Fibromyalgia">
+      [
+        {
+          "q": "A 38-year-old woman reports 6 months of severe fatigue (3), waking unrefreshed (3), trouble thinking (2), depression (1), and headache (1) (SSS = 10). Her painful sites over the past week are right jaw, left jaw, chest, abdomen, right upper leg, and left upper leg (WPI = 6). Does she meet the 2016 FM diagnostic criteria?",
+          "options": [
+            "Yes, because WPI ≥ 4 with SSS ≥ 9 and duration ≥ 3 months",
+            "Yes, if she also has pain on blood pressure cuff inflation",
+            "No, because she has generalized pain in only 2 of 5 regions",
+            "No, because WPI must always be at least 7 regardless of SSS"
+          ],
+          "answer": 2,
+          "explain": "Although WPI 6 and SSS 10 satisfy Criterion 1 (WPI 4–6 and SSS ≥ 9) and duration exceeds 3 months, Figure 385-1 excludes jaws, chest, and abdomen from the generalized-pain region count. Only her left and right lower regions (2/5) count—short of the required ≥ 4/5 regions. Accepting WPI ≥ 4 with SSS ≥ 9 alone misses Criterion 2; requiring blood pressure cuff pain misapplies exam findings not needed in 2016; and insisting on WPI ≥ 7 overlooks the alternative WPI 4–6 pathway."
+        },
+        {
+          "q": "A 52-year-old man with established rheumatoid arthritis has well-controlled synovitis but develops poorly localized aching above and below the waist, severe fatigue, unrefreshing sleep, and diffuse skin roll tenderness. Which interpretation is most appropriate?",
+          "options": [
+            "Suspect superimposed comorbid FM and initiate central pain-directed therapy",
+            "Escalate systemic glucocorticoids for occult inflammatory joint activity",
+            "Prescribe a strong opioid because inflammatory arthritis causes severe pain",
+            "Order an urgent lumbar spine MRI to explain widespread aching"
+          ],
+          "answer": 0,
+          "explain": "FM occurs in ~10–30% of patients with degenerative or inflammatory rheumatic disorders. Pain outside the boundaries of the triggering condition, new neuropsychological symptoms, and diffuse tenderness signal central pain amplification requiring central therapies. Escalating glucocorticoids fails because they do not treat FM symptoms; strong opioids worsen symptoms and function; spine MRI is discouraged without inflammatory spine or neurologic features."
+        },
+        {
+          "q": "During evaluation of a patient with FM complaining of “brain fog” and low mood, which statement accurately reflects the expected clinical findings and screening priority?",
+          "options": [
+            "Depression is required for the diagnosis of FM and must be confirmed first",
+            "Processing speed is markedly slowed while short-term memory stays intact",
+            "Mood disorders occur in less than 15% of patients with FM over a lifetime",
+            "Speed of processing is age appropriate; query depressed mood and anhedonia"
+          ],
+          "answer": 3,
+          "explain": "Studies demonstrate altered attention/concentration, word retrieval, and short-term memory in FM, whereas speed of processing remains age appropriate. Because lifetime mood disorder prevalence approaches 80%, clinicians should screen for major depressive disorder using depressed mood and anhedonia—even though depression is neither necessary nor sufficient to diagnose FM."
+        },
+        {
+          "q": "A 44-year-old woman with typical FM (unchanged symptoms over 9 months), a normal joint exam, and normal baseline ESR, CBC, and TSH requests a repeat ANA panel, Lyme serology, and thoracic/lumbar spine MRI to “be completely sure.” What is the best next step?",
+          "options": [
+            "Repeat the CBC, ESR, and TSH every 6 months to detect emerging inflammation",
+            "Reassure without repeat labs or spine MRI unless the symptom complex changes",
+            "Order a spine MRI because persistent widespread axial pain always warrants imaging",
+            "Obtain anti-SSA, anti-SSB, RF, anti-CCP, and CPK regardless of history/exam"
+          ],
+          "answer": 1,
+          "explain": "Routine testing (ESR/CRP, CBC, TSH) is normal in uncomplicated FM. Once a patient has been thoroughly evaluated, repeat testing is discouraged unless the symptom complex changes. Spine MRI is particularly discouraged absent features of inflammatory spine disease or neurologic symptoms, and expanded serologies (Table 385-2) should be guided by history and physical exam."
+        },
+        {
+          "q": "Why is the female-to-male ratio of fibromyalgia ~8:1 in clinical settings but closer to 3:1 in population studies?",
+          "options": [
+            "Men are biologically immune to central pain sensitization in population surveys",
+            "Only women develop FM in societies where secondary gain exists",
+            "Ascertainment methods and cultural care-seeking factors influence who receives a clinical diagnosis",
+            "The 2016 criteria require female sex as a scoring modifier"
+          ],
+          "answer": 2,
+          "explain": "Worldwide prevalence (~2%) is consistent across regions, classes, and even cultures without expected secondary gain. Cultural factors affect care-seeking, and method of ascertainment—including applying subjective symptom-based criteria rather than tender-point exams—shifts both estimated prevalence and the sex ratio (3:1 in populations vs. 8:1 clinically)."
+        },
+        {
+          "q": "A physically inactive 49-year-old patient newly diagnosed with FM asks how to begin exercising and whether any FDA-approved device might help movement-evoked pain. Which plan best matches the chapter?",
+          "options": [
+            "Start low-level supervised or water-based aerobic exercise, advance slowly, add strength training later; TENS can reduce movement-evoked pain and fatigue",
+            "Begin heavy resistance training immediately to rapidly eliminate widespread pain",
+            "Avoid physical activity until pain completely resolves, relying on laser therapy alone",
+            "Recommend frequent weekly clinic visits to reinforce illness monitoring"
+          ],
+          "answer": 0,
+          "explain": "Physical activity and exercise are consistently the most helpful strategies, reducing tenderness and improving self-efficacy. Inactive patients often start best in supervised or water-based aerobic programs, progressing slowly before adding strength training once aerobic goals are met. A large RCT showed FDA-approved TENS reduces movement-evoked pain and fatigue; frequent illness-focused visits should be discouraged."
+        },
+        {
+          "q": "A 46-year-old patient with FM has severe widespread pain and difficulty staying asleep with unrefreshing awakening, but denies fatigue, depressed mood, or anxiety. Which single-agent option best targets both dominant symptom domains?",
+          "options": [
+            "Prednisone burst followed by scheduled ibuprofen",
+            "Oxycodone extended-release titrated to pain elimination",
+            "High-dose aspirin combined with weekly physical rest",
+            "Bedtime amitriptyline or cyclobenzaprine, or an alpha-2-delta ligand (e.g., pregabalin)"
+          ],
+          "answer": 3,
+          "explain": "Single agents treating multiple domains are strongly encouraged. When pain and sleep disturbance dominate, an analgesic with sleep-promoting effects—such as cyclobenzaprine, sedating antidepressants like amitriptyline, or alpha-2-delta ligands (gabapentin, pregabalin)—is preferred. Glucocorticoids/NSAIDs do not treat FM symptoms, and strong opioids should be avoided."
+        },
+        {
+          "q": "A 41-year-old patient with FM presents primarily with widespread pain, marked fatigue, anxiety, and depressed mood. Which starting agent and initial titration matches Table 385-3?",
+          "options": [
+            "Cyclobenzaprine 40 mg bid as first-line antidepressant",
+            "Duloxetine 30 mg/d for 1 week, then 60 mg/d",
+            "Pregabalin 450 mg/d immediately without titration",
+            "Tramadol/acetaminophen scheduled 4×/d as preferred first choice"
+          ],
+          "answer": 1,
+          "explain": "When pain accompanies fatigue, anxiety, or depression, duloxetine or milnacipran—offering both analgesic and antidepressant/anxiolytic effects—may be the best first choice. Table 385-3 lists duloxetine at 60 mg/d, beginning at 30 mg/d for 1 week. Tramadol is generally discouraged due to opioid-related adverse effects, pregabalin begins at 75 mg bid, and cyclobenzaprine is dosed 10–40 mg daily (not 40 mg bid)."
+        },
+        {
+          "q": "A clinician selects milnacipran for a patient with FM, fatigue, and anxiety. Which 7-day titration schedule matches Table 385-3?",
+          "options": [
+            "Day 1: 12.5 mg once; days 2–3: 12.5 mg bid; days 4–7: 25 mg bid; after day 7: 50 mg bid",
+            "Days 1–7: 50 mg once daily; after day 7: 100 mg tid",
+            "Day 1: 25 mg bid; days 2–7: 50 mg bid; after day 7: 150 mg bid",
+            "Start immediately at 50 mg bid without a titration phase"
+          ],
+          "answer": 0,
+          "explain": "Table 385-3 footnote d specifies exact milnacipran titration: day 1: 12.5 mg once; days 2–3: 12.5 mg bid; days 4–7: 25 mg bid; after day 7: 50 mg bid. Gradual titration avoids starting abruptly at full maintenance dosing and prevents exceeding the 50 mg bid target."
+        },
+        {
+          "q": "A patient with longstanding FM asks to escalate oxycodone because pain persists, adding that they feel less able to work and sleep worse. What counseling and pharmacologic guidance fits best?",
+          "options": [
+            "Increase the oxycodone dose until pain is completely eliminated",
+            "Switch permanently to scheduled tramadol/acetaminophen as preferred maintenance",
+            "Explain that strong opioids lack efficacy in FM and can worsen symptoms and function; pivot toward functional goals, exercise, and non-opioid options",
+            "Add systemic glucocorticoids to address central sensitization"
+          ],
+          "answer": 2,
+          "explain": "Strong opioids must be avoided in FM—they lack demonstrated efficacy and cause adverse effects that can worsen both symptoms and function. Tramadol shows indication of efficacy in studies but is generally discouraged due to opioid-related adverse effects. Glucocorticoids only help inflammatory triggers, not FM itself."
+        }
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

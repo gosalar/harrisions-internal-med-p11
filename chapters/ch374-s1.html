@@ -1,0 +1,980 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 374 · Spondyloarthritis — Part 11</title>
+<meta name="description" content="Spectrum, pathology, HLA-B27 and cytokine pathogenesis, clinical features, imaging diagnosis, differential diagnosis, and monitoring of spondyloarthritis and axial SpA.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch374-s1.js"></script>
+<style>
+  #w-domain-cytokines .dc-drug-grid,
+  #w-mny-grader .mny-grid,
+  #w-ibp-sorter .ibp-grid,
+  #w-axspa-algorithm .alg-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 14px;
+    align-items: start;
+  }
+  #w-domain-cytokines .dc-card,
+  #w-mny-grader .mny-panel,
+  #w-ibp-sorter .ibp-row {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    padding: 10px 12px;
+    border-radius: var(--radius);
+    min-width: 0;
+  }
+  #w-domain-cytokines .dc-drugs {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 140px), 1fr));
+    gap: 8px;
+    margin: 10px 0 12px;
+  }
+  #w-domain-cytokines .dc-pill {
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    padding: 8px 10px;
+    border-radius: var(--radius);
+    font-size: 13.5px;
+    line-height: 1.3;
+    min-width: 0;
+  }
+  #w-domain-cytokines .dc-pill strong {
+    display: block;
+    font-size: 13px;
+    margin-bottom: 2px;
+  }
+  #w-domain-cytokines .dc-pill.ok {
+    background: var(--good-soft);
+    border-color: var(--good);
+    border-left: 4px solid var(--good);
+    color: var(--ink);
+  }
+  #w-domain-cytokines .dc-pill.no {
+    background: var(--bad-soft);
+    border-color: var(--bad);
+    border-left: 4px solid var(--bad);
+    border-style: dashed;
+    border-left-style: solid;
+    color: var(--ink);
+  }
+  #w-domain-cytokines .dc-pill.ineff {
+    background: var(--warn-soft);
+    border-color: var(--warn);
+    border-left: 4px solid var(--warn);
+    color: var(--ink);
+  }
+  #w-domain-cytokines .dc-cells {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+  }
+  #w-domain-cytokines .dc-cell {
+    font-size: 12.5px;
+    padding: 3px 8px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface-2);
+    color: var(--ink);
+    border-radius: var(--radius);
+  }
+  #w-domain-cytokines .dc-cell.shared {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  #w-mny-grader .mny-label {
+    display: block;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--ink);
+    margin: 0 0 6px;
+  }
+  #w-mny-grader .mny-desc {
+    margin: 8px 0 0;
+    font-size: 13.5px;
+    color: var(--ink-soft);
+    line-height: 1.45;
+  }
+  #w-ibp-sorter .ibp-mode {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  #w-ibp-sorter .ibp-list {
+    display: grid;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  #w-ibp-sorter .ibp-row {
+    display: grid;
+    gap: 8px;
+  }
+  #w-ibp-sorter .ibp-feat {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  #w-ibp-sorter .ibp-btns {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr));
+    gap: 6px;
+  }
+  #w-ibp-sorter .ibp-btns button {
+    width: 100%;
+    text-align: left;
+    padding: 8px 10px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    color: var(--ink);
+    border-radius: var(--radius);
+    font-size: 13.5px;
+    line-height: 1.3;
+    cursor: pointer;
+    min-height: 44px;
+  }
+  #w-ibp-sorter .ibp-btns button[aria-pressed="true"].is-ibp {
+    background: var(--accent);
+    color: var(--on-accent);
+    border-color: var(--accent);
+  }
+  #w-ibp-sorter .ibp-btns button[aria-pressed="true"].is-mech {
+    background: var(--info);
+    color: var(--on-accent);
+    border-color: var(--info);
+  }
+  #w-ibp-sorter .ibp-cue {
+    border: 1px solid var(--line-strong);
+    border-left: 4px solid var(--accent);
+    background: var(--surface-2);
+    padding: 14px;
+    border-radius: var(--radius);
+    margin-bottom: 10px;
+    font-size: 15px;
+    color: var(--ink);
+  }
+  #w-axspa-algorithm .alg-presets {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  #w-axspa-algorithm .alg-step {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    padding: 12px;
+    border-radius: var(--radius);
+    margin-bottom: 10px;
+    min-width: 0;
+  }
+  #w-axspa-algorithm .alg-step h5 {
+    margin: 0 0 8px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink);
+  }
+  #w-axspa-algorithm .alg-feats {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr));
+    gap: 6px;
+    margin-top: 8px;
+  }
+  #w-axspa-algorithm .alg-feats .w-check {
+    margin-bottom: 0;
+    padding: 8px 10px;
+    min-height: 44px;
+    font-size: 13.5px;
+  }
+  #w-axspa-algorithm .alg-result-tag {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 2px 8px;
+    border-radius: var(--radius);
+    margin-bottom: 6px;
+    border: 1px solid currentColor;
+  }
+  #w-axspa-algorithm .alg-result-tag.as { color: var(--bad); background: var(--bad-soft); }
+  #w-axspa-algorithm .alg-result-tag.nr { color: var(--warn); background: var(--warn-soft); }
+  #w-axspa-algorithm .alg-result-tag.no { color: var(--good); background: var(--good-soft); }
+  #w-axspa-algorithm .w-svg text {
+    fill: var(--ink);
+    font-family: var(--font-body);
+  }
+  #w-domain-cytokines .w-svg text {
+    fill: var(--ink);
+    font-family: var(--font-body);
+  }
+</style>
+</head>
+<body data-root=".." data-ch="374" data-section="ch374-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 374</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 2</span>
+    </p>
+    <h1>Spondyloarthritis</h1>
+    <div class="folio-meta">
+      <span>Spondyloarthritis</span>
+      <span>Atul Deodhar, Dirk Elewaut</span>
+      <span>40 min read</span>
+      <span>5 figures</span>
+      <span>4 tables</span>
+    </div>
+    <p class="folio-lede">Spondyloarthritis (SpA) affects 2–3% of the population—more common than rheumatoid arthritis—yet axial SpA still faces a 5–14 year diagnostic delay because chronic mechanical back pain is pervasive. Recognizing the shared inflammatory patterns, imaging transitions, and tissue-specific cytokine hubs separates timely, organ-preserving care from missed disease and overdiagnosis.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Distinguish axial SpA (radiographic and nonradiographic) from peripheral SpA syndromes and contrast SpA joint patterns with rheumatoid arthritis.</li>
+        <li>Explain the three proposed mechanisms linking <em>HLA-B27</em> to SpA and trace how intestinal barrier loss and mechanical stress trigger disease in genetically predisposed hosts.</li>
+        <li>Predict which cytokine inhibitors (anti-TNF, anti-IL-17, anti-IL-23, JAK inhibitors) match each disease domain—including why IL-17A blockade is contraindicated in active IBD.</li>
+        <li>Apply the modified New York criteria, sacroiliitis grading (0–4), and inflammatory versus mechanical back pain features to evaluate chronic back pain &gt;3 months.</li>
+        <li>Choose appropriate pelvic radiography, low-dose CT, or MRI protocols, rule out mimics such as DISH and osteitis condensans ilii, and select validated monitoring tools rather than routine serial imaging.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li><strong>One spectrum, two clinical fronts:</strong> The 2009 ASAS criteria split SpA into axial (axSpA: r-axSpA/AS and nr-axSpA) and peripheral (pSpA: PsA, ReA, IBD-associated, undifferentiated), with frequent overlap across spine, peripheral joints, entheses, eyes, skin, and gut.</li>
+        <li><strong>Bone loss meets new bone:</strong> Unlike purely erosive arthropathies, SpA couples inflammation-driven bone resorption (TNF-α/osteoclasts) to pathologic osteoproliferation (PGE<sub>2</sub>, IL-17A/F, IL-22 → BMP/Wnt) culminating in syndesmophytes and ankylosis.</li>
+        <li><strong>Shared TNF/JAK, divergent IL-23/IL-17:</strong> TNF-α and JAK inhibitors work across domains; anti-IL-17 works in axSpA but is contraindicated in active IBD, whereas anti-IL-23 works in IBD and PsA/PsO but not axSpA.</li>
+        <li><strong>Pattern recognition beats single tests:</strong> Only 15% of patients with “inflammatory back pain” have axial inflammation, and ESR/CRP are elevated in just 30–40% of active axSpA—diagnosis integrates clinical features, imaging, and <em>HLA-B27</em>.</li>
+        <li><strong>Do not monitor with routine MRI:</strong> Track activity, function, and mobility with BASDAI/ASDAS, BASFI, and the Bath Ankylosing Spondylitis Metrology Index; reserve imaging for persistent/relapsing pain or suspected fracture.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="overview" data-toc="Spectrum &amp; Overview">
+    <h2>Overview</h2>
+    <p class="lead"><strong>Main point:</strong> Spondyloarthritis (SpA) is a family of immune-mediated inflammatory arthritides—cumulatively affecting 2–3% of the population, more common than rheumatoid arthritis (RA)—defined by shared clinical, genetic, and pathologic features.</p>
+
+    <div class="stats" aria-label="Foundational SpA facts">
+      <div class="stat"><span class="n">1974</span><span class="l">Moll &amp; Wright separated SpA from RA</span></div>
+      <div class="stat"><span class="n">2009</span><span class="l">ASAS axial vs peripheral split</span></div>
+      <div class="stat"><span class="n">≤ 4</span><span class="l">Joints in typical oligoarticular pattern</span></div>
+      <div class="stat"><span class="n">2–3%</span><span class="l">Cumulative prevalence (&gt; RA)</span></div>
+    </div>
+
+    <p>Spondyloarthritis (SpA) refers to a family of immune-mediated inflammatory arthritis disorders that share many clinical, genetic, and pathologic characteristics. Moll and Wright are credited in recognizing these diseases in 1974 as distinct from rheumatoid arthritis (RA), a well-recognized inflammatory arthritis at that time. While axial skeletal involvement is hinted at in the word “spondyloarthritis,” it is not mandatory.</p>
+
+    <aside class="callout def">
+      <p class="callout-title">Core Spectrum · Shared Hallmarks</p>
+      <p>The musculoskeletal manifestations of SpA include sacroiliitis, inflammatory spinal lesions, peripheral inflammatory arthritis, <dfn data-tip="Inflammation at the attachment of tendons and ligaments to bone.">enthesitis</dfn> (inflammation at the attachment of tendons and ligaments to the bones), tendonitis, tenosynovitis, and dactylitis (“sausage digits”). Other clinical manifestations include uveitis, skin psoriasis, inflammatory bowel disease (IBD, Crohn’s, or ulcerative colitis), absence of rheumatoid factor (RF) and nodules (to differentiate from RA), familial correlation, and association with the gene human leukocyte antigen (HLA)-B27.</p>
+    </aside>
+
+    <div class="compare">
+      <div>
+        <h4>Axial SpA (axSpA) · 2009 ASAS</h4>
+        <ul>
+          <li>Predominant axial skeletal involvement.</li>
+          <li>Further divided into <strong>radiographic (r-axSpA)</strong>, also known as ankylosing spondylitis [AS], and <strong>nonradiographic (nr-axSpA)</strong>.</li>
+          <li>Patients with axSpA can have peripheral musculoskeletal manifestations.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Peripheral SpA (pSpA) · 2009 ASAS</h4>
+        <ul>
+          <li>“Peripheral” SpA may seem a misnomer, but it simply indicates that peripheral musculoskeletal manifestations are predominant and more troublesome to the patient than the spinal involvement.</li>
+          <li>The conditions included under pSpA are psoriatic arthritis (PsA), reactive arthritis (ReA), arthritis associated with IBD, and undifferentiated SpA, where patients cannot be classified under any known categories.</li>
+          <li>Patients with pSpA may have additional axial skeletal involvement at presentation or may develop it later in the course of their disease.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>The 2009 Assessment of Spondyloarthritis International Society (ASAS) classification criteria divided SpA under “axial” (axSpA) and “peripheral” (pSpA). Other conditions sometimes included under pSpA are SAPHO (synovitis, acne, pustulosis, hyperostosis, and osteitis) syndrome, acne-associated arthritis, and arthritis associated with hidradenitis suppurativa. Table 374-1 shows the full spectrum of conditions included under “spondyloarthritis.”</p>
+
+    <div class="table-block" id="table-374-1">
+      <p class="table-cap"><span class="t-label">Table 374-1</span><span class="t-title">Spectrum of Spondyloarthritis</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th colspan="4">SPONDYLOARTHRITIS (SPA)</th>
+      </tr>
+      <tr>
+      <th colspan="2">AXIAL SPONDYLOARTHRITIS (axSpA)</th>
+      <th colspan="2">PERIPHERAL SPONDYLOARTHRITIS (pSpA)</th>
+      </tr>
+      <tr>
+      <th>CONDITION</th>
+      <th>CLINICAL FEATURES</th>
+      <th>CONDITION</th>
+      <th>CLINICAL FEATURES</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td></td>
+      <td></td>
+      <td colspan="2"><strong>Conditions commonly included under pSpA</strong></td>
+      </tr>
+      <tr>
+      <td>Radiographic axSpA (r-axSpA, also called ankylosing spondylitis [AS])</td>
+      <td>Sacroiliitis grade 2 (bilateral), grade 3 or 4 (unilateral or bilateral)</td>
+      <td>Psoriatic arthritis</td>
+      <td>Skin psoriasis and nail involvement usually preceding arthritis, enthesitis, dactylitis</td>
+      </tr>
+      <tr>
+      <td rowspan="7">Nonradiographic axSpA (nr-axSpA)</td>
+      <td rowspan="7">Sacroiliitis grade 1 (unilateral or bilateral) or grade 2 (unilateral)</td>
+      <td>Inflammatory bowel disease–associated arthritis</td>
+      <td>Crohn’s disease or ulcerative colitis with inflammatory arthritis</td>
+      </tr>
+      <tr>
+      <td>Reactive arthritis</td>
+      <td>Urethritis, history of preceding infection with <em>Salmonella</em>, <em>Shigella</em>, <em>Yersinia</em>, <em>Campylobacter</em>, and <em>Chlamydia</em>, mucosal ulcers, conjunctivitis, keratoderma blennorrhagica</td>
+      </tr>
+      <tr>
+      <td>Undifferentiated peripheral SpA</td>
+      <td>Enthesitis, dactylitis, family history of SpA, <em>HLA-B27</em>, acute anterior uveitis, and not fitting in any of the other conditions mentioned above</td>
+      </tr>
+      <tr>
+      <td colspan="2"><strong>Conditions sometimes included under pSpA</strong></td>
+      </tr>
+      <tr>
+      <td>SAPHO syndrome</td>
+      <td>Synovitis, acne, pustulosis, hyperostosis, and osteitis; typical involvement of anterior chest wall joints</td>
+      </tr>
+      <tr>
+      <td>Acne-associated arthritis</td>
+      <td>Acne conglobata, peripheral arthritis</td>
+      </tr>
+      <tr>
+      <td>Hidradenitis suppurativa–associated arthritis</td>
+      <td>Hidradenitis suppurativa, peripheral arthritis, rarely asymmetric sacroiliitis</td>
+      </tr>
+      </tbody>
+      </table>
+    </div>
+
+    <div class="compare">
+      <div>
+        <h4>Typical SpA Pattern</h4>
+        <ul>
+          <li>Pattern recognition is important for the diagnosis of SpA.</li>
+          <li>Typical patterns include asymmetric, mono- or oligoarticular (four or less joints) inflammatory arthritis of large joints in the lower limb (usually knee), with enthesitis, tendonitis, and dactylitis.</li>
+          <li>Absence of RF and rheumatoid nodules; cumulative prevalence 2–3% of the population.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Typical RA Contrast</h4>
+        <ul>
+          <li>Polyarticular symmetric involvement of metacarpophalangeal (MCP)/proximal interphalangeal (PIP) joints predominates.</li>
+          <li>Presence of RF/nodules characterizes RA classically, unlike SpA.</li>
+          <li>Much less common than the cumulative prevalence of all SpA conditions.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A 31-year-old man has asymmetric knee swelling, Achilles enthesitis, and psoriasis with nail involvement, plus new morning low back stiffness. Why might classifying him as “peripheral SpA” mislead a student?">
+      <p>Because “peripheral SpA” is somewhat of a misnomer: it means peripheral musculoskeletal manifestations are predominant and more troublesome than spinal disease—<strong>not</strong> that axial involvement is absent. Patients with pSpA may already have axial involvement at presentation or develop it later, and conversely, patients with axSpA can have peripheral manifestations.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pathology-of-spondyloarthritis" data-toc="Pathology">
+    <h2>Pathology of Spondyloarthritis</h2>
+    <aside class="callout key">
+      <p class="callout-title">Key Paradox · Dual Bone Remodeling</p>
+      <p>SpA is a prototypic chronic immune-mediated inflammatory disease that couples inflammation to structural damage. A unique feature of SpA is that <strong>inflammation-induced bone loss coexists with pathologic new bone formation</strong>, which occurs at specific sites in the skeleton—not only the sacroiliac joint but also the anterior spinal ligaments or at entheses in the peripheral skeleton.</p>
+    </aside>
+
+    <p>If uncontrolled, axSpA may ultimately lead to a complete ankylosis of the sacroiliac joints and the spine, termed “bamboo spine.” With increasing awareness of SpA resulting from early diagnosis and treatment, there has been a steady decrease in the amount of structural damage observed over the past decades with a gradual shift of higher prevalence from r-AxSpA to nr-AxSpA.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Historic Barrier · Surgical Specimens</h4>
+        <ul>
+          <li>While histopathologic studies have led to an increased understanding of local inflammatory and structural changes, accessibility to target tissue particularly in the axial skeleton and tendons/entheses has been hampered by technical issues.</li>
+          <li>Most of the information to date comes from surgically derived specimens from patients with longstanding disease.</li>
+          <li>Accordingly, many of the described features represent disease under treatment, which inevitably impacts histopathology.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Modern Access · Ultrasound-Guided Biopsy</h4>
+        <ul>
+          <li>Obtaining synovial tissue from an array of joints such as knees, wrists, and small joints in fingers has become much more readily accessible through ultrasound-guided synovial tissue biopsy.</li>
+          <li>Permits study of synovial tissue alterations in an early treatment-naïve stage.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Why must clinicians and researchers interpret classic axial SpA histopathology reports cautiously?">
+      <p>Because axial skeleton and tendon/enthesis tissue is technically hard to access, most historical descriptions come from <strong>surgically derived specimens of longstanding, treated disease</strong>—which inevitably alters the histopathology. Ultrasound-guided biopsy of peripheral joints (knees, wrists, small finger joints) now allows study of early, treatment-naïve synovium.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pathogenesis-of-spondyloarthritis" data-toc="Pathogenesis">
+    <h2>Pathogenesis of Spondyloarthritis</h2>
+    <p>Although the exact mechanisms that initiate the disease are not fully delineated, genetic and environmental risk factors and molecular and cellular alterations at key disease sites have been implicated in the pathophysiology of SpA (Fig. 374-1). At these sites, which include the axial and peripheral joints, entheses, skin, and gut, variation is seen in the disease mechanisms and perturbations of the key cytokine pathways. These tissue-based variations are most likely associated with the dissimilar clinical responses observed between the spine, peripheral joints, and gut during treatment with cytokine inhibitors.</p>
+
+    <h3>Genetic Associations in Axial Spondyloarthritis and Other Spondyloarthritis: <em>HLA-B27</em> and Beyond</h3>
+    <div class="stats" aria-label="HLA-B27 prevalence figures">
+      <div class="stat"><span class="n">85–90%</span><span class="l"><em>HLA-B27</em> positive in r-axSpA</span></div>
+      <div class="stat"><span class="n">50–90%</span><span class="l"><em>HLA-B27</em> positive in nr-axSpA</span></div>
+      <div class="stat"><span class="n">~5%</span><span class="l">Healthy Caucasian population</span></div>
+      <div class="stat"><span class="n">50 yr</span><span class="l">Since association discovery</span></div>
+    </div>
+
+    <p>HLA-B27 is a major histocompatibility complex (MHC) class I allele that forms the strongest genetic risk factor for SpA and specifically axSpA. MHC class I molecules are expressed on the surface of nucleate cells and can present peptides to CD8+ T cells. HLA-B27 is present in 85–90% of the patients with r-axSpA and 50–90% in nr-axSpA, in contrast to about 5% of the healthy Caucasian population.</p>
+
+    <aside class="callout note">
+      <p class="callout-title">Beyond <em>HLA-B27</em> · GWAS &amp; Epistasis</p>
+      <p>Besides HLA-B27, other MHC class I genes and non-MHC coding genes have been identified in large genome-wide association studies (GWAS) in axSpA. Within the group of non-MHC coding genes, genes linked to innate immune processes, interleukin (IL)-23/IL-17 immunity, joint and bone remodeling, epithelial function, and antigen presentation are seen, which are processes relevant in the immunopathogenesis of axSpA. Whether all of these represent independent risk factors is still not clear, although some appear to be interconnected. For example, genetic epistatic interaction has been suggested between <em>ERAP1</em>, a peptide-trimming enzyme, of which single nucleotide polymorphisms (SNPs) are associated with AS and HLA-B27.</p>
+    </aside>
+
+    <figure class="fig" id="fig-374-1">
+      <img src="../assets/img/ch374/fig374-1.png" alt="Three top boxes depict triggers—genetic predisposition (e.g., HLA-B27, DNA helix), mechanical strain (barbell with lightning bolt), and barrier integrity loss (intestine with magnified microbes). In the center, two human silhouettes with highlighted inflammation sites link via dashed arrows labeled Gut, Urogenital system, Joint, and Skin to immune cells (left: MAIT, iNKT, Th17, Tc17, γδT, ILC3 driving IL-17; right: Mø, Neutrophil, T cell driving TNF-α), and below, four Disease domains columns (Axial SpA, IBD, PsA, PsO) show organ icons, local immune/stromal cells (Fibroblast, T17, γδT, Mø, and Neutrophil across all four; ILC3 in Axial SpA, IBD, and PsA; plus MAIT and DC in IBD), and drug labels: Axial SpA (Anti-TNF, Anti-IL-17, JAKi), IBD (Anti-IL-23, Anti-TNF, JAKi), and PsA and PsO (Anti-TNF, Anti-IL-23, Anti-IL-17, JAKi)." width="992" height="1615">
+      <figcaption><b>Figure 374-1</b> Pathogenesis and signature cytokines across different disease domains in spondyloarthritis (SpA). In genetically predisposed individuals, SpA may arise from mechanical stress, a well-known disease precipitator in psoriatic arthritis and axial SpA, or by altered host-microbial interplay at inner (gut, urogenital tract) or outer (skin) surfaces culminating in a cytokine crosstalk characterized by both tumor necrosis factor (TNF)- and interleukin (IL)-17-driven immune responses. Drivers of disease include cells of both innate and adaptive immune system, along with tissue-resident stromal cells. Different disease domains (gut, spin, peripheral joints, and skin) harbor overlapping (e.g., TNF-α) but also distinct (e.g., IL-17, IL-23) signature cytokines, which has major therapeutic implications. Janus kinase (JAK) inhibitors, which interfere with signaling of several cytokines, are effective across all domains.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Read from top to bottom. Three upstream triggers feed into mucosal, joint, and skin inflammation, converging on two central effector arms (IL-17 on the left, TNF-α on the right). Compare the bottom row of four disease columns—notice which drug labels appear under every column (Anti-TNF, JAKi) versus which switch off between Axial SpA (no Anti-IL-23) and IBD (no Anti-IL-17).</p>
+      </aside>
+    </figure>
+
+    <p>How HLA-B27 fosters development of SpA remains unclear despite the discovery of this strong genetic association 50 years ago. At present, several theories exist with limitations to each of them. Compare the three major hypotheses below:</p>
+
+    <div class="tabs" role="region" aria-label="Three theories linking HLA-B27 to SpA">
+      <div class="tab" data-label="1 · Arthritogenic Peptide">
+        <p>The “arthritogenic peptide” theory proposes that HLA-B27 presents pathological microbial peptides to CD8+ cytotoxic T cells that then target cross-reactive human peptides leading to inflammation and resulting in molecular mimicry. Presumably, this first antigenic exposure could take place in the gut or at the urogenital tract.</p>
+        <p>Several allotypes of HLA-B27 exist, but not all of them represent risk factors for axSpA. For example, <strong>HLA-B*2704 and HLA-B*2705</strong> subtypes confer a genetic risk, whereas the <strong>HLA-B*2706 and HLA-B*2709</strong> allotypes are not associated with axSpA even though they only differ in one peptide residue or amino acid. This would suggest that there could be specific peptides that can only be presented by the pathogenic HLA-B27 subtypes to induce the “arthritogenic” response.</p>
+        <p>In the arthritogenic peptide hypothesis, inflammation is driven by antigen presentation to CD8+ T cells. Existence of HLA-B27-restricted CD8+ T cells in the synovial fluid of AS patients was shown three decades ago, whereas more recent next-generation sequencing T-cell receptor (TCR) studies showed expansion of both CD4+ and CD8+ TCR clonotypes in blood and synovium of HLA-B27-positive SpA. Expansion of CD8+ TCR clonotypes with the <code>CAS **STDTQYF</code> CDR3 motif were found in AS patients versus HLA-B27-positive controls in blood and synovium, which was recently suggested as a target for therapeutic intervention.</p>
+      </div>
+      <div class="tab" data-label="2 · Homodimerization">
+        <p>The second theory relates to the ability of HLA-B27 to homodimerize. These HLA-B27 homodimers can be expressed at the cell surface and interact with innate immune receptors, such as the <strong>KIR3DL2 receptor</strong>, on T and natural killer (NK) cells resulting in IL-17 production, one of the key pathogenic cytokines in axSpA.</p>
+        <p><strong>Limitation:</strong> However, there is still some controversy regarding whether various allotypes of HLA-B27 differ in their ability to form homodimers.</p>
+      </div>
+      <div class="tab" data-label="3 · UPR &amp; Autophagy">
+        <p>A third theory links HLA-B27 to unfolded protein responses (UPR) and autophagy, which may promote type 17 immune responses through release of IL-23.</p>
+        <p><strong>Evidence &amp; limitation:</strong> Support comes from the HLA-B27 transgenic rat model, while no evidence for an increase in UPR in synovial tissue or blood of HLA-B27-positive AS patients was found in steady state, which questions its role in humans.</p>
+      </div>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">Overlapping Yet Distinct Domain Genetics</p>
+      <p>Although HLA-B27 has the strongest genetic link, other MHC class I associations have also been found, for example (<em>HLA-Cw6</em>) in PsA. <em>IL-23R</em> gene polymorphisms are shared across most forms of SpA. This suggests overlapping yet distinct features across different disease domains.</p>
+    </aside>
+
+    <div class="reveal" data-q="Which HLA-B27 observation argues most directly for peptide specificity, and why does the UPR theory remain unproven in humans?">
+      <p><strong>Peptide specificity:</strong> <em>HLA-B*2704</em> and <em>HLA-B*2705</em> confer axSpA risk, whereas <em>HLA-B*2706</em> and <em>HLA-B*2709</em> do not, even though they differ in only one peptide residue or amino acid—implying specific peptides presented only by pathogenic subtypes. <strong>UPR limitation:</strong> Although supported by the HLA-B27 transgenic rat model, steady-state synovial tissue and blood from HLA-B27-positive AS patients show no evidence of increased UPR.</p>
+    </div>
+
+    <h3>Factors Instigating the Onset of Spondyloarthritis in Genetically Predisposed Individuals</h3>
+    <div class="stats" aria-label="Genetic penetrance gap">
+      <div class="stat"><span class="n">20%</span><span class="l">Risk of AS in HLA-B27+ first-degree relatives</span></div>
+      <div class="stat"><span class="n">2</span><span class="l">Main instigating mechanisms considered</span></div>
+    </div>
+    <p>Despite the strong genetic association between HLA-B27 and AS, only a minority of HLA-B27-positive subjects develop disease. In addition, the risk of developing AS in HLA-B27-positive first-degree relatives of AS patients is only 20%. This indicates that additional factors are needed to induce disease. Because SpA affects seemingly distinct tissues (spine, peripheral joints, enthesis, anterior eye chamber, intestine, skin), it has been a challenge to seek a common denominator between these different organs. Two main mechanisms are currently under consideration: the role of intestinal microbiota following a loss of barrier integrity and an aberrant response to mechanical stress.</p>
+
+    <h4>Barrier Integrity Loss and the Intestinal Microbiota in SpA</h4>
+    <p>In view of the link between gut inflammation and SpA, much attention has been focused on barrier integrity loss in the intestine and the role of the intestinal microbiota. Studies have highlighted the loss of barrier integrity, which may facilitate translocation of bacteria and microbial peptides that can elicit an immune response. The human microbiome is shaped by genetic and environmental factors. Changes in diversity and composition of the gut microbiome have been identified in SpA, pinpointing an intestinal dysbiosis that is similar to patients with IBD.</p>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Inner Barrier · Gut</span>
+        <h4>Infectious Gastroenteritis &amp; Dysbiosis</h4>
+        <p>Evidence supporting this mechanism has been the development of ReA following an infectious gastroenteritis with <em>Salmonella typhimurium</em>, <em>Shigella enteritidis</em>, <em>Yersinia enterocolitica</em>, or <em>Campylobacter enteritidis</em>.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Inner Barrier · Urogenital</span>
+        <h4>Mucosal Entry &amp; Persistence</h4>
+        <p>While most information on host-microbial interplay in SpA relates to the intestine, other mucosal surfaces and particularly the urogenital tract (e.g., <em>Chlamydia</em>) may serve as an entry route for pathogens to instigate the onset of SpA. Earlier research suggested that HLA-B27 may promote intracellular survival and persistence of pathogens such as <em>Chlamydia trachomatis</em> in monocytes, which could travel to joints and promote synovial inflammation.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Experimental Evidence</span>
+        <h4>Germ-Free Rats vs. Human Profiling</h4>
+        <p>Germ-free HLA-B27 transgenic rats fail to develop SpA, suggesting a crucial pathogenic role for intestinal microbiota. In humans, microbiome profiling in stool and biopsy samples of HLA-B27–positive individuals found that HLA-B27 affects the gut microbiome even in the absence of disease. This supports the concept that in HLA-B27–positive individuals, intestinal dysbiosis occurs prior to the onset of clinical manifestations and may contribute to the risk of disease.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Outer Barrier · Skin</span>
+        <h4>Cutaneous Microbiome</h4>
+        <p>The skin, as the outer barrier of the body, is also vulnerable to the development of immune-mediated inflammatory disease. Like the inner barriers of the intestines and joints, the skin plays a key role in preserving tissue homeostasis at a site exposed to microbial, chemical, and mechanical challenges. Alterations in the cutaneous microbiome of patients with psoriasis and PsA have been described with striking similarities between nonlesional and lesional skin. However, the functional impact of skin microbiota on the disease trajectory is still ill defined.</p>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Nuance · Microbiota Is Not Equally Required Everywhere</p>
+      <p>More recent studies indicate that not all preclinical models of combined gut and joint disease mimicking SpA impact these sites similarly: in a tumor necrosis factor (TNF) cytokine-dependent model with Crohn’s-like ileitis and peripheral arthritis, <strong>gut inflammation was found to be microbiota dependent but not joint inflammation</strong>. This suggests that intestinal microbiota may play a role in some, but not all, SpA patients or disease features.</p>
+    </aside>
+
+    <div class="reveal" data-q="Germ-free HLA-B27 transgenic rats fail to develop SpA, yet what did a TNF cytokine-dependent model reveal that tempers a universal gut-microbiota explanation for joint disease?">
+      <p>In that TNF cytokine-dependent model of Crohn’s-like ileitis and peripheral arthritis, <strong>gut inflammation was microbiota dependent, but joint inflammation was not</strong>—suggesting intestinal microbiota may drive disease in some, but not all, SpA patients or disease features.</p>
+    </div>
+
+    <h4>Mechanical Stress as Gateway to Joint Disease in SpA</h4>
+    <p>The entheses in SpA and PsA are key inflammatory target tissues, and patients can present with both axial and peripheral entheseal inflammation. In both SpA patients and in individuals without inflammatory conditions, mechanical stress in entheses may lead to microdamage that leads to immune activation and tissue repair. Follow the cascade from mechanical strain to ankylosis:</p>
+
+    <ol class="steps">
+      <li><b>High-strain sites &amp; human/animal evidence</b>The importance of mechanical strain in the pathophysiology of enthesitis in SpA is supported by observations in patients and animal models. Enthesitis occurs more often in the lower limbs, which are subject to higher mechanical strain. In patients with AS, exposure to physical labor was related to more structural damage. In mouse models, mechanical strain was shown to be causally related to development of enthesitis and SpA-related new bone formation through mechanisms that support chronicity of inflammation.</li>
+      <li><b>Prolonged, enhanced repair response</b>Responses to mechanical stress are physiologic and self-limited, but they appear to be enhanced and prolonged in SpA. The reason for this is unclear, but this may be influenced by genetic factors and/or impaired intestinal barrier function.</li>
+      <li><b>Osteoblast differentiation signals</b>Chronic entheseal inflammation in axSpA also leads to excessive local bone responses. This is associated with osteoblast differentiation initiated by prostaglandin E<sub>2</sub>, IL-17-A and -F, and IL-22.</li>
+      <li><b>Downstream osteogenic pathways &amp; ankylosis</b>Activation of downstream bone morphogenic proteins and Wnt proteins follows, which are thought to play a role in pathological new bone formation. This culminates in the generation of bony spurs at vertebral bodies and sacroiliac joints, eventually leading to ankylosis.</li>
+    </ol>
+
+    <h4>Common Versus Private Cytokine Hubs in Disease Domains in SpA</h4>
+    <p>Regardless of the route of disease initiation, several common effector pathways have emerged, with TNF and IL-17 representing signature cytokines in the immunologic basis of axSpA. The impact of TNF-α as a common effector pathway that acts downstream in the inflammatory process has been long recognized given its broad therapeutic efficacy across all disease domains (gut, enthesis, skin, eye, spine, and joints). TNF-α is an important activator and product of macrophages that stimulates cytokine production in immune cells and activates fibroblasts. TNF-α can also be made by neutrophils and activated T cells in the inflamed synovium, enthesis, and intestine. By activating osteoclasts, it promotes inflammation-induced bone loss and bone erosions in SpA.</p>
+
+    <div class="compare">
+      <div>
+        <h4>IL-23 / IL-17 Paradox Across Domains</h4>
+        <ul>
+          <li>Even though axSpA and IBD share a similar genetic predisposition in <em>IL-23R</em> polymorphisms, the two disorders differ substantially in their cytokine dependency.</li>
+          <li><strong>axSpA:</strong> IL-17A blockade is effective, whereas IL-23 inhibition does not provide benefit.</li>
+          <li><strong>IBD:</strong> IL-23 blockers are approved, but agents targeting IL-17A are contraindicated in active IBD, due to the barrier protective roles of IL-17.</li>
+          <li><strong>PsA:</strong> IL-23 and IL-17 inhibitors both appear to be effective.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Cellular Sources Explaining IL-23 Independence</h4>
+        <ul>
+          <li>Several IL-17A–producing cell types, including T17 cells (consisting of both CD4+ T<sub>H</sub>17 and CD8+ cytotoxic T17 [Tc17] cells), γ/δ T cells, and ILC3, are present at entheseal sites in steady-state conditions.</li>
+          <li>In synovial fluid of SpA patients, innate-like T cells such as γδ T cells were found to be the major T-cell source of IL-17 in the presence or absence of IL-23.</li>
+          <li>These γδ T cells also survey epithelial sites such as skin or intestine. Thus, entheses, synovium, and mucosal sites appear to harbor cells that may boost IL-17A responses in the absence of IL-23.</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Contraindication in Active IBD</p>
+      <p>Agents targeting <strong>IL-17A are contraindicated in active IBD</strong> because IL-17 plays barrier-protective roles in the intestine. Meanwhile, Janus kinase (JAK) inhibitors, which block signaling of several cytokines, are effective in a wide range of SpA including all clinical domains (Fig. 374-1).</p>
+    </aside>
+
+    <div class="widget" id="w-domain-cytokines">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Domain–Cytokine &amp; Biologic Response Explorer (Fig. 374-1)</h4>
+      </div>
+      <div class="w-body"><!-- built by ch374-s1.js --></div>
+    </div>
+
+    <div class="reveal" data-q="Both axSpA and IBD carry IL-23R risk polymorphisms, yet blocking IL-23 fails in axSpA while blocking IL-17A is contraindicated in active IBD. What cellular and barrier facts explain both halves of this paradox?">
+      <p><strong>1. Why IL-23 blockade fails in axSpA:</strong> Entheses, synovium, and mucosal sites harbor steady-state IL-17A–producing cells (T17, γ/δ T cells, ILC3), and in SpA synovial fluid innate-like γδ T cells are the major T-cell source of IL-17 <em>in the presence or absence of IL-23</em>. <strong>2. Why anti-IL-17A is contraindicated in active IBD:</strong> IL-17 has barrier-protective roles in the gut mucosa.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="axial-spondyloarthritis" data-toc="Axial SpA">
+    <h2>Axial Spondyloarthritis</h2>
+    <p class="lead"><strong>Main point:</strong> AxSpA is a chronic, immune-mediated inflammatory disorder predominantly involving the axial skeleton (sacroiliac joints and the spine) and also the peripheral skeleton—coupling gradual bony fusion with osteoporosis, functional loss, and multisystem manifestations.</p>
+
+    <div class="stats" aria-label="Core axial SpA features">
+      <div class="stat"><span class="n">Always</span><span class="l">Axial skeleton involved in axSpA</span></div>
+      <div class="stat"><span class="n">~30–40%</span><span class="l">Peripheral joint involvement</span></div>
+      <div class="stat"><span class="n">Hips</span><span class="l">“Root joints”: commonest nonspinal</span></div>
+      <div class="stat"><span class="n">Low</span><span class="l">Dactylitis frequency (enthesitis common)</span></div>
+    </div>
+
+    <p>The axial skeleton is always involved, and involvement of the peripheral joints occurs in ~30–40% of patients. The hips, historically considered “root joints,” are the most common nonspinal joints affected. Enthesitis in the axial and peripheral skeleton is a common feature, but dactylitis is relatively rare. Extraarticular manifestations include psoriasis, acute anterior uveitis, and IBD. Some patients with axSpA experience gradual spinal bony fusion over several years, which leads to reduced spine and neck flexibility. Despite these osteoproliferative changes in the skeleton, osteoporosis is a common morbidity. AxSpA significantly affects patients’ well-being, function, productivity, and health-related quality of life.</p>
+
+    <h3>Definitions and Nomenclature</h3>
+    <p>AxSpA is divided into r-axSpA (also called AS) and nr-axSpA, the difference based on the presence or absence of definitive sacroiliitis on plain radiographs. “Definitive sacroiliitis” is defined by the modified New York criteria (Table 374-2) as grade 2 bilateral or grade 3 or 4 unilateral or bilateral (Table 374-3). Patients with sacroiliitis of lower grade are classified as nr-axSpA.</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Radiologist Disagreement (κ = 0.35–0.45)</p>
+      <p>Since the differentiation between r-axSpA and nr-axSpA is based on the degree of sacroiliitis, it is open to disagreements even between trained musculoskeletal radiologists. The interreader reliability as measured by the kappa statistic is between <strong>0.35 and 0.45</strong>. nr-axSpA and r-axSpA have the same clinical features and share similar disease burden, though in late-stage r-axSpA, fusion of spine and hip involvement can add to functional loss.</p>
+    </aside>
+
+    <div class="table-block" id="table-374-2">
+      <p class="table-cap"><span class="t-label">Table 374-2</span><span class="t-title">Modified New York Classification Criteria for Ankylosing Spondylitis (AS)</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th>Modified New York Classification Criteria for Ankylosing Spondylitis (AS)</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr><td><strong>Clinical Criteria</strong></td></tr>
+      <tr><td>1. Low back pain &gt;3 months<br><span style="display:inline-block;padding-left:1.25em">Improved with exercise</span><br><span style="display:inline-block;padding-left:1.25em">Not relieved by rest</span></td></tr>
+      <tr><td>2. Limited lumbar motion in fontal and lateral planes</td></tr>
+      <tr><td>3. Reduced chest expansion</td></tr>
+      <tr><td><strong>Radiographic Criteria</strong></td></tr>
+      <tr><td>1. Bilateral grade &gt;2 sacroiliitis on x-ray</td></tr>
+      <tr><td>2. Unilateral or bilateral grade 3 or 4 on x-ray</td></tr>
+      <tr><td><strong>Definite AS requires ≥1 clinical criterion plus 1 radiographic criterion</strong></td></tr>
+      </tbody>
+      </table>
+      <p class="table-note">Source: Adapted from S van der Linden et al: Arthritis Rheum 27:361, 1984.</p>
+    </div>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">1. Bilateral grade &gt;2 sacroiliitis on x-ray</span>; it should read <strong>bilateral grade ≥2</strong> (grades 2–4, matching Table 374-1 and the chapter text). Clinical criterion 2 prints <span class="book-as-printed">fontal and lateral planes</span>; the original modified New York criteria specify <strong>sagittal and frontal planes</strong> (van der Linden et al., <em>Arthritis Rheum</em> 27:361, 1984).</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC13553827/">Biologic and targeted synthetic therapies in ankylosing spondylitis, Front Pharmacol (PMC13553827), 2026</a>
+    </aside>
+
+    <div class="table-block" id="table-374-3">
+      <p class="table-cap"><span class="t-label">Table 374-3</span><span class="t-title">Grading of Sacroiliitis</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th>GRADE</th>
+      <th>DESCRIPTION</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr><td>Grade 0</td><td>Normal</td></tr>
+      <tr><td>Grade 1</td><td>Suspicious change</td></tr>
+      <tr><td>Grade 2</td><td>Minimum abnormality (small, localized areas with erosions or sclerosis, without alterations in the joint width)</td></tr>
+      <tr><td>Grade 3</td><td>Unequivocal abnormality (moderate or advanced sacroiliitis with erosions, evidence of sclerosis, widening, narrowing, or partial ankylosis)</td></tr>
+      <tr><td>Grade 4</td><td>Severe abnormality (total ankylosis)</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note">Source: Reproduced with permission from S van der Linden et al: Evaluation of diagnostic criteria for ankylosing spondylitis. Arthritis Rheum 27:361, 1984.</p>
+    </div>
+
+    <div class="widget" id="w-mny-grader">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Classifier</span>
+        <h4>Modified New York &amp; Sacroiliitis Grade Evaluator (Tables 374-2 &amp; 374-3)</h4>
+      </div>
+      <div class="w-body"><!-- built by ch374-s1.js --></div>
+    </div>
+
+    <div class="reveal" data-q="Does labeling a patient with nr-axSpA rather than r-axSpA imply milder symptoms or less disease burden?">
+      <p><strong>No.</strong> nr-axSpA and r-axSpA have the same clinical features and share similar disease burden. The split rests strictly on plain-radiograph sacroiliitis grade (kappa 0.35–0.45 between trained radiologists), although late-stage r-axSpA can carry added functional loss from spinal fusion and hip involvement.</p>
+    </div>
+
+    <h3>Epidemiology</h3>
+    <div class="stats" aria-label="Axial SpA sex ratios and risk">
+      <div class="stat"><span class="n">2:1</span><span class="l">Male-to-female ratio in r-axSpA</span></div>
+      <div class="stat"><span class="n">1:1</span><span class="l">Male-to-female ratio in nr-axSpA</span></div>
+      <div class="stat"><span class="n">5%</span><span class="l">Risk in <em>HLA-B27</em>+ population</span></div>
+      <div class="stat"><span class="n">20%</span><span class="l">Risk in <em>HLA-B27</em>+ first-degree relatives</span></div>
+    </div>
+
+    <p>The male-to-female ratio is 2:1 for r-axSpA and 1:1 for nr-axSpA. The population prevalence of axSpA depends on the prevalence of HLA-B27 in that geographic region. In Europe, HLA-B27 frequency in the population increases from south to north, and so does the prevalence of axSpA. For example, the prevalence of HLA-B27 in Spain and Norway is 7 and 9%, respectively, and the prevalence of AS and axSpA in these two countries is 0.1 and 0.56%.</p>
+
+    <p class="w-note" style="margin:0 0 4px;"><strong><em>HLA-B27</em> population prevalence</strong> (scale: 0–9%)</p>
+    <div class="hbars" aria-label="Geographic HLA-B27 population prevalence comparison">
+      <div class="hbar"><span class="lab">Spain · <em>HLA-B27</em></span><span class="track"><span class="fill" style="--v:78%"></span><span class="val">7%</span></span></div>
+      <div class="hbar"><span class="lab">Norway · <em>HLA-B27</em></span><span class="track"><span class="fill" style="--v:100%"></span><span class="val">9%</span></span></div>
+      <div class="hbar"><span class="lab">US (NHANES) · <em>HLA-B27</em></span><span class="track"><span class="fill" style="--v:67%"></span><span class="val">6%</span></span></div>
+    </div>
+    <p class="w-note" style="margin:10px 0 4px;"><strong>AS / axSpA population prevalence</strong> (scale: 0–1.4%)</p>
+    <div class="hbars" aria-label="Geographic AS and axial SpA population prevalence comparison">
+      <div class="hbar"><span class="lab">Spain · AS</span><span class="track"><span class="fill" style="--v:7%"></span><span class="val">0.1%</span></span></div>
+      <div class="hbar"><span class="lab">US (NHANES) · AS</span><span class="track"><span class="fill" style="--v:36%"></span><span class="val">0.5%</span></span></div>
+      <div class="hbar"><span class="lab">Norway · axSpA</span><span class="track"><span class="fill" style="--v:40%"></span><span class="val">0.56%</span></span></div>
+      <div class="hbar"><span class="lab">US (NHANES) · axSpA</span><span class="track"><span class="fill" style="--v:100%"></span><span class="val">0.9–1.4%</span></span></div>
+    </div>
+
+    <p>The 2009–2010 National Health and Nutritional Examination Survey (NHANES) estimated that in the United States, the population prevalence of HLA-B27 is 6% and that of axSpA is between 0.9 and 1.4%, of which 0.5% were reported to have AS. The population prevalence of axSpA in the rest of the world is not well studied and is believed to be between 0.02 and 1.5%. Diagnostic prevalence of axSpA in the United States, which includes only the diagnosed cases in a population, is one-tenth that of population prevalence, suggesting a large undiagnosed population. Based on insurance claims databases in the United States, the diagnostic prevalence of axSpA increased between 2006 to 2019, which could be attributed to increased disease awareness. The incidence rates of AS are 0.005–0.01 per 100 patient-years globally and are not available for nr-axSpA.</p>
+
+    <p>The risk of axSpA is 5% in HLA-B27-positive people but increases to 20% in HLA-B27-positive first-degree relatives of affected individuals with axSpA.</p>
+
+    <div class="reveal" data-q="US insurance claims showed rising diagnostic prevalence of axSpA from 2006 to 2019, yet diagnostic prevalence remains one-tenth of population prevalence. What explains both observations?">
+      <p>The <strong>tenfold gap</strong> between population prevalence (0.9–1.4% in NHANES 2009–2010) and diagnostic prevalence reflects a large undiagnosed population. The rise in claims-based diagnostic prevalence from 2006 to 2019 could be attributed to <strong>increased disease awareness</strong>.</p>
+    </div>
+
+    <h3>Clinical Manifestations</h3>
+    <p>The most common first manifestation of axSpA is low back, hip, or buttock pain, which starts before the age of 40–45 years, usually in the 20s to 30s. The typical characteristics of this back pain include any combination of the following: insidious onset, chronicity (&gt;3 months’ duration), age of onset &lt;45 years, improvement with exercise or activity and no improvement with rest, worse back pain in the second half of the night with improvement after getting out of bed and walking around, and prolonged (&gt;30 min) morning stiffness. Back pain with these characteristics is termed “inflammatory back pain” (IBP) to differentiate it from the common “mechanical back pain” (Table 374-4). Rarely, thoracic or neck pain can be a presenting feature, and when present, it is more commonly seen in women. Fatigue and stiffness are the two most bothersome symptoms after back pain in axSpA. Fatigue is multifactorial, secondary to sleep disturbance, active inflammation, and anemia, and may also indicate underlying depression and anxiety of chronic disease.</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · “Inflammatory Back Pain” Is a Misnomer</p>
+      <p>Only <strong>15% of patients with IBP</strong> have demonstrable inflammation in their axial skeleton. Classic symptom features raise suspicion, but IBP alone does not confirm axSpA.</p>
+    </aside>
+
+    <div class="table-block" id="table-374-4">
+      <p class="table-cap"><span class="t-label">Table 374-4</span><span class="t-title">Clinical Features of Inflammatory Versus Mechanical Back Pain</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th>FEATURE</th>
+      <th>INFLAMMATORY BACK PAIN</th>
+      <th>MECHANICAL BACK PAIN</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr><td>Age at onset</td><td>Before 40–45 years</td><td>20–65 years</td></tr>
+      <tr><td>Onset</td><td>Insidious</td><td>Acute or insidious</td></tr>
+      <tr><td>Morning stiffness</td><td>Prolonged (more than 30 min)</td><td>Less than 30 min</td></tr>
+      <tr><td>Pain at night</td><td>Yes, usually after midnight</td><td>No, usually late in the day</td></tr>
+      <tr><td>Exercise/activity</td><td>Improves pain and stiffness</td><td>Worsens pain</td></tr>
+      <tr><td>Rest/inactivity</td><td>Worsens pain and stiffness</td><td>Improves pain</td></tr>
+      <tr><td>Duration</td><td>Chronic</td><td>Acute or chronic</td></tr>
+      <tr><td>Response to full-dose NSAIDs</td><td>More than 50% relief in 48 hours</td><td>Limited relief</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note">Note: Not all features are required for diagnosis of inflammatory back pain, nor are they present in every patient. Abbreviation: NSAIDs: nonsteroidal anti-inflammatory drugs.</p>
+    </div>
+
+    <div class="widget" id="w-ibp-sorter">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Sorter &amp; Drill</span>
+        <h4>Inflammatory vs. Mechanical Back Pain Sorter (Table 374-4)</h4>
+      </div>
+      <div class="w-body"><!-- built by ch374-s1.js --></div>
+    </div>
+
+    <div class="tabs" role="region" aria-label="Musculoskeletal, extramusculoskeletal, and systemic manifestations">
+      <div class="tab" data-label="Musculoskeletal">
+        <ul>
+          <li><strong>Peripheral arthritis (30–40%):</strong> Typically, this is an asymmetric, oligoarticular inflammatory arthritis involving the large joints of the lower extremities and rarely the small joints of hands and feet.</li>
+          <li><strong>Hip involvement:</strong> Presenting as pain in the groin with radiation to medial thigh or the knee, it is common and is associated with significant functional impairment.</li>
+          <li><strong>Enthesitis (common):</strong> May present as heel pain (plantar fasciitis, Achilles tendon insertion pain), chest wall pain, intercostal muscle insertions, medial or lateral epicondylitis, quadriceps or patellar tendon insertion pain around knees, or pelvic rim pain.</li>
+          <li><strong>Dactylitis:</strong> An uncommon manifestation of axSpA.</li>
+          <li><strong>Axial fusion &amp; mobility loss:</strong> Persistent axial inflammation may lead to bony fusion of sacroiliac joints, apophyseal joints, and development of syndesmophytes by osteoproliferation in the outer fibers of the annulus fibrosus of the intervertebral disks. These bony changes lead to limitation of spinal, including neck, mobility in all directions and are a major cause of significant functional impairment in late stages of the disease.</li>
+        </ul>
+      </div>
+      <div class="tab" data-label="Extra-MSK">
+        <p>Extramusculoskeletal manifestations of axSpA, such as psoriasis, IBD, and acute anterior uveitis, can also be the presenting symptom of axSpA in some patients, and such patients may first present to a dermatologist, gastroenterologist, or an ophthalmologist.</p>
+        <div class="hbars" aria-label="Extramusculoskeletal manifestation frequencies in axSpA">
+          <div class="hbar"><span class="lab">Subclinical gut inflammation (histologic)</span><span class="track"><span class="fill" style="--v:100%"></span><span class="val">up to 50%</span></span></div>
+          <div class="hbar"><span class="lab">Acute anterior uveitis</span><span class="track"><span class="fill" style="--v:80%"></span><span class="val">40%</span></span></div>
+          <div class="hbar"><span class="lab">Osteoporosis</span><span class="track"><span class="fill" style="--v:80%"></span><span class="val">40%</span></span></div>
+          <div class="hbar"><span class="lab">Frank IBD</span><span class="track"><span class="fill" style="--v:20%"></span><span class="val">10%</span></span></div>
+          <div class="hbar"><span class="lab">Psoriasis</span><span class="track"><span class="fill" style="--v:20%"></span><span class="val">10%</span></span></div>
+        </div>
+        <p><strong>Uveitis</strong>, the most common extramusculoskeletal manifestation, is seen in 40% of patients with axSpA and presents as eye discomfort followed by redness, pain, photophobia, and miosis. The typical phenotype of uveitis associated with axSpA is <strong>acute, anterior, unilateral, and episodic</strong>. While frank IBD is seen in 10%, histologic evidence of subclinical gut inflammation is seen in up to 50% of patients. Psoriasis is seen in 10%, and osteoporosis can be present in 40%.</p>
+      </div>
+      <div class="tab" data-label="Organ Systems &amp; Course">
+        <p>AxSpA can affect multiple organ systems:</p>
+        <ul>
+          <li><strong>Renal:</strong> IgA nephropathy, which can present at any time in the disease course as microscopic hematuria, and nephrotic syndrome secondary to renal (AA) amyloidosis, which is a late complication only seen after prolonged uncontrolled inflammation.</li>
+          <li><strong>Cardiac:</strong> Conduction abnormalities (heart blocks) can be seen at any stage of the disease, whereas aortic valve insufficiency is a late complication.</li>
+          <li><strong>Neurologic:</strong> Cauda equina syndrome presenting as urinary hesitancy and/or saddle anesthesia is a late complication.</li>
+          <li><strong>Pulmonary:</strong> Apical fibrosis, cavitary lung lesion, or fibrotic parenchymal lesions. Sleep apnea syndrome and restrictive lung disease seen in late-stage axSpA are mostly related to osteoproliferative structural changes of the cervical spine and rib cage.</li>
+        </ul>
+        <p><strong>Long-term course &amp; risk factors:</strong> The course of axSpA can be variable, with <strong>close to 50%</strong> of patients progressing from nonradiographic to radiographic stage over 20 years and <strong>&lt;10%</strong> progressing to significant spinal involvement with bamboo spine. Risk factors for osteoproliferation include male sex, persistent inflammation (seen on magnetic resonance imaging [MRI] of sacroiliac joints and spine, high C-reactive protein [CRP]), syndesmophytes, presence of HLA-B27, and smoking.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="Compare any-stage versus late-stage renal and cardiac complications in axSpA.">
+      <p><strong>Renal:</strong> IgA nephropathy (microscopic hematuria) can present at <em>any time</em>; nephrotic syndrome from renal (AA) amyloidosis is a <em>late complication</em> after prolonged uncontrolled inflammation. <strong>Cardiac:</strong> Conduction abnormalities (heart blocks) can occur at <em>any stage</em>; aortic valve insufficiency is a <em>late complication</em> (as is cauda equina syndrome).</p>
+    </div>
+    <h3>Diagnosis</h3>
+    <div class="stats" aria-label="Diagnostic delay and acute-phase markers">
+      <div class="stat"><span class="n">5–14 yr</span><span class="l">Reported diagnostic delay globally</span></div>
+      <div class="stat"><span class="n">30–40%</span><span class="l">Elevated ESR/CRP in active axSpA</span></div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Why Diagnosis Takes 5–14 Years</p>
+      <p>A diagnostic delay of 5–14 years from symptom onset of axSpA reported in various parts of the world is mostly related to the commonality of mechanical back pain in the general population. Traditionally, AS is thought to be a disease of males, and back pain and enthesitis in women are commonly mistaken for <strong>fibromyalgia</strong>—delaying diagnosis in females even further. Lower prevalence of <em>HLA-B27</em> in nonwhite populations also adds to the delay in diagnosis.</p>
+    </aside>
+
+    <p>The diagnosis of axSpA is based on pattern recognition, ruling out common causes for the symptoms, and clinical reasoning. Figure 374-2 shows a schema for the diagnosis of axSpA in a patient complaining of chronic (&gt;3 months) back pain. While elevated inflammatory markers, erythrocyte sedimentation rate (ESR), and CRP help in making the diagnosis of axSpA, these tests are neither sensitive (seen in only 30–40% of patients with active axSpA) nor specific for axSpA.</p>
+
+    <figure class="fig" id="fig-374-2">
+      <img src="../assets/img/ch374/fig374-2.png" alt="Diagnostic flowchart starting from chronic back pain (&gt;3 months), insidious onset (&lt;45 years), with common causes such as mechanical back pain and fibromyalgia ruled out, followed by SI joint x-ray for definite sacroiliitis (Yes → AS [R-axSpA]). If No, it evaluates SpA features (IBP, inflammatory arthritis, uveitis, dactylitis, enthesitis, psoriasis, IBD, family history, good response to NSAIDs, high CRP): ≥4 SpA Features with a compelling clinical picture (Yes) leads to Nr-axial SpA, whereas &lt;4 SpA Features leads to MRI SI Joints positive for sacroiliitis (Yes → Nr-axSpA; No branches to compelling clinical picture plus HLA-B27 positive → Nr-axSpA, or clinical picture not compelling and/or HLA-B27 negative → Not axSpA)." width="1165" height="1051">
+      <figcaption><b>Figure 374-2</b> Schema for the diagnosis of axial spondyloarthritis in a patient complaining of chronic back pain (back pain lasting &gt;3 months).</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Start at the top gate (chronic back pain &gt;3 months, insidious onset &lt;45 years, common mimics ruled out). Plain SI-joint X-ray runs first; only if it is negative do you tally the 10 listed SpA features (threshold ≥4 vs &lt;4) before ordering MRI or integrating <em>HLA-B27</em> with overall clinical gestalt.</p>
+      </aside>
+    </figure>
+
+    <div class="widget" id="w-axspa-algorithm">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Walkthrough</span>
+        <h4>Axial SpA Diagnostic Algorithm (Fig. 374-2)</h4>
+      </div>
+      <div class="w-body"><!-- built by ch374-s1.js --></div>
+    </div>
+
+    <h4>Plain Radiography &amp; Spine Features</h4>
+    <p>Imaging plays a very important role in the diagnosis of axSpA. A single anteroposterior (AP) view or a Ferguson view x-ray of the pelvis is sufficient to image sacroiliac joints. Radiographic features of sacroiliitis include marginal sclerosis, erosions, narrowing and widening of the joints, and in late stages, fusion (Fig. 374-3A and Table 374-3).</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Unnecessary Radiation &amp; Routine Spine X-Rays</p>
+      <p>Multiple views (e.g., oblique) of the sacroiliac joints add little in making the diagnosis; in addition, they <strong>increase radiation risk to gonads</strong>. As a general rule, <strong>plain radiographs of the spine should be avoided</strong> in patients with chronic back pain.</p>
+    </aside>
+
+    <div class="compare">
+      <div>
+        <h4>Characteristic Lateral Spine Findings (axSpA)</h4>
+        <ul>
+          <li><strong>Romanus lesions (“shiny corner sign”) &amp; squaring:</strong> Squaring of the vertebral body seen as a result of erosions at the attachments of the spinal ligaments at the vertebral corners.</li>
+          <li><strong>Andersson lesion (uncommon):</strong> Vertebral body erosion and sclerosis at the intervertebral disk level.</li>
+          <li><strong>Syndesmophytes (Fig. 374-3B):</strong> Ossification of the outer layer of annulus fibrosus in late stages; <strong>vertical orientation</strong>.</li>
+          <li><strong>Bamboo spine:</strong> Ankylosis of the entire spine, seen in a very small percentage of late-stage AS patients.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contrast · Osteoarthritis of the Spine</h4>
+        <ul>
+          <li><strong>Osteophytes:</strong> Typical orientation is <strong>horizontal</strong>, differentiating them from the vertical orientation of syndesmophytes in axSpA.</li>
+        </ul>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-374-3">
+      <img src="../assets/img/ch374/fig374-3.png" alt="Two grayscale radiograph panels labeled A and B. Panel A shows an anteroposterior pelvic radiograph of the sacroiliac joints with bilateral subchondral sclerosis and irregular erosions along the joint margins; Panel B shows a lateral cervical spine radiograph with vertical anterior bridging syndesmophytes and fused posterior facet joints." width="718" height="1159">
+      <figcaption><b>Figure 374-3</b> Radiographic axial spondyloarthritis. A. Bilateral sacroiliitis (modified New York grade 3) with sclerosis and erosions. B. Lateral view cervical spine in advanced radiographic axial spondyloarthritis showing anterior syndesmophytes and fused facet joints.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Panel A shows irregular joint-margin erosions with subchondral sclerosis on both SI joints (grade 3). In Panel B, trace the thin <em>vertical</em> calcified bridges along the anterior cervical vertebral corners (syndesmophytes) and notice the obliterated posterior facet joints.</p>
+      </aside>
+    </figure>
+
+    <h4>Low-Dose CT &amp; MRI Progression</h4>
+    <p>Low-dose computed tomography (CT) of the sacroiliac joints and spine in the diagnosis of axSpA is emerging as an alternative to plain radiography for diagnosis and assessing progression (Fig. 374-4).</p>
+
+    <figure class="fig" id="fig-374-4">
+      <img src="../assets/img/ch374/fig374-4.png" alt="Single grayscale sagittal CT image of the thoracic spine (with sternum, trachea, and mediastinal vessels visible anteriorly) showing thin vertical calcified bridges along both anterior and posterior margins of multiple contiguous thoracic vertebral bodies." width="715" height="680">
+      <figcaption><b>Figure 374-4</b> Computed tomography of the thoracic spine sagittal view in radiographic axial spondyloarthritis showing anterior and posterior syndesmophytes.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Follow the vertical margins of adjacent thoracic vertebral bodies: thin calcified bridges span both the anterior and posterior corners without the bulky “flowing” osteophytes typical of degenerative DISH (usually on the right side of the thoracic spine).</p>
+      </aside>
+    </figure>
+
+    <p>Magnetic resonance imaging (MRI) of the sacroiliac joints and spine has evolved as an important tool in making the diagnosis of axSpA. Follow how MRI lesions evolve over time:</p>
+
+    <ol class="steps">
+      <li><b>Early active inflammation (“osteitis”)</b>During the early stage of disease, MRI of the sacroiliac joints may show evidence of active inflammation, or “osteitis,” and that may be the only abnormality.</li>
+      <li><b>Transitional fatty metaplasia</b>As time passes, the active inflammatory changes transition to fatty metaplasia, and this may further transform to new bone formation.</li>
+      <li><b>Structural lesion constellation</b>The structural changes of sclerosis, fat metaplasia, erosions, fat metaplasia in an erosion cavity (<strong>backfill</strong>), and new bone formation, in addition to the inflammatory changes seen on MRI, aid in making the diagnosis of axSpA (Fig. 374-5).</li>
+      <li><b>Multiple lesions raise diagnostic confidence</b>Sole presence of inflammatory lesions in early stages or sole presence of ankylosis in very late stage may be enough for the diagnosis of axSpA, but as a general rule, multiple types of inflammatory and structural lesions increase the suspicion of axSpA. In the spine, multiple corner inflammatory lesions and/or multiple corner fatty lesions increase the confidence of axSpA diagnosis.</li>
+    </ol>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · MRI Overdiagnosis in Non-SpA Populations</p>
+      <p>MRI is a very sensitive imaging technique, and mechanical stress on the sacroiliac joints in <strong>professional athletes, postpartum women, and even in normal individuals, especially above the age of 40</strong>, may show changes of osteitis. Fat metaplasia-type changes in the sacroiliac joints are also seen in degenerative arthritis as well as in normal individuals. Inappropriate utilization of MRI can lead to overdiagnosis.</p>
+    </aside>
+
+    <figure class="fig" id="fig-374-5">
+      <img src="../assets/img/ch374/fig374-5.png" alt="Two grayscale coronal MRI panels of the sacroiliac joints labeled A and B. Panel A (T1-weighted) shows an upper left-pointing white arrow and a lower right-pointing white arrow near dark bone marrow signal along the right sacroiliac joint, a single white star on a bright zone in the left sacral ala, and two stacked white stars marking irregular erosions along the left joint line; Panel B (STIR) shows bright bilateral subchondral joint-margin signal marked by white stars and bright signal along both superior/anterior capsular margins indicated by downward white arrows." width="715" height="919">
+      <figcaption><b>Figure 374-5</b> Magnetic resonance images of spondyloarthritis. A. T1-weighted image of sacroiliac joints with bilateral erosions (left-sided erosions marked by **), left fatty metaplasia (single *), and right bone marrow edema (marked with white arrows). B. Short tau inversion recovery (STIR) image with bilateral bone marrow edema suggestive of joint space inflammation (shown by *) and anterior capsulitis (shown by a white arrow).</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Read T1 and STIR side by side: <strong>T1 (Panel A)</strong> shows dark erosions (<code>**</code>), bright fatty metaplasia (<code>*</code>), and dark bone marrow edema (white arrows). <strong>STIR (Panel B)</strong> shows active inflammation as bright signal—both bilateral bone marrow edema (<code>*</code>) and anterior capsulitis (white arrow).</p>
+      </aside>
+    </figure>
+
+    <div class="reveal" data-q="A 38-year-old runner with nonspecific low back pain and no extraarticular SpA features gets an SI-joint MRI showing mild isolated osteitis. Why should this NOT trigger an immediate axSpA diagnosis?">
+      <p>Because MRI osteitis is very sensitive but not specific: mechanical stress in <strong>professional athletes, postpartum women, and normal individuals (especially &gt;40 years)</strong> can produce SI-joint osteitis, and fat metaplasia occurs in degenerative arthritis and healthy adults. Without a compelling clinical picture or multiple inflammatory plus structural lesions, inappropriate MRI use leads to overdiagnosis.</p>
+    </div>
+
+    <h3>Differential Diagnosis</h3>
+    <div class="stats" aria-label="Base rate of axSpA in chronic back pain">
+      <div class="stat"><span class="n">4–5%</span><span class="l">Proportion of chronic mechanical back pain due to axSpA</span></div>
+    </div>
+
+    <p>Chronic nonspecific “mechanical” back pain is common in the general population, and axSpA is the etiology in only 4–5% of such patients. Mechanical causes of back pain therefore should be considered first in a patient presenting with chronic back pain.</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Red Flags &amp; Systemic Mimics</p>
+      <p>The so-called “red flag” signs of <strong>fever, weight loss, advanced age, and past history of malignancy</strong> should alert the examiner to look for <strong>osteomyelitis, osteoporotic fracture, or metastatic disease</strong>. In young patients with generalized body pain, <strong>fibromyalgia, central sensitization, hypermobility, hypothyroidism, and hypovitaminosis D</strong> may be considered.</p>
+    </aside>
+
+    <p>Abnormalities on incidental imaging in a patient with or even without chronic back pain lead to other differential diagnoses such as diffuse idiopathic skeletal hyperostosis (DISH) or osteitis condensans ilii (OCI). While DISH and OCI are generally asymptomatic, some patients with either condition may present with chronic back pain.</p>
+
+    <div class="cards" aria-label="Incidental imaging mimics versus axSpA">
+      <div class="card">
+        <span class="tag">Inflammatory</span>
+        <h4>AS (r-axSpA)</h4>
+        <p><strong>SI joints:</strong> Definite sacroiliitis with erosions and sclerosis, leading to fusion.</p>
+        <p><strong>Spine:</strong> Vertical syndesmophytes; may progress to bamboo spine in &lt;10%.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Degenerative · Older Males</span>
+        <h4>DISH</h4>
+        <p>Noninflammatory, degenerative condition with exuberant new bone formation: anterior and posterior longitudinal ligament ossification of <strong>at least four contiguous vertebral bodies</strong> and bulky “flowing” osteophytes typically on the <strong>right side of the thoracic spine</strong>, but <strong>normal sacroiliac joints</strong>. Generally seen in obese, diabetic males, often older than 50 years of age. Sometimes mistaken for bamboo spine of AS.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Benign Sclerosis · Women</span>
+        <h4>Osteitis Condensans Ilii (OCI)</h4>
+        <p>Usually an asymptomatic condition of multiparous women (though can be seen in nulliparous women and even men) with a <strong>triangular area of dense sclerosis</strong> on the lower and inferior part of the <strong>iliac side</strong> of the SI joints. Early MRI may be indistinguishable from axSpA; <strong>lack of erosions</strong> helps distinguish OCI from axSpA.</p>
+      </div>
+    </div>
+
+    <aside class="callout note">
+      <p class="callout-title">Other Causes of IBP With Sclerotic SI Radiographs</p>
+      <p>Inflammatory back pain with sclerotic changes on sacroiliac joint radiographs can also be seen in conditions such as <strong>postpartum insufficiency fracture of the sacrum</strong>; <strong>septic sacroiliitis</strong> from tuberculosis, brucellosis, fungi, and other infectious agents; and rarely, malignancies such as <strong>acute lymphoblastic leukemia</strong>.</p>
+    </aside>
+
+    <div class="reveal" data-q="A 58-year-old obese man with diabetes has flowing osteophytes spanning five thoracic vertebrae on a chest X-ray, and a 32-year-old multiparous woman has triangular sclerosis on the inferior iliac border of both SI joints. What single radiographic finding separates each from AS?">
+      <p><strong>DISH vs AS:</strong> DISH has <strong>normal sacroiliac joints</strong> (and bulky flowing osteophytes typically on the right thoracic spine). <strong>OCI vs AS:</strong> OCI shows <strong>lack of erosions</strong> (triangular dense sclerosis confined to the lower/inferior iliac side; note that early MRI may look indistinguishable from axSpA).</p>
+    </div>
+
+    <h3>Monitoring</h3>
+    <p class="lead">AxSpA patients should be monitored at every visit for <strong>disease activity, function, and medication safety</strong>. The frequency of monitoring is individualized.</p>
+
+    <p>Tap each validated instrument to check which domain it measures:</p>
+    <div class="flip-grid">
+      <div class="flip"><div class="front">BASDAI</div><div class="back"><strong>Bath Ankylosing Spondylitis Disease Activity Index</strong> — assesses disease activity.</div></div>
+      <div class="flip"><div class="front">ASDAS</div><div class="back"><strong>Ankylosing Spondylitis Disease Activity Score</strong> — assesses disease activity.</div></div>
+      <div class="flip"><div class="front">BASFI</div><div class="back"><strong>Bath Ankylosing Spondylitis Functional Index</strong> — measures functional impairment via a patient-administered questionnaire that includes 10 activities of daily living.</div></div>
+      <div class="flip"><div class="front">Bath Ankylosing Spondylitis Metrology Index</div><div class="back">Index of <strong>spinal and hip mobility</strong> in patients with AS.</div></div>
+    </div>
+
+    <p>The ESR and CRP may be useful in monitoring disease activity.</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Do Not Order Routine Serial MRI or Spine X-Rays</p>
+      <p>MRI of the sacroiliac joints or spine is expensive and is <strong>not indicated to monitor disease activity</strong> of AxSpA. Spine radiographs and MRI are not used for monitoring purposes in daily practice, although they may be used if back pain persists or relapses to rule out active inflammation despite therapy or complications such as spinal fractures.</p>
+    </aside>
+
+    <div class="reveal" data-q="In routine follow-up of established axSpA, when IS repeat spine radiography or MRI justified?">
+      <p>Not for routine disease-activity monitoring (use BASDAI/ASDAS, BASFI, Bath Ankylosing Spondylitis Metrology Index, and ESR/CRP instead). Repeat spine radiographs or MRI may be used <strong>if back pain persists or relapses</strong> to rule out active inflammation despite therapy or complications such as <strong>spinal fractures</strong>.</p>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 374 · Spondyloarthritis">[
+        {"q": "Who separated spondyloarthritis (SpA) from rheumatoid arthritis, and in what year?", "a": "Moll and Wright recognized SpA as a distinct family of inflammatory arthritides in 1974."},
+        {"q": "How did the 2009 ASAS criteria divide SpA, and what does “peripheral SpA” actually mean?", "a": "ASAS divided SpA into axial (axSpA: r-axSpA/AS and nr-axSpA) and peripheral (pSpA: PsA, ReA, IBD-associated, undifferentiated). “Peripheral SpA” means peripheral musculoskeletal features are predominant and more troublesome than spinal disease—not that axial involvement is absent."},
+        {"q": "What is the typical joint pattern of SpA versus rheumatoid arthritis (RA)?", "a": "SpA classically presents as asymmetric, mono- or oligoarticular (≤4 joints) large-joint lower-limb arthritis (usually knee) with enthesitis, tendonitis, dactylitis, and no RF/nodules; RA favors symmetric polyarticular MCP/PIP involvement."},
+        {"q": "What is the cumulative population prevalence of all SpA disorders combined?", "a": "2–3% of the population—much more common than RA."},
+        {"q": "Which conditions are sometimes included under pSpA beyond PsA, ReA, IBD-associated, and undifferentiated SpA?", "a": "SAPHO syndrome (synovitis, acne, pustulosis, hyperostosis, and osteitis; anterior chest wall joints), acne-associated arthritis (acne conglobata), and hidradenitis suppurativa–associated arthritis."},
+        {"q": "What dual bone-remodeling paradox characterizes SpA pathology?", "a": "Inflammation-induced bone loss (driven by TNF-α/osteoclast activation) coexists with pathologic new bone formation at sacroiliac joints, anterior spinal ligaments, and peripheral entheses."},
+        {"q": "Why do historic axSpA histopathology studies carry a sampling limitation?", "a": "Because axial skeleton and enthesis tissue is difficult to access, most historic data derive from surgical specimens of longstanding, treated disease; ultrasound-guided peripheral synovial biopsy now allows early, treatment-naïve study."},
+        {"q": "What percentage of r-axSpA, nr-axSpA, and healthy Caucasians carry <em>HLA-B27</em>?", "a": "<em>HLA-B27</em> is present in 85–90% of r-axSpA, 50–90% of nr-axSpA, and about 5% of the healthy Caucasian population."},
+        {"q": "Which non-MHC enzyme shows suggested genetic epistasis with <em>HLA-B27</em> in AS?", "a": "<em>ERAP1</em>, a peptide-trimming enzyme whose SNPs are associated with AS."},
+        {"q": "Which <em>HLA-B27</em> allotypes confer axSpA risk versus no risk despite differing by a single residue?", "a": "<em>HLA-B*2704</em> and <em>HLA-B*2705</em> confer risk, whereas <em>HLA-B*2706</em> and <em>HLA-B*2709</em> are not associated with axSpA."},
+        {"q": "Name the three proposed mechanisms linking <em>HLA-B27</em> to SpA.", "a": "(1) The arthritogenic peptide hypothesis (CD8+ T-cell mimicry), (2) cell-surface HLA-B27 homodimer binding to KIR3DL2 on T/NK cells driving IL-17, and (3) unfolded protein response (UPR)/autophagy promoting IL-23/type 17 responses."},
+        {"q": "What is the risk of developing AS/axSpA in <em>HLA-B27</em>–positive individuals overall versus first-degree relatives?", "a": "About 5% in <em>HLA-B27</em>–positive people overall, increasing to 20% in <em>HLA-B27</em>–positive first-degree relatives of affected patients."},
+        {"q": "Which bacterial triggers are linked to reactive arthritis via gut or urogenital barriers?", "a": "<em>Salmonella</em>, <em>Shigella</em>, <em>Yersinia</em>, and <em>Campylobacter</em> (gastroenteritis), plus <em>Chlamydia</em> (urogenital tract)."},
+        {"q": "Which signaling mediators drive pathologic osteoblast differentiation and new bone formation at entheses?", "a": "Prostaglandin E<sub>2</sub>, IL-17-A and -F, and IL-22 initiate osteoblast differentiation, followed by downstream bone morphogenic proteins (BMPs) and Wnt proteins."},
+        {"q": "Why does IL-23 inhibition fail in axSpA while anti-IL-17A is contraindicated in active IBD?", "a": "In SpA entheses and synovial fluid, innate-like T cells (e.g., γδ T cells, ILC3, T17) can produce IL-17 in the presence or absence of IL-23; in the gut, IL-17 plays barrier-protective roles, so agents targeting IL-17A are contraindicated in active IBD."},
+        {"q": "Which two drug classes are effective across axial SpA, IBD, PsA, and PsO?", "a": "Anti-TNF agents and Janus kinase (JAK) inhibitors (which block signaling of several cytokines)."},
+        {"q": "What is the male-to-female ratio in r-axSpA versus nr-axSpA?", "a": "2:1 for r-axSpA and 1:1 for nr-axSpA."},
+        {"q": "What is the interreader reliability (kappa) for grading radiographic sacroiliitis between trained musculoskeletal radiologists?", "a": "Between 0.35 and 0.45—explaining why r-axSpA versus nr-axSpA boundaries are open to disagreement."},
+        {"q": "Why is the term “inflammatory back pain” (IBP) called a misnomer?", "a": "Because only 15% of patients with IBP have demonstrable inflammation in their axial skeleton."},
+        {"q": "How do NSAIDs and sleep/night pain separate inflammatory from mechanical back pain (Table 374-4)?", "a": "IBP causes night pain usually after midnight and >50% relief within 48 hours of full-dose NSAIDs; mechanical pain occurs late in the day and shows limited NSAID relief."},
+        {"q": "Name the most common extramusculoskeletal manifestation of axSpA and its frequency and phenotype.", "a": "Acute anterior uveitis (40%): acute, anterior, unilateral, and episodic (eye discomfort, redness, pain, photophobia, miosis). Histologic subclinical gut inflammation reaches up to 50%, osteoporosis 40%, frank IBD 10%, and psoriasis 10%."},
+        {"q": "How sensitive are ESR and CRP in active axSpA, and what is the global diagnostic delay?", "a": "ESR and CRP are elevated in only 30–40% of active axSpA patients (neither sensitive nor specific); diagnostic delay is reported as 5–14 years in various parts of the world."},
+        {"q": "Which single radiographic feature separates DISH from AS, and which separates OCI from AS?", "a": "DISH has <strong>normal sacroiliac joints</strong> (with bulky flowing right-thoracic osteophytes over ≥4 contiguous vertebrae). OCI shows triangular inferior iliac sclerosis with a <strong>lack of erosions</strong>."},
+        {"q": "What distinguishes BASDAI/ASDAS, BASFI, and the Bath Ankylosing Spondylitis Metrology Index—and why is routine MRI avoided?", "a": "BASDAI/ASDAS track disease activity, BASFI tracks function (10 ADLs), and the Metrology Index tracks spinal/hip mobility. Routine MRI is expensive and not indicated for monitoring disease activity; reserve imaging for persistent/relapsing pain or suspected spinal fracture."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 374 · Spondyloarthritis">[
+        {"q": "A 29-year-old man with active Crohn’s disease and newly diagnosed axial spondyloarthritis has inadequate response to initial therapy. Which targeted class is contraindicated because of his active gut disease?", "options": ["Anti-TNF monoclonal antibody", "Anti-IL-17A antibody", "Janus kinase (JAK) inhibitor", "Physical therapy with NSAID-sparing review"], "answer": 1, "explain": "Anti-IL-17A agents are effective in axSpA but contraindicated in active IBD because IL-17 plays barrier-protective roles in the intestine. Anti-TNF and JAK inhibitors are effective across both axial SpA and IBD."},
+        {"q": "A patient with longstanding psoriatic arthritis asks why anti-IL-23 therapy works for her skin and peripheral joints even though the same class failed in her brother’s axial SpA. Which finding from the text best accounts for IL-23–independent axSpA inflammation?", "options": ["Absence of TNF-α in the axial skeleton", "Complete lack of <em>IL-23R</em> polymorphisms in axSpA", "Replacement of γδ T cells by B lymphocytes in synovial fluid", "IL-17A–producing innate-like T cells (e.g., γδ T cells) in SpA synovial fluid and entheses can generate IL-17 with or without IL-23"], "answer": 3, "explain": "Entheses, synovium, and mucosal sites harbor T17, ILC3, and γδ T cells; in SpA synovial fluid, γδ T cells are the major T-cell source of IL-17 in the presence or absence of IL-23. Both axSpA and IBD share <em>IL-23R</em> polymorphisms, so lacking <em>IL-23R</em> risk is incorrect."},
+        {"q": "A 26-year-old woman reports 8 months of insidious low back pain, morning stiffness >45 minutes, and relief with cycling. Her pelvic radiograph shows bilateral grade 1 sacroiliitis. Which statement is most accurate?", "options": ["She cannot be labeled r-axSpA from this X-ray, yet nr-axSpA shares the same clinical features and similar disease burden", "Her sex makes axSpA unlikely because nr-axSpA has a 4:1 male predominance", "Her grade 1 X-ray excludes all axial spondyloarthritis", "The radiologist’s reading has near-perfect interreader reliability (κ > 0.90)"], "answer": 0, "explain": "Definitive radiographic sacroiliitis requires bilateral grade 2 or unilateral/bilateral grade 3–4; lower grades fall under nr-axSpA, which shares the same clinical features and similar disease burden as r-axSpA. The nr-axSpA M:F ratio is 1:1 (not 4:1), and interreader kappa is only 0.35–0.45."},
+        {"q": "Which combination of radiographic findings satisfies modified New York sacroiliitis grading as grade 3?", "options": ["Normal joint margins and bone density", "Suspicious change without definite erosion or sclerosis", "Moderate or advanced sacroiliitis with erosions, sclerosis, widening, narrowing, or partial ankylosis", "Total ankylosis of the sacroiliac joint"], "answer": 2, "explain": "Table 374-3 defines grade 3 as unequivocal abnormality (moderate/advanced sacroiliitis with erosions, sclerosis, widening, narrowing, or partial ankylosis). Grade 4 is total ankylosis, and grade 1 is suspicious change."},
+        {"q": "According to 2009–2010 NHANES estimates in the United States, roughly how does diagnostic prevalence of axSpA compare with population prevalence?", "options": ["Diagnostic prevalence equals population prevalence", "Diagnostic prevalence is one-tenth of population prevalence", "Diagnostic prevalence is twice population prevalence", "Population prevalence is lower than global AS incidence per year"], "answer": 1, "explain": "NHANES estimated 0.9–1.4% US population prevalence (0.5% AS; 6% <em>HLA-B27</em>), whereas diagnostic prevalence (diagnosed cases only) is one-tenth that figure—indicating a large undiagnosed population. Global AS incidence is 0.005–0.01 per 100 patient-years."},
+        {"q": "A 32-year-old man presents with 5 months of insidious buttock pain waking him at 3 a.m., 45 minutes of morning stiffness, and >50% relief within 48 hours of full-dose NSAIDs. He has no other SpA features. What is the single best interpretation of his “inflammatory back pain”?", "options": ["Confirmed axial inflammation requiring no further evaluation", "Mechanical back pain because NSAID relief always rules out SpA", "High probability (>90%) of bamboo spine within 5 years", "Classic IBP pattern, yet only 15% of patients with IBP have demonstrable axial inflammation"], "answer": 3, "explain": "All listed features match IBP in Table 374-4, but the text explicitly warns that IBP is a misnomer because only 15% of patients with IBP have demonstrable inflammation in their axial skeleton. Moreover, <10% progress to bamboo spine over 20 years."},
+        {"q": "A patient with established axSpA develops new microscopic hematuria 2 years into his disease, and another patient with 18 years of uncontrolled axSpA develops nephrotic syndrome. What are the two most likely renal diagnoses, respectively?", "options": ["IgA nephropathy (any stage); renal AA amyloidosis (late complication)", "Renal AA amyloidosis (early); IgA nephropathy (late)", "Interstitial nephritis; membranous nephropathy", "Acute tubular necrosis; Alport syndrome"], "answer": 0, "explain": "The two renal manifestations of axSpA are IgA nephropathy (presenting at any time with microscopic hematuria) and nephrotic syndrome secondary to renal (AA) amyloidosis (a late complication after prolonged uncontrolled inflammation)."},
+        {"q": "Using the Figure 374-2 diagnostic schema, a 30-year-old man with 6 months of insidious low back pain (mimics ruled out) has a negative SI-joint X-ray, only 2 SpA features, and a negative SI-joint MRI. Under what condition can he still be diagnosed with nr-axSpA?", "options": ["Any elevated ESR regardless of HLA status", "Only if a repeat oblique SI-joint X-ray is positive", "A compelling clinical picture plus positive <em>HLA-B27</em>", "Presence of horizontal lumbar osteophytes"], "answer": 2, "explain": "In Fig. 374-2, when SI X-ray is negative, SpA features are <4, and SI MRI is negative, the pathway still reaches nr-axSpA if there is a compelling clinical picture plus <em>HLA-B27</em> positivity; otherwise it exits to “Not axSpA.” Oblique X-rays add little and raise gonadal radiation."},
+        {"q": "Which imaging order is most appropriate as the initial radiographic study to evaluate suspected sacroiliitis?", "options": ["Routine AP/lateral spine radiographs plus oblique SI-joint views", "Low-dose CT plus whole-spine MRI before any X-ray", "Multiple oblique SI-joint views alone", "A single AP view or Ferguson view X-ray of the pelvis"], "answer": 3, "explain": "A single AP or Ferguson view of the pelvis suffices to image the SI joints. Multiple oblique views add little diagnostic value while increasing gonadal radiation, and plain spine radiographs should generally be avoided in chronic back pain."},
+        {"q": "Which pairing correctly matches spinal lesions in axSpA versus degenerative osteoarthritis (OA)?", "options": ["AxSpA: vertical syndesmophytes &amp; Romanus (“shiny corner”) lesions; OA: horizontal osteophytes", "AxSpA: horizontal osteophytes; OA: vertical syndesmophytes", "AxSpA: normal SI joints with right-sided flowing ossification; OA: bilateral grade 4 sacroiliitis", "AxSpA: Andersson lesion means normal disk level without sclerosis"], "answer": 0, "explain": "Typical syndesmophyte orientation is vertical (ossification of the outer annulus fibrosus), separating it from horizontal OA osteophytes. Romanus lesions (“shiny corner sign”) involve vertebral corner erosions; Andersson lesions represent uncommon erosion and sclerosis at the intervertebral disk level."},
+        {"q": "A 36-year-old postpartum woman undergoes an SI-joint MRI for mild nonspecific low back pain and has faint focal bone marrow edema (osteitis). What is the key pitfall to remember?", "options": ["MRI osteitis is 100% specific for early axSpA and confirms r-axSpA", "Mechanical stress in postpartum women, athletes, and healthy adults >40 can cause osteitis, risking overdiagnosis", "Bone marrow edema is dark on STIR and bright on T1-weighted MRI", "Fat metaplasia never occurs outside axSpA"], "answer": 1, "explain": "MRI is highly sensitive, and osteitis from mechanical stress occurs in athletes, postpartum women, and healthy individuals (especially >40). Fat metaplasia can also be seen in degenerative arthritis and normal adults. On STIR, edema glows bright (dark on T1)."},
+        {"q": "A 56-year-old obese man with diabetes has exuberant right-sided thoracic anterior longitudinal ligament ossification across 5 contiguous vertebrae. His SI joints are normal. A 34-year-old multiparous woman has triangular dense sclerosis along the inferior iliac side of both SI joints without erosions. What are the two diagnoses?", "options": ["Both represent late-stage ankylosing spondylitis", "SAPHO syndrome and septic sacroiliitis", "DISH and osteitis condensans ilii (OCI)", "Andersson lesion and acute lymphoblastic leukemia"], "answer": 2, "explain": "DISH affects obese, diabetic males >50 with ossification of ≥4 contiguous vertebrae (right thoracic flowing osteophytes) and normal SI joints. OCI causes triangular dense sclerosis on the inferior iliac border without erosions, distinguishing it from axSpA."},
+        {"q": "A patient with established axSpA is doing well on therapy at a routine 6-month clinic visit. Which monitoring plan aligns with the text?", "options": ["Assess disease activity (BASDAI or ASDAS), function (BASFI), mobility (Metrology Index), medication safety, and ESR/CRP as helpful—without routine MRI", "Order serial SI-joint MRI every 6 months to detect subclinical osteitis", "Order routine cervical and lumbar spine X-rays at every visit", "Skip clinical indices whenever CRP is normal"], "answer": 0, "explain": "MRI and spine radiographs are not used routinely to monitor axSpA disease activity (MRI is expensive and unindicated unless pain persists/relapses to rule out active inflammation or fracture). ESR/CRP are elevated in only 30–40% of active cases, so clinical indices remain essential."},
+        {"q": "A 24-year-old HLA-B27–positive man asks what his risk of developing axSpA is, and whether having an affected father changes the risk. What do you tell him?", "options": ["1% overall and 5% with an affected father", "5% overall and 20% in HLA-B27–positive first-degree relatives of affected patients", "50% overall and 90% with an affected father", "20% overall and 85% with an affected father"], "answer": 1, "explain": "The text states that axSpA risk is 5% in HLA-B27–positive people overall and rises to 20% in HLA-B27–positive first-degree relatives of affected individuals."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

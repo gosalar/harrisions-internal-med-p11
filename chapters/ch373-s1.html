@@ -1,0 +1,1153 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 373 · Sjögren’s Disease — Part 11</title>
+<meta name="description" content="Interactive study guide to Sjögren’s disease: autoimmune epithelitis, glandular and extraglandular manifestations, lymphoma risk, ACR/EULAR diagnostic algorithm, differentials, and treatment.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch373-s1.js"></script>
+<style>
+  #w-epithelitis-map .epi-svg-wrap,
+  #w-diagnostic-lab .diag-gate-grid,
+  #w-extraglandular-lab .eg-list,
+  #w-treatment-dose .tx-calc { min-width: 0; }
+
+  #w-epithelitis-map .epi-node { cursor: pointer; }
+  #w-epithelitis-map .epi-node:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  #w-epithelitis-map .epi-node rect,
+  #w-epithelitis-map .epi-node ellipse { transition: opacity 0.15s ease; }
+  #w-epithelitis-map .epi-detail {
+    border: 1px solid var(--line-strong);
+    border-left: 3px solid var(--accent);
+    background: var(--surface);
+    padding: 12px 14px;
+    border-radius: var(--radius);
+    min-width: 0;
+  }
+  #w-epithelitis-map .epi-detail h5 {
+    margin: 0 0 6px;
+    font-family: var(--font-display);
+    font-size: 1rem;
+    color: var(--ink);
+  }
+  #w-epithelitis-map .epi-detail p { margin: 0 0 8px; font-size: 0.94rem; color: var(--ink-soft); }
+  #w-epithelitis-map .epi-detail p:last-child { margin-bottom: 0; }
+  #w-epithelitis-map .epi-kicker {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 4px;
+  }
+  #w-epithelitis-map .w-choices { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+
+  #w-extraglandular-lab .eg-modes { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; border-bottom: 1px solid var(--line); padding-bottom: 10px; }
+  #w-extraglandular-lab .eg-filters { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  #w-extraglandular-lab .eg-bar-row {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 4px;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--line);
+  }
+  #w-extraglandular-lab .eg-bar-row:last-child { border-bottom: 0; }
+  #w-extraglandular-lab .eg-row-top {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 6px;
+  }
+  #w-extraglandular-lab .eg-name { font-weight: 600; color: var(--ink); font-size: 0.95rem; }
+  #w-extraglandular-lab .eg-tag {
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    padding: 1px 6px;
+    border: 1px solid var(--line-strong);
+    color: var(--ink-soft);
+    background: var(--surface-2);
+    border-radius: var(--radius);
+  }
+  #w-extraglandular-lab .eg-track {
+    position: relative;
+    height: 10px;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+  #w-extraglandular-lab .eg-fill {
+    display: block;
+    height: 100%;
+    background: var(--accent);
+    width: var(--v, 0%);
+  }
+  #w-extraglandular-lab .eg-fill[data-cls="periepithelial"] { background: var(--info); }
+  #w-extraglandular-lab .eg-fill[data-cls="immune-complex"] { background: var(--warn); }
+  #w-extraglandular-lab .eg-fill[data-cls="lymphoma"] { background: var(--bad); }
+  #w-extraglandular-lab .eg-meta {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 6px;
+    font-size: 0.86rem;
+    color: var(--muted);
+  }
+  #w-extraglandular-lab .eg-pct { font-family: var(--font-mono); font-weight: 600; color: var(--ink); }
+  #w-extraglandular-lab .eg-quiz-box {
+    border: 1px solid var(--line-strong);
+    padding: 12px 14px;
+    background: var(--surface);
+    border-radius: var(--radius);
+  }
+  #w-extraglandular-lab .eg-quiz-prompt { font-family: var(--font-display); font-size: 1.05rem; margin: 4px 0 10px; color: var(--ink); }
+  #w-extraglandular-lab .eg-quiz-actions { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; align-items: center; }
+
+  #w-diagnostic-lab .diag-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+    gap: 12px;
+    margin-bottom: 12px;
+  }
+  #w-diagnostic-lab .diag-panel {
+    border: 1px solid var(--line);
+    background: var(--surface);
+    padding: 10px 12px;
+    border-radius: var(--radius);
+    min-width: 0;
+  }
+  #w-diagnostic-lab .diag-panel.is-exclude {
+    border-color: var(--bad);
+    border-style: dashed;
+  }
+  #w-diagnostic-lab .diag-panel h5 {
+    margin: 0 0 8px;
+    font-family: var(--font-mono);
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--accent);
+  }
+  #w-diagnostic-lab .diag-panel.is-exclude h5 { color: var(--bad); }
+  #w-diagnostic-lab .diag-checks { display: flex; flex-direction: column; gap: 6px; }
+  #w-diagnostic-lab .diag-checks .w-check { font-size: 0.88rem; line-height: 1.35; padding: 6px 8px; margin: 0; }
+  #w-diagnostic-lab .diag-gate-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 130px), 1fr));
+    gap: 6px;
+    margin-bottom: 10px;
+  }
+  #w-diagnostic-lab .diag-gate {
+    border: 1px solid var(--line-strong);
+    padding: 6px 8px;
+    background: var(--surface-2);
+    border-radius: var(--radius);
+    font-size: 0.8rem;
+  }
+  #w-diagnostic-lab .diag-gate .g-lab {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.68rem;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  #w-diagnostic-lab .diag-gate .g-val { font-weight: 600; color: var(--ink); }
+  #w-diagnostic-lab .diag-gate[data-state="pass"] { background: var(--good-soft); border-color: var(--good); }
+  #w-diagnostic-lab .diag-gate[data-state="pass"] .g-val { color: var(--good); }
+  #w-diagnostic-lab .diag-gate[data-state="fail"] { background: var(--bad-soft); border-color: var(--bad); border-style: dashed; }
+  #w-diagnostic-lab .diag-gate[data-state="fail"] .g-val { color: var(--bad); }
+  #w-diagnostic-lab .diag-reset-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+  #w-diagnostic-lab .diag-num-row { margin: 8px 0; }
+  #w-diagnostic-lab .diag-num-row input[type="range"] { width: 100%; }
+
+  #w-treatment-dose .tx-tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  #w-treatment-dose .tx-card {
+    border: 1px solid var(--line-strong);
+    border-left: 3px solid var(--accent);
+    background: var(--surface);
+    padding: 12px 14px;
+    border-radius: var(--radius);
+    margin-bottom: 12px;
+  }
+  #w-treatment-dose .tx-card h5 { margin: 0 0 6px; font-family: var(--font-display); font-size: 1.02rem; }
+  #w-treatment-dose .tx-card ul { margin: 6px 0 0; padding-left: 18px; font-size: 0.94rem; }
+  #w-treatment-dose .tx-card li { margin-bottom: 4px; }
+  #w-treatment-dose .tx-readout-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr));
+    gap: 10px;
+    margin-top: 10px;
+  }
+  #w-treatment-dose .tx-dose-box {
+    border: 1px solid var(--line-strong);
+    background: var(--surface-2);
+    padding: 10px 12px;
+    border-radius: var(--radius);
+  }
+  #w-treatment-dose .tx-dose-box .d-kicker {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--muted);
+  }
+  #w-treatment-dose .tx-dose-box .d-val {
+    display: block;
+    font-family: var(--font-mono);
+    font-size: 1.12rem;
+    font-weight: 600;
+    color: var(--accent);
+    margin: 3px 0;
+  }
+  #w-treatment-dose .tx-dose-box .d-sub { font-size: 0.84rem; color: var(--ink-soft); }
+  #w-treatment-dose .tx-avoid { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+  #w-treatment-dose .tx-avoid .w-check { font-size: 0.86rem; padding: 6px 10px; margin: 0; }
+  #w-treatment-dose .tx-avoid-msg { margin-top: 8px; }
+</style>
+</head>
+<body data-root=".." data-ch="373" data-section="ch373-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 373</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 1</span>
+    </p>
+    <h1>Sjögren’s Disease</h1>
+    <div class="folio-meta">
+      <span>Sjögren’s Disease</span>
+      <span>Haralampos M. Moutsopoulos, Clio P. Mavragani</span>
+      <span>20 min read</span>
+      <span>3 figures</span>
+      <span>3 tables</span>
+    </div>
+    <p class="folio-lede">Sjögren’s disease pairs disabling exocrine dryness with systemic immune-complex and periepithelial organ injury, while carrying the highest risk of lymphoma among autoimmune disorders. Recognizing its mimics, applying the 2016 diagnostic algorithm, and balancing symptomatic secretion replacement against targeted immunosuppression are core bedside skills for the internist.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Explain how epithelial activation, interferon-induced BAFF signaling, and B-cell hyperreactivity contribute to glandular injury and lymphoma susceptibility.</li>
+        <li>Distinguish oral, ocular, and other exocrine manifestations from the four extraglandular classes (nonspecific, periepithelial, immune complex–mediated, and lymphoma).</li>
+        <li>Apply the 2016 ACR–EULAR–based diagnostic algorithm and exclude key mimics including HIV, HCV, sarcoidosis, and IgG4-related disease.</li>
+        <li>Identify clinical, serologic, and histopathologic risk factors for lymphoma development and markers of reduced survival.</li>
+        <li>Select symptomatic replacements, secretagogues, weight-based therapies, and systemic agents while avoiding drugs that worsen dryness.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li><strong>Prototype autoimmune epithelitis:</strong> Ductal and acinar epithelial cells initiate and sustain injury via surface Ro/La, costimulatory ligands, TLRs 3/7/9, and BAFF while displaying increased apoptotic death in contrast to B and T lymphocytes.</li>
+        <li><strong>Wide spectrum, classic profile:</strong> Affects middle-aged women (10–20:1) at ~0.5–1% prevalence; earlier onset brings more systemic disease and serum autoantibodies.</li>
+        <li><strong>Four systemic tracks:</strong> One-third develop extraglandular disease—nonspecific, periepithelial (lungs, kidneys, liver), immune complex–mediated (vasculitis, neuropathy, MPGN), or lymphoma (mostly glandular MALT).</li>
+        <li><strong>Highest lymphoma risk:</strong> Track parotid enlargement, severe tongue atrophy, purpura, leukopenia, RF/Ro/La, low C4, monoclonal gammopathy, cryoglobulins, germinal centers, and heavy focal infiltrates.</li>
+        <li><strong>Algorithmic diagnosis &amp; tailored therapy:</strong> Combine objective sicca measures with anti-Ro or labial biopsy (focus score ≥1/4 mm²) after excluding mimics; treat dryness locally or with pilocarpine/cevimeline and escalate for systemic features.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="definition-incidence-and-prevalence" data-toc="Definition &amp; Epidemiology">
+    <h2>Definition, Incidence, and Prevalence</h2>
+    <p>Sjögren’s disease is a prototype autoimmune disease characterized by lymphocytic infiltration of the exocrine glands resulting in <dfn data-tip="Subjective sensation of oral dryness caused by decreased salivary gland secretion.">xerostomia</dfn>, dry eyes (<dfn data-tip="Destruction of corneal and bulbar conjunctival epithelium resulting from dry eyes and decreased tearing.">keratoconjunctivitis sicca</dfn>), and profound B-cell hyperactivity. The disease has unique features since it presents with a wide clinical spectrum from organ-specific to systemic disease; can occur alone or in association with other systemic rheumatic diseases, more commonly rheumatoid arthritis, limited scleroderma, and systemic lupus erythematosus; and displays high probability of the development of lymphoma. Because of all these characteristics, it is an ideal model to study not only autoimmunity but also lymphoid malignancy.</p>
+
+    <div class="stats" aria-label="Key epidemiologic figures for Sjögren’s disease">
+      <div class="stat"><span class="n">10–20:1</span><span class="l">Female-to-male ratio</span></div>
+      <div class="stat"><span class="n">~0.5–1%</span><span class="l">Prevalence of Sjögren’s disease</span></div>
+      <div class="stat"><span class="n">5–20%</span><span class="l">Sicca manifestations in other autoimmune diseases</span></div>
+    </div>
+
+    <div class="compare">
+      <div>
+        <h4>Typical vs Earlier Onset</h4>
+        <p>Middle-aged women (female-to-male ratio 10–20:1) are primarily affected, although Sjögren’s disease may occur at any age, including childhood. Patients with earlier disease onset express a more aggressive disease phenotype manifested by a high occurrence of systemic manifestations and serum autoantibodies.</p>
+      </div>
+      <div>
+        <h4>Primary vs Associated Disease</h4>
+        <p>The prevalence of Sjögren’s disease is ~0.5–1%, while 5–20% of patients with other autoimmune diseases can express sicca manifestations. Associated systemic rheumatic diseases include rheumatoid arthritis, limited scleroderma, and systemic lupus erythematosus.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A 24-year-old woman presents with new-onset Sjögren’s disease. Compared with the typical middle-aged patient, what disease phenotype should you anticipate?">
+      <p>Although Sjögren’s disease predominantly affects middle-aged women (female-to-male ratio 10–20:1), <strong>patients with earlier disease onset express a more aggressive phenotype</strong> with a high occurrence of systemic (extraglandular) manifestations and serum autoantibodies.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="pathogenesis" data-toc="Pathogenesis">
+    <h2>Pathogenesis</h2>
+    <aside class="callout key">
+      <p class="callout-title">Core Mechanism · Glandular Inflammation Meets B-Cell Hyperactivity</p>
+      <p>The autoimmune phenomena observed in Sjögren’s disease combine lymphocytic infiltration of exocrine glands with profound B-cell hyperreactivity involving ductal and acinar epithelial cells, innate Toll-like receptors, and interferon-induced BAFF.</p>
+    </aside>
+
+    <p>The autoimmune phenomena observed in Sjögren’s disease include lymphocytic infiltration of the exocrine glands (primarily salivary and lachrymal glands) and B lymphocyte hyperreactivity. The latter is mainly manifested by hypergammaglobulinemia and the presence of serum autoantibodies toward non-organ-specific antigens such as immunoglobulins (rheumatoid factors) and extractable cellular antigens (Ro52, Ro60, and La). The major infiltrating cells in the affected exocrine glands are activated T lymphocytes. In labial minor salivary gland tissues with extensive lymphocytic infiltrations, B-cell populations prevail. Other cellular subsets detected in the labial minor salivary gland histopathologic lesion of Sjogren’s disease include follicular, myeloid, and plasmacytoid dendritic cells, as well as macrophages. The latter along with inflammasome activation have been shown to be associated with increased risk for lymphoma development.</p>
+
+    <p>The interplay of endogenous (e.g., intracellular stress, inappropriate overexpression of endogenous nucleic acids) and exogenous triggers (e.g., viruses, hormonal triggers, stressful life events) in a background of a genetically determined hyperactive immune response seems to be crucial for the initiation and perpetuation of the disease. Ductal and acinar epithelial cells appear to play a significant role in the initiation and perpetuation of autoimmune injury. These cells:</p>
+    <ol class="steps">
+      <li><b>Surface autoantigens &amp; costimulation</b>(1) express inappropriately costimulatory molecules and the intracellular autoantigens Ro and La on their cell surfaces, acquiring the capacity to provide signals essential for lymphocytic activation;</li>
+      <li><b>Cytokines, chemokines &amp; ectopic germinal centers</b>(2) produce proinflammatory cytokines and lymphocyte-attracting chemokines necessary for sustaining the autoimmune lesion and allowing the formation of ectopic germinal centers;</li>
+      <li><b>Innate Toll-like receptors</b>(3) express functional receptors of innate immunity, particularly Toll-like receptors (TLRs) 3, 7, and 9 molecules, which may account for the initiation of the autoimmune reactivity; and</li>
+      <li><b>Immunoregulatory adhesion/activation ligands</b>(4) display immunoregulatory molecules such as ICAM and CD40.</li>
+    </ol>
+    <p>Glandular epithelial cells also seem to have an active role in the production of B cell–activating factor (BAFF), which is induced after stimulation with type I and II interferons. Circulating BAFF has been found to be elevated also in the serum of Sjögren’s disease patients, especially those with hypergammaglobulinemia and serum autoantibodies, and probably accounts for the antiapoptotic effect on B lymphocytes.</p>
+
+    <div class="widget" id="w-epithelitis-map">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Autoimmune Epithelitis &amp; B-Cell Axis Explorer</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note" style="margin-top:0;">Tap any node in the circuit diagram or a selector button below to inspect its exact role in the pathogenesis of Sjögren’s disease.</p>
+        <div class="w-grid">
+          <div class="epi-svg-wrap">
+            <svg class="w-svg" viewBox="0 0 320 304" role="img" aria-label="Interactive pathogenesis circuit showing triggers and genetics acting on glandular epithelial cells, innate TLRs and interferons, BAFF, T and B lymphocytes with ectopic germinal centers, and macrophages with inflammasome activation.">
+              <defs>
+                <marker id="epi-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+                  <path d="M0 1 L10 5 L0 9 Z" fill="var(--line-strong)"/>
+                </marker>
+              </defs>
+              <!-- Connectors -->
+              <path d="M80 76 L130 111" stroke="var(--line-strong)" stroke-width="1.6" fill="none" marker-end="url(#epi-arrow)"/>
+              <path d="M240 76 L190 111" stroke="var(--line-strong)" stroke-width="1.6" fill="none" marker-end="url(#epi-arrow)"/>
+              <path d="M122 182 L82 217" stroke="var(--line-strong)" stroke-width="1.6" fill="none" marker-end="url(#epi-arrow)"/>
+              <path d="M198 182 L238 217" stroke="var(--line-strong)" stroke-width="1.6" fill="none" marker-end="url(#epi-arrow)"/>
+              <path d="M154 254 L166 254" stroke="var(--line-strong)" stroke-width="1.6" fill="none"/>
+
+              <!-- Node: Triggers -->
+              <g class="epi-node" data-node="triggers" role="button" tabindex="0" aria-pressed="true" aria-label="Triggers and genetic background">
+                <rect x="6" y="10" width="148" height="66" rx="2" fill="var(--accent-soft)" stroke="var(--accent)" stroke-width="2"/>
+                <text x="80" y="38" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--ink)">Triggers &amp; Genetics</text>
+                <text x="80" y="55" text-anchor="middle" font-size="9.5" fill="var(--ink-soft)">DQA1∗0501 · IRF5</text>
+              </g>
+              <!-- Node: IFN & TLR -->
+              <g class="epi-node" data-node="ifn-tlr" role="button" tabindex="0" aria-pressed="false" aria-label="TLR 3, 7, 9 and Type I/II Interferons">
+                <rect x="166" y="10" width="148" height="66" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.6"/>
+                <text x="240" y="38" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--ink)">TLR 3/7/9 &amp; IFN</text>
+                <text x="240" y="55" text-anchor="middle" font-size="9.5" fill="var(--ink-soft)">Type I &amp; II → BAFF</text>
+              </g>
+              <!-- Node: Epithelium -->
+              <g class="epi-node" data-node="epithelium" role="button" tabindex="0" aria-pressed="false" aria-label="Ductal and acinar epithelial cells">
+                <rect x="62" y="114" width="196" height="68" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.6"/>
+                <text x="160" y="143" text-anchor="middle" font-size="12" font-weight="600" fill="var(--ink)">Epithelial Cells (1–4)</text>
+                <text x="160" y="161" text-anchor="middle" font-size="9.5" fill="var(--ink-soft)">Ro/La · ICAM/CD40 · ↑apoptosis</text>
+              </g>
+              <!-- Node: T/B Lymphocytes -->
+              <g class="epi-node" data-node="lymphocytes" role="button" tabindex="0" aria-pressed="false" aria-label="Activated T and B cells and BAFF survival">
+                <rect x="6" y="220" width="148" height="68" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.6"/>
+                <text x="80" y="249" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--ink)">T &amp; B Cells / BAFF</text>
+                <text x="80" y="266" text-anchor="middle" font-size="9.5" fill="var(--ink-soft)">RF · Ro/La · Ectopic GCs</text>
+              </g>
+              <!-- Node: Macrophages / Inflammasome -->
+              <g class="epi-node" data-node="macrophages" role="button" tabindex="0" aria-pressed="false" aria-label="Dendritic cells, macrophages, and inflammasome">
+                <rect x="166" y="220" width="148" height="68" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.6"/>
+                <text x="240" y="249" text-anchor="middle" font-size="11.5" font-weight="600" fill="var(--ink)">DCs &amp; Macrophages</text>
+                <text x="240" y="266" text-anchor="middle" font-size="9.5" fill="var(--ink-soft)">Inflammasome · ↑lymphoma</text>
+              </g>
+            </svg>
+            <div class="w-choices" role="group" aria-label="Select pathogenesis component">
+              <button type="button" data-epi-btn="triggers" aria-pressed="true">Triggers &amp; Genetics</button>
+              <button type="button" data-epi-btn="ifn-tlr" aria-pressed="false">TLR 3/7/9 &amp; IFN</button>
+              <button type="button" data-epi-btn="epithelium" aria-pressed="false">Epithelium (1–4)</button>
+              <button type="button" data-epi-btn="lymphocytes" aria-pressed="false">T/B Cells &amp; BAFF</button>
+              <button type="button" data-epi-btn="macrophages" aria-pressed="false">DCs &amp; Inflammasome</button>
+            </div>
+          </div>
+          <div class="epi-detail" id="epi-detail" aria-live="polite">
+            <span class="epi-kicker" id="epi-kicker">Initiation</span>
+            <h5 id="epi-title">Triggers &amp; Genetic Background</h5>
+            <p id="epi-text">Endogenous triggers (intracellular stress, inappropriate overexpression of endogenous nucleic acids) and exogenous triggers (viruses, hormonal triggers, stressful life events) interact with a genetically determined hyperactive immune response.</p>
+            <p class="w-note" id="epi-sub">Key loci: HLA DQA1∗0501, interferon/BAFF axis (IRF5, STAT4, BAFF), B-cell function (EBF1, BLK), and combined classical complement pathway deficiencies.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p>In contrast to B and T lymphocytes, glandular epithelial cells display increased rates of apoptotic death. Established risk genetic loci implicated in Sjögren’s disease include the human leukocyte antigen DQA1∗0501 allele, variations involved in the interferon/BAFF axis (<i>IRF5</i>, <i>STAT4</i>, <i>BAFF</i>) and B-cell function (<i>EBF1</i>, <i>BLK</i>), as well as combined genetic deficiencies in the classical complement pathway.</p>
+
+    <div class="flip-grid" aria-label="Genetic risk loci recall cards">
+      <div class="flip">
+        <div class="front">HLA risk allele</div>
+        <div class="back"><b>HLA DQA1∗0501</b> is the established human leukocyte antigen allele implicated in Sjögren’s disease (note Table 373-3 also lists HLA-DR3 and DRw52).</div>
+      </div>
+      <div class="flip">
+        <div class="front">Interferon / BAFF axis genes</div>
+        <div class="back">Variations in <i>IRF5</i>, <i>STAT4</i>, and <i>BAFF</i> are implicated as risk loci involved in the interferon/BAFF axis.</div>
+      </div>
+      <div class="flip">
+        <div class="front">B-cell function genes</div>
+        <div class="back"><i>EBF1</i> and <i>BLK</i> are established risk loci involved in B-cell function.</div>
+      </div>
+      <div class="flip">
+        <div class="front">Complement risk factor</div>
+        <div class="back">Combined genetic deficiencies in the <b>classical complement pathway</b> are implicated in Sjögren’s disease susceptibility.</div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="How does the cell-death balance differ between glandular epithelial cells and infiltrating lymphocytes, and which cytokine links type I/II interferons to B-cell survival?">
+      <p>Glandular epithelial cells display <strong>increased rates of apoptotic death</strong>, in contrast to B and T lymphocytes. Type I and II interferons stimulate glandular epithelial cells to produce <strong>BAFF (B cell–activating factor)</strong>, which circulates at elevated levels—especially in patients with hypergammaglobulinemia and serum autoantibodies—and probably accounts for the <strong>antiapoptotic effect on B lymphocytes</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="clinical-manifestations" data-toc="Clinical Manifestations">
+    <h2>Clinical Manifestations</h2>
+    <p>Most patients with Sjögren’s disease have symptoms related to impaired exocrine gland, particularly lacrimal and salivary gland, function. The disease evolution is slow and, in the majority of patients, runs a benign course. Studies have shown that prior to disease onset, patients with Sjögren’s disease experience major stressful life events with which they cannot cope adequately.</p>
+
+    <div class="tabs" aria-label="Exocrine gland manifestations">
+      <div class="tab" data-label="Oral · Xerostomia">
+        <p>The principal oral symptom of Sjögren’s disease is dryness (xerostomia). Patients report difficulty in swallowing dry food, a burning mouth sensation, an increase in dental caries, and problems in wearing complete dentures. Physical examination shows a dry, erythematous sticky oral mucosa. In patients with severe oral dryness, the filiform papillae on the tongue dorsum are atrophic, and the tongue is deeply fissured (Fig. 373-1). Furthermore, saliva from the major glands is either not expressible or cloudy. Intermittent or persistent enlargement of the parotid or other major salivary glands occurs in two-thirds of patients with Sjögren’s disease. Diagnostic tests include sialometry and several imaging techniques, including ultrasound, magnetic resonance imaging (MRI), and magnetic resonance sialography of the major salivary glands. In particular, salivary gland ultrasound is an emerging tool of both diagnostic and prognostic utility. Biopsy of the labial minor salivary gland allows histopathologic confirmation of focal lymphocytic infiltrates.</p>
+      </div>
+      <div class="tab" data-label="Ocular · Dry Eye">
+        <p>Ocular involvement is the other major manifestation of Sjögren’s disease. Patients usually report a sandy or gritty feeling under the eyelids. Other ocular symptoms include burning, accumulation of secretions in thick strands at the inner canthi, decreased tearing, redness, itching, eye fatigue, and increased photosensitivity. These symptoms are attributed to the destruction of corneal and bulbar conjunctival epithelium, a pathology termed <i>keratoconjunctivitis sicca</i>. Diagnostic evaluation of keratoconjunctivitis sicca includes measurement of tear flow by Schirmer’s I test, determination of tear composition by tear breakup time or tear lysozyme content, and slit-lamp examination of the cornea and conjunctiva after lissamine green or Rose Bengal staining that reveals punctuate corneal and bulbar conjunctival ulcerations and attached filaments.</p>
+      </div>
+      <div class="tab" data-label="Other Exocrine">
+        <p>Involvement of other exocrine glands, which occurs less frequently, includes a decrease in mucous gland secretions of the upper and lower respiratory tree, resulting in dry nose, throat, and trachea (xerotrachea). In addition, diminished secretion of the exocrine glands of the gastrointestinal tract leads to esophageal mucosal dysmotility and atrophic gastritis. Dyspareunia, in premenopausal women, due to dryness of the external genitalia and dry skin also may occur.</p>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-373-1">
+      <img src="../assets/img/ch373/fig373-1.png" alt="Close-up clinical photograph of a protruding tongue showing a dry surface with numerous deep fissures across the dorsum." width="733" height="804">
+      <figcaption><b>Figure 373-1</b> A dry deeply fissured tongue from a patient with Sjögren’s disease.</figcaption>
+    </figure>
+
+    <div class="reveal" data-q="What proportion of patients with Sjögren’s disease develop intermittent or persistent major salivary gland enlargement, and which slit-lamp stains reveal keratoconjunctivitis sicca changes?">
+      <p>Intermittent or persistent enlargement of the parotid or other major salivary glands occurs in <strong>two-thirds</strong> of patients. Slit-lamp examination of the cornea and conjunctiva after <strong>lissamine green</strong> or <strong>Rose Bengal</strong> staining reveals punctuate corneal and bulbar conjunctival ulcerations and attached filaments.</p>
+    </div>
+
+    <aside class="callout def">
+      <p class="callout-title">Concept · Autoimmune Epithelitis &amp; Four Systemic Tracks</p>
+      <p>Extraglandular (systemic) manifestations are seen in one-third of patients with Sjögren’s disease (Table 373-1) and can be classified as follows: <i>nonspecific</i>, <i>periepithelial</i> (surrounding of epithelial tissues by lymphocytes), <i>immune complex–mediated</i>, and <i>lymphoma</i>.</p>
+    </aside>
+
+    <p>Nonspecific manifestations include fatigability, low-grade fever, Raynaud’s phenomenon, myalgias, arthralgias, and arthritis. Arthritis in patients with primary Sjögren’s disease is nonerosive. <i>Periepithelial</i> pathology due to periepithelial accumulation of lymphocytes results from the involvement of parenchymal organs such as the lungs, kidneys, and liver. On the basis of this observation, one of the authors (H.M.M.) has coined the term <i>autoimmune epithelitis</i>. Lung involvement is usually manifested with dry cough and rarely with dyspnea. The underlying lung pathology includes peribronchial infiltrates (bronchitis sicca) and interstitial pneumonitis. Renal involvement includes interstitial nephritis, clinically manifested by hyposthenuria and renal tubular dysfunction with or without acidosis. Untreated acidosis may lead to nephrocalcinosis. <i>Immune complex–mediated</i> disease is expressed with vasculitis affecting primarily small-sized vessels, mainly manifested with purpura and rarely with urticarial rash, skin ulcerations, mononeuritis multiplex, and membranoproliferative glomerulonephritis associated with mixed type II or III cryoglobulinemia. Central nervous system involvement is rarely recognized. A few cases of myelitis associated with antibodies to aquaporin 4 have been described.</p>
+    <div class="table-block" id="table-373-1">
+      <p class="table-cap"><span class="t-label">Table 373-1</span><span class="t-title">Prevalence of Extraglandular Manifestations in Primary Sjögren’s disease</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th>CLINICAL MANIFESTATION</th>
+      <th>PERCENT</th>
+      <th>REMARKS</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <th colspan="3" scope="colgroup">Nonspecific</th>
+      </tr>
+      <tr>
+      <td>Fatigability/myalgias</td>
+      <td>25</td>
+      <td>Fibromyalgia</td>
+      </tr>
+      <tr>
+      <td>Arthralgias/arthritis</td>
+      <td>60</td>
+      <td>Usually nonerosive, leading to Jaccoud’s arthropathy</td>
+      </tr>
+      <tr>
+      <td>Raynaud’s phenomenon</td>
+      <td>37</td>
+      <td>In one-third of patients, precedes sicca manifestations</td>
+      </tr>
+      <tr>
+      <th colspan="3" scope="colgroup">Periepithelial</th>
+      </tr>
+      <tr>
+      <td>Lung involvement</td>
+      <td>14</td>
+      <td>Small airway disease/lymphocyte interstitial pneumonitis</td>
+      </tr>
+      <tr>
+      <td>Kidney involvement</td>
+      <td>9</td>
+      <td>Interstitial kidney disease is usually asymptomatic</td>
+      </tr>
+      <tr>
+      <td>Liver involvement</td>
+      <td>6</td>
+      <td>Primary biliary cirrhosis stage I</td>
+      </tr>
+      <tr>
+      <th colspan="3" scope="colgroup">Immune complex–mediated</th>
+      </tr>
+      <tr>
+      <td>Small vessel vasculitis</td>
+      <td>9</td>
+      <td>Purpura, urticarial lesions</td>
+      </tr>
+      <tr>
+      <td>Peripheral neuropathy</td>
+      <td>2</td>
+      <td>Polyneuropathy, either sensory or sensorimotor</td>
+      </tr>
+      <tr>
+      <td>Glomerulonephritis</td>
+      <td>2</td>
+      <td>Membranoproliferative</td>
+      </tr>
+      <tr>
+      <th colspan="3" scope="colgroup">Lymphoma</th>
+      </tr>
+      <tr>
+      <td>Lymphoma</td>
+      <td>6</td>
+      <td>Glandular MALT<sup>a</sup> lymphoma is most common</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note"><sup>a</sup>Mucosa-associated lymphoid tissue.</p>
+    </div>
+
+    <aside class="beyond" data-kind="correction" data-date="2015-09" data-label="Correction · 2015">
+      <p>Table 373-1 prints <span class="book-as-printed">Primary biliary cirrhosis stage I</span>; since 2015, international hepatology societies (EASL, AASLD, and AGA) officially renamed this condition <strong>primary biliary cholangitis</strong> (retaining the abbreviation PBC) because most patients are diagnosed early without cirrhosis and to remove cirrhosis-associated stigma.</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4679751/">Beuers et al., Changing Nomenclature for PBC: From ‘Cirrhosis’ to ‘Cholangitis’, Am J Gastroenterol, 2015</a>
+    </aside>
+
+    <div class="widget" id="w-extraglandular-lab">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Table 373-1 Extraglandular Prevalence &amp; Classification Sorter</h4>
+      </div>
+      <div class="w-body">
+        <div class="eg-modes" role="group" aria-label="Widget mode">
+          <button type="button" class="w-chip" data-eg-mode="explore" aria-pressed="true">Explore by Class</button>
+          <button type="button" class="w-chip" data-eg-mode="sort" aria-pressed="false">Classify Practice</button>
+        </div>
+        <div id="eg-explore-pane">
+          <div class="eg-filters" role="group" aria-label="Filter by extraglandular category">
+            <button type="button" class="w-chip" data-eg-filter="all" aria-pressed="true">All (10)</button>
+            <button type="button" class="w-chip" data-eg-filter="nonspecific" aria-pressed="false">Nonspecific</button>
+            <button type="button" class="w-chip" data-eg-filter="periepithelial" aria-pressed="false">Periepithelial</button>
+            <button type="button" class="w-chip" data-eg-filter="immune-complex" aria-pressed="false">Immune complex–mediated</button>
+            <button type="button" class="w-chip" data-eg-filter="lymphoma" aria-pressed="false">Lymphoma</button>
+          </div>
+          <div class="eg-list" id="eg-list" aria-live="polite"></div>
+          <p class="w-note" style="margin-top:8px;">Bar lengths are scaled to the percentages in Table 373-1 (out of 100%). Notice how nonspecific articular/vascular symptoms are far more frequent than immune complex–mediated organ injury.</p>
+        </div>
+        <div id="eg-sort-pane" hidden>
+          <div class="eg-quiz-box">
+            <span class="w-note" id="eg-q-progress">Item 1 of 10</span>
+            <p class="eg-quiz-prompt" id="eg-q-prompt">Loading…</p>
+            <div class="w-choices" role="group" aria-label="Choose pathophysiologic category" id="eg-q-choices">
+              <button type="button" data-eg-ans="nonspecific">Nonspecific</button>
+              <button type="button" data-eg-ans="periepithelial">Periepithelial</button>
+              <button type="button" data-eg-ans="immune-complex">Immune complex–mediated</button>
+              <button type="button" data-eg-ans="lymphoma">Lymphoma</button>
+            </div>
+            <div class="w-feedback" id="eg-q-fb" aria-live="polite" hidden></div>
+            <div class="eg-quiz-actions">
+              <button type="button" class="btn primary" id="eg-q-next">Next finding</button>
+              <button type="button" class="btn" id="eg-q-reset">Restart</button>
+              <span class="w-note" id="eg-q-score">Score: 0 / 0</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient with primary Sjögren’s disease has a chronic dry cough, hyposthenuria, and nonerosive small-joint arthritis. How do you classify each manifestation, and what renal complication occurs if tubular acidosis goes untreated?">
+      <p>Nonerosive arthritis (leading to Jaccoud’s arthropathy) belongs to the <strong>nonspecific</strong> category, whereas bronchitis sicca / interstitial pneumonitis and interstitial nephritis (hyposthenuria and renal tubular dysfunction ± acidosis) reflect <strong>periepithelial</strong> lymphocytic accumulation (<i>autoimmune epithelitis</i>). Untreated renal tubular acidosis may lead to <strong>nephrocalcinosis</strong>.</p>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">Highest Lymphoma Risk Among Autoimmune Diseases</p>
+      <p>Sjögren’s disease is characterized by the highest risk for lymphoma development among all autoimmune diseases with clinical, laboratory, and histopathologic features being designated as risk factors (Fig. 373-2).</p>
+    </aside>
+
+    <p>Despite that the pathogenesis of lymphoma in the setting of Sjögren’s disease remains to be elucidated, genetic alterations involved in chronic inflammatory, B-cell activation, and the type I and II interferon pathways, as well as epigenetic abnormalities, have been shown to be significant contributors. Of interest, B cells producing cryoglobulins were shown to harbor mutations in genes recurrently mutated in B-cell malignancies. Most lymphomas are extranodal, low-grade, marginal zone B-cell lymphomas and are usually detected incidentally during evaluation of the labial minor salivary gland biopsy. The affected lymph nodes are usually peripheral. Survival rates are decreased in patients with B symptoms, lymph node mass &gt;7 cm in diameter, and high or intermediate histologic grade. Fluorodeoxyglucose positron emission tomography (FDG-PET)/computed tomography (CT) can be a useful tool to exclude lymphoma when suspected. In line with observations in rheumatoid arthritis and systemic lupus erythematosus, patients with Sjögren’s disease also display an increased risk of cardiovascular disease.</p>
+    <figure class="fig" id="fig-373-2">
+      <img src="../assets/img/ch373/fig373-2.png" alt="Diagram with three blue-outlined rounded boxes—left &quot;Clinical&quot; (Parotid gland enlargement, Severe tongue atrophy, Palpable purpura), top center &quot;Hematologic/Serologic&quot; (Leukopenia, Autoantibodies [Rheumatoid factor, against Ro/SSA and La/SSB autoantigens], Low C4 complement levels, Monoclonal gammopathy, Cryoglobulins), and right &quot;Histopathologic&quot; (salivary gland tissues; Germinal center formation, Heavy focal lymphocytic infiltrates)—each with a blue arrow pointing to a bottom-center blue-outlined circle labeled &quot;Lymphoma related to Sjögren’s disease&quot;." width="1004" height="702">
+      <figcaption><b>Figure 373-2</b> Sjögren’s disease risk factors for lymphoma development.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Risk factors cluster into three domains feeding into the central outcome (lymphoma): <strong>Clinical</strong> exam signs (left), <strong>Hematologic/Serologic</strong> markers (center), and <strong>Histopathologic</strong> findings on salivary gland tissue (right). Tap the cards below to drill each domain plus markers of decreased survival.</p>
+      </aside>
+    </figure>
+
+    <div class="flip-grid" aria-label="Lymphoma risk domains and poor survival features">
+      <div class="flip">
+        <div class="front">Clinical lymphoma predictors</div>
+        <div class="back">Parotid gland enlargement, severe tongue atrophy, and palpable purpura (Fig. 373-2).</div>
+      </div>
+      <div class="flip">
+        <div class="front">Hematologic / serologic predictors</div>
+        <div class="back">Leukopenia, autoantibodies (RF, anti-Ro/SSA, anti-La/SSB), low C4 complement levels, monoclonal gammopathy, and cryoglobulins.</div>
+      </div>
+      <div class="flip">
+        <div class="front">Histopathologic predictors</div>
+        <div class="back">Salivary gland germinal center formation and heavy focal lymphocytic infiltrates.</div>
+      </div>
+      <div class="flip">
+        <div class="front">Predictors of decreased survival</div>
+        <div class="back">B symptoms, lymph node mass <b>&gt;7 cm</b> in diameter, and high or intermediate histologic grade.</div>
+      </div>
+    </div>
+
+    <p>Routine laboratory tests in Sjögren’s disease can reveal leukopenia and infrequently lymphopenia. In two-thirds of patients, elevated erythrocyte sedimentation rate, hypergammaglobulinemia, antinuclear antibodies, rheumatoid factors, and antibodies against Ro52/Ro60 and La autoantigens are detected. Anticentromere autoantibodies are present in Sjögren’s patients with a clinical picture similar to that of limited scleroderma (<a href="ch372-s1.html">Chap. 372</a>), while the presence of antimitochondrial antibodies may connote liver involvement in the form of autoimmune cholangitis (Chap. 357). Autoantibodies to 21-hydroxylase are found in patients with a blunted adrenal response, while autoantibodies to citrullinated peptides are seen in Sjögren’s patients with arthritis. Anticalponin-3 antibodies have been recently associated with the occurrence of peripheral neuropathies.</p>
+
+    <div class="flip-grid" aria-label="Autoantibody clinical associations">
+      <div class="flip">
+        <div class="front">ANA, RF, Ro52/Ro60, La</div>
+        <div class="back">Detected in two-thirds of patients alongside elevated ESR and hypergammaglobulinemia.</div>
+      </div>
+      <div class="flip">
+        <div class="front">Anticentromere antibodies</div>
+        <div class="back">Clinical picture similar to that of limited scleroderma (Chap. 372).</div>
+      </div>
+      <div class="flip">
+        <div class="front">Antimitochondrial antibodies</div>
+        <div class="back">May connote liver involvement in the form of autoimmune cholangitis (Chap. 357).</div>
+      </div>
+      <div class="flip">
+        <div class="front">Anti–21-hydroxylase</div>
+        <div class="back">Found in patients with a blunted adrenal response.</div>
+      </div>
+      <div class="flip">
+        <div class="front">Anti-citrullinated peptides</div>
+        <div class="back">Seen in Sjögren’s patients with arthritis.</div>
+      </div>
+      <div class="flip">
+        <div class="front">Anticalponin-3 antibodies</div>
+        <div class="back">Recently associated with the occurrence of peripheral neuropathies.</div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="In a patient with primary Sjögren’s disease, which specific autoantibody should prompt closer evaluation for (a) a blunted adrenal response, (b) autoimmune cholangitis, and (c) peripheral neuropathy?">
+      <p>(a) <strong>Autoantibodies to 21-hydroxylase</strong> are found in patients with a blunted adrenal response; (b) <strong>antimitochondrial antibodies</strong> may connote autoimmune cholangitis; and (c) <strong>anticalponin-3 antibodies</strong> have recently been associated with peripheral neuropathies.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="diagnosis-and-differential-diagnosis" data-toc="Diagnosis &amp; Differential">
+    <h2>Diagnosis and Differential Diagnosis</h2>
+    <p>Sjögren’s disease should be suspected if a patient presents with eye and/or mouth dryness, major salivary gland enlargement, or systemic manifestations such as Raynaud’s phenomenon, palpable purpura, or symptomatology of renal tubular acidosis. A careful history of medications causing dryness should be obtained.</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Drugs &amp; Checkpoint Inhibitors</p>
+      <p>Always review dryness-inducing medications before attributing sicca symptoms to primary autoimmune disease. Recently, cases of Sjögren’s disease were triggered by <strong>PD-1/PD-L1 checkpoint inhibitors</strong>.</p>
+    </aside>
+
+    <p>The workup should include eye tests that might reveal keratoconjunctivitis sicca, salivary flow tests or ultrasonography, and serum evaluation for specific autoantibodies. Testing for chronic viral infections (hepatitis C virus, HIV), chest x-ray to rule out sarcoidosis, protein electrophoresis, IgG4 serum levels, and autoantibodies to thyroid antigens can be also offered. Labial biopsy is valuable to rule out conditions that may cause dry mouth, dry eyes, or parotid gland enlargement (Tables 373-2 and 373-3). A diagnostic algorithm based on recent classification criteria (2016 American College of Rheumatology–European League Against Rheumatism [EULAR] Classification Criteria) is presented in Fig. 373-3.</p>
+    <div class="table-block" id="table-373-2">
+      <p class="table-cap"><span class="t-label">Table 373-2</span><span class="t-title">Differential Diagnosis of Sicca Symptoms</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th>XEROSTOMIA</th>
+      <th>DRY EYE</th>
+      <th>BILATERAL PAROTID GLAND ENLARGEMENT</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>
+      <ul>
+      <li>Viral infections (HCV, HIV)</li>
+      <li>Drugs
+      <ul>
+      <li>Psychotherapeutic</li>
+      <li>Parasympatholytic</li>
+      <li>Antihypertensive</li>
+      </ul>
+      </li>
+      <li>Psychogenic origin</li>
+      <li>Irradiation</li>
+      <li>Diabetes mellitus</li>
+      <li>Trauma</li>
+      <li>Sjögren’s disease</li>
+      <li>Amyloidosis</li>
+      <li>Autoimmune thyroid disease</li>
+      </ul>
+      </td>
+      <td>
+      <ul>
+      <li>Inflammation
+      <ul>
+      <li>Stevens-Johnson syndrome</li>
+      <li>Pemphigoid</li>
+      <li>Chronic conjunctivitis</li>
+      <li>Chronic blepharitis</li>
+      <li>Sjögren’s Disease</li>
+      </ul>
+      </li>
+      <li>Toxicity
+      <ul>
+      <li>Burns</li>
+      <li>Drugs</li>
+      </ul>
+      </li>
+      <li>Neurologic conditions
+      <ul>
+      <li>Impaired lacrimal gland function</li>
+      <li>Impaired eyelid function</li>
+      </ul>
+      </li>
+      <li>Miscellaneous
+      <ul>
+      <li>Trauma</li>
+      <li>Hypovitaminosis A</li>
+      <li>Blink abnormality</li>
+      <li>Anesthetic cornea</li>
+      <li>Lid scarring</li>
+      <li>Epithelial irregularity</li>
+      <li>Autoimmune thyroid disease</li>
+      </ul>
+      </li>
+      </ul>
+      </td>
+      <td>
+      <ul>
+      <li>Viral infections
+      <ul>
+      <li>Mumps</li>
+      <li>Influenza</li>
+      <li>Epstein-Barr virus</li>
+      <li>Coxsackievirus A</li>
+      <li>Cytomegalovirus</li>
+      <li>HIV, HCV</li>
+      </ul>
+      </li>
+      <li>Sarcoidosis, tuberculosis</li>
+      <li>IgG4-related disease</li>
+      <li>Sjögren’s disease</li>
+      <li>Metabolic disorders
+      <ul>
+      <li>Diabetes mellitus</li>
+      <li>Hyperlipoproteinemias (types IV and V)</li>
+      <li>Chronic pancreatitis</li>
+      <li>Hepatic cirrhosis</li>
+      </ul>
+      </li>
+      <li>Endocrine
+      <ul>
+      <li>Acromegaly</li>
+      <li>Gonadal hypofunction</li>
+      </ul>
+      </li>
+      <li>Eosinophilic sialodochitis</li>
+      <li>Lymphoma</li>
+      </ul>
+      </td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note"><i>Abbreviation:</i> HCV, hepatitis C virus.</p>
+    </div>
+
+    <div class="reveal" data-q="Looking across Table 373-2, which causes appear in BOTH Xerostomia and Bilateral Parotid Gland Enlargement, and which appear in BOTH Xerostomia and Dry Eye (aside from Sjögren’s disease)?">
+      <p><strong>Xerostomia + bilateral parotid gland enlargement:</strong> viral infections (HCV, HIV) and diabetes mellitus. <strong>Xerostomia + dry eye:</strong> drugs, trauma, and autoimmune thyroid disease.</p>
+    </div>
+
+    <div class="table-block" id="table-373-3">
+      <p class="table-cap"><span class="t-label">Table 373-3</span><span class="t-title">Differential Diagnosis of Sjögren’s disease</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th>HIV INFECTION AND SICCA SYNDROME</th>
+      <th>SJÖGREN’S DISEASE</th>
+      <th>SARCOIDOSIS</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Predominant in young males</td>
+      <td>Predominant in middle-aged women</td>
+      <td>No age or sex preference</td>
+      </tr>
+      <tr>
+      <td>Lack of autoantibodies to Ro and/or La</td>
+      <td>Presence of autoantibodies</td>
+      <td>Lack of autoantibodies to Ro and/or La</td>
+      </tr>
+      <tr>
+      <td>Lymphoid infiltrates of salivary glands by CD8+ T lymphocytes</td>
+      <td>Lymphoid infiltrates of salivary glands by CD4+ T lymphocytes</td>
+      <td>Granulomas in salivary glands</td>
+      </tr>
+      <tr>
+      <td>Association with HLA-DR5</td>
+      <td>Association with HLA-DR3 and DRw52</td>
+      <td>Unknown</td>
+      </tr>
+      <tr>
+      <td>Positive serologic tests for HIV</td>
+      <td>Negative serologic tests for HIV</td>
+      <td>Negative serologic tests for HIV</td>
+      </tr>
+      </tbody>
+      </table>
+    </div>
+    <figure class="fig" id="fig-373-3">
+      <img src="../assets/img/ch373/fig373-3.png" alt="Flowchart on a light blue background starting with a top white box listing &quot;Dry eyes and/or dry mouth¹&quot;, &quot;And/or&quot;, and &quot;Major salivary gland enlargement, fatigue, Raynaud’s phenomenon, arthralgias/arthritis (particularly small hand joints), palpable purpura/urticarial lesions, renal tubular acidosis/membranoproliferative glomerulonephritis, ILD/small airways disease, autoimmune cholangitis, peripheral neuropathy, MS-like lesions&quot;, branching down into five white boxes in one row grouped under two blue brackets: left three (&quot;Unstimulated whole saliva flow rate ≤0.1 mL/min&quot;, &quot;Schirmer’s test ≤5 mm/5 min on at least one eye&quot;, &quot;Ocular staining score ≥5 (or van Bijsterveld’s score ≥4) on at least one eye²&quot;) and right two (&quot;+ Serum antibodies against Ro antigen&quot;, &quot;+ Minor salivary gland biopsy³&quot;), each bracket pointing to &quot;If any of those present&quot;, joined by a blue &quot;+&quot; and bracket with an arrow pointing to &quot;Sjögren’s disease&quot;. A separate white box on the right titled &quot;Exclude&quot; lists &quot;History of head and neck radiation treatment&quot;, &quot;Active hepatitis C infection&quot;, &quot;Acquired immunodeficiency syndrome&quot;, &quot;Sarcoidosis&quot;, &quot;Amyloidosis&quot;, &quot;Graft-versus-host disease&quot;, and &quot;IgG4-related disease&quot;." width="1462" height="720">
+      <figcaption><b>Figure 373-3</b> Diagnostic algorithm for Sjögren’s disease. <sup>1</sup>Defined as a positive response to at least one of the following questions: (a) Have you had daily, persistent, troublesome dry eyes for more than 3 months? (b) Do you have a recurrent sensation of sand or gravel in the eyes? (c) Do you use tear substitutes more than three times a day? (d) Have you had a daily feeling of dry mouth for more than 3 months? (e) Do you frequently drink liquids to aid in swallowing dry food? <sup>2</sup>Ocular staining score described in Whitcher et al. van Bijsterveld score described in van Bijsterveld et al. <sup>3</sup>Focus score count ≥1 (based on the number of foci per 4 mm² of salivary gland tissue) following a protocol described in Daniels et al. ILD, interstitial lung disease; MS, multiple sclerosis.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Start at the top entry box (sicca questions 1a–e and/or systemic features). Diagnosis requires <strong>at least one objective sicca finding from the left bracket</strong> PLUS <strong>at least one immunologic/histopathologic finding from the right bracket</strong>, provided none of the seven conditions in the right-hand <strong>Exclude</strong> box are present. Test real cases in the Slide Lab below.</p>
+      </aside>
+    </figure>
+
+    <div class="widget" id="w-diagnostic-lab">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Diagnostic Algorithm Walkthrough (Fig. 373-3)</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note" style="margin-top:0;">Toggle entry features, objective test values, confirmatory findings, and exclusions to apply the exact bracket logic shown in Figure 373-3.</p>
+        <div class="diag-grid">
+          <div class="diag-panel">
+            <h5>1 · Entry: Dryness Questions (Footnote 1)</h5>
+            <div class="diag-checks">
+              <label class="w-check"><input type="checkbox" data-diag="entry"> (a) Daily, persistent, troublesome dry eyes &gt;3 months</label>
+              <label class="w-check"><input type="checkbox" data-diag="entry"> (b) Recurrent sensation of sand or gravel in the eyes</label>
+              <label class="w-check"><input type="checkbox" data-diag="entry"> (c) Use tear substitutes &gt;3 times a day</label>
+              <label class="w-check"><input type="checkbox" data-diag="entry"> (d) Daily feeling of dry mouth &gt;3 months</label>
+              <label class="w-check"><input type="checkbox" data-diag="entry"> (e) Frequently drink liquids to aid swallowing dry food</label>
+              <label class="w-check"><input type="checkbox" data-diag="entry"> Systemic / glandular feature (e.g., major salivary gland enlargement, fatigue, Raynaud’s phenomenon, arthralgias/arthritis [particularly small hand joints], palpable purpura/urticarial lesions, RTA/MPGN, ILD/small airways disease, autoimmune cholangitis, peripheral neuropathy, MS-like lesions)</label>
+            </div>
+          </div>
+
+          <div class="diag-panel is-exclude">
+            <h5>Exclude Box (Must All Be Absent)</h5>
+            <div class="diag-checks">
+              <label class="w-check"><input type="checkbox" data-diag="excl"> History of head and neck radiation treatment</label>
+              <label class="w-check"><input type="checkbox" data-diag="excl"> Active hepatitis C infection</label>
+              <label class="w-check"><input type="checkbox" data-diag="excl"> Acquired immunodeficiency syndrome</label>
+              <label class="w-check"><input type="checkbox" data-diag="excl"> Sarcoidosis</label>
+              <label class="w-check"><input type="checkbox" data-diag="excl"> Amyloidosis</label>
+              <label class="w-check"><input type="checkbox" data-diag="excl"> Graft-versus-host disease</label>
+              <label class="w-check"><input type="checkbox" data-diag="excl"> IgG4-related disease</label>
+            </div>
+          </div>
+        </div>
+
+        <div class="diag-grid">
+          <div class="diag-panel">
+            <h5>2 · Left Bracket (Any ≥1 Objective Sicca Test)</h5>
+            <div class="diag-num-row">
+              <div class="w-row">
+                <label for="dg-flow">Unstimulated whole saliva flow rate (≤0.1 mL/min)</label>
+                <output id="dg-flow-out" for="dg-flow">0.15 mL/min</output>
+                <input id="dg-flow" type="range" min="0" max="0.5" step="0.01" value="0.15">
+              </div>
+            </div>
+            <div class="diag-num-row">
+              <div class="w-row">
+                <label for="dg-schirmer">Schirmer’s test, worse eye (≤5 mm/5 min)</label>
+                <output id="dg-schirmer-out" for="dg-schirmer">8 mm</output>
+                <input id="dg-schirmer" type="range" min="0" max="20" step="1" value="8">
+              </div>
+            </div>
+            <div class="diag-num-row">
+              <div class="w-row">
+                <label for="dg-oss">Ocular staining score, worse eye (≥5)</label>
+                <output id="dg-oss-out" for="dg-oss">2</output>
+                <input id="dg-oss" type="range" min="0" max="12" step="1" value="2">
+              </div>
+            </div>
+            <div class="diag-num-row">
+              <div class="w-row">
+                <label for="dg-vb">van Bijsterveld’s score, worse eye (≥4)</label>
+                <output id="dg-vb-out" for="dg-vb">1</output>
+                <input id="dg-vb" type="range" min="0" max="9" step="1" value="1">
+              </div>
+            </div>
+          </div>
+
+          <div class="diag-panel">
+            <h5>3 · Right Bracket (Any ≥1 Confirmatory)</h5>
+            <div class="diag-checks">
+              <label class="w-check"><input type="checkbox" data-diag="right" id="dg-ro"> + Serum antibodies against Ro antigen</label>
+              <label class="w-check"><input type="checkbox" data-diag="right" id="dg-biopsy"> + Minor salivary gland biopsy (focus score count ≥1 per 4 mm²)</label>
+            </div>
+            <div class="diag-reset-row">
+              <button type="button" class="btn" id="dg-preset-pos">Load positive case</button>
+              <button type="button" class="btn" id="dg-preset-excl">Load HCV exclusion</button>
+              <button type="button" class="btn" id="dg-reset">Clear all</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="diag-gate-grid" aria-label="Algorithm gate status">
+          <div class="diag-gate" id="dg-gate-entry" data-state="wait"><span class="g-lab">Entry</span><span class="g-val">Pending</span></div>
+          <div class="diag-gate" id="dg-gate-left" data-state="wait"><span class="g-lab">Left Bracket</span><span class="g-val">Pending</span></div>
+          <div class="diag-gate" id="dg-gate-right" data-state="wait"><span class="g-lab">Right Bracket</span><span class="g-val">Pending</span></div>
+          <div class="diag-gate" id="dg-gate-excl" data-state="pass"><span class="g-lab">Exclusions</span><span class="g-val">None</span></div>
+        </div>
+        <div class="w-feedback" id="dg-verdict" aria-live="polite">Select entry symptoms and adjust test results to run the Figure 373-3 algorithm.</div>
+      </div>
+    </div>
+
+    <aside class="callout case">
+      <p class="callout-title">Clinical Decision Vignette · Bilateral Parotid Enlargement</p>
+      <p>A 29-year-old man presents with bilateral parotid gland enlargement and dry mouth. Serum anti-Ro and anti-La antibodies are negative. A labial minor salivary gland biopsy demonstrates lymphoid infiltrates dominated by CD8<sup>+</sup> T lymphocytes (rather than CD4<sup>+</sup> T cells or granulomas), and HLA typing shows <strong>HLA-DR5</strong>.</p>
+    </aside>
+
+    <div class="reveal" data-q="Using Table 373-3, which diagnosis best fits this 29-year-old man, and what two bedside/histopathologic findings cleanly separate it from Sjögren’s disease and sarcoidosis?">
+      <p>This presentation fits <strong>HIV infection and sicca syndrome</strong> (confirm with serologic testing for HIV, which is positive here and negative in both Sjögren’s disease and sarcoidosis). Unlike <strong>Sjögren’s disease</strong> (middle-aged women, anti-Ro/La autoantibodies present, CD4<sup>+</sup> T-cell infiltrates, HLA-DR3/DRw52) and <strong>sarcoidosis</strong> (no age/sex preference, no anti-Ro/La, salivary gland <em>granulomas</em>, unknown HLA link), HIV sicca syndrome favors young males, lacks Ro/La autoantibodies, shows <strong>CD8<sup>+</sup> T-cell infiltrates</strong>, and associates with <strong>HLA-DR5</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="treatment" data-toc="Treatment">
+    <h2>Treatment</h2>
+    <p>Treatment of Sjögren’s disease aims to relieve symptoms and limit the damage from chronic xerostomia and keratoconjunctivitis sicca through substitution or stimulation of impaired secretions.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Ocular &amp; Drug-Avoidance Measures</h4>
+        <p>To replace deficient tears, several ophthalmic preparations are readily available (hydroxypropyl methylcellulose; polyvinyl alcohol; 0.5% methylcellulose; Hypo Tears). If corneal ulcerations are present, eye patching and boric acid ointments are recommended, as well as cyclosporine eye drops. Certain drugs that may decrease lacrimal and salivary secretions, such as diuretics, antihypertensive drugs, anticholinergics, and antidepressants, should be avoided.</p>
+        <aside class="beyond" data-kind="correction" data-date="2026-06" data-label="Correction · 2026">
+          <p>The book recommends <span class="book-as-printed">eye patching</span> if corneal ulcerations are present; current ophthalmic guidance states patching is <strong>contraindicated</strong> for corneal ulcers because it creates a stagnant, warm environment favoring bacterial growth and prevents frequent administration of topical antimicrobial therapy (requiring urgent ophthalmology management).</p>
+          <a class="source" href="https://www.msdmanuals.com/professional/eye-disorders/corneal-disorders/corneal-ulcer">Corneal Ulcer, MSD Manual Professional Edition, 2026</a>
+        </aside>
+      </div>
+      <div>
+        <h4>Oral, Vaginal &amp; Secretagogue Therapy</h4>
+        <p>For xerostomia, the best replacement is water. Propionic acid gels may be used to treat vaginal dryness. To stimulate secretions, orally administered pilocarpine (5 mg thrice daily) or cevimeline (30 mg thrice daily) appears to improve sicca manifestations, and both are well tolerated. Hydroxychloroquine (200 to 400 mg daily) and/or methotrexate (0.2–0.3 mg/kg body weight/weekly) are helpful for arthralgias and mild arthritis.</p>
+      </div>
+    </div>
+
+    <p>Patients with renal tubular acidosis should receive sodium bicarbonate by mouth (0.5–2 mmol/kg in four divided doses). Glucocorticoids and monoclonal antibody to CD20 (rituximab) appear to be effective in patients with systemic disease, particularly in those with purpura and persistent arthritis. Novel monoclonal antibodies targeting the CD40L/CD40 costimulatory pathway or the BAFF receptor or sequential treatment of belimumab and rituximab seem to be promising therapeutic strategies. Data for a beneficial role of other conventional immunosuppressants are limited. Treatment of lymphoma in the setting of Sjögren’s disease follows the general guidelines for lymphoma management in the general population. Detailed recommendations on Sjögren’s disease management have been issued by EULAR and British Society of Rheumatology.</p>
+
+    <div class="widget" id="w-treatment-dose">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Therapy Selector &amp; Weight-Based Dose Calculator</h4>
+      </div>
+      <div class="w-body">
+        <div class="tx-tabs" role="group" aria-label="Clinical presentation">
+          <button type="button" class="w-chip" data-tx="ocular" aria-pressed="true">Dry Eye / Corneal Ulcer</button>
+          <button type="button" class="w-chip" data-tx="sicca" aria-pressed="false">Xerostomia / Vaginal</button>
+          <button type="button" class="w-chip" data-tx="arthritis" aria-pressed="false">Arthralgias / Arthritis</button>
+          <button type="button" class="w-chip" data-tx="rta" aria-pressed="false">Renal Tubular Acidosis</button>
+          <button type="button" class="w-chip" data-tx="systemic" aria-pressed="false">Systemic / Purpura</button>
+          <button type="button" class="w-chip" data-tx="lymphoma" aria-pressed="false">Lymphoma</button>
+        </div>
+
+        <div class="tx-card" id="tx-card" aria-live="polite">
+          <h5 id="tx-title">Loading…</h5>
+          <p id="tx-summary" style="margin:0; font-size:0.94rem; color:var(--ink-soft);"></p>
+          <ul id="tx-list"></ul>
+        </div>
+
+        <div class="tx-calc">
+          <div class="w-row">
+            <label for="tx-wt">Patient body weight (kg)</label>
+            <output id="tx-wt-out" for="tx-wt">62 kg</output>
+            <input id="tx-wt" type="range" min="40" max="120" step="1" value="62">
+          </div>
+          <div class="tx-readout-grid" aria-live="polite">
+            <div class="tx-dose-box">
+              <span class="d-kicker">Methotrexate (weekly · 0.2–0.3 mg/kg)</span>
+              <span class="d-val" id="tx-mtx">12.4–18.6 mg/wk</span>
+              <span class="d-sub">For arthralgias and mild arthritis (alone or with hydroxychloroquine 200 to 400 mg daily).</span>
+            </div>
+            <div class="tx-dose-box">
+              <span class="d-kicker">Oral NaHCO₃ (RTA · 0.5–2 mmol/kg)</span>
+              <span class="d-val" id="tx-bicarb-day">31.0–124.0 mmol/day</span>
+              <span class="d-sub" id="tx-bicarb-div">7.8–31.0 mmol per dose (in four divided doses)</span>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:14px; border-top:1px solid var(--line); padding-top:10px;">
+          <span class="w-note"><strong>Medication-avoidance screen:</strong> check any class the patient currently takes.</span>
+          <div class="tx-avoid" role="group" aria-label="Classes to avoid">
+            <label class="w-check"><input type="checkbox" data-avoid="Diuretics"> Diuretics</label>
+            <label class="w-check"><input type="checkbox" data-avoid="Antihypertensive drugs"> Antihypertensive drugs</label>
+            <label class="w-check"><input type="checkbox" data-avoid="Anticholinergics"> Anticholinergics</label>
+            <label class="w-check"><input type="checkbox" data-avoid="Antidepressants"> Antidepressants</label>
+          </div>
+          <div class="w-feedback tx-avoid-msg" id="tx-avoid-msg" aria-live="polite">No drying medication classes selected.</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="For a 70-kg patient with Sjögren’s disease, compute (a) the weekly methotrexate range for mild arthritis and (b) the total daily and per-dose oral sodium bicarbonate ranges (four divided doses) for renal tubular acidosis.">
+      <p>(a) Methotrexate at 0.2–0.3 mg/kg/weekly gives <strong>14.0–21.0 mg weekly</strong>. (b) Oral sodium bicarbonate at 0.5–2 mmol/kg gives <strong>35.0–140.0 mmol total</strong>, or <strong>8.8–35.0 mmol per dose</strong> in four divided doses (rounded to one decimal place; verify exact values in the Slide Lab calculator above).</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Daniels TE et al: Associations between salivary gland histopathologic diagnoses and phenotypic features of Sjögren’s syndrome among 1,726 registry participants. Arthritis Rheum 63:2021, 2011.</li>
+      <li>Fragkioudaki S et al: Predicting the risk for lymphoma development in Sjogren syndrome: An easy tool for clinical use. Medicine (Baltimore) 95:e3766, 2016.</li>
+      <li>Mavragani CP, Moutsopoulos HM: Sjögren’s syndrome. CMAJ 186:579, 2014.</li>
+      <li>Mavragani CP, Moutsopoulos HM: Sjogren’s syndrome: Old and new therapeutic targets. J Autoimmun 110:102364, 2020.</li>
+      <li>Moutsopoulos HM: Sjögren’s syndrome: A forty-year scientific journey. J Autoimmun 51:1, 2014.</li>
+      <li>Nocturne G, Mariette X: Expert perspective: Challenges in Sjögren’s disease. Arthritis Rheumatol 75:2078, 2023.</li>
+      <li>Price EJ et al: British Society for Rheumatology guideline on management of adult and juvenile onset Sjögren disease. Rheumatology (Oxford)16:keae152, 2024.</li>
+      <li>Shiboski CH et al: 2016 American College of Rheumatology/European League Against Rheumatism Classification Criteria for Primary Sjögren’s Syndrome: A consensus and data-driven methodology involving three international patient cohorts. Arthritis Rheumatol 69:35, 2017.</li>
+      <li>van Bijsterveld OP: Diagnostic tests in the Sicca syndrome. Arch Ophthalmol 82:10, 1969.</li>
+      <li>Whitcher JP et al: A simplified quantitative method for assessing keratoconjunctivitis sicca from the Sjögren’s Syndrome International Registry. Am J Ophthalmol 149:405, 2010.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 373 · Sjögren’s Disease">
+      [
+        {"q": "What is the female-to-male ratio and population prevalence of Sjögren’s disease?", "a": "Female-to-male ratio is 10–20:1 (primarily middle-aged women), and prevalence is ~0.5–1% (while 5–20% of patients with other autoimmune diseases express sicca manifestations)."},
+        {"q": "Which systemic rheumatic diseases most commonly accompany Sjögren’s disease?", "a": "Rheumatoid arthritis, limited scleroderma, and systemic lupus erythematosus."},
+        {"q": "How does earlier onset alter the phenotype of Sjögren’s disease?", "a": "Patients with earlier disease onset express a more aggressive phenotype with a high occurrence of systemic manifestations and serum autoantibodies."},
+        {"q": "Which lymphocyte population dominates overall vs in extensive labial minor salivary gland infiltrates?", "a": "Activated T lymphocytes are the major infiltrating cells overall, while B-cell populations prevail in labial minor salivary gland tissues with extensive lymphocytic infiltrations."},
+        {"q": "Which innate receptors and immunoregulatory molecules are expressed by ductal and acinar epithelial cells?", "a": "Toll-like receptors (TLRs) 3, 7, and 9, surface Ro/La autoantigens, costimulatory molecules, and ICAM and CD40."},
+        {"q": "What induces epithelial BAFF production, and how does BAFF affect B lymphocytes?", "a": "BAFF is induced after stimulation with type I and II interferons; elevated circulating BAFF probably exerts an antiapoptotic effect on B lymphocytes."},
+        {"q": "Name the established genetic risk loci implicated in Sjögren’s disease.", "a": "HLA DQA1∗0501, interferon/BAFF axis loci (<i>IRF5</i>, <i>STAT4</i>, <i>BAFF</i>), B-cell function loci (<i>EBF1</i>, <i>BLK</i>), and combined classical complement pathway deficiencies."},
+        {"q": "How common is major salivary gland enlargement in Sjögren’s disease?", "a": "Intermittent or persistent enlargement of the parotid or other major salivary glands occurs in two-thirds of patients."},
+        {"q": "Which ocular tests evaluate keratoconjunctivitis sicca?", "a": "Schirmer’s I test (tear flow), tear breakup time or tear lysozyme content (composition), and slit-lamp exam with lissamine green or Rose Bengal staining."},
+        {"q": "What fraction of patients develop extraglandular manifestations, and what are the four classes?", "a": "One-third of patients develop extraglandular disease: nonspecific, periepithelial (<i>autoimmune epithelitis</i>), immune complex–mediated, and lymphoma."},
+        {"q": "What are the prevalence rates of arthralgias/arthritis, Raynaud’s, and fatigability/myalgias (Table 373-1)?", "a": "Arthralgias/arthritis 60% (usually nonerosive, leading to Jaccoud’s arthropathy), Raynaud’s phenomenon 37% (precedes sicca in one-third), and fatigability/myalgias 25% (fibromyalgia)."},
+        {"q": "List the three periepithelial organ involvements and their percentages (Table 373-1).", "a": "Lung involvement 14% (small airway disease/lymphocyte interstitial pneumonitis), kidney involvement 9% (usually asymptomatic interstitial kidney disease), and liver involvement 6% (printed as primary biliary cirrhosis stage I; renamed primary biliary cholangitis in 2015)."},
+        {"q": "List the immune complex–mediated manifestations and their percentages (Table 373-1).", "a": "Small vessel vasculitis 9% (purpura, urticarial lesions), peripheral neuropathy 2% (sensory or sensorimotor polyneuropathy), and membranoproliferative glomerulonephritis 2%."},
+        {"q": "What is the prevalence and most common subtype of lymphoma in Sjögren’s disease?", "a": "Lymphoma occurs in 6% (Table 373-1), most commonly extranodal, low-grade, marginal zone B-cell (glandular MALT) lymphoma."},
+        {"q": "Which findings in Figure 373-2 predict lymphoma development across the three domains?", "a": "Clinical: parotid enlargement, severe tongue atrophy, palpable purpura. Hematologic/serologic: leukopenia, RF/Ro/La autoantibodies, low C4, monoclonal gammopathy, cryoglobulins. Histopathologic: germinal center formation and heavy focal lymphocytic infiltrates."},
+        {"q": "Which three features portend decreased survival in Sjögren’s-associated lymphoma?", "a": "B symptoms, lymph node mass &gt;7 cm in diameter, and high or intermediate histologic grade."},
+        {"q": "What clinical phenotypes link to anticentromere, antimitochondrial, anti-21-hydroxylase, anti–citrullinated peptide, and anticalponin-3 antibodies?", "a": "Anticentromere: limited scleroderma–like picture; antimitochondrial: autoimmune cholangitis; anti-21-hydroxylase: blunted adrenal response; anti–citrullinated peptides: arthritis; anticalponin-3: peripheral neuropathies."},
+        {"q": "How do HIV sicca syndrome, Sjögren’s disease, and sarcoidosis differ on salivary gland biopsy (Table 373-3)?", "a": "HIV sicca syndrome: CD8<sup>+</sup> T-cell infiltrates (HLA-DR5, young males); Sjögren’s disease: CD4<sup>+</sup> T-cell infiltrates (HLA-DR3/DRw52, middle-aged women); sarcoidosis: granulomas in salivary glands."},
+        {"q": "What objective cut-offs appear in the left bracket of Figure 373-3?", "a": "Unstimulated whole saliva flow rate ≤0.1 mL/min, Schirmer’s test ≤5 mm/5 min (≥1 eye), or ocular staining score ≥5 (van Bijsterveld’s score ≥4) on ≥1 eye."},
+        {"q": "Which biopsy score defines a positive minor salivary gland biopsy in Figure 373-3?", "a": "Focus score count ≥1 (number of foci per 4 mm² of salivary gland tissue) following the protocol of Daniels et al."},
+        {"q": "Which seven conditions must be excluded in the Figure 373-3 diagnostic algorithm?", "a": "Head and neck radiation treatment, active hepatitis C infection, AIDS, sarcoidosis, amyloidosis, graft-versus-host disease, and IgG4-related disease."},
+        {"q": "Give the exact oral doses for pilocarpine, cevimeline, hydroxychloroquine, methotrexate, and sodium bicarbonate.", "a": "Pilocarpine 5 mg thrice daily; cevimeline 30 mg thrice daily; hydroxychloroquine 200 to 400 mg daily; methotrexate 0.2–0.3 mg/kg/weekly; sodium bicarbonate 0.5–2 mmol/kg in four divided doses."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 373 · Sjögren’s Disease">
+      [
+        {
+          "q": "A 46-year-old woman with primary Sjögren’s disease develops palpable purpura, skin ulcerations, and membranoproliferative glomerulonephritis. Which pathophysiologic class from Table 373-1 accounts for these findings, and what serologic marker commonly accompanies it?",
+          "options": [
+            "Periepithelial disease; antibodies to aquaporin 4",
+            "Nonspecific systemic disease; anti-citrullinated peptide antibodies",
+            "Immune complex–mediated disease; mixed type II or III cryoglobulinemia",
+            "MALT lymphoma; isolated elevation of serum IgG4"
+          ],
+          "answer": 2,
+          "explain": "Purpura, skin ulcerations, mononeuritis multiplex, and membranoproliferative glomerulonephritis are <strong>immune complex–mediated</strong> manifestations associated with mixed type II or III cryoglobulinemia. Periepithelial disease (lungs, interstitial nephritis, liver) reflects lymphocytic infiltration surrounding epithelia rather than glomerulonephritis; aquaporin 4 antibodies are linked to rare myelitis. IgG4 elevation prompts exclusion of IgG4-related disease, and autoantibodies to citrullinated peptides relate to arthritis."
+        },
+        {
+          "q": "Which observation distinguishes infiltrating lymphocytes from glandular epithelial cells in the salivary glands of patients with Sjögren’s disease?",
+          "options": [
+            "Glandular epithelial cells show increased rates of apoptotic death, in contrast to B and T lymphocytes",
+            "B lymphocytes selectively downregulate surface survival signaling in response to BAFF",
+            "Ductal epithelial cells lack Toll-like receptors 3, 7, and 9 and act only as passive targets",
+            "T lymphocytes are completely absent from labial minor salivary gland biopsy specimens"
+          ],
+          "answer": 0,
+          "explain": "In contrast to B and T lymphocytes, <strong>glandular epithelial cells display increased rates of apoptotic death</strong>. Meanwhile, interferon-induced epithelial BAFF probably accounts for an <em>antiapoptotic</em> effect on B lymphocytes. Ductal and acinar epithelial cells actively participate in injury by expressing TLRs 3, 7, and 9, surface Ro/La, costimulatory molecules, ICAM, and CD40. Activated T cells are the major infiltrating cells overall (with B cells prevailing in extensive infiltrates)."
+        },
+        {
+          "q": "A 55-year-old woman with long-standing Sjögren’s disease has persistent bilateral parotid enlargement, severe tongue atrophy, palpable purpura, leukopenia, low C4, cryoglobulins, and germinal center formation on a prior labial biopsy. Which feature below is specifically associated with <em>decreased survival</em> if lymphoma develops?",
+          "options": [
+            "Extranodal low-grade marginal zone localization",
+            "Presence of rheumatoid factor and anti-Ro/SSA antibodies",
+            "Incidental discovery on labial minor salivary gland biopsy",
+            "Lymph node mass &gt;7 cm in diameter"
+          ],
+          "answer": 3,
+          "explain": "Decreased survival in Sjögren’s-associated lymphoma is seen with <strong>B symptoms, lymph node mass &gt;7 cm in diameter, and high or intermediate histologic grade</strong>. Rheumatoid factor and anti-Ro/SSA are risk factors for lymphoma <em>development</em> (Fig. 373-2), not the listed poor-survival predictors. Most lymphomas are low-grade extranodal marginal zone B-cell (MALT) lymphomas detected incidentally on labial biopsy."
+        },
+        {
+          "q": "Which autoantibody finding in a patient with Sjögren’s disease most specifically points toward evaluating adrenal function for a blunted adrenal response?",
+          "options": [
+            "Antimitochondrial antibodies",
+            "Autoantibodies to 21-hydroxylase",
+            "Anticalponin-3 antibodies",
+            "Anticentromere autoantibodies"
+          ],
+          "answer": 1,
+          "explain": "<strong>Autoantibodies to 21-hydroxylase</strong> are found in Sjögren’s patients with a blunted adrenal response. Antimitochondrial antibodies connote autoimmune cholangitis; anticalponin-3 antibodies are associated with peripheral neuropathies; and anticentromere antibodies indicate a clinical picture resembling limited scleroderma."
+        },
+        {
+          "q": "A 32-year-old man presents with bilateral parotid swelling and dry mouth. Anti-Ro and anti-La are negative, and a labial salivary gland biopsy shows a dense infiltrate of CD8<sup>+</sup> T lymphocytes without granulomas. Which diagnosis and HLA association best match Table 373-3?",
+          "options": [
+            "Primary Sjögren’s disease; HLA-DR3 and DRw52",
+            "Sarcoidosis; HLA-DR5",
+            "HIV infection and sicca syndrome; HLA-DR5",
+            "Primary Sjögren’s disease; HLA DQA1∗0501"
+          ],
+          "answer": 2,
+          "explain": "<strong>HIV infection and sicca syndrome</strong> predominates in young males, lacks anti-Ro/La autoantibodies, shows <strong>CD8<sup>+</sup></strong> T-cell salivary infiltrates, and is associated with <strong>HLA-DR5</strong>. Primary Sjögren’s disease predominates in middle-aged women with autoantibodies, CD4<sup>+</sup> infiltrates, and HLA-DR3/DRw52. Sarcoidosis shows salivary gland <em>granulomas</em> and an unknown HLA association."
+        },
+        {
+          "q": "A 52-year-old woman reports daily persistent dry eyes for 6 months and meets none of the seven exclusion criteria in Figure 373-3. Her Schirmer’s test is 3 mm/5 min in the left eye, ocular staining score is 6, and unstimulated saliva flow is 0.08 mL/min. However, anti-Ro is negative and minor salivary gland biopsy has a focus score of 0. What does the Figure 373-3 algorithm conclude?",
+          "options": [
+            "Does not fulfill the algorithm because neither anti-Ro nor a positive biopsy (focus score ≥1/4 mm²) is present",
+            "Fulfills Sjögren’s disease because all three left-bracket objective sicca tests are positive",
+            "Fulfills Sjögren’s disease based on 6 months of persistent dry eye alone",
+            "Requires exclusion of diabetes mellitus before repeating Schirmer’s test"
+          ],
+          "answer": 0,
+          "explain": "In Figure 373-3, fulfilling the diagnostic algorithm requires at least one positive finding in the <strong>left bracket</strong> (objective sicca tests) <strong>AND</strong> at least one positive finding in the <strong>right bracket</strong> (serum anti-Ro antibodies or minor salivary gland biopsy with focus score ≥1 per 4 mm²). Having all three left-bracket tests positive without anti-Ro or a positive biopsy does not complete the right bracket. Diabetes mellitus is a differential for xerostomia/parotid swelling (Table 373-2), not one of the seven boxes in Figure 373-3’s Exclude list."
+        },
+        {
+          "q": "A 68-year-old patient started on immunotherapy for metastatic carcinoma develops acute dry mouth, gritty eyes, and positive anti-Ro antibodies. Which exposure from the chapter has recently been recognized to trigger Sjögren’s disease?",
+          "options": [
+            "Hydroxychloroquine therapy",
+            "Cevimeline secretagogue therapy",
+            "Boric acid ophthalmic ointment",
+            "PD-1/PD-L1 checkpoint inhibitors"
+          ],
+          "answer": 3,
+          "explain": "The chapter specifically notes that cases of Sjögren’s disease have recently been triggered by <strong>PD-1/PD-L1 checkpoint inhibitors</strong>. Hydroxychloroquine treats arthralgias/mild arthritis, cevimeline stimulates exocrine secretions, and boric acid ointment is used for corneal ulcerations."
+        },
+        {
+          "q": "A patient with primary Sjögren’s disease develops nonerosive arthritis and Raynaud’s phenomenon alongside worsening dry mouth. Which medication listed in the patient’s regimen should be reviewed for avoidance because it decreases lacrimal and salivary secretions?",
+          "options": [
+            "Oral pilocarpine 5 mg thrice daily",
+            "Anticholinergics",
+            "Hydroxypropyl methylcellulose eye drops",
+            "Oral sodium bicarbonate 0.5–2 mmol/kg"
+          ],
+          "answer": 1,
+          "explain": "The Treatment section states that <strong>diuretics, antihypertensive drugs, anticholinergics, and antidepressants</strong> may decrease lacrimal and salivary secretions and should be avoided. Pilocarpine stimulates secretions, hydroxypropyl methylcellulose replaces deficient tears, and sodium bicarbonate treats renal tubular acidosis."
+        },
+        {
+          "q": "An 80-kg patient with primary Sjögren’s disease has renal tubular acidosis requiring oral sodium bicarbonate in four divided doses. Which total daily range matches the chapter’s dosing guideline?",
+          "options": [
+            "16–24 mmol/day",
+            "40–160 mmol/day",
+            "10–40 mmol/day",
+            "200–400 mmol/day"
+          ],
+          "answer": 1,
+          "explain": "Oral sodium bicarbonate is dosed at <strong>0.5–2 mmol/kg</strong> in four divided doses. For an 80-kg patient, 0.5 × 80 = <strong>40 mmol</strong> and 2 × 80 = <strong>160 mmol</strong> total (10–40 mmol per divided dose; option C mistakenly gives the <em>per-dose</em> range rather than the total daily range). Option A (16–24) mirrors the numerical factor of methotrexate (0.2–0.3 mg/kg/week), and option D mimics the daily mg dose of hydroxychloroquine (200 to 400 mg)."
+        },
+        {
+          "q": "Which biologic pairing accurately separates an established systemic option (especially for purpura and persistent arthritis) from a promising investigational strategy described in the chapter?",
+          "options": [
+            "Rituximab (anti-CD20) — vs sequential belimumab and rituximab",
+            "Belimumab alone — vs routine oral cyclophosphamide for sicca",
+            "Infliximab (anti-TNF) — vs prophylactic anti-CD20 for all Ro+ patients",
+            "Tocilizumab (anti-IL-6) — vs topical cyclosporine for vasculitis"
+          ],
+          "answer": 0,
+          "explain": "<strong>Glucocorticoids and rituximab (anti-CD20)</strong> appear effective in systemic disease, especially purpura and persistent arthritis. Promising novel strategies include monoclonal antibodies targeting <strong>CD40L/CD40</strong> or the <strong>BAFF receptor</strong>, or sequential <strong>belimumab and rituximab</strong>. Data for other conventional immunosuppressants are limited, and neither infliximab nor tocilizumab is recommended in this chapter."
+        }
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

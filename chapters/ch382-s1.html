@@ -1,0 +1,941 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 382 · Approach to Articular and Musculoskeletal Disorders — Part 11</title>
+<meta name="description" content="Structured clinical approach to articular versus nonarticular, inflammatory versus noninflammatory musculoskeletal pain, history, examination, and regional complaints.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch382-s1.js"></script>
+<style>
+#w-joint-classifier .jc-grid,
+#w-dx-algorithm .da-grid,
+#w-exam-grader .eg-grid,
+#w-regional-atlas .ra-grid { display: grid; gap: 16px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 720px) {
+  #w-joint-classifier .jc-grid,
+  #w-dx-algorithm .da-grid,
+  #w-exam-grader .eg-grid,
+  #w-regional-atlas .ra-grid { grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: start; }
+}
+#w-joint-classifier .jc-axes { display: grid; gap: 8px; margin-top: 10px; }
+#w-joint-classifier .jc-pill { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px; padding: 8px 10px; border: 1px solid var(--line); background: var(--surface); border-radius: var(--radius); font-size: 13.5px; }
+#w-joint-classifier .jc-pill strong { font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); }
+#w-joint-classifier .jc-pill span { font-weight: 650; color: var(--ink); }
+#w-dx-algorithm .da-prompt { font-family: var(--font-display); font-size: 1.06rem; font-weight: 600; color: var(--ink); margin: 0 0 10px; }
+#w-dx-algorithm .da-step-tag { font-family: var(--font-mono); font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 4px; display: block; }
+#w-dx-algorithm .da-trail { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 0; }
+#w-dx-algorithm .da-crumb { font-family: var(--font-mono); font-size: 11px; padding: 2px 7px; border: 1px solid var(--line-strong); background: var(--surface-2); color: var(--ink-soft); border-radius: var(--radius); }
+#w-dx-algorithm .da-prev-list { margin: 8px 0 0; padding-left: 1.15em; font-size: 14px; line-height: 1.5; }
+#w-drug-finder .df-controls { display: grid; gap: 12px; margin-bottom: 12px; }
+@media (min-width: 680px) {
+  #w-drug-finder .df-controls { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+}
+#w-drug-finder .df-field label { display: block; font-family: var(--font-mono); font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); margin-bottom: 4px; }
+#w-drug-finder .w-input,
+#w-drug-finder .w-select { width: 100%; font-size: 16px; min-height: 44px; }
+#w-drug-finder .df-chips { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0 12px; }
+#w-drug-finder .df-results { display: grid; gap: 10px; }
+#w-drug-finder .df-card { padding: 12px 14px; border: 1px solid var(--line-strong); border-left: 3px solid var(--accent); background: var(--bg); border-radius: var(--radius); }
+#w-drug-finder .df-card h5 { margin: 0 0 4px; font-family: var(--font-display); font-size: 1rem; color: var(--accent); }
+#w-drug-finder .df-card p { margin: 0; font-size: 14px; line-height: 1.5; color: var(--ink); }
+#w-drug-finder .df-card mark { background: var(--warn-soft); color: var(--ink); padding: 0 2px; font-weight: 650; }
+#w-drug-finder .df-quiz { margin-top: 14px; padding-top: 12px; border-top: 1px dashed var(--line-strong); }
+#w-exam-grader .eg-rows { display: grid; gap: 8px; }
+#w-exam-grader .eg-joint-row { display: grid; grid-template-columns: minmax(0, 1fr) auto auto; gap: 8px; align-items: center; padding: 8px 10px; border: 1px solid var(--line); background: var(--bg); border-radius: var(--radius); font-size: 14px; }
+#w-exam-grader .eg-joint-row input { width: 64px; min-height: 44px; font-size: 16px; padding: 4px 6px; text-align: center; border: 1px solid var(--line-strong); background: var(--surface); color: var(--ink); border-radius: var(--radius); }
+#w-exam-grader .eg-head-row { font-family: var(--font-mono); font-size: 10.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted); background: transparent; border: 0; padding: 0 10px; }
+#w-exam-grader .eg-sub { margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--line-strong); }
+#w-exam-grader .eg-counts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; margin-bottom: 10px; }
+#w-exam-grader .eg-stat { padding: 10px 12px; border: 1px solid var(--line-strong); background: var(--surface); border-radius: var(--radius); text-align: center; }
+#w-exam-grader .eg-stat b { display: block; font-family: var(--font-mono); font-size: 1.35rem; color: var(--accent); font-variant-numeric: tabular-nums; }
+#w-exam-grader .eg-stat span { font-size: 11.5px; color: var(--muted); font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.05em; }
+#w-exam-grader .eg-grade-scale { display: flex; flex-wrap: wrap; gap: 6px; margin: 8px 0; }
+#w-exam-grader .eg-grade-scale button { min-width: 44px; min-height: 44px; }
+#w-regional-atlas .ra-zones { display: flex; flex-wrap: wrap; gap: 6px; margin: 10px 0 12px; }
+#w-regional-atlas .ra-case { margin-top: 14px; padding-top: 14px; border-top: 1px dashed var(--line-strong); }
+#w-regional-atlas .ra-meta { font-family: var(--font-mono); font-size: 11px; text-transform: uppercase; letter-spacing: 0.07em; color: var(--accent); margin: 8px 0 4px; display: block; }
+#w-joint-classifier svg text,
+#w-dx-algorithm svg text,
+#w-exam-grader svg text,
+#w-regional-atlas svg text { font-family: var(--font-body); fill: var(--ink); }
+</style>
+</head>
+<body data-root=".." data-ch="382" data-section="ch382-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 382</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 2</span>
+    </p>
+    <h1>Approach to Articular and Musculoskeletal Disorders</h1>
+    <div class="folio-meta">
+      <span>Approach to Articular and Musculoskeletal Disorders</span>
+      <span>John J. Cush</span>
+      <span>40 min read</span>
+      <span>5 figures</span>
+      <span>3 tables</span>
+    </div>
+    <p class="folio-lede">A third of U.S. adults live with musculoskeletal disorders, and most can be accurately diagnosed at the bedside before ordering a single serologic panel. Mastering the four-question triage—localization, pathology, chronology, and distribution—protects patients from missed septic joints and unnecessary testing alike.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Distinguish articular from nonarticular (periarticular) complaints and inflammatory from noninflammatory processes using history and physical exam findings.</li>
+        <li>Apply the four-question diagnostic algorithm and age-stratified prevalence hierarchy to narrow a musculoskeletal differential and recognize urgent “red flag” presentations.</li>
+        <li>Identify offending medications across drug-induced rheumatic syndromes and recognize fibromyalgia, geriatric pitfalls, and inpatient diagnostic traps.</li>
+        <li>Perform a structured musculoskeletal exam—including the 28-joint count, swelling palpation, 0–5 motor strength grading, and core glossary distinctions.</li>
+        <li>Localize hand/wrist, shoulder, knee, and hip pain and select the bedside maneuver that confirms each regional diagnosis.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>Every encounter starts by screening for acute, focal, or monoarticular “red flag” conditions—septic arthritis, acute crystal-induced arthritis (e.g., gout), and fracture—before sorting the remaining complaint along four axes.</li>
+        <li><em>Arthralgia</em> means joint pain; <em>arthritis</em> implies pathology of articular structures. Most musculoskeletal complaints ascribed to joints actually arise from nonarticular (periarticular) tissues.</li>
+        <li>Prolonged inflammatory stiffness (hours, improving with activity) contrasts with noninflammatory “gel phenomenon” (≤45 min, exacerbated by activity), while systemic symptoms and elevated ESR/CRP point toward inflammation.</li>
+        <li>Common disorders (trauma, low back pain, overuse, fibromyalgia, OA, gout/pseudogout, PMR) are 10 to 100 times more prevalent than SLE, scleroderma, polymyositis, or vasculitis—evaluate common entities and drug triggers first.</li>
+        <li>Regional complaints follow predictable topographic maps: bony vs synovial swelling, passive vs active motion, and targeted maneuvers (Finkelstein’s, Durkan’s/Tinel’s, Neer, drop arm, bulge sign, McMurray, drawer) frequently establish the diagnosis without costly testing.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="overview" data-toc="Overview">
+    <h2>Overview</h2>
+    <p><strong>Most musculoskeletal complaints can be diagnosed through a focused history and physical examination</strong>—saving laboratory testing for cases that suggest serious systemic disease or urgent “red flag” pathology.</p>
+
+    <div class="stats" aria-label="Epidemiology of musculoskeletal disorders in the United States">
+      <div class="stat"><span class="n">1 in 3</span><span class="l">affected in the U.S. (≈127 million)</span></div>
+      <div class="stat"><span class="n">15–25%</span><span class="l">of all U.S. outpatient visits</span></div>
+      <div class="stat"><span class="n">54.4M</span><span class="l">U.S. adults with arthritis (22.7%)</span></div>
+    </div>
+
+    <p>Musculoskeletal disorders affect one in three (approximately 127 million) in the U.S., and account for 15–25% of all outpatient visits in the United States. The Centers for Disease Control and Prevention estimates that 54.4 million U.S. adults (22.7%) have physician-diagnosed arthritis. While many patients will have self-limited conditions requiring minimal evaluation and symptomatic therapy, specific musculoskeletal presentations may herald a more serious condition that requires further evaluation or laboratory testing to establish a diagnosis.</p>
+
+    <p>The goal of the musculoskeletal evaluation is to formulate a differential diagnosis that leads to an accurate diagnosis and timely therapy, while avoiding excessive diagnostic testing and unnecessary treatment (Table 382-1).</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Urgent “Red Flag” Conditions</p>
+      <p>There are several urgent conditions that must be diagnosed promptly to avoid damage and morbidity. These “red flag” diagnoses include <strong>septic arthritis</strong>, <strong>acute crystal-induced arthritis (e.g., gout)</strong>, and <strong>fracture</strong>. Each is suspected by an acute onset of monoarticular or focal musculoskeletal pain.</p>
+    </aside>
+
+    <p>Most individuals with musculoskeletal complaints can be diagnosed with a thorough history and a comprehensive physical and musculoskeletal examination. The initial encounter should determine whether the musculoskeletal complaint signals a red flag condition (septic arthritis, gout, or fracture) or not. The evaluation should ascertain four foundational dimensions:</p>
+
+    <div class="cards two">
+      <div class="card"><span class="tag">Question 1 · Locale</span><h4><i>Articular</i> or <i>nonarticular</i>?</h4><p>Does pain arise inside the joint capsule and synovium, or from surrounding tendons, bursae, muscles, fascia, nerve, or skin?</p></div>
+      <div class="card"><span class="tag">Question 2 · Process</span><h4><i>Inflammatory</i> or <i>noninflammatory</i>?</h4><p>Are cardinal signs of inflammation, prolonged stiffness, systemic symptoms, or elevated acute-phase reactants present?</p></div>
+      <div class="card"><span class="tag">Question 3 · Chronology</span><h4><i>Acute</i> or <i>chronic</i>?</h4><p>Has the complaint evolved abruptly or persisted across the 6-week acute-versus-chronic threshold?</p></div>
+      <div class="card"><span class="tag">Question 4 · Distribution</span><h4><i>Localized</i> (<i>monoarticular</i>) or <i>widespread</i> (<i>polyarticular</i>)?</h4><p>How many joints or soft-tissue regions are involved, and is the pattern symmetric or asymmetric?</p></div>
+    </div>
+
+    <aside class="callout def">
+      <p class="callout-title">Definition · Arthralgia vs Arthritis</p>
+      <p>The term <dfn data-tip="Joint pain without implying underlying articular pathology.">arthralgia</dfn> (joint pain) is <strong>not synonymous</strong> with <dfn data-tip="Pathology involving articular structures such as synovium, cartilage, or joint capsule.">arthritis</dfn>, with the latter implying pathology of articular structures. Arthralgia is common and may be a symptom of arthritis.</p>
+    </aside>
+
+    <p>By answering these four questions, the musculoskeletal presentation can be characterized (e.g., acute inflammatory monoarthritis or a chronic noninflammatory, nonarticular widespread pain) to narrow the diagnostic possibilities. Many musculoskeletal disorders resemble each other at the outset, and some may take weeks or months (but not years) to evolve into a recognizable diagnostic entity. This consideration should temper the desire to establish a definitive diagnosis at the first encounter.</p>
+
+    <div class="reveal" data-q="A patient presents with generalized joint aching without warmth, swelling, or restricted passive motion. Why should you avoid labeling this “arthritis” on visit one, and what must you verify first?">
+      <p>Joint pain alone is <strong>arthralgia</strong>, not arthritis—arthritis implies true pathology of articular structures. First screen for acute monoarticular or focal “red flag” conditions (septic arthritis, acute gout, fracture), then classify the presentation along the four axes (articular vs nonarticular, inflammatory vs noninflammatory, acute vs chronic, localized vs widespread). Many disorders evolve over weeks to months (not years), so premature diagnostic labeling risks unnecessary testing and therapy.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="articular-or-nonarticular" data-toc="Articular vs Nonarticular">
+    <h2>Articular or Nonarticular</h2>
+    <p><strong>Most musculoskeletal complaints attributed by patients to their “joints” actually arise from nonarticular (periarticular) structures</strong>—passive versus active range of motion and localized tenderness separate the two at the bedside.</p>
+
+    <p>The musculoskeletal evaluation must discriminate the anatomic origin(s) of the patient’s complaint. For example, ankle pain may result from pathologic conditions involving disparate anatomic structures, including gouty arthritis, calcaneal fracture, Achilles tendinitis, plantar fasciitis, or entrapment neuropathy. Distinguishing between articular and nonarticular conditions requires a thorough examination.</p>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Clinical Pearl · Prevalence Misconception</p>
+      <p>Musculoskeletal complaints ascribed to the joints are <strong>more frequently of nonarticular origin</strong> and may be misconstrued as arthritis. Distinguishing between articular and nonarticular/periarticular pain may be challenging to the inexperienced examiner.</p>
+    </aside>
+
+    <div class="compare">
+      <div>
+        <h4>Articular Structures &amp; Findings</h4>
+        <p><strong>Articular structures include</strong> the synovium, synovial fluid, articular cartilage, intraarticular ligaments, joint capsule, and juxtaarticular bone.</p>
+        <ul>
+          <li>Deep or diffuse pain</li>
+          <li>Limited range of motion on <strong>active and passive</strong> movement</li>
+          <li>Swelling (from synovial proliferation, effusion, or bony enlargement)</li>
+          <li>Crepitation, instability, “locking,” or deformity</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Nonarticular (Periarticular) Structures &amp; Findings</h4>
+        <p><strong>Nonarticular (or periarticular) structures</strong>, such as supportive extraarticular ligaments, tendons, bursae, muscle, fascia, bone, nerve, and overlying skin, may be involved in the pathologic process.</p>
+        <ul>
+          <li>Tend to be painful on <strong>active, but not passive (or assisted)</strong>, range of motion</li>
+          <li>Point or focal tenderness in regions adjacent to articular structures</li>
+          <li>May radiate or be elicited with a specific movement or position, with physical findings remote from the joint capsule</li>
+          <li>Seldom demonstrate swelling, crepitus, instability, or deformity</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="widget" id="w-joint-classifier">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Classifier</span>
+        <h4>Bedside Articular vs Nonarticular &amp; Inflammation Sorter</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Toggle bedside findings—or load a practice vignette—to classify the complaint across Harrison’s four axes.</p>
+        <div class="w-choices" role="group" aria-label="Load sample clinical profiles" style="margin-bottom:12px;">
+          <button type="button" data-preset="gout" aria-pressed="false">Profile A: Hot 1st MTP (18 h)</button>
+          <button type="button" data-preset="tendon" aria-pressed="false">Profile B: Focal lateral shoulder</button>
+          <button type="button" data-preset="oa" aria-pressed="false">Profile C: Bilateral DIP/knee (3 yr)</button>
+          <button type="button" data-preset="fm" aria-pressed="false">Profile D: Diffuse ache + poor sleep</button>
+        </div>
+        <div class="jc-grid">
+          <div>
+            <label class="w-check"><input type="checkbox" id="jc-passive"><span>Limited or painful on <strong>both active AND passive</strong> ROM</span></label>
+            <label class="w-check"><input type="checkbox" id="jc-diffuse"><span>Deep/diffuse joint-line pain (not point-tender remote from capsule)</span></label>
+            <label class="w-check"><input type="checkbox" id="jc-swell"><span>Swelling, crepitus, instability, “locking,” or deformity</span></label>
+            <label class="w-check"><input type="checkbox" id="jc-cardinal"><span>Cardinal inflammation signs (erythema, warmth, synovial swelling)</span></label>
+            <label class="w-check"><input type="checkbox" id="jc-systemic"><span>Systemic features (fever, rash, weight loss) or ↑ ESR / CRP</span></label>
+            <div class="w-row">
+              <label for="jc-stiff">Morning stiffness duration</label>
+              <output id="jc-stiff-out" for="jc-stiff">15 min</output>
+              <input id="jc-stiff" type="range" min="0" max="180" step="15" value="15">
+            </div>
+            <div class="w-choices" role="group" aria-label="Duration and joint count" style="margin-top:8px;">
+              <button type="button" data-dur="acute" aria-pressed="false">≤6 wk (Acute)</button>
+              <button type="button" data-dur="chronic" aria-pressed="true">&gt;6 wk (Chronic)</button>
+            </div>
+            <div class="w-choices" role="group" aria-label="Extent of involvement" style="margin-top:6px;">
+              <button type="button" data-ext="mono" aria-pressed="false">1 joint / focal</button>
+              <button type="button" data-ext="oligo" aria-pressed="false">2–3 joints</button>
+              <button type="button" data-ext="poly" aria-pressed="true">≥4 joints / widespread</button>
+            </div>
+          </div>
+          <div class="w-out" aria-live="polite">
+            <div class="w-big" id="jc-verdict">Nonarticular · Noninflammatory</div>
+            <div class="meter"><i id="jc-bar" style="width:20%"></i></div>
+            <div class="jc-axes">
+              <div class="jc-pill"><strong>1. Origin</strong><span id="jc-ax-loc">Nonarticular (periarticular)</span></div>
+              <div class="jc-pill"><strong>2. Process</strong><span id="jc-ax-inf">Noninflammatory</span></div>
+              <div class="jc-pill"><strong>3. Chronology</strong><span id="jc-ax-dur">Chronic (&gt;6 wk)</span></div>
+              <div class="jc-pill"><strong>4. Extent</strong><span id="jc-ax-ext">Widespread / polyarticular</span></div>
+            </div>
+            <p class="w-note" id="jc-note" style="margin-top:10px;">Select findings above to synthesize the 4-axis characterization and red-flag alert.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient reports ankle pain. Active ankle movement reproduces sharp discomfort, but passive (examiner-assisted) movement is painless, and point tenderness sits posterior to the joint capsule. Which ankle diagnoses on your differential fit this pattern versus an articular one?">
+      <p>Pain on active but not passive motion with focal tenderness remote from the capsule points to a <strong>nonarticular/periarticular process</strong> such as <strong>Achilles tendinitis</strong>, <strong>plantar fasciitis</strong>, or <strong>entrapment neuropathy</strong>—whereas <strong>gouty arthritis</strong> produces deep articular pain, swelling, warmth, and restricted motion on both active and passive exam. (A <strong>calcaneal fracture</strong> also produces acute focal bony tenderness and is a “red flag” cause.)</p>
+    </div>
+  </section>
+
+  <section class="sec" id="inflammatory-or-noninflammatory" data-toc="Inflammatory &amp; History">
+    <h2>Inflammatory or Noninflammatory</h2>
+    <p><strong>Determining whether pain is inflammatory or noninflammatory guides urgency, lab selection, and initial therapy</strong>—clinical features like prolonged morning stiffness and systemic signs carry more diagnostic weight than reflexively ordering blood panels.</p>
+
+    <p>Early on, the examiner should determine whether the underlying pathologic process is inflammatory or noninflammatory.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Inflammatory Disorders</h4>
+        <p>May be <strong>infectious</strong> (<i>Neisseria gonorrhoeae</i> or <i>Mycobacterium tuberculosis</i>), <strong>crystal-induced</strong> (gout, pseudogout), <strong>immune-related</strong> (rheumatoid arthritis [RA], systemic lupus erythematosus [SLE]), <strong>reactive</strong> (rheumatic fever, reactive arthritis), or <strong>idiopathic</strong>.</p>
+        <ul>
+          <li>Four cardinal signs of inflammation: <strong>erythema, warmth, pain, or swelling</strong></li>
+          <li>Systemic symptoms: <strong>fever, rash, weight loss</strong></li>
+          <li>Laboratory evidence: elevated erythrocyte sedimentation rate [ESR] or C-reactive protein [CRP], thrombocytosis, anemia of chronic disease, or hypoalbuminemia</li>
+          <li>Prolonged articular stiffness (<strong>hours</strong>, e.g., RA or polymyalgia rheumatica [PMR]), <strong>improves with activity</strong></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Noninflammatory Disorders</h4>
+        <p>May be related to <strong>trauma</strong> (rotator cuff tear), <strong>repetitive use</strong> (bursitis, tendinitis), <strong>degeneration or ineffective repair</strong> (OA), <strong>neoplasm</strong> (pigmented villonodular synovitis), or <strong>pain amplification</strong> (fibromyalgia).</p>
+        <ul>
+          <li>Pain <strong>without</strong> synovial swelling or warmth</li>
+          <li>Absence of inflammatory or systemic features</li>
+          <li>Normal (for age) or negative laboratory investigations</li>
+          <li>Short-lived or intermittent stiffness (<strong>gel phenomenon</strong>, typical of OA): brief duration (<strong>≤45 min</strong>), <strong>exacerbated by activity</strong></li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="callout note">
+      <p class="callout-title">Differentiating Stiffness &amp; Fatigue</p>
+      <p>Articular stiffness often accompanies chronic musculoskeletal disorders. The duration of stiffness may be prolonged (hours) with inflammatory disorders (such as RA or polymyalgia rheumatica [PMR]) and improves with activity. By contrast, short-lived or intermittent stiffness (also known as gel phenomenon) is typical of noninflammatory conditions (such as osteoarthritis [OA]), is brief in duration (≤45 min), and is exacerbated by activity. Fatigue may be profound with inflammation (as seen in RA and PMR) but may also be seen with fibromyalgia (a noninflammatory disorder), chronic pain, poor sleep, depression, anemia, cardiac failure, endocrinopathy, malnutrition, deconditioning, or chronic illness.</p>
+    </aside>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints that the gel phenomenon <span class="book-as-printed">is brief in duration (≤45 min), and is exacerbated by activity</span>; strictly, the gel phenomenon is transient joint stiffness felt after inactivity or rest, whereas osteoarthritis pain is worsened by prolonged activity and weight bearing and improves with rest.</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9815489/">Johnson DS et al., Cureus, 2022 (PMC9815489)</a>
+    </aside>
+
+    <p>The musculoskeletal complaint can be refined and categorized by noting the chronology, pathology, locale, and distribution of the complaint (e.g., acute inflammatory monoarthritis, chronic noninflammatory, nonarticular widespread pain). Narrowing the diagnostic considerations can clarify the need for immediate diagnostic or therapeutic intervention or for continued observation. Figure 382-1 presents an algorithmic approach to the evaluation of patients with musculoskeletal complaints. This approach relies on clinical and historic features, rather than laboratory testing, to diagnose the most common rheumatic disorders.</p>
+
+    <div class="table-block" id="table-382-1">
+      <p class="table-cap"><span class="t-label">Table 382-1</span><span class="t-title">Evaluation of Patients with Musculoskeletal Complaints</span></p>
+      <table class="data">
+      <tbody>
+      <tr><th scope="rowgroup">Goals</th></tr>
+      <tr><td>Accurate diagnosis</td></tr>
+      <tr><td>Timely provision of therapy</td></tr>
+      <tr><td>Avoidance of unnecessary diagnostic testing</td></tr>
+      <tr><td>Identification of “red flag” conditions</td></tr>
+      <tr><th scope="rowgroup">Approach</th></tr>
+      <tr><td>Determine the chronology (acute vs chronic)</td></tr>
+      <tr><td>Determine the nature of the pathologic process (inflammatory vs noninflammatory)</td></tr>
+      <tr><td>Anatomic localization of complaint (articular vs nonarticular)</td></tr>
+      <tr><td>Determine the extent of involvement (monoarticular, polyarticular, focal, widespread)</td></tr>
+      <tr><td>Consider the most common disorders first</td></tr>
+      <tr><td>Consider the need for diagnostic testing</td></tr>
+      <tr><td>Formulate a differential diagnosis</td></tr>
+      </tbody>
+      </table>
+    </div>
+
+    <figure class="fig" id="fig-382-1">
+      <img src="../assets/img/ch382/fig382-1.png" alt="Flowchart starting from &quot;Musculoskeletal Complaint&quot; and branching through initial rheumatic history and physical exam questions (acute, focal, or monoarticular &quot;red flag&quot; conditions; articular vs nonarticular; &gt;6 wk duration acute vs chronic; presence of inflammation; and number and symmetry of involved joints) to differential diagnoses shown in italics (nonarticular conditions, acute arthritis, chronic noninflammatory arthritis including osteoarthritis vs alternatives, chronic inflammatory mono/oligoarthritis, and symmetric or asymmetric chronic inflammatory polyarthritis including rheumatoid arthritis vs alternatives)." width="1133" height="1639">
+      <figcaption><b>Figure 382-1</b> Algorithm for the diagnosis of musculoskeletal complaints. An approach to formulating a differential diagnosis (shown in italics). CMC, carpometacarpal; CRP, C-reactive protein; DIP, distal interphalangeal; ESR, erythrocyte sedimentation rate; JIA, juvenile idiopathic arthritis; MCP, metacarpophalangeal; MTP, metatarsophalangeal; PIP, proximal interphalangeal; PMR, polymyalgia rheumatica; SLE, systemic lupus erythematosus; TB, tuberculosis.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Start at the top box and immediately check the right-hand “red flag” branch (acute, focal, or monoarticular?). If no, walk downward one binary decision at a time: articular? → &gt;6 wk? → inflammation present? (4 numbered criteria inside the box) → joint count (1–3 vs &gt;3) → symmetry and classic target joints. Italicized leaf boxes give the leading diagnostic hypotheses.</p>
+      </aside>
+    </figure>
+
+    <div class="widget" id="w-dx-algorithm">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Walkthrough</span>
+        <h4>Interactive Diagnostic Algorithm &amp; Prevalence Guide</h4>
+      </div>
+      <div class="w-body">
+        <div class="w-choices" role="group" aria-label="Switch diagnostic approach" style="margin-bottom:12px;">
+          <button type="button" data-mode="tree" aria-pressed="true">Branching Algorithm (Fig. 382-1)</button>
+          <button type="button" data-mode="age" aria-pressed="false">Age-Based Prevalence (Fig. 382-2)</button>
+        </div>
+
+        <div id="da-tree-panel">
+          <div class="da-grid">
+            <div>
+              <span class="da-step-tag" id="da-step-tag">Step 1 of 6</span>
+              <p class="da-prompt" id="da-prompt">Is the complaint acute, focal, or monoarticular?</p>
+              <div class="w-choices" role="group" aria-label="Algorithm decision choices" id="da-btns"></div>
+              <div class="da-trail" id="da-trail" aria-label="Decision path so far"></div>
+              <div style="margin-top:12px; display:flex; flex-wrap:wrap; gap:8px;">
+                <button type="button" class="btn" id="da-back">Step back</button>
+                <button type="button" class="btn" id="da-reset">Restart algorithm</button>
+              </div>
+            </div>
+            <div class="w-out" aria-live="polite">
+              <div class="w-big" id="da-outcome">In progress…</div>
+              <p class="w-note" id="da-detail">Answer each branching question from Figure 382-1 to reach a targeted differential diagnosis.</p>
+              <ul class="da-prev-list" id="da-list"></ul>
+            </div>
+          </div>
+        </div>
+
+        <div id="da-age-panel" hidden>
+          <div class="w-choices" role="group" aria-label="Select patient age group" style="margin-bottom:12px;">
+            <button type="button" data-age="u60" aria-pressed="true">Age &lt;60 years</button>
+            <button type="button" data-age="o60" aria-pressed="false">Age &gt;60 years</button>
+          </div>
+          <div class="w-out" aria-live="polite">
+            <div class="w-big" id="da-age-title">Most Common Conditions · Age &lt;60 Years</div>
+            <p class="w-note">First exclude universal high-prevalence causes in every encounter: <strong>trauma/fracture</strong>, <strong>low back pain</strong> (consider orthopedic evaluation), overuse syndromes, and <strong>fibromyalgia</strong>. Then descend from high to low prevalence:</p>
+            <ol class="da-prev-list" id="da-age-list"></ol>
+            <p class="w-note" style="margin-top:8px;">These conditions are <strong>10–100× more prevalent</strong> than SLE, systemic sclerosis, polymyositis, and vasculitis.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <p>A simpler, alternative approach would consider the most commonly encountered conditions first, based on the age of the subject. The most prevalent causes of musculoskeletal complaints are shown in Fig. 382-2. Because trauma, fracture, low back pain, overuse syndromes, and fibromyalgia are among the most common causes of musculoskeletal pain, these should be considered with each new encounter. If excluded, other frequently occurring disorders should be considered according to the patient’s age. Hence, those under age 60 years are commonly affected by repetitive use/strain disorders, gout (men only), RA, spondyloarthritis, and uncommonly, infectious arthritis. Patients over 60 years old are frequently affected by OA, crystal (gout and pseudogout) arthritis, PMR, osteoporotic fracture, and uncommonly, septic arthritis. Notably, these conditions are between 10 and 100 times more prevalent than other serious autoimmune conditions, such as SLE, systemic sclerosis (scleroderma), polymyositis, and vasculitis.</p>
+
+    <figure class="fig" id="fig-382-2">
+      <img src="../assets/img/ch382/fig382-2.png" alt="Flowchart ordered along a vertical double-headed &quot;PREVALENCE&quot; arrow from High (top) to Low (bottom), beginning with trauma/fracture and low back pain (leading to orthopedic evaluation and/or fibromyalgia), then branching by age into Age &lt;60 years (repetitive strain injury, gout [males only], rheumatoid arthritis, psoriatic/reactive/IBD arthritis, infectious arthritis) and Age &gt;60 years (osteoarthritis, gout/pseudogout, polymyalgia rheumatica, osteoporotic fracture, septic arthritis)." width="733" height="791">
+      <figcaption><b>Figure 382-2</b> Algorithm for consideration of the most common musculoskeletal conditions. GC, gonococcal; IBD, inflammatory bowel disease.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>The vertical gray arrow on the right ranks disorders from <strong>High</strong> prevalence (top) to <strong>Low</strong> prevalence (bottom). Always clear trauma/fracture, low back pain, and fibromyalgia before choosing the Age &lt;60 or Age &gt;60 column.</p>
+      </aside>
+    </figure>
+
+    <div class="reveal" data-q="A 52-year-old woman has 4 months of symmetric swelling of the wrists, MCPs, and PIPs with 2 hours of morning stiffness and an elevated CRP. Walk through Fig. 382-1—what is the final diagnostic branch, and which joints would instead make RA unlikely?">
+      <p>Not acute/focal/monoarticular → <strong>articular</strong> → <strong>chronic (&gt;6 wk)</strong> → <strong>inflammatory</strong> → <strong>polyarthritis (&gt;3 joints)</strong> → <strong>symmetric</strong> → <strong>PIP, MCP, or MTP joints involved</strong> → <strong>Rheumatoid arthritis</strong>. If PIP, MCP, and MTP joints are spared, Figure 382-1 labels RA unlikely and directs you to consider <strong>SLE</strong>, <strong>scleroderma</strong>, or <strong>polymyositis</strong>.</p>
+    </div>
+
+    <h3>CLINICAL HISTORY</h3>
+    <p>Historic features may reveal important insights into the diagnosis. Aspects of the patient profile, complaint chronology, extent of joint involvement, and precipitating factors can provide important information.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Demographics">
+        <div class="cards two">
+          <div class="card"><span class="tag">Age</span><h4>Age-group predilections</h4><p>Certain diagnoses are more frequent in different age groups. <strong>SLE</strong> and <strong>gonococcal arthritis</strong> occur more frequently in young adults, whereas <strong>fibromyalgia</strong> and <strong>RA</strong> are frequent in middle age, and <strong>OA</strong> and <strong>PMR</strong> are more prevalent in the elderly.</p></div>
+          <div class="card"><span class="tag">Sex</span><h4>Male vs female frequency</h4><p>Sex and race should also be considered. <strong>Gout, spondyloarthritis, and ankylosing spondylitis</strong> are more common in men, whereas <strong>RA, lupus, fibromyalgia, osteoarthritis, and osteoporosis</strong> are more frequent in women.</p></div>
+          <div class="card"><span class="tag">Race</span><h4>Population predilections</h4><p>Racial predilections are common. Thus, <strong>PMR, giant cell arteritis, and granulomatosis with polyangiitis (GPA)</strong> commonly affect whites, whereas <strong>sarcoidosis and SLE</strong> more commonly affect African Americans.</p></div>
+          <div class="card"><span class="tag">Family History</span><h4>Familial aggregation</h4><p>Familial aggregation is unlikely for most arthropathies but may be seen with <strong>ankylosing spondylitis, gout, and Heberden’s nodes of OA</strong>.</p></div>
+        </div>
+      </div>
+      <div class="tab" data-label="Onset &amp; Evolution">
+        <p>The onset, duration, and evolution of the complaint are equally important. An <strong>abrupt onset</strong> is typical of septic arthritis or gout, whereas OA, RA, and fibromyalgia may have more <strong>indolent</strong> presentations.</p>
+        <p>Musculoskeletal disorders are typically classified by symptom duration as either <strong>acute (≤6 weeks)</strong> or <strong>chronic (&gt;6 weeks)</strong>. Acute arthropathies tend to be infectious, crystal-induced, or reactive. Chronic conditions may include noninflammatory or immune-mediated (e.g., OA, RA, polymyositis) and nonarticular disorders (e.g., fibromyalgia).</p>
+        <p>The patients’ complaints may evolve differently and be classified into four temporal patterns:</p>
+        <div class="flip-grid">
+          <div class="flip"><div class="front">Chronic</div><div class="back">Persistent, ongoing course typical of <strong>osteoarthritis (OA)</strong>.</div></div>
+          <div class="flip"><div class="front">Additive</div><div class="back">New joints are added while earlier ones stay involved—e.g., <strong>RA, psoriatic arthritis</strong>.</div></div>
+          <div class="flip"><div class="front">Intermittent</div><div class="back">Episodic flares with symptom-free intervals—e.g., <strong>crystal or Lyme arthritis</strong>.</div></div>
+          <div class="flip"><div class="front">Migratory</div><div class="back">Inflammation resolves in one joint as it moves to another—e.g., <strong>rheumatic fever, gonococcal or viral arthritis</strong>.</div></div>
+        </div>
+      </div>
+      <div class="tab" data-label="Distribution">
+        <p>The distribution of articular involvement is often informative. The number of joints involved defines the complaint as <i>monoarticular</i> (one joint), <i>oligoarticular</i> or <i>pauciarticular</i> (two or three joints), or <i>polyarticular</i> (four or more joints). Monoarticular and oligoarticular conditions share similar etiologies.</p>
+        <ul>
+          <li><strong>Joint count:</strong> While crystal and infectious arthritis are often mono- or oligoarticular, OA and RA are usually polyarticular.</li>
+          <li><strong>Nonarticular extent:</strong> Nonarticular disorders may be classified as either focal or widespread. Tendinitis and carpal tunnel syndrome are typically focal, whereas weakness and myalgia (from polymyositis or fibromyalgia) have more widespread presentations.</li>
+          <li><strong>Symmetry:</strong> Joint involvement in RA tends to be symmetric and polyarticular. By contrast, spondyloarthritis, reactive arthritis, and gout are often asymmetric and oligoarticular. OA and psoriatic arthritis may be either symmetric or asymmetric and oligo- or polyarticular.</li>
+          <li><strong>Extremity &amp; axial pattern:</strong> The upper extremities are frequently involved in RA and OA, whereas lower extremity arthritis is characteristic of reactive arthritis and gout at their onset. Involvement of the spine is common in OA and axial spondyloarthritis but is infrequent in RA, with the notable exception of the <strong>cervical spine</strong>.</li>
+        </ul>
+      </div>
+      <div class="tab" data-label="Precipitants &amp; Comorbidities">
+        <p>The clinical history may also identify <i>precipitating events</i>, such as trauma (osteonecrosis, meniscal tear), drug administration (Table 382-2), recent infection (reactive arthritis, hepatitis, chikungunya), or illnesses that may underlie the patient’s complaint.</p>
+        <div class="cards two">
+          <div class="card"><span class="tag">Comorbid Clues</span><h4>Underlying illness → MSK effect</h4><p>Certain comorbidities may have musculoskeletal consequences. This is especially so for <strong>diabetes mellitus</strong> (carpal tunnel syndrome), <strong>renal insufficiency</strong> (gout), <strong>depression or insomnia</strong> (fibromyalgia), <strong>myeloma</strong> (spinal pain), <strong>cancer</strong> (myositis), and <strong>osteoporosis</strong> (fracture).</p></div>
+          <div class="card"><span class="tag">Drug Effects</span><h4>Medication → MSK trigger</h4><p>Similarly, there may be musculoskeletal effects with drug use, such as <strong>glucocorticoids</strong> (osteonecrosis, septic arthritis), <strong>diuretics</strong>, or <strong>chemotherapy</strong> (gout) (Table 382-2).</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="table-block" id="table-382-2">
+      <p class="table-cap"><span class="t-label">Table 382-2</span><span class="t-title">Drug-Induced Musculoskeletal Conditions</span></p>
+      <table class="data">
+      <tbody>
+      <tr><th scope="rowgroup">Arthralgias</th></tr>
+      <tr><td>Quinidine, cimetidine, beta blockers, quinolones, chronic acyclovir, interferons, IL-2, nicardipine, vaccines, rifabutin, aromatase inhibitors, HIV protease inhibitors, DPP-4 inhibitors (sitagliptin, linagliptin, alogliptin), paclitaxel, checkpoint inhibitors (ipilimumab, pembrolizumab, nivolumab, atezolizumab, durvalumab, cemiplimab), denosumab, teriparatide, abaloparatide, voriconazole</td></tr>
+      <tr><th scope="rowgroup">Myalgias/myopathy</th></tr>
+      <tr><td>Glucocorticoids, penicillamine, hydroxychloroquine, AZT, lovastatin, simvastatin, atorvastatin, pravastatin, clofibrate, amiodarone, interferon, IL-2, alcohol, cocaine, paclitaxel, docetaxel, imatinib mesylate, colchicine, quinolones, cyclosporine, tacrolimus, protease inhibitors, checkpoint inhibitors</td></tr>
+      <tr><th scope="rowgroup">Drug-induced dermatomyositis</th></tr>
+      <tr><td>Hydroxyurea, statins, lipid-lowering agents, penicillamine, immune checkpoint inhibitors, trastuzumab, and tumor necrosis factor inhibitors</td></tr>
+      <tr><th scope="rowgroup">Tendon rupture/tendinitis</th></tr>
+      <tr><td>Quinolones, glucocorticoids, isotretinoin, statins, aromatase inhibitors, collagenase injections</td></tr>
+      <tr><th scope="rowgroup">Drug-induced enthesitis</th></tr>
+      <tr><td>Dupilumab, voriconazole, immune checkpoint inhibitors, fluoroquinolones, retinoids and fluorinated agents</td></tr>
+      <tr><th scope="rowgroup">Gout</th></tr>
+      <tr><td>Diuretics, aspirin, cytotoxics, cyclosporine, tacrolimus, alcohol, moonshine, pyrazinamide, ethambutol, fructose-containing soft drinks, nicotinic acid.</td></tr>
+      <tr><th scope="rowgroup">Drug-induced lupus</th></tr>
+      <tr><td>Hydralazine, procainamide, quinidine, phenytoin, carbamazepine, methyldopa, isoniazid, chlorpromazine, lithium, penicillamine, tetracyclines, TNF inhibitors, ACE inhibitors, ticlopidine, terbinafine, aromatase inhibitors, ethosuximide, vedolizumab, immune checkpoint inhibitors, trastuzumab</td></tr>
+      <tr><th scope="rowgroup">Drug-induced subacute lupus</th></tr>
+      <tr><td>Proton pump inhibitors, calcium channel blockers (diltiazem), ACE inhibitors, TNF inhibitors, terbinafine, interferons (α and β-1a), paclitaxel, docetaxel, gemcitabine, capecitabine, aromatase inhibitors, HCTZ</td></tr>
+      <tr><th scope="rowgroup">Osteonecrosis/atypical fractures</th></tr>
+      <tr><td>Glucocorticoids, alcohol, radiation, bisphosphonates</td></tr>
+      <tr><th scope="rowgroup">Osteopenia</th></tr>
+      <tr><td>Glucocorticoids, chronic heparin, phenytoin, aromatase inhibitors, antiandrogen therapy, thiazolidinediones</td></tr>
+      <tr><th scope="rowgroup">Psoriasis</th></tr>
+      <tr><td>TNF inhibitors, beta blockers, lithium, hydroxychloroquine, chloroquine, minocycline, ACE inhibitors, terbinafine, checkpoint inhibitors</td></tr>
+      <tr><th scope="rowgroup">Systemic sclerosis (scleroderma)</th></tr>
+      <tr><td>Vinyl chloride, bleomycin, baricitinib, pentazocine, organic solvents, carbidopa, tryptophan, rapeseed oil</td></tr>
+      <tr><th scope="rowgroup">Raynaud’s phenomenon</th></tr>
+      <tr><td>Cisplatin, bleomycin, beta blockers, clonidine, bromocriptine, ergot alkaloids, cocaine, methylphenidate, dextroamphetamine, phentermine, interferon therapy, tyrosine kinase inhibitors</td></tr>
+      <tr><th scope="rowgroup">Vasculitis</th></tr>
+      <tr><td>Allopurinol, amphetamines, cocaine (often levamisole adulterated), cannabis, thiazides, penicillamine, propylthiouracil, montelukast, TNF inhibitors, hepatitis B vaccine, trimethoprim/sulfamethoxazole, minocycline, hydralazine, apixaban</td></tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: ACE, angiotensin-converting enzyme; AZT, zidovudine; HCTZ, hydrochlorothiazide; IL-2, interleukin 2; TNF, tumor necrosis factor.</p>
+    </div>
+
+    <div class="widget" id="w-drug-finder">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Lookup</span>
+        <h4>Drug-Induced Rheumatic Condition Reverse Lookup (Table 382-2)</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Search any drug/agent (e.g., <em>checkpoint</em>, <em>hydralazine</em>, <em>TNF</em>, <em>glucocorticoids</em>, <em>cocaine</em>) or filter by clinical syndrome to cross-check Table 382-2.</p>
+        <div class="df-controls">
+          <div class="df-field">
+            <label for="df-search">Search offending agent or exposure</label>
+            <input class="w-input" id="df-search" type="search" placeholder="e.g. statins, bleomycin, quinolones…">
+          </div>
+          <div class="df-field">
+            <label for="df-cat">Filter by syndrome</label>
+            <select class="w-select" id="df-cat">
+              <option value="all">All 14 syndromes</option>
+            </select>
+          </div>
+        </div>
+        <div class="df-chips" role="group" aria-label="High-frequency multi-syndrome agents">
+          <button type="button" class="w-chip" data-drug="checkpoint" aria-pressed="false">Checkpoint inhibitors</button>
+          <button type="button" class="w-chip" data-drug="TNF" aria-pressed="false">TNF inhibitors</button>
+          <button type="button" class="w-chip" data-drug="Glucocorticoids" aria-pressed="false">Glucocorticoids</button>
+          <button type="button" class="w-chip" data-drug="aromatase" aria-pressed="false">Aromatase inhibitors</button>
+          <button type="button" class="w-chip" data-drug="penicillamine" aria-pressed="false">Penicillamine</button>
+          <button type="button" class="w-chip" data-drug="quinolones" aria-pressed="false">Quinolones</button>
+          <button type="button" class="w-chip" data-drug="" aria-pressed="true">Clear</button>
+        </div>
+        <div class="df-results" id="df-results" aria-live="polite"></div>
+
+        <div class="df-quiz">
+          <p class="w-note"><strong>Quick check from Table 382-2:</strong> A patient started on therapy for malignancy develops new-onset dermatomyositis, enthesitis, arthralgias, and psoriasis flare. Which drug class appears across <em>all four</em> rows in Table 382-2?</p>
+          <div class="w-choices" role="group" aria-label="Drug class rapid check">
+            <button type="button" data-dquiz="a" aria-pressed="false">Bisphosphonates</button>
+            <button type="button" data-dquiz="b" aria-pressed="false">Immune checkpoint inhibitors</button>
+            <button type="button" data-dquiz="c" aria-pressed="false">Thiazolidinediones</button>
+            <button type="button" data-dquiz="d" aria-pressed="false">DPP-4 inhibitors</button>
+          </div>
+          <div class="w-feedback" id="df-qfb" hidden aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+
+    <p>Lastly, an adapted and thorough <strong>rheumatic review of systems</strong> may identify musculoskeletal diagnoses by their associated systemic features and extraarticular organ involvement:</p>
+
+    <div class="cards two">
+      <div class="card"><span class="tag">Constitutional &amp; Skin</span><h4>Systemic clues</h4><ul><li><strong>Fever:</strong> Still’s disease, infection</li><li><strong>Rash:</strong> SLE, psoriatic arthritis</li><li><strong>Nail abnormalities:</strong> psoriatic or reactive arthritis</li><li><strong>Myalgias:</strong> fibromyalgia, statin- or drug-induced myopathy</li><li><strong>Weakness:</strong> polymyositis, neuropathy</li></ul></div>
+      <div class="card"><span class="tag">Organ Systems</span><h4>Extraarticular clues</h4><ul><li><strong>Eyes:</strong> Behçet’s disease, sarcoidosis, spondyloarthritis</li><li><strong>Gastrointestinal tract:</strong> systemic sclerosis, inflammatory bowel disease</li><li><strong>Genitourinary tract:</strong> reactive arthritis, gonococci</li><li><strong>Nervous system:</strong> Lyme disease, vasculitis</li></ul></div>
+    </div>
+
+    <h3>FIBROMYALGIA</h3>
+    <aside class="callout key">
+      <p class="callout-title">Common Masquerader · Over 5 Million Americans</p>
+      <p>Fibromyalgia is a common masquerader of musculoskeletal complaints and is often misdiagnosed or not considered. Fibromyalgia (see <a href="ch385-s1.html">Chap. 385</a>) is a <strong>pain amplification disorder</strong> heralded by sleep disturbance, exaggerated pain and sensitivity (owing to lowered pain thresholds), and a multiplicity of symptoms, yet a <strong>paucity of abnormalities on clinical examination or laboratory testing</strong>. Early consideration of this very common disorder can avert needless investigation, therapy, and concern for those afflicted (Fig. 382-2).</p>
+    </aside>
+
+    <p>Tender “trigger points” may be elicited over the <strong>epicondyles, trochanteric bursae, anserine bursae, and specific muscles (gluteal, trapezius, supraspinatus)</strong>. Fibromyalgia is characterized by widespread aches and pains, even though presenting symptoms may be fewer or focal. Fibromyalgia affects over 5 million Americans.</p>
+
+    <details class="more">
+      <summary>Coexisting comorbidities of fibromyalgia <span class="hint">12 associated conditions</span></summary>
+      <div class="body">
+        <p>Fibromyalgia often coexists with numerous comorbidities including <strong>irritable bowel syndrome</strong>, <strong>dysmenorrhea</strong>, <strong>migraine</strong>, <strong>depression</strong>, <strong>anxiety</strong>, <strong>memory loss</strong>, <strong>nonanatomic paresthesia or dysesthesia</strong>, <strong>fatigue</strong>, <strong>myalgias</strong>, <strong>temporomandibular joint pain</strong>, <strong>hypermobility</strong>, and <strong>multiple chemical sensitivities</strong>.</p>
+      </div>
+    </details>
+
+    <div class="reveal" data-q="Which historic distinction separates the joint pattern of RA from reactive arthritis/gout at onset, and why does spinal pain usually argue against RA?">
+      <p><strong>RA</strong> typically causes <strong>symmetric, polyarticular</strong> involvement favoring the upper extremities, whereas <strong>reactive arthritis and gout</strong> are often <strong>asymmetric, oligoarticular</strong>, and involve the <strong>lower extremities</strong> at onset. Involvement of the spine is common in OA and axial spondyloarthritis, but infrequent in RA—with the notable exception of the <strong>cervical spine</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="the-elderly-patient" data-toc="Elderly Patient">
+    <h2>The Elderly Patient</h2>
+    <p><strong>Apply the same four-question framework in older adults, but raise your threshold before trusting abnormal ESR, RF, or ANA results</strong>—and always screen for comorbidities and drug effects first.</p>
+
+    <div class="stats" aria-label="Rheumatic complaints and false-positive serology in older adults">
+      <div class="stat"><span class="n">58%</span><span class="l">of adults &gt;65 years have joint complaints</span></div>
+      <div class="stat"><span class="n">≤15%</span><span class="l">elderly with low-titer positive RF or ANA</span></div>
+    </div>
+
+    <div class="cards two">
+      <div class="card"><span class="tag">Diagnostic Masking</span><h4>Why presentations get overlooked</h4><p>The incidence of rheumatic diseases rises with age, such that 58% of those &gt;65 years will have joint complaints. Musculoskeletal complaints in the elderly are usually ascribed to aging and arthritis, but may also be related to <strong>sarcopenia, deconditioning, poor sleep, and malnutrition</strong>. Musculoskeletal disorders may also be overlooked because the signs and symptoms may be insidious or overshadowed by comorbidities or care access issues.</p></div>
+      <div class="card"><span class="tag">Serologic Caution</span><h4>Nonpathologic abnormal labs</h4><p>These difficulties are compounded by the diminished reliability of laboratory testing in the elderly, who often manifest nonpathologic abnormal results. For example, the <strong>ESR (that rises with age)</strong> may be misleadingly elevated, and <strong>low-titer positive tests for rheumatoid factor (RF) and antinuclear antibodies (ANAs)</strong> may be seen in up to 15% of elderly patients.</p></div>
+    </div>
+
+    <aside class="callout pearl">
+      <p class="callout-title">High-Frequency Geriatric Conditions</p>
+      <p>Although nearly all rheumatic disorders afflict the elderly, geriatric patients are particularly prone to <strong>OA, osteoporosis, osteoporotic fractures, gout, pseudogout, rotator-cuff disorders, PMR, vasculitis, septic arthritis, depression, and drug-induced disorders (Table 382-2)</strong>. The elderly should be approached in the same manner as other patients with musculoskeletal complaints, but with an emphasis on identifying the potential rheumatic consequences of comorbidities and therapies used in the elderly. The physical examination should identify the nature of the musculoskeletal complaint as well as coexisting diseases that may influence diagnosis and choice of treatment.</p>
+    </aside>
+
+    <div class="reveal" data-q="A 78-year-old woman with diffuse aching and poor sleep has an ESR of 34 mm/h and a low-titer ANA (positive in up to 15% of elderly adults). Why should these lab values not trigger an automatic lupus workup?">
+      <p>In elderly patients, <strong>ESR rises physiologically with age</strong>, and <strong>low-titer positive RF and ANA tests occur nonpathologically in up to 15%</strong>. Evaluate symptoms clinically first—consider OA, sarcopenia, deconditioning, poor sleep, malnutrition, depression, PMR, rotator-cuff disease, crystal disease, and drug-induced disorders (Table 382-2) before attributing vague complaints to SLE.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="the-hospitalized-patient" data-toc="Hospitalized Patient">
+    <h2>The Hospitalized Patient</h2>
+    <p><strong>When patients with known autoimmune disease are admitted, the culprit is usually infection, a comorbidity, or a drug complication—not a primary disease flare.</strong> Focus the inpatient workup on the single most specific dominant finding rather than shotgun serology.</p>
+
+    <p>The hospitalized patient with rheumatic complaints may pose a diagnostic challenge owing to symptom severity, acute plus chronic disease, and greater interplay of comorbidities. Patients with rheumatic disorders tend to be admitted for one of five reasons:</p>
+
+    <ol class="steps">
+      <li><b>Acute onset of inflammatory arthritis</b>Possibly gout or septic arthritis.</li>
+      <li><b>Undiagnosed systemic or febrile illness</b>Requiring exclusion of crystal, infectious, or neoplastic causes.</li>
+      <li><b>Musculoskeletal trauma</b>Fractures or soft-tissue injuries requiring acute care.</li>
+      <li><b>Exacerbation or deterioration of an existing disorder</b>Such as a flare of an established condition (e.g., SLE).</li>
+      <li><b>New medical diagnoses in established rheumatic disease</b>E.g., thrombotic event, lymphoma, or infection arising in patients with an established rheumatic disorder.</li>
+    </ol>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Long-Term Risks &amp; What Does Not Need Admission</p>
+      <p>Notably, patients with chronic inflammatory disorders (e.g., RA, SLE, psoriatic arthritis) are at increased risk of <strong>infection, cardiovascular events, pulmonary disorders, and neoplasia</strong>. Rheumatic patients <strong>need not be admitted</strong> to hospital for <strong>widespread pain, serologic abnormalities, or the initiation of new therapies</strong>.</p>
+    </aside>
+
+    <div class="tabs">
+      <div class="tab" data-label="Acute Monoarthritis">
+        <p><strong>Acute monoarticular inflammatory arthritis is a “red flag” presentation</strong> (e.g., septic arthritis, gout, pseudogout) that may require <strong>arthrocentesis and hospitalization</strong> if infection is suspected.</p>
+      </div>
+      <div class="tab" data-label="New Polyarthritis">
+        <p><strong>New-onset inflammatory polyarthritis</strong> has a wide differential diagnosis (e.g., RA, hepatitis-related arthritis, chikungunya arthritis, serum sickness, drug-induced lupus, SLE, polyarticular septic arthritis) and may require <strong>targeted laboratory investigations more so than synovial fluid analyses</strong>.</p>
+      </div>
+      <div class="tab" data-label="Febrile Multisystem">
+        <p><strong>Patients with febrile, multisystem disorders</strong> require exclusion of crystal (gout, pseudogout), infectious, or neoplastic etiologies and an evaluation driven by the <strong>dominant symptom/finding with the greatest specificity</strong>. Febrile conditions worthy of consideration may include <strong>vasculitis (PMR, giant cell arteritis, GPA), adult-onset Still’s disease, SLE, antiphospholipid syndrome, IgG4-related disease, and sarcoidosis</strong>.</p>
+      </div>
+      <div class="tab" data-label="Preexisting Disease">
+        <p>A preexisting rheumatic diagnosis (e.g., SLE, RA, ankylosing spondylitis) should be confirmed by careful history and examination and review of medical records, as this will influence the ensuing inpatient evaluation. Notably, when patients with established rheumatic disease are admitted to the hospital, it is usually <strong>not for their autoimmune disorder</strong>, but rather a <strong>comorbid or new medical problem or complication of drug therapy</strong>.</p>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Unfocused Inpatient Testing</p>
+      <p>Acute gout, pseudogout, or infection, may arise during hospitalization and immobilization. Unfortunately, overly aggressive and unfocused laboratory testing may yield abnormal findings that are better explained by the patient’s preexisting condition (chronic lung, renal, or liver disease) rather than a new inflammatory or autoimmune disorder (lupus, vasculitis).</p>
+    </aside>
+
+    <aside class="callout case">
+      <p class="callout-title">Bedside Practice Scenario · Inpatient Consultation</p>
+      <p>An immobilized 64-year-old man hospitalized for pneumonia develops an acutely swollen, warm, erythematous left knee on hospital day 5. He also has chronic kidney disease and a history of diuretic use.</p>
+    </aside>
+
+    <div class="reveal" data-q="In the inpatient knee scenario above, which diagnostic action takes priority over broad autoimmune serology—and what three diagnoses sit at the top of your list?">
+      <p>Perform <strong>arthrocentesis</strong> promptly. Acute monoarticular inflammatory arthritis during hospitalization and immobilization is a <strong>“red flag” presentation</strong> requiring exclusion of <strong>septic arthritis, acute gout, and pseudogout</strong>. Broad autoimmune panels are low yield here and can produce misleading abnormalities driven by underlying chronic illness rather than a new autoimmune disease.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="musculoskeletal-examination" data-toc="Physical Exam">
+    <h2>Musculoskeletal Examination</h2>
+    <p><strong>A structured exam follows one sequence—inspect, palpate, compare contralaterally, and test targeted maneuvers</strong>—separating true articular pathology (effusion, synovial or bony hypertrophy) from periarticular findings so soft-tissue pain does not trigger needless lab or imaging panels.</p>
+
+    <p>The goal of the physical examination is to ascertain the structures involved, the nature of the underlying pathology, the functional consequences of the process, and the presence of systemic or extraarticular manifestations. A knowledge of topographic and functional anatomy is necessary to identify the primary site(s) of involvement and differentiate articular from nonarticular disorders. The musculoskeletal examination depends on careful inspection, palpation, contralateral comparison, and a variety of specific physical maneuvers to elicit diagnostic signs (Table 382-3).</p>
+
+    <aside class="callout note">
+      <p class="callout-title">Appendicular vs Axial / Inaccessible Joints</p>
+      <p>Although most articulations of the appendicular skeleton can be examined in this manner, inspection and palpation are not possible for many axial (e.g., <strong>zygapophyseal</strong>) and inaccessible (e.g., <strong>sacroiliac or hip</strong>) joints. For such joints, there is a greater reliance on specific maneuvers and imaging for assessment.</p>
+    </aside>
+
+    <h3>Quantifying Inflammation &amp; Palpating Joint Swelling</h3>
+    <p>Examination of involved and uninvolved joints will determine whether pain, warmth, erythema, or swelling is present. The locale and level of pain elicited by palpation or movement should be quantified. Examination of <strong>28 easily palpated joints</strong> (proximal interphalangeals [PIPs], metacarpophalangeals [MCPs], wrists, elbows, shoulders, and knees) can quantify the number of tender or swollen joints (0–28) involved. Careful examination should distinguish between true articular swelling (caused by bony hypertrophy, synovial effusion or proliferation) and nonarticular (or periarticular) involvement, which usually extends beyond the normal joint margins.</p>
+
+    <p>Cautious palpation distinguishes the three mechanisms of true articular swelling—tap each card to check the tactile feel:</p>
+    <div class="flip-grid">
+      <div class="flip"><div class="front">Synovial Effusion</div><div class="back"><strong>Fluctuant swelling.</strong> Small to moderate knee effusions may be identified by the “bulge sign” or “ballottement of the patellae.”</div></div>
+      <div class="flip"><div class="front">Synovial Hypertrophy</div><div class="back"><strong>Grape-like compressibility</strong> (boggy, proliferative synovial thickening).</div></div>
+      <div class="flip"><div class="front">Bony Hypertrophy</div><div class="back"><strong>“Firm as a nut”</strong> (hard osseous enlargement, e.g., osteophytes / OA nodes).</div></div>
+      <div class="flip"><div class="front">Bursal Effusion</div><div class="back"><strong>Focal &amp; periarticular</strong> (e.g., olecranon or prepatellar bursa): overlies bony prominences, fluctuant with defined borders.</div></div>
+    </div>
+
+    <div class="widget" id="w-exam-grader">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Calculator</span>
+        <h4>28-Joint Count &amp; 0–5 Motor Strength Bench Tool</h4>
+      </div>
+      <div class="w-body">
+        <div class="eg-grid">
+          <div>
+            <p class="w-note" style="margin-top:0;">Enter tender and swollen counts across the <strong>28 easily palpated joints</strong> named in Harrison’s (each capped at its bilateral maximum):</p>
+            <div class="eg-rows">
+              <div class="eg-joint-row eg-head-row"><span>Joint Group (Max)</span><span>Tender</span><span>Swollen</span></div>
+              <div class="eg-joint-row"><label for="eg-t-pip">PIPs (10)</label><input id="eg-t-pip" type="number" min="0" max="10" value="0" data-grp="pip" data-kind="t" aria-label="Tender PIP joints (0 to 10)"><input id="eg-s-pip" type="number" min="0" max="10" value="0" data-grp="pip" data-kind="s" aria-label="Swollen PIP joints (0 to 10)"></div>
+              <div class="eg-joint-row"><label for="eg-t-mcp">MCPs (10)</label><input id="eg-t-mcp" type="number" min="0" max="10" value="0" data-grp="mcp" data-kind="t" aria-label="Tender MCP joints (0 to 10)"><input id="eg-s-mcp" type="number" min="0" max="10" value="0" data-grp="mcp" data-kind="s" aria-label="Swollen MCP joints (0 to 10)"></div>
+              <div class="eg-joint-row"><label for="eg-t-wri">Wrists (2)</label><input id="eg-t-wri" type="number" min="0" max="2" value="0" data-grp="wri" data-kind="t" aria-label="Tender wrists (0 to 2)"><input id="eg-s-wri" type="number" min="0" max="2" value="0" data-grp="wri" data-kind="s" aria-label="Swollen wrists (0 to 2)"></div>
+              <div class="eg-joint-row"><label for="eg-t-elb">Elbows (2)</label><input id="eg-t-elb" type="number" min="0" max="2" value="0" data-grp="elb" data-kind="t" aria-label="Tender elbows (0 to 2)"><input id="eg-s-elb" type="number" min="0" max="2" value="0" data-grp="elb" data-kind="s" aria-label="Swollen elbows (0 to 2)"></div>
+              <div class="eg-joint-row"><label for="eg-t-sho">Shoulders (2)</label><input id="eg-t-sho" type="number" min="0" max="2" value="0" data-grp="sho" data-kind="t" aria-label="Tender shoulders (0 to 2)"><input id="eg-s-sho" type="number" min="0" max="2" value="0" data-grp="sho" data-kind="s" aria-label="Swollen shoulders (0 to 2)"></div>
+              <div class="eg-joint-row"><label for="eg-t-kne">Knees (2)</label><input id="eg-t-kne" type="number" min="0" max="2" value="0" data-grp="kne" data-kind="t" aria-label="Tender knees (0 to 2)"><input id="eg-s-kne" type="number" min="0" max="2" value="0" data-grp="kne" data-kind="s" aria-label="Swollen knees (0 to 2)"></div>
+            </div>
+            <div style="margin-top:8px; display:flex; flex-wrap:wrap; gap:8px;">
+              <button type="button" class="btn" id="eg-preset-ra">Sample RA (10T / 8S)</button>
+              <button type="button" class="btn" id="eg-reset">Clear counts</button>
+            </div>
+          </div>
+
+          <div>
+            <div class="eg-counts" aria-live="polite">
+              <div class="eg-stat"><b id="eg-tender-tot">0 / 28</b><span>Tender Joint Count</span></div>
+              <div class="eg-stat"><b id="eg-swollen-tot">0 / 28</b><span>Swollen Joint Count</span></div>
+            </div>
+            <div class="meter"><i id="eg-bar" style="width:0%"></i></div>
+            <p class="w-note" id="eg-cat-note">0 joints involved — enter findings on the left. Note: DIPs, hips, ankles, and MTPs are <em>not</em> part of this 28-joint count.</p>
+
+            <div class="eg-sub">
+              <span class="mono-label" style="font-size:11px; text-transform:uppercase; letter-spacing:0.07em; color:var(--accent); font-weight:600;">5-Point Motor Strength Scale</span>
+              <div class="eg-grade-scale" role="group" aria-label="Select motor strength grade 0 to 5">
+                <button type="button" class="btn" data-grade="0" aria-pressed="false">0</button>
+                <button type="button" class="btn" data-grade="1" aria-pressed="false">1</button>
+                <button type="button" class="btn" data-grade="2" aria-pressed="false">2</button>
+                <button type="button" class="btn" data-grade="3" aria-pressed="false">3</button>
+                <button type="button" class="btn" data-grade="4" aria-pressed="false">4</button>
+                <button type="button" class="btn" data-grade="5" aria-pressed="true">5</button>
+              </div>
+              <div class="w-out" aria-live="polite" style="padding:10px 12px;">
+                <strong id="eg-grade-title">Grade 5 / 5 · Normal strength</strong>
+                <p class="w-note" id="eg-grade-desc" style="margin:4px 0 0;">Observe functional performance too (walking, rising from a chair, grasping, writing).</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="cards two">
+      <div class="card"><span class="tag">Stability &amp; Capsule</span><h4>Stability, subluxation &amp; resting posture</h4><p>Joint <i>stability</i> (indicative of periarticular support and integrity) can be assessed by stabilizing the proximal joint and applying manual stress to the distal appendage in different planes. <i>Subluxation</i> or <i>dislocation</i>, which may be secondary to traumatic, mechanical, or inflammatory causes, can be assessed by inspection and palpation. Joint <i>swelling</i> or <i>volume</i> can be assessed by palpation. Distention of the articular capsule usually causes pain and evident enlargement or fluctuance. The patient will attempt to minimize the pain by maintaining the joint in the position of <strong>least intraarticular pressure and greatest volume (usually partial flexion)</strong>. With chronicity, this may lead to flexion contracture.</p></div>
+      <div class="card"><span class="tag">Motion &amp; Alignment</span><h4>ROM, crepitus &amp; deformity</h4><p>Active and passive <i>range of motion</i> should be assessed in all planes, with contralateral comparison. A goniometer may be used to accurately quantify the arc of movement. Each joint should be passively moved through its full range of motion (including, as appropriate, flexion, extension, rotation, abduction, adduction, lateral bending, inversion, eversion, supination, pronation, medial/lateral deviation, and plantar- or dorsiflexion).</p><p>Extremes in range of motion and connective tissue laxity may be seen with <strong>hypermobility syndrome, Ehlers-Danlos syndrome, or Marfan’s syndrome</strong>. Limitation of motion or contractures are frequently caused by inflammation, effusion, pain, deformity, or neuromyopathic causes. <i>Contractures</i> may reflect antecedent synovial inflammation, trauma, or chronic immobilization.</p><p>Minor joint <i>crepitus</i> is common during joint palpation and maneuvers, but if it becomes coarser or louder, it may indicate significant cartilage degeneration and degenerative changes (e.g., OA). Joint <i>deformity</i> usually indicates a long-standing or aggressive pathologic process. Deformities may result from ligamentous destruction, soft tissue contracture, bony enlargement, ankylosis, erosive disease, subluxation, trauma, or loss of proprioception.</p></div>
+    </div>
+
+    <aside class="callout pearl">
+      <p class="callout-title">Key Rule · When Passive Exceeds Active Motion</p>
+      <p><strong>If passive motion exceeds active motion</strong>, a periarticular process (e.g., <strong>tendinitis, tendon rupture, or myopathy</strong>) should be considered.</p>
+    </aside>
+
+    <h3>Muscle Strength &amp; Soft-Tissue Exam</h3>
+    <p>Examination of the musculature will document strength, atrophy, pain, or spasm. Appendicular muscle weakness should be characterized as <strong>proximal or distal</strong>. Muscle strength should be assessed by observing the patient’s performance (e.g., walking, rising from a chair, grasping, writing). Motor strength may also be graded on a 5-point scale: <strong>0</strong> for no movement; <strong>1</strong> for trace movement or twitch; <strong>2</strong> for movement with gravity eliminated; <strong>3</strong> for movement against gravity only; <strong>4</strong> for movement against gravity and resistance; and <strong>5</strong> for normal strength.</p>
+
+    <p>The examiner should assess for (often overlooked) nonarticular or periarticular involvement, especially when articular complaints are not supported by objective findings referable to the joint capsule. The identification of soft tissue or nonarticular pain will prevent unwarranted and often expensive laboratory or imaging evaluations. Specific maneuvers may reveal common nonarticular abnormalities, such as a carpal tunnel syndrome (best identified by Durkan’s test or Tinel’s sign). Other examples of soft tissue abnormalities include olecranon bursitis, epicondylitis (e.g., tennis elbow), enthesitis (e.g., Achilles tendinitis), and tender trigger points associated with fibromyalgia.</p>
+
+    <div class="table-block" id="table-382-3">
+      <p class="table-cap"><span class="t-label">Table 382-3</span><span class="t-title">Glossary of Musculoskeletal Terms</span></p>
+      <table class="data">
+      <tbody>
+      <tr><th scope="rowgroup">Crepitus</th></tr>
+      <tr><td>A palpable (less commonly audible) vibratory or crackling sensation elicited with joint motion; fine joint crepitus is common and often insignificant in large joints; coarse joint crepitus indicates advanced cartilaginous and degenerative changes (as in osteoarthritis)</td></tr>
+      <tr><th scope="rowgroup">Subluxation</th></tr>
+      <tr><td>Alteration of joint alignment such that articulating surfaces incompletely approximate each other</td></tr>
+      <tr><th scope="rowgroup">Dislocation</th></tr>
+      <tr><td>Abnormal displacement of articulating surfaces such that the surfaces are not in contact</td></tr>
+      <tr><th scope="rowgroup">Range of motion</th></tr>
+      <tr><td>For diarthrodial joints, the arc of measurable movement through which the joint moves in a single plane</td></tr>
+      <tr><th scope="rowgroup">Contracture</th></tr>
+      <tr><td>Loss of full movement resulting from a fixed resistance caused either by tonic spasm of muscle (reversible) or by fibrosis of periarticular structures (permanent)</td></tr>
+      <tr><th scope="rowgroup">Deformity</th></tr>
+      <tr><td>Abnormal shape, size, or alignment resulting from bony hypertrophy, malalignment of articulating structures, or damage to periarticular supportive structures</td></tr>
+      <tr><th scope="rowgroup">Enthesitis</th></tr>
+      <tr><td>Inflammation of the entheses (tendinous or ligamentous insertions on bone)</td></tr>
+      <tr><th scope="rowgroup">Epicondylitis</th></tr>
+      <tr><td>Infection or inflammation involving an epicondyle</td></tr>
+      </tbody>
+      </table>
+    </div>
+
+    <div class="reveal" data-q="Why do patients with a tense joint effusion hold the joint in partial flexion, and how does the exam distinguish synovial effusion from synovial hypertrophy versus bony hypertrophy?">
+      <p><strong>Partial flexion</strong> provides the <strong>greatest joint volume and least intraarticular pressure</strong>, minimizing pain (though chronicity can produce a flexion contracture). On palpation: <strong>synovial effusion</strong> is fluctuant, <strong>synovial hypertrophy</strong> has grape-like compressibility, and <strong>bony hypertrophy</strong> feels firm as a nut.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="regional-rheumatic-complaints" data-toc="Regional Complaints">
+    <h2>Regional Rheumatic Complaints</h2>
+    <p><strong>Focal musculoskeletal complaints follow reproducible anatomic maps</strong>—combining exact localization with targeted bedside maneuvers establishes most hand, shoulder, knee, and hip diagnoses clinically.</p>
+
+    <p>Focal musculoskeletal complaints may exhibit a predictable pattern of onset, evolution, and localization and are best diagnosed by their localization, along with select maneuvers or tests. Four commonly involved anatomic regions—the hand, shoulder, hip, and knee—are reviewed here.</p>
+
+    <h3>HAND PAIN</h3>
+    <p>Focal or unilateral hand pain may result from trauma, overuse, infection, or reactive or crystal-induced arthritis. By contrast, bilateral hand complaints commonly suggest a degenerative (e.g., OA), systemic, or inflammatory/immune (e.g., RA) etiology. The distribution or pattern of joint involvement is suggestive of certain disorders (Fig. 382-3).</p>
+
+    <div class="cards two">
+      <div class="card"><span class="tag">OA Pattern</span><h4>DIP, PIP &amp; 1st CMC</h4><p>Thus, OA (or degenerative arthritis) may manifest as distal interphalangeal (DIP) and PIP joint pain with bony hypertrophy leading to <strong>Heberden’s and Bouchard’s nodes</strong>, respectively. Pain, with or without bony swelling, involving the base of the thumb (<strong>first carpometacarpal joint</strong>) is also highly suggestive of OA.</p></div>
+      <div class="card"><span class="tag">RA Pattern</span><h4>Symmetric PIP, MCP &amp; Wrist</h4><p>By contrast, RA manifests as an additive, symmetric, polyarticular arthritis involving the <strong>PIP, MCP, intercarpal, and carpometacarpal joints (wrist)</strong> with pain and palpable synovial tissue hypertrophy.</p></div>
+      <div class="card"><span class="tag">Psoriatic vs RA Deformity</span><h4>Subluxation axes &amp; nails</h4><p>Psoriatic arthritis may mimic the pattern of joint involvement seen in OA (DIP and PIP joints) but can be distinguished by the presence of inflammation (erythema, warmth, synovial swelling), with or without carpal involvement, <strong>nail pitting, or onycholysis</strong>. Whereas <strong>lateral or medial subluxations</strong> at the PIP or DIP joints are most likely due to inflammatory OA or psoriatic arthritis, <strong>dorsal or ventral deformities (swan neck or boutonnière deformities)</strong> are typical of RA.</p></div>
+      <div class="card"><span class="tag">Metabolic Clue</span><h4>2nd &amp; 3rd MCP joints</h4><p><strong>Hemochromatosis</strong> should be considered when degenerative changes (bony hypertrophy) are seen at the <strong>second and third MCP joints</strong> with associated radiographic chondrocalcinosis or episodic, inflammatory wrist arthritis.</p></div>
+    </div>
+
+    <figure class="fig" id="fig-382-3">
+      <img src="../assets/img/ch382/fig382-3.png" alt="Dorsal illustration of a right hand and wrist with translucent bones and color-coded shaded regions labeled with associated disorders: DIP joints (blue), PIP joints (brown), MCP joints (green), 1st CMC joint (purple), radial wrist tendon sheath labeled de Quervain’s tenosynovitis (light blue), and carpal/wrist region (orange)." width="733" height="783">
+      <figcaption><b>Figure 382-3</b> Sites of hand or wrist involvement and their potential disease associations. CMC, carpometacarpal; DIP, distal interphalangeal; MCP, metacarpophalangeal; OA, osteoarthritis; PIP, proximal interphalangeal; RA, rheumatoid arthritis; SLE, systemic lupus erythematosus. (Reproduced with permission from JJ Cush et al [eds], Evaluation of musculoskeletal complaints, in Rheumatology: Diagnosis and Therapeutics, 2nd ed. Philadelphia, Lippincott Williams &amp; Wilkins, 2005.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Scan distal-to-proximal down the hand: blue <strong>DIP</strong> = OA/psoriatic/reactive; brown <strong>PIP</strong> = OA/SLE/RA/psoriatic; green <strong>MCP</strong> = RA/pseudogout/hemochromatosis; purple <strong>1st CMC</strong> = OA; light-blue radial tendon sheath = <strong>de Quervain’s tenosynovitis</strong>; orange <strong>wrist</strong> = RA, pseudogout, gonococcal, juvenile arthritis, and carpal tunnel syndrome.</p>
+      </aside>
+    </figure>
+
+    <div class="tabs">
+      <div class="tab" data-label="Dactylitis &amp; Tendon Sheaths">
+        <p><strong>Dactylitis</strong> manifests as soft tissue swelling of the whole digit and may have a sausage-like appearance. Common causes of dactylitis include <strong>psoriatic arthritis, spondyloarthritis, juvenile spondylitis, enthesitis-related arthropathy, mixed connective tissue disease, systemic sclerosis, sarcoidosis, and sickle cell disease</strong>.</p>
+        <p>Soft tissue swelling over the dorsum of the hand and wrist may suggest an inflammatory <strong>extensor tendon tenosynovitis</strong> possibly caused by <strong>gonococcal infection, gout, tuberculosis, RA, or giant cell tumor</strong>. Tenosynovitis is suggested by swelling or pitting edema (with or without warmth) and may be confirmed when the soft tissue swelling tracks with tendon movement during flexion and extension of fingers, or when pain is induced while stretching the extensor tendon sheaths (flexing the digits distal to the MCP joints and maintaining the wrist in a fixed, neutral position). Volar (palmar) tendon swellings may be from <strong>tenosynovitis, Dupuytren’s contractures, tendon nodules, or synovial cysts</strong>.</p>
+      </div>
+      <div class="tab" data-label="de Quervain’s Tenosynovitis">
+        <p>Focal wrist pain localized to the radial aspect may be caused by <strong>de Quervain’s tenosynovitis</strong> resulting from inflammation of the tendon sheath(s) involving the <strong>abductor pollicis longus or extensor pollicis brevis</strong> (Fig. 382-3). This commonly results from occupational or repetitive overuse or follows pregnancy and can be diagnosed with <strong>Finkelstein’s test</strong>. A positive test is present when radial wrist pain is induced after the thumb is flexed and placed inside a clenched fist and the patient actively deviates the hand downward with ulnar deviation at the wrist.</p>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>The book prints that <span class="book-as-printed">Finkelstein’s test</span> involves <span class="book-as-printed">the thumb flexed and placed inside a clenched fist</span> with ulnar deviation; that thumb-in-fist maneuver describes <strong>Eichhoff’s test</strong>, which causes significantly more false positives and discomfort. In true Finkelstein’s test, the patient actively deviates the wrist ulnarward and the examiner then grasps the thumb and passively flexes it into the palm.</p>
+          <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6103758/">Wu F, Rajpura A, Sandher D, Journal of Hand Microsurgery, 2018 (PMC6103758)</a>
+        </aside>
+      </div>
+      <div class="tab" data-label="Carpal Tunnel Syndrome">
+        <p><strong>Carpal tunnel syndrome</strong> is another common disorder of the upper extremity and results from compression of the <strong>median nerve</strong> within the carpal tunnel. Manifestations include pain in the wrist that may radiate with paresthesia to the <strong>thumb, second and third fingers, and radial half of the fourth finger</strong> and, at times, atrophy of thenar musculature. Carpal tunnel syndrome is commonly associated with <strong>pregnancy, edema, trauma, OA, inflammatory arthritis, and infiltrative disorders (e.g., amyloidosis)</strong>.</p>
+        <p>The diagnosis may be suggested by a positive <strong>Durkan’s test</strong> or <strong>Tinel’s sign</strong>. With each test, paresthesia in a median nerve distribution is induced or increased by <strong>30 s of compression over the carpal tunnel (Durkan’s test)</strong> or <strong>“thumping” the volar aspect of the wrist and median nerve (Tinel’s sign)</strong>. The low sensitivity and moderate specificity of these tests may require nerve conduction velocity testing to confirm a suspected diagnosis.</p>
+      </div>
+    </div>
+
+    <h3>SHOULDER PAIN</h3>
+    <p>Shoulder involvement is common in those with a history of trauma, fibromyalgia, infection, inflammatory arthritis, occupational risks, or previous cervical surgery or disease. The patient should be questioned as to the activities or movement(s) that elicit shoulder pain. While <strong>arthritis</strong> is suggested by pain on movement in <strong>all planes</strong>, pain with <strong>specific or active (not passive) motion</strong> suggests a <strong>periarticular (nonarticular) process</strong>. Shoulder pain may originate in the glenohumeral or acromioclavicular joints, subacromial (subdeltoid) bursa, or periarticular soft tissues (e.g., fibromyalgia, rotator cuff tear/tendinitis) (Fig. 382-4).</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Referred &amp; Visceral Shoulder Pain</p>
+      <p>Shoulder pain may be referred from the <strong>cervical spine</strong> but may also be referred from intrathoracic lesions (e.g., a <strong>Pancoast tumor</strong>), <strong>gallbladder, liver, or diaphragmatic disease</strong>. These same visceral causes may also manifest as focal scapular pain. Fibromyalgia should be suspected when glenohumeral pain is accompanied by diffuse periarticular (i.e., subacromial, bicipital) pain, tender points (i.e., trapezius or supraspinatus), and a sleep disturbance.</p>
+    </aside>
+
+    <p>The shoulder should be put through its full range of motion, both active and passive (with examiner assistance) movements: <strong>forward flexion, extension, abduction, adduction, and internal and external rotation</strong>.</p>
+
+    <div class="cards two">
+      <div class="card"><span class="tag">Glenohumeral Joint</span><h4>Anterior thumb palpation</h4><p>Glenohumeral pain and pathology are best detected by placing the thumb anteriorly over the glenohumeral joint, <strong>just medial and inferior to the coracoid process</strong>, and applying pressure anteriorly while internally and externally rotating the humeral head. Synovial effusion or tissue is seldom palpable in the shoulder, but, if present, may suggest <strong>infection, RA, amyloidosis, or an acute tear of the rotator cuff</strong>.</p></div>
+      <div class="card"><span class="tag">Subacromial Bursa</span><h4>Beneath the lateral acromion</h4><p>The examiner should apply direct manual pressure over the subacromial bursa that lies <strong>lateral to and immediately beneath the acromion</strong> (Fig. 382-4). Subacromial bursitis is a frequent cause of shoulder pain.</p></div>
+      <div class="card"><span class="tag">Bicipital Tendon</span><h4>Anterior groove palpation</h4><p>Anterior to the subacromial bursa, the bicipital tendon traverses the bicipital groove. This tendon is best identified by palpating it in its groove as the patient rotates the humerus internally and externally. Direct pressure over the tendon may reveal pain indicative of bicipital tendinitis.</p></div>
+      <div class="card"><span class="tag">Acromioclavicular Joint</span><h4>OA vs glenohumeral OA</h4><p>Palpation of the acromioclavicular joint may disclose local pain, bony hypertrophy, or, uncommonly, synovial swelling. Whereas <strong>OA and RA commonly involve the acromioclavicular joint</strong>, OA <strong>only</strong> involves the glenohumeral joint with <strong>trauma, occupational causes, or osteonecrosis</strong>.</p></div>
+    </div>
+
+    <figure class="fig" id="fig-382-4">
+      <img src="../assets/img/ch382/fig382-4.png" alt="Anterior cutaway illustration of a right shoulder showing the clavicle, acromion, acromioclavicular joint, subacromial bursa (shaded blue), supraspinatus muscle and tendon, subscapularis muscle, bicipital tendon, humerus, and glenohumeral (shoulder) joint, each indicated with straight leader lines." width="726" height="945">
+      <figcaption><b>Figure 382-4</b> Origins of shoulder pain. The schematic diagram of the shoulder indicates, with arrows, the anatomic origins of shoulder pain.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Follow the anterior-to-lateral layers: the blue <strong>subacromial bursa</strong> sits immediately beneath the acromion above the <strong>supraspinatus tendon</strong>, while the vertical <strong>bicipital tendon</strong> runs anteriorly in its humeral groove and the <strong>glenohumeral joint</strong> lies deep beneath the subscapularis.</p>
+      </aside>
+    </figure>
+
+    <div class="compare">
+      <div>
+        <h4>Rotator Cuff Tendinitis · Neer Test</h4>
+        <p>Rotator cuff tendinitis or tears are a very common cause of shoulder pain, especially in those who are active, manual laborers or have inflammatory arthritis. <strong>Nearly 30% of the elderly with shoulder pain</strong> will have rotator cuff tendinitis or tear as a primary cause.</p>
+        <p>The rotator cuff is formed by four tendons that attach the scapula to the proximal humerus (<strong>supraspinatus, infraspinatus, teres minor, and subscapularis tendons</strong>). Of these, the <strong>supraspinatus muscle</strong> is the most commonly damaged. Rotator cuff tendinitis is suggested by pain on <strong>active abduction (but not passive abduction)</strong>, pain over the lateral deltoid muscle, night pain, and evidence of the impingement signs (pain with overhead arm activities).</p>
+        <p><strong>Neer test:</strong> performed by the examiner raising the patient’s arm into forced flexion while stabilizing and preventing rotation of the scapula. A positive sign is present if pain develops <strong>before 180° of forward flexion</strong>.</p>
+      </div>
+      <div>
+        <h4>Rotator Cuff Tear · Drop Arm Test</h4>
+        <p>Tear of the rotator cuff is common in the elderly and often results from trauma; it may manifest in the same manner as tendinitis.</p>
+        <p><strong>Drop arm test:</strong> abnormal with supraspinatus pathology and demonstrated by passive abduction of the arm to <strong>90°</strong> by the examiner. If the patient is unable to hold the arm up actively or unable to lower the arm slowly without dropping, the test is positive.</p>
+        <p><strong>Imaging confirmation:</strong> Tendinitis or tear of the rotator cuff is best confirmed by <strong>magnetic resonance imaging (MRI) or ultrasound</strong>.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A 67-year-old man develops painless passive abduction but painful active abduction, lateral deltoid night pain, and drops his arm when passively placed at 90°. Which tendon is most commonly damaged, and what distinguishes glenohumeral OA from acromioclavicular OA?">
+      <p>The findings fit a <strong>rotator cuff tear</strong> with a positive <strong>drop arm test</strong>, most commonly involving the <strong>supraspinatus</strong> tendon (confirm with MRI or ultrasound). Regarding shoulder OA: OA commonly affects the <strong>acromioclavicular joint</strong>, whereas OA involves the <strong>glenohumeral joint only</strong> after trauma, occupational causes, or osteonecrosis.</p>
+    </div>
+
+    <h3>KNEE PAIN</h3>
+    <p>Knee pain may result from intraarticular (OA, RA) or periarticular (anserine bursitis, collateral ligament strain) processes or be referred from hip pathology (fracture). A careful history should delineate the chronology of the knee complaint and whether there are predisposing conditions, trauma, medications, or activities that may underlie the complaint. For example, <strong>patellofemoral disease (e.g., OA)</strong> may cause anterior knee pain that worsens with climbing stairs.</p>
+
+    <div class="cards two">
+      <div class="card"><span class="tag">Inspection &amp; Alignment</span><h4>Upright, supine &amp; leg length</h4><p>Observing the patient’s gait may identify a knee, hip, or foot disorder. The knee should be carefully inspected in the <strong>upright (weight-bearing) and supine</strong> positions for swelling, erythema, malalignment, visible trauma, muscle wasting, and leg length discrepancy (measuring from the <strong>anterior superior iliac crest to medial malleolus</strong>, with contralateral comparison). The most common malalignment in the knee is <strong>genu varum (bowlegs)</strong> or <strong>genu valgum (knock-knees)</strong> resulting from asymmetric cartilage loss medially or laterally, respectively. Bony swelling of the knee joint commonly results from hypertrophic osseous changes seen with disorders such as OA and neuropathic arthropathy.</p></div>
+      <div class="card"><span class="tag">Effusions &amp; Baker’s Cyst</span><h4>Bulge sign &amp; ballottement</h4><p>Swelling caused by hypertrophy of the synovium or synovial effusion may manifest as a fluctuant, ballotable, or soft tissue enlargement in the suprapatellar pouch (suprapatellar reflection of the synovial cavity) or regions lateral and medial to the patella. Synovial effusions may also be detected by balloting the patella downward toward the femoral groove or by eliciting a <strong>“bulge sign.”</strong> With the knee extended, the examiner should manually compress, or “milk,” synovial fluid down from the suprapatellar pouch and lateral to the patellae. The application of manual pressure lateral to the patella may cause an observable shift in synovial fluid (bulge) to the medial aspect. The examiner should note that this maneuver is <strong>only effective in detecting small to moderate effusions (&lt;100 mL)</strong>. Inflammatory disorders such as RA, gout, pseudogout, and psoriatic arthritis may involve the knee joint and produce significant pain, swelling, or warmth. A <strong>popliteal or Baker’s cyst</strong> may be palpated with the knee partially flexed and is best viewed posteriorly with the patient standing and knees fully extended to visualize isolated or unilateral popliteal swelling or fullness.</p></div>
+      <div class="card"><span class="tag">Periarticular Bursa · Medial</span><h4>Anserine bursitis</h4><p><strong>Anserine bursitis</strong> is an often-missed periarticular cause of knee pain in adults. The pes anserine bursa underlies the insertion of the conjoined tendons (<strong>sartorius, gracilis, semitendinosus</strong>) on the anteromedial proximal tibia and may be painful following trauma, overuse, or inflammation (bursitis). It is often tender (rarely inflamed) in patients with <strong>fibromyalgia, obesity, and knee OA</strong>.</p></div>
+      <div class="card"><span class="tag">Periarticular Bursae · Anterior</span><h4>Prepatellar &amp; infrapatellar bursae</h4><p>Other forms of bursitis may also present as knee pain. The <strong>prepatellar bursa</strong> is superficial and is located over the inferior portion of the patella. The <strong>infrapatellar bursa</strong> is deeper and lies beneath the patellar ligament before its insertion into the tibial tubercle.</p></div>
+    </div>
+
+    <div class="compare">
+      <div>
+        <h4>Internal Derangement · Menisci &amp; McMurray Test</h4>
+        <p>Internal derangement of the knee, from trauma or degenerative processes, implies mechanical disruption of articulating surfaces by damage to cartilage or ligaments or fracture. Damage to the meniscal cartilage (medial or lateral) frequently presents as chronic or intermittent knee pain. Such injury should be suspected when there is a history of trauma, athletic activity, or chronic knee arthritis, and when the patient relates symptoms of <strong>“locking,” “buckling,” or “giving way”</strong> of the knee.</p>
+        <p>With the knee flexed 90° and the patient’s foot on the table, pain elicited during palpation over the joint line or when the knee is stressed laterally or medially may suggest a meniscal tear. A positive <strong>McMurray test</strong> may also indicate a meniscal tear. To perform this test, the knee is first flexed at 90°, and the leg is then extended while the lower extremity is simultaneously torqued medially or laterally. A painful click during <strong>inward rotation</strong> may indicate a <strong>lateral meniscus tear</strong>, and pain during <strong>outward rotation</strong> may indicate a tear in the <strong>medial meniscus</strong>.</p>
+      </div>
+      <div>
+        <h4>Cruciate &amp; Collateral Ligaments · Drawer Sign</h4>
+        <p>Lastly, damage to the cruciate ligaments should be suspected with acute onset of pain, possibly with swelling, a history of trauma, or a <strong>synovial fluid aspirate that is grossly bloody</strong>. Examination of the cruciate ligaments is best accomplished by eliciting a <strong>drawer sign</strong>. With the patient recumbent, the knee should be partially flexed and the foot stabilized on the examining surface. The examiner should manually attempt to displace the tibia anteriorly or posteriorly with respect to the femur.</p>
+        <p>If anterior movement is detected, then <strong>anterior cruciate ligament</strong> damage is likely. Conversely, significant posterior movement may indicate <strong>posterior cruciate</strong> damage. Contralateral comparison will assist the examiner in detecting significant anterior or posterior movement. Collateral ligament damage is suggested by pain on palpation or manual stretch of the ligament (medial or lateral).</p>
+      </div>
+    </div>
+
+    <h3>HIP PAIN</h3>
+    <p>The hip is best evaluated by observing the patient’s gait and assessing range of motion. <strong>Most patients who complain of “hip pain” do not have true hip-joint pathology</strong>—anterior groin pain marks the true joint, while posterior buttock pain usually tracks to the lumbosacral spine.</p>
+
+    <div class="cards two">
+      <div class="card"><span class="tag">Posterior / Gluteal · Most Common</span><h4>Lumbosacral spine &amp; sciatica</h4><p>The vast majority of patients reporting “hip pain” localize their pain unilaterally to the <strong>posterior gluteal musculature</strong> (Fig. 382-5) with radiation down the posterolateral aspect of the thigh, with or without associated low back pain. This presentation frequently results from degenerative arthritis of the lumbosacral spine or disks and commonly follows a dermatomal distribution with involvement of nerve roots between <strong>L4 and S1</strong>. <strong>Sciatica</strong> is caused by impingement of the L4, L5, or S1 nerve (i.e., from a herniated disk) and manifests as unilateral neuropathic pain extending from the gluteal region down the posterolateral leg to the foot.</p></div>
+      <div class="card"><span class="tag">Lateral</span><h4>Trochanteric bursitis / enthesitis</h4><p>Some individuals instead localize their “hip pain” laterally to the area overlying the trochanteric bursa. Because of the depth of this bursa, <strong>swelling and warmth are usually absent</strong>. Diagnosis of trochanteric bursitis or enthesitis can be confirmed by inducing <strong>point tenderness over the trochanteric bursa</strong>. Gluteal and trochanteric pain are common findings in fibromyalgia. Range of movement may be limited by pain.</p></div>
+      <div class="card"><span class="tag">Anterior / Groin</span><h4>“True” hip joint</h4><p>Pain from the “true” hip joint is less common and tends to be located <strong>anteriorly, over the inguinal ligament</strong>; may radiate medially to the groin; and is worsened by <strong>adduction or rotation</strong> of the hip.</p></div>
+      <div class="card"><span class="tag">Anterior Mimic</span><h4>Iliopsoas bursitis</h4><p>Uncommonly, iliopsoas bursitis may mimic true hip joint pain. Pain associated with iliopsoas bursitis is localized to the groin or anterior thigh and tends to worsen with <strong>hyperextension</strong> of the hip; many patients prefer to <strong>flex and externally rotate</strong> the hip to reduce the pain from a distended iliopsoas bursa.</p></div>
+    </div>
+
+    <figure class="fig" id="fig-382-5">
+      <img src="../assets/img/ch382/fig382-5.png" alt="Two side-by-side panels labeled &quot;Anterior&quot; and &quot;Posterior/lateral&quot; showing the lower torso, pelvis, and thighs with color-coded shaded pain regions and downward radiation arrows: Anterior marks enthesitis (anterior superior iliac crest), true hip pain/iliopsoas bursitis (printed &quot;Iliopsoasbursitis&quot; in the artwork), and meralgia paresthetica; Posterior/lateral marks sacroiliac pain, buttock pain referred from lumbosacral spine, trochanteric bursitis/enthesitis, ischiogluteal bursitis, and sciatica." width="981" height="648">
+      <figcaption><b>Figure 382-5</b> Origins of hip pain and dysesthesias. (Reproduced with permission from JJ Cush et al [eds], Evaluation of musculoskeletal complaints, in Rheumatology: Diagnosis and Therapeutics, 2nd ed. Philadelphia, Lippincott Williams &amp; Wilkins, 2005.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>First separate <strong>Anterior</strong> (left panel: true hip joint/iliopsoas bursitis radiating into the groin, enthesitis at the ASIS, and lateral-thigh meralgia paresthetica) from <strong>Posterior/lateral</strong> (right panel: sacroiliac pain, lumbosacral referred buttock pain, trochanteric bursitis/enthesitis, ischiogluteal bursitis, and downward-radiating sciatica).</p>
+      </aside>
+    </figure>
+
+    <div class="widget" id="w-regional-atlas">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Regional Localizer</span>
+        <h4>Anatomic Pain Localizer, Maneuvers &amp; Bedside Quiz</h4>
+      </div>
+      <div class="w-body">
+        <div class="w-choices" role="group" aria-label="Select anatomic region" style="margin-bottom:10px;">
+          <button type="button" data-region="hand" aria-pressed="true">Hand / Wrist</button>
+          <button type="button" data-region="shoulder" aria-pressed="false">Shoulder</button>
+          <button type="button" data-region="knee" aria-pressed="false">Knee</button>
+          <button type="button" data-region="hip" aria-pressed="false">Hip</button>
+        </div>
+        <div class="ra-zones" role="group" aria-label="Select specific anatomic zone" id="ra-zones"></div>
+        <div class="ra-grid">
+          <div>
+            <svg class="w-svg" id="ra-svg" viewBox="0 0 320 200" role="img" aria-label="Schematic regional pain localization map"></svg>
+          </div>
+          <div class="w-out" aria-live="polite">
+            <div class="w-big" id="ra-title">DIP Joints</div>
+            <span class="ra-meta">Key Associated Conditions</span>
+            <p class="w-note" id="ra-dx" style="margin:0 0 8px;"></p>
+            <span class="ra-meta">Exam / Maneuver Pearl</span>
+            <p class="w-note" id="ra-test" style="margin:0;"></p>
+          </div>
+        </div>
+
+        <div class="ra-case">
+          <span class="ra-meta" id="ra-case-tag">Regional Case Challenge 1 of 4</span>
+          <p class="w-note" id="ra-case-stem" style="font-size:14.5px; color:var(--ink); margin-bottom:8px;"></p>
+          <div class="w-choices" role="group" aria-label="Choose best diagnosis or maneuver" id="ra-case-opts"></div>
+          <div class="w-feedback" id="ra-case-fb" hidden aria-live="polite"></div>
+          <div style="margin-top:8px;"><button type="button" class="btn" id="ra-case-next">Next regional case</button></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="On a McMurray test, a painful click during inward rotation points to which meniscus—and why is the knee bulge sign ineffective for a massive effusion?">
+      <p>During McMurray testing (extending from 90° flexion while torquing the leg), a painful click with <strong>inward rotation</strong> indicates a <strong>lateral meniscus tear</strong>, whereas pain with <strong>outward rotation</strong> points to a <strong>medial meniscus tear</strong>. The bulge sign only detects <strong>small to moderate effusions (&lt;100 mL)</strong>; larger effusions distend the joint too tense to visibly milk fluid from one side to the other.</p>
+    </div>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 382 · Approach to Articular and Musculoskeletal Disorders">[
+        {"q": "What fraction of U.S. adults and outpatient visits involve musculoskeletal disorders?", "a": "One in three people (approximately 127 million) in the U.S., accounting for 15–25% of all outpatient visits; 54.4 million adults (22.7%) have physician-diagnosed arthritis."},
+        {"q": "Name the three urgent “red flag” musculoskeletal diagnoses that must be recognized promptly.", "a": "Septic arthritis, acute crystal-induced arthritis (e.g., gout), and fracture—each suspected by acute onset of monoarticular or focal pain. (Fig. 382-1 also lists vascular ischemia and carpal tunnel syndrome in the acute/focal/monoarticular box.)"},
+        {"q": "What four foundational questions characterize every musculoskeletal complaint?", "a": "(1) Articular or nonarticular, (2) inflammatory or noninflammatory, (3) acute or chronic, and (4) localized (monoarticular) or widespread (polyarticular)."},
+        {"q": "How does arthralgia differ from arthritis?", "a": "Arthralgia means joint pain without implying underlying articular pathology; arthritis implies pathology of articular structures (arthralgia may be a symptom of arthritis)."},
+        {"q": "Which range-of-motion finding separates articular from nonarticular (periarticular) pain?", "a": "Articular disorders limit both active and passive range of motion; nonarticular disorders tend to be painful on active, but not passive (or assisted), range of motion."},
+        {"q": "How does inflammatory morning stiffness differ from the noninflammatory “gel phenomenon”?", "a": "Inflammatory stiffness (e.g., RA, PMR) lasts hours and improves with activity; the noninflammatory gel phenomenon (e.g., OA) is brief (≤45 min) and the book states it is exacerbated by activity (see correction note: strictly, stiffness follows inactivity while OA pain worsens with activity)."},
+        {"q": "List the four cardinal signs of inflammation and four laboratory indicators mentioned in this chapter.", "a": "Cardinal signs: erythema, warmth, pain, or swelling. Laboratory evidence: elevated ESR or CRP, thrombocytosis, anemia of chronic disease, or hypoalbuminemia."},
+        {"q": "Which duration cut-off separates acute from chronic musculoskeletal disorders?", "a": "Acute is ≤6 weeks; chronic is >6 weeks."},
+        {"q": "Define monoarticular, oligoarticular (pauciarticular), and polyarticular joint counts.", "a": "Monoarticular: 1 joint; oligoarticular or pauciarticular: 2 or 3 joints; polyarticular: 4 or more joints."},
+        {"q": "How do chronic, additive, intermittent, and migratory arthropathies differ?", "a": "Chronic persists continuously (OA); additive accumulates new joints while keeping old ones (RA, psoriatic); intermittent flares with clear intervals (crystal, Lyme); migratory moves between joints (rheumatic fever, gonococcal, viral)."},
+        {"q": "Which common disorders are 10–100× more prevalent than SLE, scleroderma, polymyositis, or vasculitis?", "a": "Trauma/fracture, low back pain, overuse syndromes, fibromyalgia, repetitive strain (under 60), OA, crystal arthritis (gout/pseudogout), PMR, and osteoporotic fracture (over 60)."},
+        {"q": "Which racial predilections does the chapter highlight for PMR/GCA/GPA versus SLE/sarcoidosis?", "a": "PMR, giant cell arteritis, and granulomatosis with polyangiitis (GPA) commonly affect whites; sarcoidosis and SLE more commonly affect African Americans."},
+        {"q": "Which part of the spine is a notable exception to RA usually sparing the axial skeleton?", "a": "The cervical spine. (OA and axial spondyloarthritis commonly affect the rest of the spine.)"},
+        {"q": "Which six classic “trigger point” regions can be tender in fibromyalgia?", "a": "Epicondyles, trochanteric bursae, anserine bursae, and gluteal, trapezius, and supraspinatus muscles."},
+        {"q": "What percentage of adults >65 years report joint complaints, and how often are low-titer RF or ANA falsely positive?", "a": "58% of those >65 years have joint complaints; low-titer positive RF and ANA tests occur nonpathologically in up to 15% of elderly patients (and ESR rises with age)."},
+        {"q": "Which three rheumatic situations explicitly do NOT require hospital admission?", "a": "Widespread pain, serologic abnormalities, or the initiation of new therapies."},
+        {"q": "What is usually the true reason a patient with established autoimmune disease is admitted to hospital?", "a": "A comorbid or new medical problem (e.g., infection, thrombotic event, lymphoma) or a complication of drug therapy—usually not the autoimmune disorder itself."},
+        {"q": "Name the exact 28 joints included in the bedside tender/swollen joint count.", "a": "PIPs (10), MCPs (10), wrists (2), elbows (2), shoulders (2), and knees (2). (DIPs, hips, ankles, and MTPs are excluded.)"},
+        {"q": "How does palpation distinguish synovial effusion, synovial hypertrophy, and bony hypertrophy?", "a": "Synovial effusion is fluctuant; synovial hypertrophy shows grape-like compressibility; bony hypertrophy feels “firm as a nut.”"},
+        {"q": "Define subluxation versus dislocation (Table 382-3).", "a": "Subluxation: articulating surfaces incompletely approximate each other. Dislocation: articulating surfaces are displaced and not in contact."},
+        {"q": "How is motor strength graded on the 0–5 scale?", "a": "0 = no movement; 1 = trace/twitch; 2 = gravity eliminated; 3 = against gravity only; 4 = against gravity and resistance; 5 = normal strength."},
+        {"q": "Which hand deformities distinguish OA/psoriatic arthritis from RA?", "a": "Lateral or medial subluxations at the PIP/DIP joints suggest inflammatory OA or psoriatic arthritis; dorsal or ventral deformities (swan neck or boutonnière) are typical of RA."},
+        {"q": "What joint finding raises suspicion for hemochromatosis in the hand?", "a": "Degenerative changes (bony hypertrophy) at the 2nd and 3rd MCP joints with radiographic chondrocalcinosis or episodic inflammatory wrist arthritis."},
+        {"q": "Which two tendons are inflamed in de Quervain’s tenosynovitis, and which test elicits it?", "a": "Abductor pollicis longus and extensor pollicis brevis; diagnosed with Finkelstein’s test (the book describes thumb flexed inside a clenched fist with active ulnar wrist deviation—see correction note: strictly, that thumb-in-fist maneuver is Eichhoff’s test)."},
+        {"q": "Compare Durkan’s test and Tinel’s sign for carpal tunnel syndrome.", "a": "Durkan’s test applies 30 s of direct compression over the carpal tunnel; Tinel’s sign “thumps” the volar wrist over the median nerve. Both reproduce paresthesia in thumb, index, middle, and radial ring finger."},
+        {"q": "Compare the Neer test and the drop arm test for rotator cuff pathology.", "a": "Neer test: forced forward flexion with scapula stabilized reproduces pain before 180° (impingement). Drop arm test: passive abduction to 90° cannot be held or lowered slowly (supraspinatus tear)."},
+        {"q": "What effusion volume limit applies to the knee “bulge sign,” and what do McMurray inward vs outward clicks indicate?", "a": "Bulge sign detects small to moderate effusions (<100 mL). On McMurray testing, a painful click with inward rotation suggests a lateral meniscus tear; outward rotation suggests a medial meniscus tear."},
+        {"q": "How do anterior groin “true hip” pain, iliopsoas bursitis, trochanteric bursitis, and lumbosacral sciatica differ?", "a": "True hip: anterior/groin, worse with adduction or rotation. Iliopsoas bursitis: groin/anterior thigh, worse with hyperextension (better flexed/externally rotated). Trochanteric: lateral point tenderness without swelling. Sciatica: posterior gluteal pain radiating down posterolateral leg to foot (L4–S1)."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 382 · Approach to Articular and Musculoskeletal Disorders">[
+        {"q": "A 48-year-old runner presents with 10 days of right ankle pain. Active dorsiflexion hurts sharply, but passive examiner-assisted dorsiflexion is painless. There is focal tenderness posterior to the ankle joint without swelling or warmth. Which classification best fits?", "options": ["Acute noninflammatory nonarticular focal pain", "Acute inflammatory monoarthritis", "Chronic noninflammatory articular disease", "Acute inflammatory polyarthritis"], "answer": 0, "explain": "Duration ≤6 wk is acute; pain on active but not passive motion with focal tenderness remote from the capsule defines nonarticular (periarticular) pain (e.g., Achilles tendinitis); absence of erythema, warmth, or swelling is noninflammatory. Options B, C, and D misclassify passive motion, inflammation, chronology, or joint count (focal vs polyarticular)."},
+        {"q": "A 54-year-old woman has 5 months of bilateral hand stiffness lasting 2.5 hours every morning that improves once she begins working. Exam shows boggy swelling of MCPs, PIPs, and wrists, with an elevated CRP. Following Figure 382-1, which finding best predicts that RA is unlikely rather than likely?", "options": ["Involvement of both wrists", "Symmetric polyarthritis of PIP and MCP joints", "Sparing of PIP, MCP, and MTP joints", "Symptom duration exceeding 6 weeks"], "answer": 2, "explain": "In Figure 382-1, chronic (>6 wk) symmetric inflammatory polyarthritis involving PIP, MCP, or MTP joints leads to rheumatoid arthritis; if PIP, MCP, and MTP joints are spared, RA is unlikely and SLE, scleroderma, or polymyositis should be considered."},
+        {"q": "Which of the following symptom-evolution patterns matches acute rheumatic fever, gonococcal arthritis, or viral arthritis?", "options": ["Chronic persistent", "Migratory", "Additive", "Intermittent"], "answer": 1, "explain": "Migratory arthritis resolves in one joint while appearing in another—characteristic of rheumatic fever, gonococcal, or viral arthritis. Additive progression is typical of RA and psoriatic arthritis; intermittent flares match crystal or Lyme arthritis; chronic persistent matches OA."},
+        {"q": "A 66-year-old man receiving oncology immunotherapy develops new arthralgias, proximal myalgias, enthesitis, and worsening psoriasis. According to Table 382-2, which medication class is linked to all four conditions?", "options": ["Bisphosphonates", "DPP-4 inhibitors", "Thiazolidinediones", "Immune checkpoint inhibitors"], "answer": 3, "explain": "In Table 382-2, immune checkpoint inhibitors are listed under arthralgias, myalgias/myopathy, drug-induced dermatomyositis, drug-induced enthesitis, drug-induced lupus, and psoriasis. Bisphosphonates cause osteonecrosis/atypical fractures; DPP-4 inhibitors cause arthralgias; thiazolidinediones cause osteopenia."},
+        {"q": "Which of the following is a classic example of drug-induced systemic sclerosis (scleroderma) listed in Table 382-2?", "options": ["Bleomycin or vinyl chloride", "Hydralazine or procainamide", "Pyrazinamide or ethambutol", "Proton pump inhibitors or HCTZ"], "answer": 0, "explain": "Table 382-2 lists vinyl chloride, bleomycin, baricitinib, pentazocine, organic solvents, carbidopa, tryptophan, and rapeseed oil under systemic sclerosis. Hydralazine/procainamide cause drug-induced lupus; pyrazinamide/ethambutol trigger gout; PPIs/HCTZ trigger subacute lupus."},
+        {"q": "A 42-year-old woman presents with 9 months of widespread pain, fatigue, nonrestorative sleep, migraine, and irritable bowel syndrome. Joint exam shows no synovitis and normal labs, but focal tenderness over the trapezius, epicondyles, and trochanteric bursae. What is the main value of recognizing this disorder early?", "options": ["Immediate initiation of high-dose glucocorticoids", "Admission for inpatient arthrocentesis", "Averting needless investigation, therapy, and concern", "Empirical treatment with broad-spectrum antibiotics"], "answer": 2, "explain": "This classic presentation of fibromyalgia (pain amplification with paucity of exam/lab abnormalities) affects over 5 million Americans; early recognition avoids unnecessary testing, therapy, and patient concern (Fig. 382-2)."},
+        {"q": "A 79-year-old man has mild aching in both hands and knees and poor sleep. Laboratory testing sent elsewhere shows an ESR elevated for younger adults and a low-titer positive RF and ANA. How should the clinician interpret these labs?", "options": ["Diagnostic of concurrent RA and SLE requiring admission", "Potentially nonpathologic age-related changes seen in up to 15% of elderly patients", "Diagnostic proof of giant cell arteritis", "Conclusive evidence ruling out osteoarthritis"], "answer": 1, "explain": "ESR rises with age, and low-titer positive RF and ANA results occur nonpathologically in up to 15% of elderly patients. They cannot establish RA/SLE or GCA without compatible clinical findings and do not rule out OA."},
+        {"q": "Which of the following patients with rheumatic disease warrants hospital admission according to Chapter 382?", "options": ["A patient with established RA needing initiation of a new outpatient biologic therapy", "A patient with widespread chronic pain and normal joint exam", "A patient with an isolated low-titer positive ANA found on screening", "A patient with acute monoarticular inflammatory knee arthritis and suspected infection"], "answer": 3, "explain": "Acute monoarticular inflammatory arthritis is a “red flag” requiring arthrocentesis and often admission if infection is suspected. Chapter 382 explicitly states rheumatic patients need not be admitted for widespread pain, serologic abnormalities, or initiating new therapies."},
+        {"q": "When palpating a swollen knee, which finding indicates synovial hypertrophy rather than synovial effusion or bony hypertrophy?", "options": ["Grape-like compressibility", "Firm-as-a-nut hardness", "Fluctuant shifting bulge", "Focal periarticular swelling with defined borders over the tibial tubercle"], "answer": 0, "explain": "Synovial hypertrophy has grape-like compressibility. Synovial effusion is fluctuant (detected via bulge sign/ballottement), bony hypertrophy feels “firm as a nut,” and focal superficial swelling over the patella/tibial tubercle suggests bursitis."},
+        {"q": "A patient with hand pain exhibits degenerative bony hypertrophy specifically at the second and third MCP joints, along with episodic wrist arthritis. Which condition should be suspected?", "options": ["Primary osteoarthritis", "Rheumatoid arthritis", "Hemochromatosis", "de Quervain’s tenosynovitis"], "answer": 2, "explain": "Degenerative changes (bony hypertrophy) at the 2nd and 3rd MCP joints with chondrocalcinosis or episodic inflammatory wrist arthritis point specifically to hemochromatosis. Primary OA favors DIP, PIP, and 1st CMC joints; RA produces synovial hypertrophy rather than bony hypertrophy."},
+        {"q": "A 56-year-old woman has tingling in her thumb, index, middle, and radial half of her ring finger. The examiner compresses directly over the volar carpal tunnel for 30 seconds to reproduce the paresthesia. Which maneuver is this, and what caveat applies?", "options": ["Finkelstein’s test; excludes tendon rupture", "Durkan’s test; low sensitivity and moderate specificity may necessitate NCV confirmation", "Tinel’s sign; 100% specific for median neuropathy", "McMurray test; rules out amyloidosis"], "answer": 1, "explain": "Thirty seconds of direct compression over the carpal tunnel is Durkan’s test (whereas “thumping” the volar wrist is Tinel’s sign). Both have low sensitivity and moderate specificity, so nerve conduction velocity (NCV) testing may be needed to confirm."},
+        {"q": "A 68-year-old man has lateral deltoid night pain and painful active shoulder abduction, yet full painless passive abduction. When his arm is passively abducted to 90°, he cannot hold it up or lower it slowly. Which structure is most likely torn, and what confirms the diagnosis?", "options": ["Supraspinatus tendon; MRI or ultrasound", "Acromioclavicular joint; serum ESR", "Glenohumeral joint; chest CT for Pancoast tumor", "Bicipital tendon; nerve conduction velocity"], "answer": 0, "explain": "This is a positive drop arm test indicating rotator cuff tear—most commonly the supraspinatus tendon—best confirmed by MRI or ultrasound. Active-only pain excludes isolated glenohumeral arthritis (pain in all planes)."},
+        {"q": "A 32-year-old basketball player develops acute knee swelling after trauma, and synovial aspiration reveals grossly bloody fluid. On partial flexion with the foot stabilized, the tibia shifts abnormally posteriorly relative to the femur. Which injury is most likely?", "options": ["Anterior cruciate ligament tear", "Lateral meniscus tear", "Posterior cruciate ligament tear", "Pes anserine bursitis"], "answer": 2, "explain": "Grossly bloody effusion after acute trauma points to cruciate ligament injury. Posterior displacement of the tibia on the drawer test indicates posterior cruciate ligament damage, whereas anterior movement indicates ACL damage."},
+        {"q": "A 60-year-old woman describes “hip pain” strictly in the anterior groin over the inguinal ligament that worsens with hip hyperextension and eases when she flexes and externally rotates the hip. Which diagnosis best explains her pain?", "options": ["Sciatica from L5 nerve-root compression", "Trochanteric bursitis", "Meralgia paresthetica", "Iliopsoas bursitis"], "answer": 3, "explain": "Iliopsoas bursitis mimics true anterior hip-joint pain (groin/anterior thigh), worsens with hyperextension, and improves with flexion and external rotation. Sciatica radiates posteriorly down the leg to the foot; trochanteric bursitis causes lateral point tenderness; meralgia paresthetica affects the anterolateral thigh."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

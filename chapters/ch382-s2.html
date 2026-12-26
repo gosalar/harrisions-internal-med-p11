@@ -1,0 +1,917 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 382 · TELEHEALTH EVALUATION — Part 11</title>
+<meta name="description" content="Structured approach to televideo musculoskeletal examination, targeted laboratory and synovial fluid testing, ANA pattern interpretation, and musculoskeletal diagnostic imaging.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch382-s2.js"></script>
+<style>
+#w-televideo-exam .w-actions,
+#w-ana-serology .w-actions,
+#w-synovial-lab .w-actions,
+#w-imaging-selector .w-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+#w-televideo-exam .w-note,
+#w-ana-serology .w-note,
+#w-synovial-lab .w-note,
+#w-imaging-selector .w-note {
+  margin: 10px 0 6px;
+}
+#w-televideo-exam .w-out,
+#w-ana-serology .w-out,
+#w-synovial-lab .w-out,
+#w-imaging-selector .w-out {
+  margin-top: 12px;
+}
+#w-ana-serology .ana-list {
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 8px;
+}
+#w-ana-serology .ana-item {
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+  padding: 8px 10px;
+}
+#w-ana-serology .ana-item strong {
+  display: block;
+  color: var(--ink);
+}
+#w-ana-serology .ana-item span {
+  font-size: 0.93rem;
+  color: var(--ink-soft);
+}
+#w-ana-serology .ana-tag,
+#w-imaging-selector .img-meta {
+  display: inline-block;
+  margin: 4px 0 8px;
+  padding: 2px 7px;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border: 1px solid var(--line-strong);
+  background: var(--surface-2);
+  color: var(--ink);
+}
+#w-synovial-lab #syn-svg rect {
+  transition: fill 0.16s ease, stroke 0.16s ease, stroke-width 0.16s ease;
+}
+#w-synovial-lab #syn-svg text {
+  fill: var(--ink);
+  font-family: var(--font-body);
+}
+#w-synovial-lab #syn-svg .syn-active {
+  fill: var(--accent-soft);
+  stroke: var(--accent);
+  stroke-width: 2.6;
+}
+#w-synovial-lab #syn-svg .syn-end-ok {
+  fill: var(--good-soft);
+  stroke: var(--good);
+  stroke-width: 2.8;
+}
+#w-synovial-lab #syn-svg .syn-end-warn {
+  fill: var(--warn-soft);
+  stroke: var(--warn);
+  stroke-width: 2.8;
+}
+#w-synovial-lab #syn-svg .syn-end-bad {
+  fill: var(--bad-soft);
+  stroke: var(--bad);
+  stroke-width: 2.8;
+}
+#w-imaging-selector .w-select {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  font-size: 16px;
+}
+#w-imaging-selector .img-detail {
+  margin: 8px 0 0;
+  padding-left: 18px;
+}
+#w-imaging-selector .img-detail li {
+  margin-bottom: 4px;
+}
+</style>
+</head>
+<body data-root=".." data-ch="382" data-section="ch382-s2">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 382</span>
+      <span class="sep">/</span>
+      <span>Page 2 of 2</span>
+    </p>
+    <h1>TELEHEALTH EVALUATION</h1>
+    <div class="folio-meta">
+      <span>Approach to Articular and Musculoskeletal Disorders</span>
+      <span>John J. Cush</span>
+      <span>25 min read</span>
+      <span>3 figures</span>
+      <span>2 tables</span>
+    </div>
+    <p class="folio-lede">Most musculoskeletal disorders can be diagnosed at the bedside—or by structured televideo observation—before ordering a single test. Mastering when to deploy acute-phase reactants, serologies, synovial fluid aspiration, and targeted imaging prevents false-positive workups while catching septic arthritis, osteonecrosis, and systemic inflammation early.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Perform a five-domain televideo musculoskeletal examination and recognize prerequisites that disqualify telephone-only visits.</li>
+        <li>Select targeted laboratory tests based on clinical pretest probability rather than indiscriminate screening batteries.</li>
+        <li>Interpret acute-phase reactants, serum uric acid levels, rheumatoid factor, anti-CCP, and ANA immunofluorescence patterns (Table 382-4).</li>
+        <li>Classify synovial fluid using appearance, viscosity, WBC count, PMN percentage, polarized microscopy, and the Figure 382-6 algorithm.</li>
+        <li>Choose the optimal musculoskeletal imaging modality—balancing indications, radiation, soft-tissue detail, and relative cost (Table 382-5).</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>Televideo musculoskeletal visits keep the same history as clinic care but shift the exam to functional observation, self-exam, and contralateral comparison; telephone-only assessments do not qualify.</li>
+        <li>Nearly 50% of patients with active SLE or RA have normal ESR and CRP, and up to 50% of acute gout attacks have normal serum uric acid.</li>
+        <li>Positive RF and ANA tests occur in 4–5% of healthy adults, so serologies carry poor predictive value when pretest probability is low.</li>
+        <li>Acute monoarthritis mandates immediate synovial fluid analysis (appearance, viscosity, cell count, crystals, and Gram stain/culture when infection is suspected); crystal and septic arthritis can coexist.</li>
+        <li>Early plain radiographs rarely diagnose acute arthritis; ultrasound, CT, DECT, FDG-PET/CT, and MRI each fill distinct diagnostic niches by tissue target and cost.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="telehealth-evaluation" data-toc="Telehealth Exam">
+    <h2>Telehealth Evaluation</h2>
+    <p>Telemedicine has grown significantly in recent years as a means of remote patient assessment and clinical care. Patients evaluated by telemedicine should undergo the same medical history and inquiry as a routine clinic evaluation, but the visit shifts the examination toward functional observation, range of motion, patient self-examination, and contralateral comparison.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Where Telemedicine Excels</h4>
+        <ul>
+          <li>Engagement of patients via electronic telecommunication allows for virtual patient evaluations with a time, cost, and convenience advantage.</li>
+          <li>Requires quality audio and video connections.</li>
+          <li>Appropriate for patient education, monitoring, and routine disease assessments.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Key Limits &amp; Exclusion</h4>
+        <ul>
+          <li>Can be a disadvantage for the elderly or technologically disadvantaged populations.</li>
+          <li>Will differ from a routine clinic evaluation in the scope of examination and maneuvers.</li>
+          <li><strong>Telephone-only assessments do not qualify as telehealth visits.</strong></li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Structure of the Virtual Exam</p>
+      <p>The virtual (televideo) musculoskeletal examination may be appropriate and effective in many, with a reliance on functional observation, range of motion, patient self-examination, and contralateral comparison.</p>
+    </aside>
+
+    <h3>Five Core Televideo Maneuvers</h3>
+    <p>Specifically, the televideo exam should assess the following:</p>
+    <ol class="steps">
+      <li><b>Patient gait</b>To assess lower extremity abnormalities.</li>
+      <li><b>Rising from a seated position</b>To assess for weakness.</li>
+      <li><b>Cervical range of motion</b>Flexion, extension, and lateral bending.</li>
+      <li><b>Upper extremity assessment by contralateral comparison</b>For example, “praying hands,” “make a fist,” “flex wrists,” and “hands on ears, elbows out” to assess shoulder range of motion.</li>
+      <li><b>Side-by-side inspection of lower joints</b>Side-by-side inspection of knees, ankles, and feet.</li>
+    </ol>
+
+    <aside class="callout note">
+      <p class="callout-title">Prerequisites for a Valid Televideo Visit</p>
+      <p>Telehealth evaluations are contingent on clinical experience, knowledge of and familiarity with the patient, and training the patient on the use of technology and goals and limits of a televideo visit.</p>
+    </aside>
+
+    <div class="widget" id="w-televideo-exam">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Checklist</span>
+        <h4>Televideo Musculoskeletal Exam &amp; Readiness Check</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Verify visit format and check off each prerequisite and exam maneuver to assess completeness for a virtual rheumatology encounter.</p>
+        <div class="w-grid">
+          <div>
+            <p class="w-note"><strong>Connection format:</strong></p>
+            <div class="w-choices" role="group" aria-label="Visit connection format">
+              <button type="button" data-conn="video" aria-pressed="true">Quality audio + video</button>
+              <button type="button" data-conn="phone" aria-pressed="false">Telephone only</button>
+            </div>
+            <p class="w-note"><strong>Readiness prerequisites:</strong></p>
+            <label class="w-check"><input type="checkbox" data-tv="pre" value="experience"><span>Clinical experience &amp; familiarity with the patient</span></label>
+            <label class="w-check"><input type="checkbox" data-tv="pre" value="training"><span>Patient trained on technology, goals, and limits</span></label>
+            <p class="w-note"><strong>5 televideo maneuvers:</strong></p>
+            <label class="w-check"><input type="checkbox" data-tv="exam" value="gait"><span>1. Gait observed (lower extremity abnormalities)</span></label>
+            <label class="w-check"><input type="checkbox" data-tv="exam" value="chair"><span>2. Rising from a seated position (weakness)</span></label>
+            <label class="w-check"><input type="checkbox" data-tv="exam" value="cervical"><span>3. Cervical ROM (flexion, extension, lateral bending)</span></label>
+            <label class="w-check"><input type="checkbox" data-tv="exam" value="upper"><span>4. Upper extremity contralateral comparison (“praying hands,” “make a fist,” “flex wrists,” “hands on ears, elbows out”)</span></label>
+            <label class="w-check"><input type="checkbox" data-tv="exam" value="lower"><span>5. Side-by-side inspection of knees, ankles, and feet</span></label>
+            <div class="w-actions">
+              <button type="button" class="btn" id="tv-all">Check all</button>
+              <button type="button" class="btn" id="tv-reset">Reset</button>
+            </div>
+          </div>
+          <div class="w-out" aria-live="polite">
+            <div class="w-big" id="tv-status">0 / 5 maneuvers · Not yet ready</div>
+            <div class="meter"><i id="tv-bar" style="width:0%"></i></div>
+            <div class="w-feedback" id="tv-feedback">Toggle prerequisites and the five televideo maneuvers to evaluate readiness.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A clinic patient with stable knee pain asks to complete a follow-up visit by audio-only phone call because they have trouble opening the video link. Does that satisfy a telehealth evaluation, and what equity pitfall does this highlight?">
+      <p><strong>No.</strong> Telephone-only assessments do not qualify as telehealth visits—telemedicine requires quality audio and video connections to perform functional observation, range of motion, self-examination, and contralateral comparison. This case also highlights that virtual care can disadvantage the elderly or technologically disadvantaged populations who need training on technology or an in-person clinic visit.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="laboratory-investigations" data-toc="Laboratory Tests">
+    <h2>Laboratory Investigations</h2>
+    <p>Most musculoskeletal disorders can be logically diagnosed by a complete history and physical examination. An additional objective of the initial encounter is to determine whether additional investigations or immediate therapy is required.</p>
+
+    <h3>When to Order Labs &amp; Acute-Phase Reactants</h3>
+    <p>Laboratory evaluation is indicated with:</p>
+    <ol class="steps">
+      <li><b>Monoarticular presentations</b>Focused diagnostic evaluation for single-joint involvement.</li>
+      <li><b>Traumatic or inflammatory conditions</b>Targeted workup guided by the clinical features and suspected pathologic process.</li>
+      <li><b>The presence of neurologic findings</b>Evaluation dictated by the suspected pathologic process.</li>
+      <li><b>Systemic manifestations</b>Additional testing when features extend beyond localized joint complaints.</li>
+      <li><b>Chronic symptoms (&gt;6 weeks)</b>And a lack of response to symptomatic measures.</li>
+    </ol>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Screening Batteries</p>
+      <p>The extent and nature of the additional investigation should be dictated by the clinical features and suspected pathologic process. Laboratory tests should be used to confirm a specific clinical diagnosis and not be used to screen or evaluate patients with vague rheumatic complaints. Indiscriminate use of broad batteries of diagnostic tests and radiographic procedures is rarely a useful or cost-effective means to establish a diagnosis.</p>
+    </aside>
+
+    <p>Besides a complete blood count, including a white blood cell (WBC) and differential count, the routine evaluation should include a determination of an <dfn data-tip="Inexpensive markers such as ESR and CRP that help discriminate inflammatory from noninflammatory disorders.">acute-phase reactant</dfn> such as the ESR or CRP, which can be useful in discriminating inflammatory from noninflammatory disorders.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Causes of ESR / CRP Elevation</h4>
+        <ul>
+          <li>Both are inexpensive, easily obtained, and may be elevated with infection, inflammation, autoimmune disorders, neoplasia, pregnancy, renal insufficiency, advanced age, or hyperlipidemia.</li>
+          <li><strong>Extreme elevation</strong> of the acute-phase reactants (CRP, ESR) is seldom seen without evidence of serious illness (e.g., sepsis, pleuropericarditis, PMR, giant cell arteritis, Still’s disease).</li>
+        </ul>
+      </div>
+      <div>
+        <h4>The False-Negative Paradox</h4>
+        <ul>
+          <li>Conversely, not all active, inflammatory or autoimmune conditions will have an elevated ESR or CRP.</li>
+          <li>In active SLE and RA patients, <strong>nearly 50%</strong> will have normal ESR and CRP results.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient with active RA or SLE has normal ESR and CRP results. Does this rule out active inflammation—and conversely, which serious illnesses should come to mind when ESR or CRP is extremely elevated?">
+      <p><strong>No, normal ESR and CRP do not rule out active disease:</strong> nearly 50% of patients with active SLE or RA have normal results. Conversely, extreme elevation of acute-phase reactants is seldom seen without evidence of serious illness—such as sepsis, pleuropericarditis, PMR, giant cell arteritis, or Still’s disease.</p>
+    </div>
+
+    <h3>Serum Uric Acid &amp; Gout Monitoring</h3>
+    <p>Serum uric acid determinations are useful in the diagnosis of gout and in monitoring the response to urate-lowering therapy. Uric acid, the product of purine metabolism, is primarily excreted in the urine. Lower values seen in women are caused by the uricosuric effects of estrogen. Although hyperuricemia is associated with an increased incidence of gout and nephrolithiasis, levels may not correlate with the severity of disease.</p>
+
+    <div class="stats" aria-label="Serum and urinary uric acid reference values and targets">
+      <div class="stat"><span class="n">238–516 μmol/L</span><span class="l">Men (4.0–8.6 mg/dL)</span></div>
+      <div class="stat"><span class="n">178–351 μmol/L</span><span class="l">Women (3.0–5.9 mg/dL)</span></div>
+      <div class="stat"><span class="n">&lt;750 mg / 24 h</span><span class="l">Normal urinary uric acid</span></div>
+      <div class="stat"><span class="n">&lt;6 mg/dL</span><span class="l">Target (&lt;5 mg/dL if tophi)</span></div>
+    </div>
+
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Inborn Errors</span>
+        <h4>Metabolic Overproduction</h4>
+        <p>Uric acid levels (and the risk of gout) may be increased by inborn errors of metabolism (Lesch-Nyhan syndrome).</p>
+      </div>
+      <div class="card">
+        <span class="tag">Disease States</span>
+        <h4>Secondary Hyperuricemia</h4>
+        <p>Renal insufficiency, myeloproliferative disease, and psoriasis can elevate serum uric acid levels and gout risk.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Drugs &amp; Exposures</span>
+        <h4>Iatrogenic Triggers</h4>
+        <p>Alcohol, cytotoxic therapy, and thiazides may raise uric acid levels and risk of gout.</p>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Acute Gout vs. Urate Monitoring</p>
+      <p>Although nearly all patients with gout will demonstrate hyperuricemia at some time during their illness, <strong>up to 50% of patients will have normal serum uric acid levels during an acute gouty attack.</strong> Monitoring serum uric acid is useful in assessing the response to urate-lowering therapy or chemotherapy, with the target goal being a serum urate &lt;6 mg/dL (&lt;5 mg/dL if tophi are present).</p>
+    </aside>
+
+    <div class="reveal" data-q="A patient presents with acute podagra and a serum uric acid of 5.4 mg/dL. Does this exclude gout—and if they later start urate-lowering therapy for tophaceous gout, what serum urate goal applies?">
+      <p><strong>No, it does not exclude gout.</strong> Up to 50% of patients have normal serum uric acid levels during an acute gouty attack (even though nearly all show hyperuricemia at some point in their illness). On urate-lowering therapy, the standard target is &lt;6 mg/dL—and <strong>&lt;5 mg/dL if tophi are present</strong>.</p>
+    </div>
+
+    <h3>Serologic Tests &amp; ANA Patterns</h3>
+    <p>Serologic tests for <dfn data-tip="IgM autoantibodies directed against the Fc portion of IgG; found in 80% of RA patients.">RF</dfn>, cyclic anti-citrullinated peptide (<dfn data-tip="Autoantibodies more specific than RF for rheumatoid arthritis; comparable sensitivity.">CCP or ACPA</dfn>) antibodies, ANAs, complement levels, Lyme and antineutrophil cytoplasmic antibodies (ANCAs), or antistreptolysin O (ASO) titer should be carried out only when there is sufficient clinical evidence to suggest a specific diagnosis. These have poor predictive value when used for screening, particularly when the pretest probability is low. There is little value to repeated or serial serologic testing.</p>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Population Prevalence vs. Screening Positivity</p>
+      <p>Although <strong>4–5%</strong> of a healthy population will have positive tests for RF and ANAs, only <strong>1%</strong> and <strong>&lt;0.4%</strong> of the population will have RA or SLE, respectively.</p>
+    </aside>
+
+    <div class="compare">
+      <div>
+        <h4>Rheumatoid Factor (IgM RF)</h4>
+        <ul>
+          <li>IgM RF (autoantibodies against the Fc portion of IgG) is found in <strong>80%</strong> of patients with RA.</li>
+          <li>Moderately specific: may also be seen in low titers in chronic infections (tuberculosis, leprosy, hepatitis); other autoimmune diseases (SLE, Sjögren’s syndrome); and chronic pulmonary, hepatic, or renal disease.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Anti-CCP (ACPA) + Dual Testing</h4>
+        <ul>
+          <li>When considering RA, both serum RF and anti-CCP antibodies should be obtained, as these are complementary.</li>
+          <li>Both are comparably sensitive, but <strong>CCP antibodies are more specific than RF</strong>.</li>
+          <li>In RA, high titers of anti-CCP or RF antibodies, or double positivity, may indicate a greater risk for more severe, erosive polyarthritis.</li>
+        </ul>
+      </div>
+    </div>
+
+    <p>ANAs are found in nearly all patients with SLE and may also be seen in patients with other autoimmune diseases (polymyositis, systemic sclerosis, antiphospholipid syndrome, Sjögren’s syndrome), drug-induced lupus (Table 382-2), chronic thyroid, liver, or renal disorders, and advanced age. The ANA test is very sensitive but poorly specific for lupus, as only 1–2% of all positive results will be caused by lupus alone.</p>
+
+    <div class="stats" aria-label="Positive ANA prevalence by population group">
+      <div class="stat"><span class="n">5%</span><span class="l">Adults with positive ANA</span></div>
+      <div class="stat"><span class="n">up to 15%</span><span class="l">Elderly or chronically ill</span></div>
+      <div class="stat"><span class="n">up to 80%</span><span class="l">Patients with thyroid disease</span></div>
+      <div class="stat"><span class="n">1–2%</span><span class="l">Positive ANAs due to lupus alone</span></div>
+    </div>
+
+    <p>The interpretation of a positive ANA test may depend on the magnitude of the titer and the pattern observed by immunofluorescence microscopy (Table 382-4). Diffuse and speckled patterns are least specific, whereas a peripheral, or rim, pattern (related to autoantibodies against double-strand [native] DNA) is highly specific and suggestive of lupus. Centromeric patterns are seen in patients with limited cutaneous systemic sclerosis (calcinosis, Raynaud’s phenomenon, esophageal involvement, sclerodactyly, telangiectasia [CREST] syndrome), primary biliary sclerosis, Sjögren’s syndrome, or thyroiditis, and nucleolar patterns may be seen in patients with diffuse cutaneous systemic sclerosis or inflammatory myositis. More detailed serologic autoantibody profiling may be appropriate when specific autoimmune disorders (Sjögren’s, dermatomyositis, systemic sclerosis) are diagnosed, but should not be employed as screening tests.</p>
+
+    <div class="widget" id="w-ana-serology">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Serology</span>
+        <h4>ANA Prevalence Context &amp; Pattern Matcher</h4>
+      </div>
+      <div class="w-body">
+        <div class="w-choices" role="group" aria-label="Serology lab view">
+          <button type="button" data-view="patterns" aria-pressed="true">ANA Patterns (Table 382-4)</button>
+          <button type="button" data-view="prevalence" aria-pressed="false">False-Positive Rates</button>
+        </div>
+        <div id="ana-view-patterns">
+          <p class="w-note">Select an immunofluorescence pattern to inspect its antigens and clinical correlates from Table 382-4:</p>
+          <div class="w-choices" role="group" aria-label="ANA immunofluorescence patterns">
+            <button type="button" data-pat="diffuse" aria-pressed="true">Diffuse</button>
+            <button type="button" data-pat="peripheral" aria-pressed="false">Peripheral (rim)</button>
+            <button type="button" data-pat="speckled" aria-pressed="false">Speckled</button>
+            <button type="button" data-pat="nucleolar" aria-pressed="false">Nucleolar</button>
+            <button type="button" data-pat="centromere" aria-pressed="false">Centromere</button>
+          </div>
+          <div class="w-out" id="ana-pat-out" aria-live="polite"></div>
+        </div>
+        <div id="ana-view-prevalence" hidden>
+          <p class="w-note">Comparison of book-reported positive test rates versus actual disease prevalence (showing why low-pretest-probability screening produces false positives):</p>
+          <div id="ana-bars" class="hbars" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+    <div class="table-block" id="table-382-4">
+      <p class="table-cap"><span class="t-label">Table 382-4</span><span class="t-title">Antinuclear Antibody (ANA) Patterns and Clinical Associations</span></p>
+      <table class="data">
+      <thead>
+      <tr>
+      <th>ANA PATTERN</th>
+      <th>ANTIGEN IDENTIFIED</th>
+      <th>CLINICAL CORRELATE</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td rowspan="2">Diffuse</td>
+      <td>Deoxyribonucleoprotein</td>
+      <td>Nonspecific</td>
+      </tr>
+      <tr>
+      <td>Histones</td>
+      <td>Drug-induced lupus, lupus</td>
+      </tr>
+      <tr>
+      <td>Peripheral (rim)</td>
+      <td>ds-DNA</td>
+      <td>50% of SLE (specific)</td>
+      </tr>
+      <tr>
+      <td rowspan="6">Speckled</td>
+      <td>U1-RNP</td>
+      <td>&gt;90% of MCTD</td>
+      </tr>
+      <tr>
+      <td>Sm</td>
+      <td>30% of SLE (specific)</td>
+      </tr>
+      <tr>
+      <td>Ro (SS-A)</td>
+      <td>Sjögren’s 60%, SCLE, neonatal lupus, ANA (–) lupus</td>
+      </tr>
+      <tr>
+      <td>La (SS-B)</td>
+      <td>50% of Sjögren’s, 15% lupus</td>
+      </tr>
+      <tr>
+      <td>Scl-70 (topoisomerase I)</td>
+      <td>40% of diffuse cutaneous systemic sclerosis</td>
+      </tr>
+      <tr>
+      <td>Jo-1 (histidyl t-RNA synthetase)</td>
+      <td>PM with pneumonitis + arthritis</td>
+      </tr>
+      <tr>
+      <td>Nucleolar</td>
+      <td>RNA polymerase I, others</td>
+      <td>40% of PSS</td>
+      </tr>
+      <tr>
+      <td>Centromere</td>
+      <td>Kinetochore</td>
+      <td>75% CREST (limited cutaneous systemic sclerosis), PBC, Sjögren’s, thyroiditis</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note">Abbreviations: CREST, calcinosis, <i>Raynaud’s phenomenon</i>, esophageal involvement, sclerodactyly, and telangiectasia; MCTD, mixed connective tissue disease; PBC, primary biliary cirrhosis; PSS, progressive systemic sclerosis; SCLE, subacute cutaneous lupus erythematosus; SLE, systemic lupus erythematosus.</p>
+    </div>
+
+    <aside class="beyond" data-kind="correction" data-date="2015-11" data-label="Correction · 2015">
+      <p>The prose prints <span class="book-as-printed">primary biliary sclerosis</span> and the Table 382-4 footnote prints <span class="book-as-printed">primary biliary cirrhosis</span>; since 2015, international hepatology consensus has renamed PBC <strong>primary biliary cholangitis</strong> while retaining the abbreviation PBC.</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4679751/">Beuers et al., Am J Gastroenterol, 2015</a>
+    </aside>
+
+    <aside class="beyond" data-kind="correction" data-date="2019-07" data-label="Correction · 2019">
+      <p>Table 382-4 lists <span class="book-as-printed">Jo-1 (histidyl t-RNA synthetase)</span> under the general <span class="book-as-printed">Speckled</span> ANA pattern; under the International Consensus on ANA Patterns (ICAP), anti-Jo-1 is classified as a <strong>cytoplasmic</strong> fine speckled HEp-2 IIFA pattern (<strong>AC-20</strong>), and antibodies to Jo-1 may be undetected on standard HEp-2 screening.</p>
+      <a class="source" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6585284/">Damoiseaux et al., Ann Rheum Dis, 2019</a>
+    </aside>
+
+    <div class="reveal" data-q="Using Table 382-4, contrast the ANA pattern and target antigen expected in drug-induced lupus versus CREST (limited cutaneous systemic sclerosis).">
+      <p><strong>Drug-induced lupus:</strong> diffuse pattern directed against <strong>histones</strong>. <strong>CREST (limited cutaneous systemic sclerosis):</strong> centromere pattern directed against <strong>kinetochore</strong> (seen in 75% of CREST, plus PBC, Sjögren’s, and thyroiditis).</p>
+    </div>
+    <h3>Synovial Fluid Aspiration &amp; Analysis</h3>
+    <p>Aspiration and analysis of synovial fluid are always indicated in acute monoarthritis or when an infectious or crystal-induced arthropathy is suspected. Synovial fluid may distinguish between noninflammatory and inflammatory processes by analysis of the appearance, viscosity, and cell count. An algorithm for synovial fluid aspiration and analysis is shown in Fig. 382-6. Synovial fluid should be analyzed immediately for appearance, viscosity, and cell count.</p>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Tests Without Diagnostic Value</p>
+      <p>Tests for synovial fluid glucose, protein, lactate dehydrogenase, lactic acid, or autoantibodies are <strong>not recommended</strong> as they have no diagnostic value.</p>
+    </aside>
+
+    <div class="tabs">
+      <div class="tab" data-label="Normal / Noninflammatory">
+        <ul>
+          <li><strong>Normal synovial fluid:</strong> clear or a pale straw color and viscous, primarily because of the high levels of hyaluronate.</li>
+          <li><strong>Noninflammatory fluid:</strong> clear, viscous, and amber-colored, with a WBC count of <strong>&lt;2000/μL</strong> and a predominance of mononuclear cells.</li>
+          <li><strong>Viscosity (“string sign”):</strong> assessed by expressing fluid from the syringe one drop at a time. Normally, there is a stringing effect, with a long tail behind each synovial drop. Effusions caused by OA or trauma will have normal viscosity or “string sign.”</li>
+        </ul>
+      </div>
+      <div class="tab" data-label="Inflammatory">
+        <ul>
+          <li><strong>Appearance &amp; cells:</strong> turbid and yellow, with an increased WBC count (<strong>2000–50,000/μL</strong>) and a polymorphonuclear leukocyte predominance.</li>
+          <li><strong>Viscosity:</strong> reduced viscosity (no stringing), diminished hyaluronate, and little or no tail following each drop of synovial fluid.</li>
+          <li><strong>Typical causes:</strong> RA, gout, and other inflammatory arthritides.</li>
+        </ul>
+      </div>
+      <div class="tab" data-label="Septic">
+        <ul>
+          <li><strong>Appearance &amp; cells:</strong> opaque and purulent, with a WBC count usually <strong>&gt;50,000/μL</strong>, a predominance of polymorphonuclear leukocytes (<strong>&gt;75%</strong>), and low viscosity.</li>
+          <li><strong>Caution:</strong> such effusions are typical of septic arthritis but may also occur with RA or gout.</li>
+        </ul>
+      </div>
+      <div class="tab" data-label="Hemorrhagic">
+        <ul>
+          <li><strong>Hemarthrosis causes:</strong> hemorrhagic synovial fluid (hemarthrosis) may be seen with trauma (ligament or cartilage tears), osteochondral fracture, neuropathic arthritis, or coagulopathy.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="compare">
+      <div>
+        <h4>Monosodium Urate (Gout)</h4>
+        <ul>
+          <li>Seen by polarized microscopy.</li>
+          <li><strong>Long, needle-shaped</strong>.</li>
+          <li><strong>Negatively birefringent</strong>.</li>
+          <li>Usually <strong>intracellular</strong>.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Calcium Pyrophosphate Dihydrate (Pseudogout)</h4>
+        <ul>
+          <li>Seen in chondrocalcinosis and pseudogout by polarized microscopy.</li>
+          <li>Usually <strong>short, rhomboid-shaped</strong>.</li>
+          <li><strong>Positively birefringent</strong>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Microbiology &amp; Coexisting Disease</p>
+      <ul>
+        <li>Whenever infection is suspected, synovial fluid should be Gram stained and cultured and tested by metagenomic sequencing, when appropriate.</li>
+        <li>If gonococcal arthritis is suspected, nucleic acid amplification tests should be used to detect either <i>Chlamydia trachomatis</i> or <i>N. gonorrhoeae</i> infection.</li>
+        <li>Synovial fluid from patients with chronic monoarthritis should also be cultured for <i>M. tuberculosis</i> and fungi.</li>
+        <li><strong>Last, it should be noted that crystal-induced arthritis and septic arthritis occasionally occur together in the same joint.</strong></li>
+      </ul>
+    </aside>
+
+    <div class="widget" id="w-synovial-lab">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Algorithm</span>
+        <h4>Synovial Fluid Bench Analyzer (Fig. 382-6 Pathway)</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Enter fluid findings to trace the Figure 382-6 decision tree and see expected appearance, viscosity, and mandatory microbiology steps.</p>
+        <div class="w-grid">
+          <div>
+            <p class="w-note"><strong>1. Is the effusion hemorrhagic?</strong></p>
+            <div class="w-choices" role="group" aria-label="Hemorrhagic effusion">
+              <button type="button" data-hem="no" aria-pressed="true">No</button>
+              <button type="button" data-hem="yes" aria-pressed="false">Yes</button>
+            </div>
+            <div id="syn-controls-nonhem">
+              <div class="w-row">
+                <label for="syn-wbc">2. Synovial WBC count (/μL)</label>
+                <output id="syn-wbc-out" for="syn-wbc">12,000 /μL</output>
+                <input id="syn-wbc" type="range" min="0" max="100000" step="1000" value="12000">
+              </div>
+              <p class="w-note"><strong>3. Are % PMNs &gt;75%?</strong></p>
+              <div class="w-choices" role="group" aria-label="PMN percentage">
+                <button type="button" data-pmn="no" aria-pressed="false">No (≤75%)</button>
+                <button type="button" data-pmn="yes" aria-pressed="true">Yes (&gt;75%)</button>
+              </div>
+              <p class="w-note"><strong>4. Polarized microscopy crystals:</strong></p>
+              <div class="w-choices" role="group" aria-label="Crystal microscopy">
+                <button type="button" data-crys="none" aria-pressed="true">None seen</button>
+                <button type="button" data-crys="msu" aria-pressed="false">Neg. birefringent needles</button>
+                <button type="button" data-crys="cppd" aria-pressed="false">Pos. birefringent rhomboids</button>
+              </div>
+            </div>
+            <div class="w-out" aria-live="polite">
+              <div class="w-big" id="syn-verdict">Probable Inflammatory Arthritis</div>
+              <p class="w-note" id="syn-fluid-profile">Expected fluid: turbid, yellow, reduced viscosity (no stringing).</p>
+              <div class="w-feedback" id="syn-micro">Gram stain and culture mandatory.</div>
+            </div>
+          </div>
+          <div>
+            <svg class="w-svg" id="syn-svg" viewBox="0 0 360 320" role="img" aria-label="Interactive Figure 382-6 synovial fluid decision pathway">
+              <rect id="sn-hem" x="95" y="10" width="170" height="36" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.8"/>
+              <text x="180" y="32" text-anchor="middle" font-size="11.5" font-weight="600">Hemorrhagic?</text>
+              <path d="M265 28 H292 V56" fill="none" stroke="var(--line-strong)" stroke-width="1.6"/>
+              <text x="278" y="22" text-anchor="middle" font-size="10">Yes</text>
+              <rect id="sn-hemarth" x="230" y="56" width="122" height="44" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.8"/>
+              <text x="291" y="75" text-anchor="middle" font-size="10.5" font-weight="600">Hemarthrosis</text>
+              <text x="291" y="90" text-anchor="middle" font-size="9.5">Trauma / coagulopathy</text>
+
+              <path d="M95 28 H78 V62" fill="none" stroke="var(--line-strong)" stroke-width="1.6"/>
+              <text x="84" y="22" text-anchor="middle" font-size="10">No</text>
+              <rect id="sn-wbc2" x="14" y="62" width="160" height="36" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.8"/>
+              <text x="94" y="84" text-anchor="middle" font-size="11.5" font-weight="600">WBC &gt;2000/μL?</text>
+
+              <path d="M48 98 V142" fill="none" stroke="var(--line-strong)" stroke-width="1.6"/>
+              <text x="34" y="122" text-anchor="middle" font-size="10">No</text>
+              <rect id="sn-noninf" x="8" y="142" width="132" height="48" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.8"/>
+              <text x="74" y="162" text-anchor="middle" font-size="10.5" font-weight="600">Noninflammatory</text>
+              <text x="74" y="177" text-anchor="middle" font-size="9.5">OA / trauma / other</text>
+
+              <path d="M174 80 H208 V126" fill="none" stroke="var(--line-strong)" stroke-width="1.6"/>
+              <text x="194" y="74" text-anchor="middle" font-size="10">Yes</text>
+              <rect id="sn-pmn" x="156" y="126" width="160" height="36" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.8"/>
+              <text x="236" y="148" text-anchor="middle" font-size="11.5" font-weight="600">% PMNs &gt;75%?</text>
+
+              <path d="M156 144 H140 V166" fill="none" stroke="var(--line-strong)" stroke-width="1.6"/>
+              <text x="148" y="138" text-anchor="middle" font-size="10">No</text>
+
+              <path d="M236 162 V190" fill="none" stroke="var(--line-strong)" stroke-width="1.6"/>
+              <text x="250" y="179" text-anchor="middle" font-size="10">Yes</text>
+              <rect id="sn-crys" x="156" y="190" width="160" height="36" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.8"/>
+              <text x="236" y="212" text-anchor="middle" font-size="11.5" font-weight="600">Crystals present?</text>
+
+              <path d="M270 226 V260" fill="none" stroke="var(--line-strong)" stroke-width="1.6"/>
+              <text x="285" y="246" text-anchor="middle" font-size="10">Yes</text>
+              <rect id="sn-crystal-dx" x="210" y="260" width="142" height="46" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.8"/>
+              <text x="281" y="279" text-anchor="middle" font-size="10.5" font-weight="600">Gout / Pseudogout</text>
+              <text x="281" y="294" text-anchor="middle" font-size="9.2">Rule out co-infection</text>
+
+              <path d="M156 208 H80 V226" fill="none" stroke="var(--line-strong)" stroke-width="1.6"/>
+              <text x="118" y="202" text-anchor="middle" font-size="10">No</text>
+              <rect id="sn-wbc50" x="10" y="226" width="140" height="32" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.8"/>
+              <text x="80" y="246" text-anchor="middle" font-size="10.8" font-weight="600">WBC &gt;50,000/μL?</text>
+
+              <path d="M46 258 V274" fill="none" stroke="var(--line-strong)" stroke-width="1.6"/>
+              <text x="33" y="270" text-anchor="middle" font-size="9.5">No</text>
+              <rect id="sn-inflam" x="6" y="274" width="96" height="38" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.8"/>
+              <text x="54" y="290" text-anchor="middle" font-size="9.5" font-weight="600">Probable</text>
+              <text x="54" y="303" text-anchor="middle" font-size="9.5">inflammatory</text>
+
+              <path d="M126 258 V274" fill="none" stroke="var(--line-strong)" stroke-width="1.6"/>
+              <text x="141" y="270" text-anchor="middle" font-size="9.5">Yes</text>
+              <rect id="sn-septic" x="108" y="274" width="94" height="38" rx="2" fill="var(--surface)" stroke="var(--line-strong)" stroke-width="1.8"/>
+              <text x="155" y="290" text-anchor="middle" font-size="9.5" font-weight="600">Possible</text>
+              <text x="155" y="303" text-anchor="middle" font-size="9.5">septic arthritis</text>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-382-6">
+      <img src="../assets/img/ch382/fig382-6.png" alt="Light-blue vertical flowchart with white shadowed boxes and dark-blue arrows detailing synovial fluid aspiration and analysis, starting with indications (&quot;Strongly consider synovial fluid aspiration and analysis if there is...&quot;), a fluid-analysis box feeding into the main path, and sequential yes/no decision boxes for hemorrhagic effusion (Yes branches to &quot;Consider: Trauma or mechanical derangement, Coagulopathy, Neuropathic arthropathy, Other&quot;), WBC &gt;2000/μL, % PMNs &gt;75%, crystals present, and WBC &gt;50,000/μL, branching to noninflammatory articular conditions, crystal identification for specific diagnosis (gout, pseudogout), other inflammatory or septic arthritides (Gram stain, culture mandatory), probable inflammatory arthritis, and possible septic arthritis." width="710" height="1366">
+      <figcaption><b>Figure 382-6</b> Algorithmic approach to the use and interpretation of synovial fluid aspiration and analysis. PMNs, polymorphonuclear (leukocytes); WBC, white blood cell count.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Start at the top box listing aspiration indications and run the core fluid panel (appearance, viscosity, WBC/differential, Gram stain/culture/sensitivity if indicated, polarized microscopy). Follow four binary gates downward—hemorrhagic appearance, WBC &gt;2000/μL, PMNs &gt;75%, and crystals present—remembering that the “No crystals” branch mandates Gram stain and culture before splitting at WBC &gt;50,000/μL.</p>
+      </aside>
+    </figure>
+
+    <div class="reveal" data-q="You aspirate an acutely swollen knee and find a WBC count of 62,000/μL with 82% PMNs and intracellular needle-shaped, negatively birefringent crystals. Can you diagnose gout and omit Gram stain and culture?">
+      <p><strong>No.</strong> Always perform Gram stain and culture when infection is suspected. Crystal-induced arthritis and septic arthritis <strong>occasionally occur together in the same joint</strong>, and purulent effusions &gt;50,000/μL can occur in RA, gout, or septic arthritis.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="diagnostic-imaging" data-toc="Diagnostic Imaging">
+    <h2>Diagnostic Imaging</h2>
+    <h3>Conventional Radiography, Ultrasound &amp; Scintigraphy</h3>
+    <p>Conventional radiography has been a valuable tool in the diagnosis and staging of articular disorders. Consultation with a radiologist will help define the optimal imaging modality, technique, or positioning to optimize interpretation and prevent the need for further studies. Additional imaging techniques may be indicated in selected circumstances or when conventional radiography is inadequate or nondiagnostic (Table 382-5).</p>
+
+    <div class="compare">
+      <div>
+        <h4>Appropriate Plain X-Ray Indications</h4>
+        <ul>
+          <li>History of trauma, suspected chronic infection, progressive disability, or monoarticular involvement.</li>
+          <li>When therapeutic alterations are considered.</li>
+          <li>When a baseline assessment is desired for what appears to be a chronic process.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Early vs. Progressive Findings</h4>
+        <ul>
+          <li><strong>Acute or early arthritis:</strong> early radiography is rarely helpful in establishing a diagnosis and may only reveal soft tissue swelling or juxtaarticular demineralization.</li>
+          <li><strong>Progressive disease:</strong> calcification (of soft tissues, cartilage, or periarticular bone), joint space narrowing, erosions, bony ankylosis, new bone formation (sclerosis, osteophytes, or periostitis), or subchondral cysts may develop and suggest specific clinical entities.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <div class="tab" data-label="Ultrasonography">
+        <p><i>Ultrasonography</i> is useful in the detection of soft tissue abnormalities (tendinitis, tenosynovitis, enthesitis, bursitis), crystal deposition, and entrapment neuropathies. Lower cost, better technology, and enhanced site-specific transducers now allow for wider use and diagnostic specificity, especially when considering synovial (Baker’s) cysts, rotator cuff tears, tendinitis (PMR) and tendon injury, and crystal deposition on cartilage. Use of power Doppler allows for early detection of synovitis and bony erosions.</p>
+      </div>
+      <div class="tab" data-label="Radionuclide Scintigraphy">
+        <p><i>Radionuclide scintigraphy</i> is a very sensitive, but poorly specific, means of detecting inflammatory or metabolic alterations in bone or periarticular soft tissue structures (Table 382-5). Scintigraphy is best suited for total-body assessment (extent and distribution) of skeletal involvement (neoplasia, Paget’s disease) or the assessment of patients with undiagnosed polyarthralgias, looking for occult arthritis or inflammation. The use of scintigraphy has declined with greater use, specificity, and declining cost of ultrasound and MRI. MRI has largely replaced scintigraphy in diagnosing osseous infection, neoplasia, inflammation, increased blood flow, bone remodeling, heterotopic bone formation, or avascular necrosis.</p>
+      </div>
+      <div class="tab" data-label="67Ga &amp; 111In-WBC Scans">
+        <p>Gallium scanning uses <sup>67</sup>Ga, which binds serum and cellular transferrin and lactoferrin and is preferentially taken up by neutrophils, macrophages, bacteria, and tumor tissue (e.g., lymphoma). As such, it is primarily used in the identification of occult infection or malignancy. Scanning with <sup>111</sup>In-labeled WBCs has been used to detect osteomyelitis and infectious or inflammatory arthritis. Despite their utility, <sup>111</sup>In-labeled WBC and <sup>67</sup>Ga scanning have also been largely replaced by MRI, except when there is a suspicion of septic joint or prosthetic joint infections.</p>
+      </div>
+    </div>
+
+    <p>Advanced imaging with computed tomography (CT) or magnetic resonance imaging (MRI) is more expensive but may reveal the extent of articular or periarticular involvement.</p>
+
+    <div class="table-block" id="table-382-5">
+      <p class="table-cap"><span class="t-label">Table 382-5</span><span class="t-title">Diagnostic Imaging Techniques for Musculoskeletal Disorders</span></p>
+      <table class="data wide-cols">
+      <thead>
+      <tr>
+      <th>METHOD</th>
+      <th>COST<sup>a</sup></th>
+      <th>CURRENT INDICATIONS</th>
+      <th>CAVEATS</th>
+      </tr>
+      </thead>
+      <tbody>
+      <tr>
+      <td>Ultrasound</td>
+      <td>++</td>
+      <td>Synovial (Baker’s) cysts<br>Rotator cuff tears<br>Bursitis, tendinitis, tendon injury<br>Enthesitis<br>Carpal tunnel syndrome<br>Urate or calcium pyrophosphate deposition on cartilage<br>Early detection of synovial inflammation or erosions<br>Ultrasound-guided injection/arthrocentesis</td>
+      <td>Operator dependent</td>
+      </tr>
+      <tr>
+      <td>Radionuclide scintigraphy</td>
+      <td>++</td>
+      <td>Metastatic bone survey<br>Evaluation of Paget’s disease<br>Identifying occult arthritis in patients with undiagnosed polyarthralgia<br>Acute infection<br>Prosthetic infection<br>Acute osteomyelitis<br>Acute and chronic infection<br>Acute osteomyelitis</td>
+      <td>Low sensitivity<br>Resolution issues</td>
+      </tr>
+      <tr>
+      <td style="padding-left: 1.5em;"><sup>99m</sup>Tc</td>
+      <td>++</td>
+      <td>Arthritis<br>Inflammation<br>Degeneration<br>Metastases<br>Infection</td>
+      <td>Ionizing radiation exposure</td>
+      </tr>
+      <tr>
+      <td style="padding-left: 1.5em;"><sup>111</sup>In-WBC</td>
+      <td>+++</td>
+      <td>Septic arthritis</td>
+      <td></td>
+      </tr>
+      <tr>
+      <td style="padding-left: 1.5em;"><sup>67</sup>Ga</td>
+      <td>++++</td>
+      <td>Prosthetic joint infection</td>
+      <td></td>
+      </tr>
+      <tr>
+      <td>Computed tomography (CT)</td>
+      <td>++++</td>
+      <td>Herniated intervertebral disk<br>Sacroiliitis<br>Spinal stenosis<br>Spinal trauma<br>Osteoid osteoma<br>Stress fracture</td>
+      <td>Ionizing radiation exposure<br>Contrast use<br>Availability of CT angiography</td>
+      </tr>
+      <tr>
+      <td>Dual-energy CT</td>
+      <td>+++</td>
+      <td>Uric acid deposition<br>Tophus localization</td>
+      <td>Not widely available</td>
+      </tr>
+      <tr>
+      <td>Magnetic resonance imaging</td>
+      <td>++++</td>
+      <td>Avascular necrosis<br>Osteomyelitis<br>Septic arthritis, infected prosthetic joints<br>Sacroiliitis<br>Intraarticular derangement and soft tissue injury<br>Derangements of axial skeleton and spinal cord<br>Herniated intervertebral disk<br>Pigmented villonodular synovitis<br>Inflammatory and metabolic muscle pathology</td>
+      <td>Cost<br>Contrast use<br>No ionizing radiation<br>Soft tissue detail</td>
+      </tr>
+      <tr>
+      <td>FDG-PET CT</td>
+      <td>+++++++</td>
+      <td></td>
+      <td>Very expensive<br>Whole-body scanning<br>Limited availability<br>Ionizing radiation exposure</td>
+      </tr>
+      </tbody>
+      </table>
+      <p class="table-note"><sup>a</sup>Imaging cost, relative to conventional radiography. Abbreviations: FDG-PET, fluorodeoxyglucose–positron emission tomography; WBC, white blood cell.</p>
+    </div>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>Table 382-5 lists <span class="book-as-printed">Low sensitivity</span> under Caveats for radionuclide scintigraphy, contradicting the text on the same page (“very sensitive, but poorly specific”); bone scintigraphy is typically a <strong>high-sensitivity, low-specificity</strong> modality.</p>
+      <a class="source" href="https://pubmed.ncbi.nlm.nih.gov/41538361/">Practical Interpretation of Bone Scintigraphy: Metastases, Fractures, and Beyond, RadioGraphics, 2026</a>
+    </aside>
+    <h3>CT, FDG-PET/CT, DECT &amp; MRI</h3>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">CT &amp; Specialized CT</span>
+        <h4>Axial Skeleton &amp; Pulmonary Extensions</h4>
+        <p><i>CT</i> provides detailed visualization of the axial skeleton. Articulations previously considered difficult to visualize by radiography (e.g., zygapophyseal, sacroiliac, sternoclavicular, hip joints) can be evaluated using CT. CT has been demonstrated to be useful in the diagnosis of low back pain (e.g., spinal stenosis vs herniated disk), sacroiliitis, osteoid osteoma, and stress fractures.</p>
+        <p>Helical or spiral CT (with or without contrast angiography) is a novel technique that is rapid, cost effective, and sensitive in diagnosing pulmonary embolism or obscure fractures, often in the setting of initially equivocal findings. High-resolution CT can be advocated in the evaluation of suspected or established infiltrative lung disease (e.g., systemic sclerosis or rheumatoid lung). The recent use of hybrid (positron emission tomography [PET] or single-photon emission CT [SPECT]) CT scans in metastatic evaluations has incorporated CT to provide better anatomic localization of scintigraphic abnormalities.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Molecular &amp; Spectral Imaging</span>
+        <h4>FDG-PET/CT &amp; Dual-Energy CT (DECT)</h4>
+        <p><sup>18</sup>F-Fluorodeoxyglucose (FDG) is the most used radiopharmaceutical in PET scanning. FDG-PET/CT scans are rarely indicated in septic or inflammatory arthritis but have been useful in the evaluation of patients with undiagnosed fever, systemic illness, or suspected large vessel vasculitis. FDG-PET may be better at assessing inflammation, whereas MRI and CT can better define the extent of tissue damage.</p>
+        <p>Dual-energy CT (DECT) scanning, developed in urology to identify urinary calculi, has been a highly sensitive and specific method used to identify and quantify uric acid deposition in tissues (Fig. 382-7).</p>
+      </div>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">Key Point · Why MRI Leads Soft-Tissue &amp; Marrow Imaging</p>
+      <p><i>MRI</i> has significantly revolutionized the imaging of musculoskeletal structures, especially in patients with traumatic, systemic, infectious, or neoplastic disorders. MRI has the advantages of providing multiplanar images with fine anatomic detail and contrast resolution (Fig. 382-8) to visualize fascia, vessels, nerve, muscle, cartilage, ligaments, tendons, pannus, synovial effusions, and bone marrow.</p>
+    </aside>
+
+    <p>Because of its sensitivity to changes in marrow fat, MRI is a sensitive but nonspecific means of detecting osteonecrosis, osteomyelitis, and marrow inflammation indicating overlying synovitis or osteitis (Fig. 382-8). Because of its enhanced soft tissue resolution, MRI is more sensitive than arthrography or CT in the diagnosis of soft tissue injuries (e.g., meniscal and rotator cuff tears); intraarticular derangements; marrow abnormalities (osteonecrosis, myeloma); and spinal cord or nerve root damage, synovitis, or cartilage damage or loss. Although more costly with a longer procedural time than CT, MRI has become the preferred technique when evaluating trauma and complex musculoskeletal disorders.</p>
+
+    <div class="widget" id="w-imaging-selector">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Imaging</span>
+        <h4>Musculoskeletal Modality Matcher &amp; Relative Cost Scale</h4>
+      </div>
+      <div class="w-body">
+        <div class="w-choices" role="group" aria-label="Imaging lab mode">
+          <button type="button" data-imode="match" aria-pressed="true">Match by Clinical Question</button>
+          <button type="button" data-imode="cost" aria-pressed="false">Compare Table 382-5 Cost Scale</button>
+        </div>
+        <div id="img-mode-match">
+          <p class="w-note">Choose a clinical scenario to inspect the preferred modality, Table 382-5 relative cost, indications, and caveats:</p>
+          <div class="w-row">
+            <label for="img-scenario">Clinical question</label>
+            <select id="img-scenario" class="w-select">
+              <option value="soft">Tendinitis, enthesitis, Baker’s cyst, or early synovitis/erosions</option>
+              <option value="tophus">Confirm or localize monosodium urate tophus around ankle/foot</option>
+              <option value="avn">Hip pain on high-dose glucocorticoids (suspected osteonecrosis)</option>
+              <option value="axial">Axial skeleton: spinal stenosis vs disk, sacroiliitis, osteoid osteoma</option>
+              <option value="ild">Suspected infiltrative lung disease (systemic sclerosis / rheumatoid lung)</option>
+              <option value="fever">Undiagnosed fever, systemic illness, or suspected large-vessel vasculitis</option>
+              <option value="paget">Total-body skeletal survey (metastases, Paget’s, occult polyarthralgia)</option>
+              <option value="prosthetic">Suspected septic joint or prosthetic joint infection</option>
+              <option value="early">Acute / early arthritis baseline plain x-ray expectation</option>
+            </select>
+          </div>
+          <div class="w-out" id="img-match-out" aria-live="polite"></div>
+        </div>
+        <div id="img-mode-cost" hidden>
+          <p class="w-note">Relative imaging cost compared with conventional radiography (<code>+</code> symbols copied verbatim from Table 382-5):</p>
+          <div id="img-cost-bars" class="hbars" aria-live="polite"></div>
+        </div>
+      </div>
+    </div>
+
+    <figure class="fig" id="fig-382-7">
+      <img src="../assets/img/ch382/fig382-7.png" alt="Three side-by-side ankle imaging panels without text labels: a radiograph (left) with a white arrow pointing upward to a soft-tissue bulge lateral to the lateral malleolus, a grayscale coronal CT slice (middle) with a white arrow pointing upward to the corresponding lateral malleolar soft-tissue mass, and a 3D volume-rendered coronal color-coded DECT image (right) with a white arrow pointing downward to a nodular red-colored mass lateral to the lateral malleolus, alongside vertical linear red streaks and scattered small red foci along the ankle and midfoot." width="1353" height="779">
+      <figcaption><b>Figure 382-7</b> Dual-energy computed tomography (DECT) scan from a 45-year-old woman with right ankle swelling around the lateral malleolus. Three-dimensional volume-rendered coronal reformatted DECT image shows that the mass is composed of monosodium urate (red) in keeping with tophus (arrow). (Reprinted from S Nicolaou et al: Dual-energy CT as a potential new diagnostic tool in the management of gout in the acute setting. AJR Am J Roentgenol 194:1072, 2010.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Compare the three panels left to right: the plain radiograph (left) shows only a nonspecific lateral malleolar soft-tissue bulge; grayscale coronal CT (middle) defines the mass outline without revealing its chemical composition; and 3D volume-rendered DECT (right) color-codes monosodium urate deposition in red, confirming a tophus (downward white arrow).</p>
+      </aside>
+    </figure>
+
+    <div class="reveal" data-q="In a patient with undiagnosed fever and suspected large-vessel vasculitis, how does FDG-PET/CT complement MRI or CT?">
+      <p>FDG-PET/CT is rarely indicated for routine septic or inflammatory arthritis, but it helps evaluate undiagnosed fever, systemic illness, or suspected large-vessel vasculitis. <strong>FDG-PET may be better at assessing active inflammation, whereas MRI and CT can better define the extent of tissue damage.</strong></p>
+    </div>
+
+    <aside class="callout case">
+      <p class="callout-title">Case Vignette · From Figure 382-8</p>
+      <p>A 45-year-old woman receiving high-dose glucocorticoids develops right hip pain. Conventional x-rays of the pelvis show only mild sclerosis of the right femoral head. What is the next best imaging step, and what finding confirms the diagnosis?</p>
+    </aside>
+
+    <div class="reveal" data-q="Commit to your answer before inspecting Figure 382-8: which imaging study comes next, what diagnostic finding does it show, and why does it detect osteonecrosis earlier than plain radiography?">
+      <p><strong>T1-weighted MRI</strong> is the next step: it reveals a <strong>low-density (dark) signal in the right femoral head</strong>, diagnostic of osteonecrosis. Because of its <strong>sensitivity to changes in marrow fat</strong>, MRI detects osteonecrosis, osteomyelitis, and marrow inflammation before late structural changes appear on conventional x-ray.</p>
+    </div>
+
+    <figure class="fig" id="fig-382-8">
+      <img src="../assets/img/ch382/fig382-8.png" alt="Two stacked panels of the pelvis and both hips: a conventional radiograph on top (with a white &quot;R&quot; marker above partial characters at upper left and a central trapezoidal white radiopaque shield) showing mild patchy increased density in the right femoral head (viewer&#x27;s left) relative to the contralateral hip, and a coronal MRI on the bottom showing a dark low-signal region in the superior aspect of the right femoral head (viewer&#x27;s left) contrasting with bright signal in the left femoral head (viewer&#x27;s right)." width="705" height="898">
+      <figcaption><b>Figure 382-8</b> Superior sensitivity of magnetic resonance imaging (MRI) in the diagnosis of osteonecrosis of the femoral head. A 45-year-old woman receiving high-dose glucocorticoids developed right hip pain. Conventional x-rays (top) demonstrated only mild sclerosis of the right femoral head. T1-weighted MRI (bottom) demonstrated low-density signal in the right femoral head, diagnostic of osteonecrosis.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Compare the right femoral head (viewer’s left, marked <em>R</em> at upper left) with the healthy left hip: on the plain radiograph (top), subtle patchy sclerosis is easy to miss, whereas the coronal T1-weighted MRI (bottom) exposes a stark dark low-signal zone in the superior right femoral head—replacing normal bright marrow fat—diagnostic of osteonecrosis.</p>
+      </aside>
+    </figure>
+  </section>
+
+  <section class="sec" id="acknowledgment" data-toc="Acknowledgment">
+    <h2>Acknowledgment</h2>
+    <p>The author acknowledges the sage contributions of Dr. Peter E. Lipsky to this chapter in previous editions.</p>
+  </section>
+
+  <section class="sec" id="further-reading" data-toc="Further Reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Cush JJ et al: Evaluation of musculoskeletal complaints. Available from http://www.rheumaknowledgy.com/evaluation-of-musculoskeletal-complaints. Accessed April 22, 2024.</li>
+      <li>Hubbard MJ et al: Common soft tissue musculoskeletal pain disorders. Prim Care 45:289, 2018.</li>
+      <li>Laskowski ER et al: The telemedicine musculoskeletal examination. Mayo Clinic Proc 95:1715, 2020.</li>
+      <li>Nguyen AT et al: Musculoskeletal health: An ecological study assessing disease burden and research funding. Lancet Reg Health Am 29:100661, 2024.</li>
+      <li>Olsen NJ, Karp DR: Finding lupus in the ANA haystack. Lupus Sci Med 7:e000384, 2020.</li>
+      <li>Rönnelid J et al: Autoantibodies in rheumatoid arthritis: Laboratory and clinical perspectives. Front Immunol 12:685312, 2021.</li>
+      <li>Rudwaleit M et al: How to diagnose axial spondyloarthritis early. Ann Rheum Dis 63:535, 2004.</li>
+      <li>Sciascia S et al: Autoantibodies testing in autoimmunity: Diagnostic, prognostic and classification value. Autoimmun Rev 22:103356, 2023.</li>
+      <li>Simpfendorfer CS: Radiologic approach to musculoskeletal infections. Infect Dis Clin North Am 31:299, 2017.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 382 · Telehealth, Labs &amp; Imaging">[
+        {"q": "What are the five core domains of the televideo musculoskeletal examination?", "a": "(1) Gait; (2) rising from a seated position; (3) cervical ROM (flexion, extension, lateral bending); (4) upper extremity contralateral comparison; and (5) side-by-side inspection of knees, ankles, and feet."},
+        {"q": "Name the four quoted upper-extremity maneuvers used in the televideo exam.", "a": "“Praying hands,” “make a fist,” “flex wrists,” and “hands on ears, elbows out” (for shoulder range of motion)."},
+        {"q": "Does a telephone-only assessment qualify as a telehealth musculoskeletal visit?", "a": "No. Telemedicine requires quality audio and video connections; telephone-only assessments do not qualify as telehealth visits."},
+        {"q": "List the five clinical indications for laboratory evaluation in musculoskeletal disorders.", "a": "(1) Monoarticular presentations; (2) traumatic or inflammatory conditions; (3) neurologic findings; (4) systemic manifestations; or (5) chronic symptoms (>6 weeks) unresponsive to symptomatic measures."},
+        {"q": "What fraction of patients with active SLE or RA still have normal ESR and CRP?", "a": "Nearly 50% of active SLE and RA patients have normal ESR and CRP results."},
+        {"q": "Name five serious illnesses associated with extreme ESR or CRP elevation.", "a": "Sepsis, pleuropericarditis, polymyalgia rheumatica (PMR), giant cell arteritis, and Still’s disease."},
+        {"q": "What are the normal serum uric acid ranges for men and women, and why are women lower?", "a": "Men: 238–516 μmol/L (4.0–8.6 mg/dL). Women: 178–351 μmol/L (3.0–5.9 mg/dL), lower because of the uricosuric effects of estrogen."},
+        {"q": "What are the target serum urate goals on urate-lowering therapy?", "a": "&lt;6 mg/dL generally, and &lt;5 mg/dL if tophi are present."},
+        {"q": "What proportion of patients have a normal serum uric acid during an acute gout attack?", "a": "Up to 50% of patients will have normal serum uric acid levels during an acute gouty attack."},
+        {"q": "How do IgM RF and anti-CCP (ACPA) compare in rheumatoid arthritis?", "a": "IgM RF (anti-Fc of IgG) is present in 80% of RA patients and has comparable sensitivity to anti-CCP, but anti-CCP is more specific; high titers or double positivity suggest greater risk for severe erosive polyarthritis."},
+        {"q": "What percentage of healthy adults test positive for RF or ANA, and how many positive ANAs represent lupus alone?", "a": "4–5% of healthy adults are positive for RF and ANAs (vs. 1% RA and &lt;0.4% SLE prevalence). Only 1–2% of all positive ANA results are caused by lupus alone."},
+        {"q": "Which ANA immunofluorescence pattern is highly specific for SLE, and what antigen does it recognize?", "a": "The peripheral (rim) pattern, associated with autoantibodies to ds-DNA (50% of SLE, specific)."},
+        {"q": "Match these Table 382-4 antigens: U1-RNP, Sm, Scl-70, and Jo-1.", "a": "U1-RNP: &gt;90% MCTD; Sm: 30% SLE (specific); Scl-70 (topoisomerase I): 40% diffuse cutaneous systemic sclerosis; Jo-1 (histidyl t-RNA synthetase): PM with pneumonitis + arthritis."},
+        {"q": "Which synovial fluid tests are NOT recommended because they lack diagnostic value?", "a": "Synovial fluid glucose, protein, lactate dehydrogenase, lactic acid, and autoantibodies."},
+        {"q": "Distinguish noninflammatory, inflammatory, and septic synovial fluid by WBC count and viscosity.", "a": "Noninflammatory: &lt;2000/μL, clear/amber, normal string sign. Inflammatory: 2000–50,000/μL, turbid/yellow, reduced viscosity (no stringing). Septic: usually &gt;50,000/μL (&gt;75% PMNs), opaque/purulent, low viscosity."},
+        {"q": "How do monosodium urate and CPPD crystals differ under polarized microscopy?", "a": "Monosodium urate (gout): long, needle-shaped, negatively birefringent, usually intracellular. CPPD (pseudogout): short, rhomboid-shaped, positively birefringent."},
+        {"q": "Which additional synovial microbiology tests apply to suspected gonococcal arthritis vs. chronic monoarthritis?", "a": "Gonococcal: NAAT for <i>Chlamydia trachomatis</i> or <i>N. gonorrhoeae</i>. Chronic monoarthritis: culture for <i>M. tuberculosis</i> and fungi. (Also consider metagenomic sequencing when infection is suspected.)"},
+        {"q": "What can plain radiography show in early arthritis versus progressive disease?", "a": "Early arthritis: rarely diagnostic (only soft tissue swelling or juxtaarticular demineralization). Progressive: calcification, joint space narrowing, erosions, bony ankylosis, new bone formation (sclerosis, osteophytes, periostitis), or subchondral cysts."},
+        {"q": "What is the unique advantage of power Doppler ultrasound in inflammatory arthritis?", "a": "Power Doppler allows early detection of synovitis and bony erosions (and US also detects soft-tissue injuries, Baker’s cysts, crystal deposition on cartilage, and carpal tunnel syndrome)."},
+        {"q": "Compare the Table 382-5 relative cost and main rheumatologic use of DECT, MRI, and FDG-PET/CT.", "a": "DECT (+++): uric acid deposition and tophus localization. MRI (++++): marrow/osteonecrosis, osteomyelitis, soft-tissue injuries, sacroiliitis, no ionizing radiation. FDG-PET/CT (+++++++): undiagnosed fever, systemic illness, or suspected large-vessel vasculitis (better for inflammation than damage)."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 382 · Telehealth, Labs &amp; Imaging">[
+        {"q": "A 68-year-old woman with established hand osteoarthritis requests a telephone-only follow-up because her smartphone camera is broken. Which statement best applies?", "options": ["Telephone-only assessments do not qualify as telehealth visits because quality audio and video are required", "Telephone-only follow-up qualifies as a telehealth visit if the history is complete", "Telephone visits are preferred over televideo for elderly patients needing gait observation", "Only cervical range of motion requires video; upper extremity checks can be done by audio"], "answer": 0, "explain": "Harrison’s states explicitly that telemedicine requires quality audio and video connections and that telephone-only assessments do not qualify as telehealth visits. It also notes that telemedicine can disadvantage elderly or technologically disadvantaged populations, so technical barriers must be addressed rather than waiving video."},
+        {"q": "Which of the following is the primary purpose of asking a patient to perform “hands on ears, elbows out” during a televideo musculoskeletal exam?", "options": ["Test lower extremity gait symmetry", "Assess proximal leg muscle weakness", "Evaluate shoulder range of motion by contralateral comparison", "Screen for carpal tunnel entrapment"], "answer": 2, "explain": "“Hands on ears, elbows out” is listed under upper extremity assessment by contralateral comparison specifically to assess shoulder range of motion. Gait checks lower extremity abnormalities, and rising from a seated position screens for weakness."},
+        {"q": "A 34-year-old woman presents with persistent polyarthralgia, photosensitive malar rash, and pleuritic pain, yet her ESR and CRP are both normal. How should you interpret these acute-phase reactants?", "options": ["Normal ESR and CRP exclude active SLE and RA", "Nearly 50% of patients with active SLE or RA have normal ESR and CRP", "Normal ESR and CRP indicate hyperlipidemia is masking inflammation", "Repeat ESR and CRP monthly until extreme elevation develops"], "answer": 1, "explain": "Not all active inflammatory or autoimmune conditions elevate ESR or CRP—in active SLE and RA, nearly 50% have normal results. Hyperlipidemia tends to elevate acute-phase reactants rather than suppress them."},
+        {"q": "A 54-year-old man presents with an acutely swollen, erythematous first MTP joint. Serum uric acid today is 5.2 mg/dL. Which interpretation is most accurate?", "options": ["Normal serum uric acid rules out an acute gouty attack", "The target serum urate for tophaceous gout is 7.0–8.6 mg/dL", "Serum uric acid directly predicts attack severity", "Up to 50% of patients with gout have normal serum uric acid during an acute flare"], "answer": 3, "explain": "Although nearly all patients with gout demonstrate hyperuricemia at some point, up to 50% have normal serum uric acid levels during an acute flare. Moreover, levels may not correlate with disease severity, and the treatment target is &lt;6 mg/dL (&lt;5 mg/dL with tophi)."},
+        {"q": "Which patient profile illustrates why ordering a screening ANA in low-pretest-probability complaints creates a diagnostic trap?", "options": ["Only 1–2% of positive ANAs reflect lupus alone, given positivity up to 15% in elderly adults and up to 80% in thyroid disease", "ANA is positive in only 15% of SLE patients, so screening frequently misses active lupus", "Healthy adults rarely exceed 0.1% ANA positivity, making any positive result diagnostic of SLE", "Diffuse and speckled ANA patterns carry the highest specificity for lupus nephritis and ds-DNA"], "answer": 0, "explain": "Positive ANAs occur in 5% of adults, up to 15% of elderly or chronically ill individuals, and up to 80% with thyroid disease, making only 1–2% of positive results attributable to lupus alone. Diffuse and speckled patterns are the least specific patterns."},
+        {"q": "When evaluating suspected rheumatoid arthritis, why should both IgM RF and anti-CCP (ACPA) antibodies be obtained?", "options": ["Anti-CCP is much more sensitive than RF, so RF serves only to track disease flares", "Both are comparably sensitive, anti-CCP is more specific, and double positivity indicates more severe erosive risk", "IgM RF is nearly 100% specific for RA and rarely occurs in chronic infections", "Serial monthly RF and anti-CCP testing is needed to confirm remission during therapy"], "answer": 1, "explain": "Both tests have comparable sensitivity, while anti-CCP is more specific than RF. Obtaining both is complementary, and high titers or double positivity warn of more severe, erosive polyarthritis. Serial serologic testing has little value."},
+        {"q": "According to Table 382-4, a patient with Raynaud’s phenomenon, sclerodactyly, and telangiectasias (CREST / limited cutaneous systemic sclerosis) is most characteristically associated with which ANA pattern and antigen?", "options": ["Peripheral (rim) — ds-DNA", "Nucleolar — RNA polymerase I", "Speckled — Jo-1 (histidyl t-RNA synthetase)", "Centromere — kinetochore"], "answer": 3, "explain": "Table 382-4 links the centromere pattern (kinetochore antigen) to 75% of CREST (limited cutaneous systemic sclerosis), PBC, Sjögren’s, and thyroiditis. Nucleolar (RNA polymerase I) links to 40% of PSS; peripheral (rim) links to ds-DNA in SLE; Jo-1 links to PM with pneumonitis and arthritis."},
+        {"q": "Which synovial fluid profile is expected in osteoarthritis or acute mechanical trauma without hemarthrosis?", "options": ["Opaque, purulent, WBC &gt;50,000/μL, &gt;75% PMNs, low viscosity", "Turbid, yellow, WBC 2000–50,000/μL, no string sign", "Clear, amber, viscous with preserved “string sign,” WBC &lt;2000/μL, mononuclear predominance", "Red/hemorrhagic with markedly low synovial glucose and high LDH"], "answer": 2, "explain": "Noninflammatory fluid (OA or trauma) is clear, amber, and viscous (“string sign” intact because hyaluronate is preserved), with WBC &lt;2000/μL and mononuclear predominance. Synovial glucose and LDH have no diagnostic value."},
+        {"q": "An aspirate from an acutely hot, swollen knee shows 68,000 WBC/μL (88% PMNs) and intracellular, needle-shaped, negatively birefringent crystals. What is the single most critical error to avoid?", "options": ["Checking polarized microscopy immediately after aspiration", "Considering NAAT for <i>N. gonorrhoeae</i> if clinical features suggest gonococcal arthritis", "Repeating inspection for viscous stringing", "Omitting Gram stain and culture on the assumption that crystals exclude infection"], "answer": 3, "explain": "Crystal-induced arthritis and septic arthritis occasionally coexist in the same joint, and WBC &gt;50,000/μL with &gt;75% PMNs can occur in septic arthritis, RA, or gout. Gram stain and culture are mandatory whenever infection is suspected."},
+        {"q": "In chronic monoarthritis of an ankle unresponsive to conservative care, which specialized synovial fluid cultures should be added to routine bacterial studies?", "options": ["<i>M. tuberculosis</i> and fungi", "Routine synovial fluid ANA and anti-CCP", "Synovial fluid lactate and protein electrophoresis", "Antistreptolysin O (ASO) titer of synovial fluid"], "answer": 0, "explain": "Harrison’s instructs culturing synovial fluid for <i>M. tuberculosis</i> and fungi in chronic monoarthritis. Synovial autoantibodies, glucose, protein, LDH, and lactic acid are not recommended because they have no diagnostic value."},
+        {"q": "A 45-year-old woman presents with lateral malleolar ankle swelling. Plain radiograph and grayscale CT show only a nonspecific soft-tissue mass. Which modality best confirms that the mass is a monosodium urate tophus?", "options": ["<sup>99m</sup>Tc bone scintigraphy", "FDG-PET/CT", "Dual-energy CT (DECT)", "Standard pelvic/ankle x-ray repeat in 2 weeks"], "answer": 2, "explain": "DECT (cost +++) is a highly sensitive and specific modality to identify and quantify monosodium urate deposition and localize tophi (Figure 382-7). FDG-PET/CT (+++++++) is reserved for undiagnosed fever, systemic illness, or suspected large-vessel vasculitis."},
+        {"q": "A 45-year-old woman taking high-dose glucocorticoids develops right hip pain; plain pelvic x-ray shows only mild sclerosis of the right femoral head. Which imaging study should come next, and what diagnostic finding is expected?", "options": ["<sup>67</sup>Ga scan showing transferrin uptake across the acetabulum", "T1-weighted MRI showing low-density signal in the right femoral head", "High-resolution CT showing interstitial thickening", "Power Doppler ultrasound of the plantar fascia"], "answer": 1, "explain": "Figure 382-8 demonstrates MRI’s superior sensitivity for early osteonecrosis of the femoral head due to its sensitivity to marrow fat changes: T1-weighted MRI reveals a dark low-density signal replacing bright marrow fat. <sup>67</sup>Ga scanning is mainly reserved for occult infection/malignancy or suspected prosthetic joint infection."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

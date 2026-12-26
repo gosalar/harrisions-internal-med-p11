@@ -1,0 +1,1103 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 387 · Periarticular Disorders of the Extremities — Part 11</title>
+<meta name="description" content="Interactive Harrison’s 22e study lesson on periarticular disorders of the extremities: bursitis, rotator cuff disease, epicondylitis, tendinopathies, adhesive capsulitis, and plantar fasciitis.">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<style>
+  #w-bursa-locator .bl-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+    gap: 16px;
+    align-items: start;
+  }
+  #w-bursa-locator .bl-svg-wrap {
+    border: 1px solid var(--line);
+    background: var(--bg);
+    padding: 8px;
+    border-radius: var(--radius);
+  }
+  #w-bursa-locator .bl-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    border: 0;
+  }
+  #w-bursa-locator .bl-hit {
+    cursor: pointer;
+    outline: none;
+  }
+  #w-bursa-locator .bl-hit:focus-visible .bl-dot {
+    stroke: var(--ink);
+    stroke-width: 3;
+  }
+  #w-bursa-locator .bl-dot {
+    fill: var(--surface);
+    stroke: var(--accent);
+    stroke-width: 2;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+  }
+  #w-bursa-locator .bl-hit[aria-pressed="true"] .bl-dot {
+    fill: var(--accent);
+    stroke: var(--ink);
+    stroke-width: 2.2;
+  }
+  #w-bursa-locator .bl-hit[data-alert="true"] .bl-dot {
+    stroke: var(--bad);
+  }
+  #w-bursa-locator .bl-hit[data-alert="true"][aria-pressed="true"] .bl-dot {
+    fill: var(--bad);
+    stroke: var(--ink);
+  }
+  #w-bursa-locator .bl-alert-ring {
+    fill: none;
+    stroke: var(--bad);
+    stroke-width: 1.4;
+    stroke-dasharray: 3 2;
+    pointer-events: none;
+  }
+  #w-bursa-locator .bl-mode-bar,
+  #w-shoulder-diff .sd-mode-bar,
+  #w-extremity-sorter .es-mode-bar {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  #w-bursa-locator .bl-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  #w-bursa-locator .bl-chips button,
+  #w-shoulder-arc .sa-modes button,
+  #w-shoulder-diff .sd-tabs button,
+  #w-extremity-sorter .es-filters button {
+    min-height: 44px;
+    padding: 6px 12px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 600;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    color: var(--ink);
+    border-radius: var(--radius);
+    cursor: pointer;
+  }
+  #w-bursa-locator .bl-chips button[aria-pressed="true"],
+  #w-shoulder-arc .sa-modes button[aria-pressed="true"],
+  #w-shoulder-diff .sd-tabs button[aria-pressed="true"],
+  #w-extremity-sorter .es-filters button[aria-pressed="true"] {
+    background: var(--accent);
+    color: var(--on-accent);
+    border-color: var(--accent);
+  }
+  #w-bursa-locator .bl-meta {
+    display: grid;
+    gap: 8px;
+    margin: 10px 0 0;
+  }
+  #w-bursa-locator .bl-meta div {
+    border-top: 1px solid var(--line);
+    padding-top: 7px;
+    font-size: 14.5px;
+    line-height: 1.48;
+  }
+  #w-bursa-locator .bl-meta strong {
+    font-family: var(--font-mono);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--muted);
+    display: block;
+    margin-bottom: 2px;
+  }
+  #w-bursa-locator .bl-flag {
+    margin-top: 10px;
+    padding: 8px 10px;
+    border-left: 3px solid var(--bad);
+    background: var(--bad-soft);
+    color: var(--ink);
+    font-size: 14px;
+    line-height: 1.45;
+  }
+  #w-bursa-locator .bl-flag.calm {
+    border-left-color: var(--info);
+    background: var(--info-soft);
+  }
+  #w-bursa-locator .bl-case-q {
+    margin: 0 0 10px;
+    padding: 10px 12px;
+    background: var(--accent-soft);
+    border-left: 3px solid var(--accent);
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  #w-shoulder-arc .sa-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr);
+    gap: 16px;
+    align-items: start;
+  }
+  #w-shoulder-arc .sa-modes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  #w-shoulder-arc .sa-svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  #w-shoulder-arc .sa-meter-wrap {
+    margin-top: 10px;
+  }
+  #w-shoulder-arc .sa-angle-band {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: 8px;
+    font-family: var(--font-mono);
+    font-size: 11px;
+  }
+  #w-shoulder-arc .sa-pill {
+    padding: 3px 7px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    color: var(--ink-soft);
+    border-radius: var(--radius);
+  }
+  #w-shoulder-arc .sa-pill.hot {
+    background: var(--bad-soft);
+    border-color: var(--bad);
+    color: var(--ink);
+    font-weight: 600;
+  }
+  #w-shoulder-arc .sa-pill.ok {
+    background: var(--good-soft);
+    border-color: var(--good);
+    color: var(--ink);
+    font-weight: 600;
+  }
+
+  #w-shoulder-diff .sd-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  #w-shoulder-diff .sd-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 10px;
+  }
+  #w-shoulder-diff .sd-card {
+    border: 1px solid var(--line-strong);
+    background: var(--bg);
+    padding: 12px;
+    border-radius: var(--radius);
+    min-width: 0;
+  }
+  #w-shoulder-diff .sd-card h5 {
+    margin: 0 0 6px;
+    font-family: var(--font-display);
+    font-size: 1rem;
+    color: var(--accent);
+  }
+  #w-shoulder-diff .sd-card p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.48;
+    color: var(--ink);
+  }
+  #w-shoulder-diff .sd-opts,
+  #w-extremity-sorter .es-opts {
+    display: grid;
+    gap: 8px;
+    margin-top: 10px;
+  }
+  #w-shoulder-diff .sd-opt,
+  #w-extremity-sorter .es-opt {
+    min-height: 44px;
+    text-align: left;
+    padding: 9px 12px;
+    border: 1px solid var(--line-strong);
+    background: var(--surface);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 14.5px;
+    line-height: 1.4;
+    border-radius: var(--radius);
+    cursor: pointer;
+  }
+  #w-shoulder-diff .sd-opt:hover:not(:disabled),
+  #w-extremity-sorter .es-opt:hover:not(:disabled) {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+  }
+  #w-shoulder-diff .sd-opt.correct,
+  #w-extremity-sorter .es-opt.correct {
+    background: var(--good-soft);
+    border-color: var(--good);
+    border-left: 4px solid var(--good);
+    font-weight: 600;
+  }
+  #w-shoulder-diff .sd-opt.correct::before,
+  #w-extremity-sorter .es-opt.correct::before {
+    content: "✓ ";
+    color: var(--good);
+    font-weight: 700;
+  }
+  #w-shoulder-diff .sd-opt.wrong,
+  #w-extremity-sorter .es-opt.wrong {
+    background: var(--bad-soft);
+    border-color: var(--bad);
+    border-left: 4px solid var(--bad);
+  }
+  #w-shoulder-diff .sd-opt.wrong::before,
+  #w-extremity-sorter .es-opt.wrong::before {
+    content: "✗ ";
+    color: var(--bad);
+    font-weight: 700;
+  }
+  #w-shoulder-diff .sd-case-head,
+  #w-extremity-sorter .es-case-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    font-family: var(--font-mono);
+    font-size: 11.5px;
+    color: var(--muted);
+    margin-bottom: 8px;
+  }
+  #w-shoulder-diff .sd-nav,
+  #w-extremity-sorter .es-nav {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+  }
+
+  #w-extremity-sorter .es-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 12px;
+  }
+  #w-extremity-sorter .es-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 10px;
+  }
+  #w-extremity-sorter .es-card {
+    border: 1px solid var(--line-strong);
+    background: var(--bg);
+    padding: 12px;
+    border-radius: var(--radius);
+    min-width: 0;
+  }
+  #w-extremity-sorter .es-tag {
+    display: inline-block;
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    padding: 2px 6px;
+    background: var(--surface-2);
+    border: 1px solid var(--line);
+    color: var(--ink-soft);
+    margin-bottom: 6px;
+  }
+  #w-extremity-sorter .es-card h5 {
+    margin: 0 0 6px;
+    font-family: var(--font-display);
+    font-size: 1.02rem;
+    color: var(--accent);
+  }
+  #w-extremity-sorter .es-card dl {
+    margin: 0;
+    display: grid;
+    gap: 5px;
+    font-size: 13.5px;
+    line-height: 1.44;
+  }
+  #w-extremity-sorter .es-card dt {
+    font-family: var(--font-mono);
+    font-size: 10.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--muted);
+  }
+  #w-extremity-sorter .es-card dd {
+    margin: 0;
+    color: var(--ink);
+  }
+
+  @media (max-width: 720px) {
+    #w-bursa-locator .bl-layout,
+    #w-shoulder-arc .sa-layout {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch387-s1.js"></script>
+</head>
+<body data-root=".." data-ch="387" data-section="ch387-s1">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 387</span>
+      <span class="sep">/</span>
+      <span>Page 1 of 1</span>
+    </p>
+    <h1>Periarticular Disorders of the Extremities</h1>
+    <div class="folio-meta">
+      <span>Carol A. Langford</span>
+      <span>20 min read</span>
+      <span>1 figure</span>
+    </div>
+    <p class="folio-lede">Periarticular syndromes—bursitis, tendinopathy, enthesopathy, and capsular fibrosis—explain a large share of extremity pain across every age group. Recognizing the exact anatomic source lets you distinguish extra-articular lesions from joint disease, aspirate acutely inflamed bursae to exclude infection or gout, and time rest, targeted injections, drug withdrawal, or surgical referral appropriately.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Localize nine major bursae from history and focal tenderness, and identify when aspiration is needed to exclude infection or gout.</li>
+        <li>Distinguish rotator cuff tendinitis, rotator cuff tears, calcific tendinitis, bicipital tendinitis or rupture, and adhesive capsulitis using abduction arcs, active versus passive motion, and targeted maneuvers.</li>
+        <li>Apply bedside provocative tests—Finkelstein’s, Yergason’s, drop arm, and resisted elbow wrist flexion/extension—to localize extremity tendinopathies accurately.</li>
+        <li>Recognize the four drug classes most associated with drug-induced tendinopathies and the management steps for tendon pain or rupture.</li>
+        <li>Choose evidence-aligned conservative therapy, injection precautions, and surgical referral thresholds across elbow, wrist, knee, hip, and heel disorders.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>Extra-articular pain localizes to a bursa, tendon, or fascia—making focal tenderness and provocative maneuvers central to diagnosis, often before imaging is needed.</li>
+        <li>Acutely red, warm olecranon bursitis requires excluding infection or gout by aspirating fluid for Gram stain, culture, and urate crystals; gout or infection may also occur in prepatellar bursitis, and retrocalcaneal bursitis associates with spondyloarthritis, rheumatoid arthritis, or gout.</li>
+        <li>Across shoulder disorders, active versus passive range of motion separates impingement/tears from adhesive capsulitis, while weakness and the drop arm test point toward a rotator cuff tear confirmed by ultrasound or MRI.</li>
+        <li>Drug-induced tendinopathies most often strike lower-extremity tendons—especially the Achilles—with quinolones, glucocorticoids, aromatase inhibitors, and statins; stop the offending drug and avoid reintroducing it where possible.</li>
+        <li>Local glucocorticoid injections relieve selected lesions, yet carry specific cautions: avoid repeat injections in lateral epicondylitis, stop running for ≥2 weeks after IT-band injection, and counsel on plantar fascia rupture risk.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="overview">
+    <h2>Overview</h2>
+    <p>Periarticular disorders are common musculoskeletal abnormalities that can affect people of all ages. This chapter reviews some of the more frequently encountered periarticular disorders.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="tag">Bursae</span>
+        <h4>Nine high-yield sites</h4>
+        <p>Synovium-lined sacs around the shoulder, elbow, hip, pelvis, knee, and heel—jump to <a href="#bursitis">Bursitis</a>.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Shoulder &amp; upper limb</span>
+        <h4>Tendons, capsule &amp; epicondyles</h4>
+        <p><a href="#rotator-cuff-tendinitis-and-impingement">Rotator cuff</a>, <a href="#calcific-tendinitis">calcific</a>, <a href="#bicipital-tendinitis-and-rupture">bicipital</a>, <a href="#adhesive-capsulitis">adhesive capsulitis</a>, <a href="#de-quervain-s-tenosynovitis">de Quervain’s</a>, and <a href="#lateral-epicondylitis">lateral</a> / <a href="#medial-epicondylitis">medial epicondylitis</a>.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Lower limb &amp; systemic</span>
+        <h4>Tendons, band &amp; fascia</h4>
+        <p><a href="#patellar-tendinitis">Patellar tendinitis</a>, <a href="#drug-induced-tendinopathies">drug-induced tendinopathies</a>, <a href="#iliotibial-band-syndrome">IT band syndrome</a>, and <a href="#plantar-fasciitis">plantar fasciitis</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="bursitis">
+    <h2>Bursitis</h2>
+    <p><strong>Core point:</strong> Bursitis is inflammation of a bursa, which is a thin-walled sac lined with synovial tissue. Adults typically have over 150 bursae that function to facilitate movement of tendons and muscles over bony prominences.</p>
+    <div class="stats">
+      <div class="stat"><span class="n">&gt;150</span><span class="l">bursae in typical adults</span></div>
+      <div class="stat"><span class="n">9</span><span class="l">high-yield sites profiled below</span></div>
+      <div class="stat"><span class="n">4</span><span class="l">major causes: overuse, trauma, systemic disease, infection</span></div>
+    </div>
+    <aside class="callout def">
+      <p class="callout-title">Why bursae become inflamed</p>
+      <p>Excessive frictional forces from overuse, trauma, systemic disease (e.g., rheumatoid arthritis, gout), or infection may cause bursitis. Although any bursa has the ability to become inflamed, certain bursal structures are more prone to developing bursitis because of their location and the mechanical stresses they are subject to.</p>
+    </aside>
+
+    <div class="widget" id="w-bursa-locator">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Nine-Bursa Anatomical Locator &amp; Red-Flag Triage</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Select a bursa on the schematic or pill bar to inspect its location, triggers, and systemic exclusions—or switch to Triage Mode to match a patient presentation.</p>
+      </div>
+    </div>
+
+    <div class="tabs">
+      <div class="tab" data-label="Upper Extremity (2)">
+        <p><i>Subacromial bursitis</i> (subdeltoid bursitis) is the most common form of bursitis and often accompanies rotator cuff tendinitis. The subacromial bursa, which is contiguous with the subdeltoid bursa, is located between the undersurface of the acromion and the humeral head and is covered by the deltoid muscle. Patients most often experience pain in the anterolateral aspect of the shoulder. As it can develop in the setting of other shoulder disorders, directed examination and imaging are particularly important to rule these out.</p>
+        <p><i>Olecranon bursitis</i> involves the posterior elbow, often presenting with visible swelling over the olecranon.</p>
+        <aside class="callout pitfall">
+          <p class="callout-title">Aspirate acute inflammatory olecranon swelling</p>
+          <p>In settings where this area becomes acutely inflamed with redness and/or warmth, infection or gout should be excluded by aspirating the bursa and performing a Gram stain and culture on the fluid as well as examining the fluid for urate crystals.</p>
+        </aside>
+      </div>
+      <div class="tab" data-label="Hip &amp; Pelvis (3)">
+        <p><i>Trochanteric bursitis</i> (also called <i>greater trochanteric pain syndrome</i>) is a tendinopathy of the gluteus medius and/or minimus muscles that occurs with or without inflammation of the bursa located around the insertion of the gluteus medius onto the greater trochanter of the femur. Patients experience pain over the lateral aspect of the hip and upper thigh and have tenderness over the posterior aspect of the greater trochanter, often most noticeable when lying on their side. External rotation and resisted abduction of the hip elicit pain, as will direct pressure applied to the bursa.</p>
+        <p><i>Ischial bursitis</i> affects the bursa separating the gluteus medius from the ischial tuberosity and typically occurs from prolonged sitting on hard surfaces.</p>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>The book prints <span class="book-as-printed">gluteus medius</span>; anatomically, the ischial bursa separates the <strong>gluteus maximus</strong> muscle from the ischial tuberosity (the gluteus medius inserts onto the greater trochanter).</p>
+          <a class="source" href="https://www.ncbi.nlm.nih.gov/books/NBK482285/">Johnson DB, Varacallo MA. Ischial Bursitis. StatPearls (NCBI Bookshelf, NBK482285; PMID 29493912), 2024</a>
+        </aside>
+        <p><i>Iliopsoas bursitis</i> affects the iliopsoas bursa, the largest bursa in the body, which lies between the anterior aspect of the hip joint and the iliopsoas muscle. Bursitis in this location is associated with overuse or an underlying systemic disease process. Patients experience pain over the area, made worse by hip extension and flexion, which must be differentiated from pain originating within the hip joint.</p>
+      </div>
+      <div class="tab" data-label="Knee &amp; Heel (4)">
+        <p><i>Anserine bursitis</i> is an inflammation of the bursa located over the medial side of the tibia just below the knee joint under the conjoint tendon of the sartorius, gracilis, and semitendinosus muscles. Pain can be elicited on climbing stairs and by direct pressure over the bursa about 5 cm below the medial knee joint line.</p>
+        <p><i>Prepatellar bursitis</i> occurs in the bursa situated between the patella and overlying skin and is caused by kneeling on hard surfaces. Gout or infection may also occur at this site.</p>
+        <p><i>Achilles bursitis</i> (also called subcutaneous calcaneal bursitis) impacts the bursa located between the skin and the Achilles tendon and is most often caused by overuse and ill-fitting shoes.</p>
+        <p><i>Retrocalcaneal bursitis</i> impacts a deeper bursa that is located between the calcaneus and posterior surface of the Achilles tendon. This bursa facilitates sliding of the Achilles tendon over the calcaneus and can become inflamed as a result of repetitive movement, trauma, or in association with spondyloarthritis, rheumatoid arthritis, or gout. Patients experience pain at the back of the heel and swelling along the medial and/or lateral side of the tendon.</p>
+        <aside class="beyond" data-kind="correction" data-label="Correction">
+          <p>The book prints <span class="book-as-printed">posterior surface of the Achilles tendon</span>; anatomically, the retrocalcaneal bursa lies between the posterosuperior surface of the calcaneus and the <strong>anterior (anteroinferior) surface</strong> of the Achilles tendon.</p>
+          <a class="source" href="https://europepmc.org/articles/PMC5539307">Pękala PA et al. Bone &amp; Joint Research 2017;6(7):446–451 (PMC5539307; PMID 28765268)</a>
+        </aside>
+      </div>
+    </div>
+
+    <aside class="callout key">
+      <p class="callout-title">Diagnosis &amp; Treatment of Bursitis</p>
+      <p>Bursitis is typically diagnosed by history and physical examination, but ultrasound may play a useful role in selected instances for diagnosis and directed guidance of glucocorticoid injection. Treatment of bursitis consists of prevention of aggravating factors, rest of the involved part, administration of a topical or systemic nonsteroidal anti-inflammatory drug (NSAID) where appropriate for an individual patient, or local glucocorticoid injection.</p>
+    </aside>
+
+    <div class="reveal" data-q="Three patients arrive: (A) acute red, warm swelling over the posterior elbow; (B) lateral hip pain worsened by lying on that side and resisted abduction; (C) anterior hip pain worsened by hip flexion and extension. Which bursa fits each, and which patient requires bursal aspiration before empiric therapy?">
+      <p><strong>(A) Olecranon bursitis</strong> requires aspiration with Gram stain, culture, and crystal examination for urate crystals to exclude infection or gout because of acute redness and warmth. <strong>(B) Trochanteric bursitis (greater trochanteric pain syndrome)</strong> presents with lateral hip/upper thigh pain and posterior greater trochanter tenderness. <strong>(C) Iliopsoas bursitis</strong> involves the largest bursa in the body and must be differentiated from pain originating within the hip joint itself.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="rotator-cuff-tendinitis-and-impingement">
+    <h2>Rotator Cuff Tendinitis and Impingement Syndrome</h2>
+    <p><strong>Core point:</strong> Tendinitis of the rotator cuff (also called <i>impingement syndrome</i>) is the major cause of a painful shoulder. Of the four cuff tendons, the supraspinatus tendon is most often affected because it can be pinched beneath the anterior third of the acromion and the coracoacromial ligament.</p>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Anatomy &amp; impingement</span>
+        <h4>Four tendons of the rotator cuff</h4>
+        <p>The rotator cuff consists of the tendons of the supraspinatus, infraspinatus, subscapularis, and teres minor muscles, and inserts on the humeral tuberosities. Of the tendons forming the rotator cuff, the supraspinatus tendon is the most often affected, because of its potential for impingement between the humeral head and the undersurface of the anterior third of the acromion and coracoacromial ligament above (Fig. 387-1). The tendon of the infraspinatus and that of the long head of the biceps are less commonly involved. Subacromial bursitis often accompanies this syndrome.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Triggers &amp; presentation</span>
+        <h4>Overhead load &amp; the 60°–120° arc</h4>
+        <p>Symptoms can appear without a triggering cause or after injury or overuse, especially with occupations or sports that involve elevation of the arm with forward flexion such as baseball, tennis, or swimming. Work and home ergonomic issues have also increasingly been raised as contributing factors. Patients typically experience a dull aching in the shoulder, which may interfere with sleep. Severe pain occurs when the arm is actively abducted into an overhead position, with the arc between 60° and 120° being especially painful. Tenderness is present over the lateral aspect of the humeral head just below the acromion.</p>
+      </div>
+    </div>
+    <figure class="fig" id="fig-387-1">
+      <img src="../assets/img/ch387/fig387-1.png" alt="Single-panel coronal cross-sectional illustration of the shoulder labeling the acromion, humerus, greater tubercle, scapula, glenoid, deltoid muscle, supraspinatus muscle, “Critical zone” of supraspinatus tendon, subacromial bursa (printed as “Subacrominal bursa” in the artwork), glenohumeral joint capsule, and inferior (axillary) pouch." width="733" height="581">
+      <figcaption><b>Figure 387-1</b> Coronal section of the shoulder illustrating the relationships of the glenohumeral joint, the joint capsule, the subacromial bursa, and the rotator cuff (supraspinatus tendon). (Reproduced with permission from F Kozin, in WJ Koopman [ed]: Arthritis and Allied Conditions, 13th ed, Baltimore, Williams &amp; Wilkins, 1997.)</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Follow the vertical stack from top to bottom over the humeral head: the rigid bony <em>acromion</em> roof sits directly above the <em>subacromial bursa</em> (printed as “Subacrominal bursa” in the original artwork), which cushions the underlying “critical zone” of the <em>supraspinatus tendon</em> as it inserts onto the <em>greater tubercle</em>. Below the cuff lies the separate <em>glenohumeral joint capsule</em> with its dependent <em>inferior (axillary) pouch</em>. When the arm abducts overhead, the greater tubercle rises toward the acromion, compressing both the supraspinatus tendon and the subacromial bursa.</p>
+      </aside>
+    </figure>
+    <aside class="callout key">
+      <p class="callout-title">Management</p>
+      <p>NSAIDs, local glucocorticoid injection, and physical therapy may relieve symptoms. Surgical decompression of the subacromial space may be necessary in patients refractory to conservative treatment.</p>
+    </aside>
+    <div class="reveal" data-q="A swimmer reports dull shoulder aching that wakes her at night and sharp pain during active abduction between 60° and 120°. Why is the supraspinatus tendon specifically vulnerable here, and what related sac is frequently inflamed alongside it?">
+      <p>The supraspinatus tendon passes directly between the humeral head below and the undersurface of the anterior third of the acromion plus the coracoacromial ligament above, creating impingement as the arm elevates overhead. The contiguous subacromial (subdeltoid) bursa sits immediately above this tendon and often becomes inflamed concurrently (subacromial bursitis).</p>
+    </div>
+  </section>
+
+  <section class="sec" id="rotator-cuff-tears">
+    <h2>Rotator Cuff Tears</h2>
+    <p><strong>Core point:</strong> Rotator cuff tears produce pain plus <em>weakness</em> of abduction and external rotation; no single exam test is diagnostic, so ultrasound or MRI establishes the tear.</p>
+    <div class="compare">
+      <div>
+        <h4>Acute tears</h4>
+        <ul>
+          <li>Rotator cuff tears may be acute, subacute, or chronic.</li>
+          <li>Acute tears can occur related to sports, falling on an outstretched arm, or lifting a heavy object.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Subacute &amp; chronic tears</h4>
+        <ul>
+          <li>Subacute and chronic tears are more common and develop in middle-aged and older patients, where the cause of the tear is likely multifactorial.</li>
+          <li>Osteoarthritis is a risk factor for rotator cuff tears.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="widget" id="w-shoulder-arc">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Shoulder Abduction Arc &amp; Active vs. Passive ROM Explorer</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Drag the shoulder elevation slider from 0° to 180° and switch disorders to compare the 60°–120° impingement arc, the &gt;90° tear arc with drop arm test, and restricted active plus passive motion in adhesive capsulitis.</p>
+      </div>
+    </div>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Exam &amp; diagnosis</span>
+        <h4>Suggestive maneuvers &amp; confirmatory imaging</h4>
+        <p>Symptoms are pain along with weakness of abduction and external rotation of the shoulder. There is no single examination finding that can diagnose a torn rotator cuff, although this can be suggested by a range of maneuvers that include a painful abduction arc above 90°, failure to control shoulder adduction (drop arm test), or weakness in external rotation. The diagnosis is established by ultrasound or magnetic resonance imaging (MRI).</p>
+      </div>
+      <div class="card">
+        <span class="tag">Management drivers</span>
+        <h4>Factors guiding treatment choice</h4>
+        <p>Multiple factors influence management including symptom duration, degree of the tear (partial or full thickness), level of pain and disability, functional status, severity of osteoarthritis if present, and individual patient characteristics.</p>
+      </div>
+    </div>
+    <aside class="callout key">
+      <p class="callout-title">When to refer for surgery</p>
+      <p>Surgical referral should be pursued in patients with acute or acute-on-chronic tears that are moderate to severe with functional loss. Surgery may also be indicated in patients who fail to respond to conservative measures.</p>
+    </aside>
+    <div class="reveal" data-q="An older patient cannot slowly lower the abducted arm to the side without it dropping suddenly (positive drop arm test) and has weak external rotation. Can bedside testing alone establish the diagnosis, and which imaging tests confirm it?">
+      <p>No—no single examination finding can diagnose a torn rotator cuff, even though the drop arm test (failure to control shoulder adduction), a painful abduction arc above 90°, and external rotation weakness strongly suggest it. The diagnosis is established by <strong>ultrasound or MRI</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="calcific-tendinitis">
+    <h2>Calcific Tendinitis</h2>
+    <p><strong>Core point:</strong> Calcific tendinitis results from deposition of calcium salts—primarily hydroxyapatite—within a tendon, most commonly the supraspinatus tendon of the shoulder, and is usually self-limited.</p>
+    <div class="stats">
+      <div class="stat"><span class="n">63%</span><span class="l">of patients have supraspinatus involvement</span></div>
+      <div class="stat"><span class="n">&gt;40</span><span class="l">typical age of onset (years)</span></div>
+      <div class="stat"><span class="n">Ca</span><span class="l">primarily hydroxyapatite crystals in tendon</span></div>
+    </div>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Pathogenesis &amp; links</span>
+        <h4>Not driven by overuse</h4>
+        <p>Calcific tendinitis is characterized by deposition of calcium salts, primarily hydroxyapatite, within a tendon. The shoulder is the main site of involvement with calcific deposits in or around the rotator cuff tendons, with the supraspinatus tendon being involved in 63% of patients. The condition usually develops after age 40. Although the mechanism through which calcification is initiated is unknown, the process is felt to go through different phases. It is not felt to be due to overuse or systemic disease, although links have been seen with diabetes and thyroid disorders and a genetic predisposition has been questioned.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Presentation &amp; imaging</span>
+        <h4>Asymptomatic to sudden severe pain</h4>
+        <p>Calcification within the tendon may evoke acute inflammation, producing sudden and severe shoulder pain, but may also be asymptomatic. Diagnosis of calcific tendinitis can be made by radiograph or ultrasound.</p>
+      </div>
+    </div>
+    <ol class="steps">
+      <li><b>Conservative first-line care</b>Most cases are self-limited and respond to conservative therapy with physical therapy and/or NSAIDs.</li>
+      <li><b>Refractory interventions</b>For patients with refractory pain, ultrasound-guided percutaneous needle aspiration and lavage, extracorporeal shock wave therapy, or surgery has been used.</li>
+    </ol>
+    <div class="reveal" data-q="A 47-year-old woman with diabetes and thyroid disease wakes with sudden, severe shoulder pain despite no sports injury or overuse. What crystal is deposited in the tendon, which two imaging tests establish the diagnosis, and why is conservative care tried first?">
+      <p><strong>Hydroxyapatite</strong> (calcium salt) deposition in the rotator cuff—most often the supraspinatus (63%)—is linked with diabetes and thyroid disorders rather than overuse. Diagnosis is made by <strong>radiograph or ultrasound</strong>, and conservative physical therapy and/or NSAIDs come first because most cases are self-limited.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="bicipital-tendinitis-and-rupture">
+    <h2>Bicipital Tendinitis and Rupture</h2>
+    <p><strong>Core point:</strong> Friction on the tendon of the long head of the biceps inside the bicipital groove causes radiating anterior shoulder pain provoked by resisted forearm supination (Yergason’s test); rupture management depends on the patient’s age and activity level.</p>
+    <aside class="callout def">
+      <p class="callout-title">Clinical picture &amp; Yergason’s test</p>
+      <p>Bicipital tendinitis is produced by friction on the tendon of the long head of the biceps as it passes through the bicipital groove. When the inflammation is acute, patients experience anterior shoulder pain that radiates down the biceps into the forearm. Abduction and external rotation of the arm are painful and limited with tenderness over the bicipital groove. Pain may be elicited along the course of the tendon by resisting supination of the forearm with the elbow at 90° (Yergason’s test).</p>
+    </aside>
+    <div class="compare">
+      <div>
+        <h4>Acute rupture · healthy, active patient</h4>
+        <ul>
+          <li>Acute rupture of the tendon may occur with vigorous exercise of the arm and is often painful.</li>
+          <li>In a healthy and active patient, it should be repaired surgically as soon as possible after the rupture occurs.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Rupture · older person</h4>
+        <ul>
+          <li>Rupture of the tendon in an older person may be associated with little or no pain.</li>
+          <li>Recognized by the presence of persistent swelling of the biceps produced by the retraction of the long head of the biceps.</li>
+          <li>Surgery is usually not necessary in this setting.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="reveal" data-q="A 29-year-old active athlete suffers painful biceps tendon rupture during vigorous lifting, whereas a 72-year-old retiree notices a painless persistent bulge in the upper arm. How does management differ between them?">
+      <p>In the <strong>healthy, active patient</strong>, acute rupture of the long head of the biceps should be <strong>repaired surgically as soon as possible</strong> after rupture. In the <strong>older person</strong>, retraction produces a persistent swelling with little or no pain, and <strong>surgery is usually not necessary</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="de-quervain-s-tenosynovitis">
+    <h2>De Quervain’s Tenosynovitis</h2>
+    <p><strong>Core point:</strong> Inflammation of the <strong>abductor pollicis longus</strong> and <strong>extensor pollicis brevis</strong> inside their fibrous sheath at the radial styloid causes thumb-pinch pain and a positive Finkelstein test.</p>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Who gets it</span>
+        <h4>Overuse, pregnancy &amp; infant care</h4>
+        <p>De Quervain’s tenosynovitis is the result of inflammation involving the abductor pollicis longus and the extensor pollicis brevis as these tendons pass through a fibrous sheath at the radial styloid process. The usual cause is repetitive twisting of the wrist. It may also occur in pregnancy and in parents who hold their babies with the thumb outstretched.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Symptoms &amp; treatment</span>
+        <h4>Pinch pain, splinting &amp; injections</h4>
+        <p>Patients experience pain on grasping or pinching with their thumb. Swelling and tenderness are often present over the radial styloid process. Initial treatment consists of wrist splinting and NSAIDs. When severe or refractory, local glucocorticoid injections can be effective.</p>
+      </div>
+    </div>
+    <ol class="steps">
+      <li><b>Finkelstein test — step 1</b>Have the patient place the thumb in the palm.</li>
+      <li><b>Step 2</b>Have the patient close the fingers over the thumb.</li>
+      <li><b>Step 3 — positive result</b>Ulnar deviate the wrist; a positive Finkelstein test produces pain over the involved tendon sheath in the area of the radial styloid.</li>
+    </ol>
+    <div class="reveal" data-q="A new parent holding an infant with the thumb outstretched develops radial-sided wrist pain when pinching. Which two tendons are involved, and what is the first-line therapy?">
+      <p>The <strong>abductor pollicis longus</strong> and <strong>extensor pollicis brevis</strong> tendons are inflamed within their fibrous sheath at the radial styloid process. Initial treatment consists of <strong>wrist splinting and NSAIDs</strong>, reserving local glucocorticoid injections for severe or refractory cases.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="patellar-tendinitis">
+    <h2>Patellar Tendinitis</h2>
+    <p><strong>Core point:</strong> Pain and focal tenderness over the <strong>lower pole of the patella</strong> provoked by jumping, stairs, or deep squats define patellar tendinitis.</p>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Presentation &amp; exam</span>
+        <h4>Inferior patellar pole load</h4>
+        <p>Patellar tendinitis involves the patellar tendon at its attachment to the lower pole of the patella. Patients may experience pain when jumping during sports, going up stairs, or doing deep knee squats. Tenderness is noted on examination over the lower pole of the patella.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Management</span>
+        <h4>Progressive conservative care</h4>
+        <p>Treatment consists of rest, icing, and NSAIDs, followed by physical therapy.</p>
+      </div>
+    </div>
+    <div class="reveal" data-q="Three patients present with knee pain: (1) pain climbing stairs with tenderness 5 cm below the medial joint line; (2) pain kneeling with swelling between skin and patella; (3) pain jumping or doing deep squats with tenderness at the lower pole of the patella. Match each diagnosis.">
+      <p><strong>(1) Anserine bursitis</strong> (medial tibia under the conjoint tendon of sartorius, gracilis, and semitendinosus, ~5 cm below the medial knee joint line). <strong>(2) Prepatellar bursitis</strong> (between patella and overlying skin). <strong>(3) Patellar tendinitis</strong> (patellar tendon attachment at the lower pole of the patella).</p>
+    </div>
+  </section>
+
+  <section class="sec" id="drug-induced-tendinopathies">
+    <h2>Drug-induced Tendinopathies</h2>
+    <p><strong>Core point:</strong> Four pharmacologic classes—<strong>quinolones, glucocorticoids, aromatase inhibitors, and statins</strong>—are most associated with drug-induced tendinopathies, most often targeting lower-extremity tendons, particularly the <strong>Achilles tendon</strong>.</p>
+    <p>With the broadening range of pharmacologic agents, the potential for drug-induced tendinopathies has become increasingly recognized. The drug classes most associated with tendinopathies include quinolones, glucocorticoids, aromatase inhibitors, and statins. Although any tendon can be affected, the tendons of the lower extremities are most often impacted, particularly the Achilles tendon. The pathophysiologic mechanisms responsible for drug-induced tendinopathies remain unknown.</p>
+    <div class="flip-grid">
+      <div class="flip" tabindex="0">
+        <div class="front">Quinolones</div>
+        <div class="back">One of the four classes most linked to tendinopathy; lower extremities—especially the Achilles—are most affected. Mechanism remains unknown.</div>
+      </div>
+      <div class="flip" tabindex="0">
+        <div class="front">Glucocorticoids</div>
+        <div class="back">Associated with tendon pain, swelling, or rupture as first presentation. Withdraw and avoid reintroduction where possible when suspected.</div>
+      </div>
+      <div class="flip" tabindex="0">
+        <div class="front">Aromatase inhibitors</div>
+        <div class="back">Recognized among the four high-risk drug classes; ultrasound and MRI help assess tendon structure and integrity.</div>
+      </div>
+      <div class="flip" tabindex="0">
+        <div class="front">Statins</div>
+        <div class="back">Among the drug classes most associated with tendinopathies; tendons of the lower extremities (especially Achilles) are most frequently affected.</div>
+      </div>
+    </div>
+    <aside class="callout pitfall">
+      <p class="callout-title">Rupture may be the first clue — withdraw &amp; do not reintroduce</p>
+      <p>Presenting features include pain and potentially swelling over the tendon, although some patients may first present with tendon rupture. Ultrasound and MRI can provide information on tendon structure and integrity in support of the diagnosis. When suspected, the potential agent should be withdrawn and not reintroduced where possible. Tendon ruptures may require surgery.</p>
+    </aside>
+    <div class="reveal" data-q="A patient recently prescribed one of the four implicated drug classes develops acute Achilles tendon pain without a preceding jump or fall. What medication action should be taken, and can rupture occur without prior pain?">
+      <p>When drug-induced tendinopathy is suspected, the potential offending agent should be <strong>withdrawn and not reintroduced where possible</strong>. Yes—some patients may first present directly with <strong>tendon rupture</strong> (which may require surgery); ultrasound and MRI help assess tendon structure and integrity.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="iliotibial-band-syndrome">
+    <h2>Iliotibial Band Syndrome</h2>
+    <p><strong>Core point:</strong> Friction of the thick iliotibial band (ilium to tibia) over the <strong>lateral femoral condyle</strong> causes aching or burning lateral knee pain, particularly in distance runners and patients with varus knee alignment.</p>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Anatomy &amp; risk factors</span>
+        <h4>Lateral femoral condyle irritation</h4>
+        <p>The iliotibial band is a thick connective tissue that runs from the ilium to the tibia. Iliotibial band syndrome most commonly presents with aching or burning pain where the band courses over the lateral femoral condyle of the knee; pain may also radiate up the thigh, toward the hip. Predisposing factors for iliotibial band syndrome include a varus alignment of the knee, distance running, poorly fitted shoes, or running on uneven terrain.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Treatment</span>
+        <h4>Address modifiable factors first</h4>
+        <p>Treatment consists of rest, NSAIDs, physical therapy, and addressing modifiable risk factors. Surgical release of the iliotibial band has been helpful in rare patients for whom conservative treatment has failed.</p>
+      </div>
+    </div>
+    <aside class="callout pitfall">
+      <p class="callout-title">Post-injection restriction for runners</p>
+      <p>Glucocorticoid injection into the area of tenderness can provide relief, but running must be avoided for at least 2 weeks after the injection.</p>
+    </aside>
+    <div class="reveal" data-q="A marathon runner receives a local glucocorticoid injection over the lateral femoral condyle for iliotibial band syndrome. What specific counseling must you give before she returns to running, and which four predisposing factors should you review?">
+      <p>She must <strong>avoid running for at least 2 weeks</strong> after the glucocorticoid injection. Review modifiable and anatomic risk factors: <strong>varus knee alignment, distance running, poorly fitted shoes, and running on uneven terrain</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="adhesive-capsulitis">
+    <h2>Adhesive Capsulitis</h2>
+    <p><strong>Core point:</strong> Adhesive capsulitis (“frozen shoulder”) restricts <strong>both active and passive</strong> shoulder range of motion due to capsular thickening, mild chronic inflammatory infiltrate, and fibrosis—usually without diagnostic imaging abnormalities.</p>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Context &amp; pathology</span>
+        <h4>Immobility &amp; systemic associations</h4>
+        <p>Adhesive capsulitis (“frozen shoulder”) is characterized by pain and restricted movement of the shoulder, usually in the absence of intrinsic shoulder disease. It most often develops in the setting of reduced arm mobility following bursitis or tendinitis of the shoulder, fractures, or recovery from surgery but can occur without an antecedent event. Adhesive capsulitis has been associated with systemic disorders such as diabetes mellitus, chronic pulmonary disease, myocardial infarction, and thyroid disease. Pathologically, the capsule of the shoulder is thickened, and a mild chronic inflammatory infiltrate and fibrosis may be present.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Demographics &amp; exam</span>
+        <h4>Active <em>and</em> passive restriction</h4>
+        <p>Adhesive capsulitis occurs more commonly in women over age 50. Pain and stiffness usually develop gradually but can rapidly progress. Night pain is often present in the affected shoulder and interferes with sleep. The shoulder is tender to palpation, and both active and passive movements are restricted.</p>
+      </div>
+    </div>
+    <aside class="callout note">
+      <p class="callout-title">Role of imaging: rule out, not rule in</p>
+      <p>The diagnosis is based on physical examination showing a reduced range of motion in the shoulder that is not due to other causes. There are no diagnostic findings by plain radiograph, ultrasound, or MRI, but these can be used to rule out other conditions.</p>
+    </aside>
+    <ol class="steps">
+      <li><b>Prevention &amp; natural history</b>Early mobilization of the arm following a shoulder injury may prevent the development of this disorder. In most patients, the condition improves spontaneously 1–3 years after onset. While pain usually improves, many patients are left with some limitation of shoulder motion.</li>
+      <li><b>Foundation of therapy</b>Physical therapy provides the foundation of treatment for adhesive capsulitis. Local glucocorticoid injection and NSAIDs may also provide relief of symptoms.</li>
+      <li><b>Refractory mechanical options</b>Slow but forceful injection of contrast material into the joint may lyse adhesions and stretch the capsule, resulting in improvement of shoulder motion. Manipulation under anesthesia may be helpful in some patients.</li>
+    </ol>
+
+    <div class="widget" id="w-shoulder-diff">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Five-Disorder Shoulder Diagnostic Matrix &amp; Case Walkthrough</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Compare all five shoulder disorders across key exam clues or test yourself on five bedside cases built strictly from this chapter.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A 55-year-old woman with diabetes has progressive night pain and severely restricted active and passive shoulder motion, yet her shoulder radiograph, ultrasound, and MRI are unremarkable. Does normal imaging argue against adhesive capsulitis, and what is the foundation of therapy?">
+      <p>No—adhesive capsulitis has <strong>no diagnostic findings</strong> on plain radiograph, ultrasound, or MRI; imaging simply rules out other causes while exam establishes restricted active and passive motion. <strong>Physical therapy</strong> is the foundation of treatment (supported by local glucocorticoid injection and NSAIDs), and most patients improve spontaneously over <strong>1–3 years</strong>, though some motion loss may remain.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="lateral-epicondylitis">
+    <h2>Lateral Epicondylitis</h2>
+    <p><strong>Core point:</strong> Tennis elbow arises at the common extensor attachment on the <strong>lateral epicondyle</strong> from repeated resisted wrist extension and supination—most often from everyday non-tennis tasks.</p>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Mechanism &amp; history</span>
+        <h4>Usually <em>not</em> tennis</h4>
+        <p>Lateral epicondylitis, also known as tennis elbow, is a painful condition involving the soft tissue over the lateral aspect of the elbow. The pain originates at or near the site of attachment of the common extensors to the lateral epicondyle and may radiate into the forearm and dorsum of the wrist. The pain is usually linked to work or recreational activities that involve repeated motions of wrist extension and supination against resistance. Most patients with this disorder injure themselves in activities other than tennis, such as pulling weeds, carrying suitcases or briefcases, or using a screwdriver.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Exam &amp; tennis clue</span>
+        <h4>Reproduced by simple grips</h4>
+        <p>The injury in tennis usually occurs when hitting a backhand with the elbow flexed. The pain can be reproduced by shaking hands or opening doors.</p>
+      </div>
+    </div>
+    <ol class="steps">
+      <li><b>Initial analgesia &amp; rest</b>The treatment is usually rest with avoidance of activities that would aggravate the elbow along with an NSAID. Ultrasound, icing, and friction massage may also help relieve pain. When pain is severe, the elbow is placed in a sling or splinted at 90° of flexion.</li>
+      <li><b>Injection caution</b>A one-time local glucocorticoid injection can be considered for severe, acute pain, but repeat injections should be avoided.</li>
+      <li><b>After 4–6 weeks of rest: rehab &amp; strap</b>After 4–6 weeks of rest, the patient should begin physical therapy to strengthen and increase flexibility of the extensor muscles. A forearm band placed 2.5–5.0 cm below the elbow may help to reduce tension on the extensor muscles at their attachment to the lateral epicondyle. The patient should be advised to restrict activities requiring forcible extension and supination of the wrist. The patient may continue to experience mild pain but, with care, can usually avoid the return of debilitating pain.</li>
+      <li><b>Recalcitrant options</b>In recalcitrant cases, ultrasound-guided needle tenotomy and injection of platelet-rich plasma have been used. Occasionally, surgical release of the extensor aponeurosis may be necessary.</li>
+    </ol>
+    <div class="reveal" data-q="A carpenter with severe acute lateral epicondylitis asks for weekly glucocorticoid injections so he can keep using a screwdriver, and wants to know where to strap a forearm band. How do you guide him?">
+      <p>Explain that only a <strong>one-time</strong> local glucocorticoid injection is considered for severe, acute pain—<strong>repeat injections should be avoided</strong>. Splint at <strong>90° of flexion</strong> or use a sling if severe, place the forearm band <strong>2.5–5.0 cm below the elbow</strong> to offload extensor tension, and transition to physical therapy after <strong>4–6 weeks of rest</strong>.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="medial-epicondylitis">
+    <h2>Medial Epicondylitis</h2>
+    <p><strong>Core point:</strong> Much less common than lateral epicondylitis, medial epicondylitis typically affects patients <strong>aged &gt;35 years</strong> from repetitive resisted <strong>wrist flexion and pronation</strong>, causing microtears at the origin of the pronator teres and forearm flexors (especially <strong>flexor carpi radialis</strong>).</p>
+    <div class="tabs">
+      <div class="tab" data-label="Presentation &amp; Exam">
+        <div class="cards two">
+          <div class="card">
+            <span class="tag">Mechanism &amp; risk</span>
+            <h4>Flexor–pronator microtears (&gt;35 yrs)</h4>
+            <p>Medial epicondylitis is an overuse syndrome resulting in pain over the medial side of the elbow with radiation into the forearm. The cause of this syndrome is considered to be repetitive resisted motions of wrist flexion and pronation, which lead to microtears at the origin of the pronator teres and forearm flexors, particularly the flexor carpi radialis. This overuse syndrome is usually seen in patients aged &gt;35 years and is much less common than lateral epicondylitis. It occurs most often in work-related repetitive activities and with recreational activities such as swinging a golf club or throwing a baseball.</p>
+          </div>
+          <div class="card">
+            <span class="tag">Bedside test &amp; imaging</span>
+            <h4>Elbow extended, resisted flexion/pronation</h4>
+            <p>On physical examination, there is tenderness just distal to the medial epicondyle over the origin of the forearm flexors. Pain can be reproduced by resisting wrist flexion and pronation with the elbow extended. Radiographs are usually normal.</p>
+          </div>
+        </div>
+      </div>
+      <div class="tab" data-label="Lateral vs. Medial">
+        <div class="compare">
+          <div>
+            <h4>Lateral epicondylitis (tennis elbow)</h4>
+            <ul>
+              <li>Origin: common extensors at lateral epicondyle.</li>
+              <li>Motion: repeated resisted wrist extension and supination.</li>
+              <li>Classic triggers: pulling weeds, suitcases, screwdriver; tennis backhand with elbow flexed.</li>
+              <li>Exam: shaking hands or opening doors.</li>
+              <li>Refractory: US-guided needle tenotomy + PRP; occasionally release of extensor aponeurosis.</li>
+            </ul>
+          </div>
+          <div>
+            <h4>Medial epicondylitis</h4>
+            <ul>
+              <li>Origin: pronator teres and forearm flexors, particularly flexor carpi radialis (tenderness just distal to medial epicondyle).</li>
+              <li>Motion: repetitive resisted wrist flexion and pronation with the elbow extended.</li>
+              <li>Classic triggers: work-related repetitive tasks; swinging a golf club or throwing a baseball (usually age &gt;35 years).</li>
+              <li>Imaging: radiographs are usually normal.</li>
+              <li>Refractory: surgical release of flexor muscle at its origin if unresponsive after at least a year of treatment.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+    <ol class="steps">
+      <li><b>Initial conservative care</b>The initial treatment of medial epicondylitis is conservative, involving rest, NSAIDs, friction massage, ultrasound, and icing. Some patients may require splinting. For severe pain, a one-time local glucocorticoid injection can be considered.</li>
+      <li><b>Rehabilitation timeline</b>Patients should be instructed to rest for at least 4–6 weeks followed by physical therapy once the pain has subsided.</li>
+      <li><b>Surgical threshold</b>In patients with chronic debilitating medial epicondylitis that remains unresponsive after at least a year of treatment, surgical release of the flexor muscle at its origin may be necessary and is often successful.</li>
+    </ol>
+    <div class="reveal" data-q="A 44-year-old golfer has medial elbow pain radiating into the forearm. What elbow position and resisted motion reproduce the pain on exam, and how long should conservative therapy fail before surgical release is considered?">
+      <p>Keep the <strong>elbow extended</strong> and resist <strong>wrist flexion and pronation</strong>; palpate for tenderness just distal to the medial epicondyle over the origin of the forearm flexors. Surgical release of the flexor muscle at its origin is reserved for chronic debilitating cases unresponsive after <strong>at least a year</strong> of treatment.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="plantar-fasciitis">
+    <h2>Plantar Fasciitis</h2>
+    <p><strong>Core point:</strong> Pain at the plantar fascia attachment to the <strong>medial tuberosity of the calcaneus</strong>—classically worst on the <strong>first steps in the morning</strong>—resolves within 12 months in <strong>&gt;80%</strong> of patients.</p>
+    <div class="stats">
+      <div class="stat"><span class="n">&gt;80%</span><span class="l">resolve within 12 months</span></div>
+      <div class="stat"><span class="n">6–12 mo</span><span class="l">conservative trial before fasciotomy</span></div>
+      <div class="stat"><span class="n">1st step</span><span class="l">classic morning pain pattern</span></div>
+    </div>
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Risk factors</span>
+        <h4>Load, arch mechanics &amp; shoes</h4>
+        <p>Plantar fasciitis is a common cause of foot pain in adults. The pain originates at or near the site of the plantar fascia attachment to the medial tuberosity of the calcaneus. Factors that increase the risk of developing plantar fasciitis include obesity, pes planus (flat foot or absence of the foot arch when standing), pes cavus (high-arched foot), limited dorsiflexion of the ankle, prolonged standing, walking on hard surfaces, and faulty shoes. In runners, excessive running and a change to a harder running surface may precipitate plantar fasciitis.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Clinical diagnosis</span>
+        <h4>Classic morning-to-activity arc</h4>
+        <p>The diagnosis of plantar fasciitis can usually be made on the basis of history and physical examination alone. Patients experience severe pain with the first steps on arising in the morning or following inactivity during the day. The pain usually lessens with weight-bearing activity but then increases with continued activity. Pain is made worse on walking barefoot or going up stairs. On examination, tenderness is elicited on palpation over the inferior heel at the attachment site of the plantar fascia to the calcaneus.</p>
+      </div>
+    </div>
+    <aside class="callout pitfall">
+      <p class="callout-title">Imaging traps &amp; injection rupture risk</p>
+      <p>Imaging may be indicated when the diagnosis is not clear. Plain radiographs may show heel spurs, which are of little diagnostic significance. Ultrasonography in plantar fasciitis can demonstrate thickening of the fascia and diffuse hypoechogenicity, indicating edema at the attachment of the plantar fascia to the calcaneus. MRI is a sensitive method for detecting plantar fasciitis, but it is usually not required to establish the diagnosis.</p>
+    </aside>
+    <ol class="steps">
+      <li><b>Initial non-invasive therapy</b>Resolution of symptoms occurs within 12 months in &gt;80% of patients with plantar fasciitis. Initial treatment consists of ice, heat, massage, stretching, and eliminating inciting activities. Orthotics provide medial arch support and can be effective. Some patients may benefit from foot strapping or taping or by wearing a night splint designed to keep the ankle in a neutral position. A short course of NSAIDs can be given to patients who do not have contraindications.</li>
+      <li><b>Local glucocorticoid injection (with caution)</b>Local glucocorticoid injections have also been shown to be efficacious but may carry an increased risk for plantar fascia rupture.</li>
+      <li><b>Refractory surgery</b>Plantar fasciotomy is reserved for patients who have failed to improve after at least 6–12 months of conservative treatment.</li>
+    </ol>
+
+    <div class="widget" id="w-extremity-sorter">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Extremity Tendinopathy, Maneuver &amp; Management Matcher</h4>
+      </div>
+      <div class="w-body">
+        <p class="w-note">Filter the seven non-shoulder periarticular syndromes by region, or switch to Challenge Mode to match bedside maneuvers, drug risks, and injection cautions.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient with morning first-step heel pain shows you an outside radiograph reporting a calcaneal heel spur and asks for an immediate cortisone shot and surgery referral if it hurts next month. How do you counsel them?">
+      <p>Reassure them that <strong>heel spurs have little diagnostic significance</strong> and <strong>&gt;80%</strong> of cases resolve within <strong>12 months</strong> with conservative care (stretching, ice/heat, massage, orthotics, taping, neutral night splint, short NSAID course). Local glucocorticoid injections can help but carry an increased risk of <strong>plantar fascia rupture</strong>, and plantar fasciotomy is reserved for patients failing <strong>at least 6–12 months</strong> of conservative treatment.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Buchbinder R: Plantar fasciitis. N Engl J Med 350:2159, 2004.</li>
+      <li>Greis AC et al: Evaluation and nonsurgical management of rotator cuff calcific tendinopathy. Orthop Clin North Am 46:293, 2015.</li>
+      <li>Harrison AK, Flatow EL: Subacromial impingement syndrome. J Am Acad Orthop Surg 19:701, 2011.</li>
+      <li>Kirchgesner T et al: Drug-induced tendinopathy: From physiology to clinical applications. Joint Bone Spine 81:485, 2014.</li>
+      <li>Neviaser AS, Neviaser RJ: Adhesive capsulitis of the shoulder. J Am Acad Orthop Surg 19:536, 2011.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 387 · Periarticular Disorders of the Extremities">
+      [
+        {"q": "What is a bursa, and roughly how many do adults have?", "a": "A thin-walled sac lined with synovial tissue that facilitates movement of tendons and muscles over bony prominences. Adults typically have over 150 bursae."},
+        {"q": "Which bursa is the most commonly inflamed, and which condition does it often accompany?", "a": "The subacromial (subdeltoid) bursa, located between the undersurface of the acromion and the humeral head under the deltoid. It often accompanies rotator cuff tendinitis."},
+        {"q": "What characterizes trochanteric bursitis (greater trochanteric pain syndrome)?", "a": "Tendinopathy of the gluteus medius and/or minimus with or without bursal inflammation at the greater trochanter. Pain involves the lateral hip/upper thigh, worsens lying on that side, and is elicited by external rotation, resisted abduction, or direct pressure."},
+        {"q": "What must be performed for acutely inflamed, red, and/or warm olecranon bursitis?", "a": "Aspirate the bursa and perform a Gram stain and culture on the fluid as well as examination for urate crystals to exclude infection or gout."},
+        {"q": "Contrast Achilles (subcutaneous calcaneal) bursitis with retrocalcaneal bursitis.", "a": "Achilles bursitis lies between the skin and the Achilles tendon (overuse and ill-fitting shoes). Retrocalcaneal bursitis lies deeper between the calcaneus and the Achilles tendon (the book prints “posterior surface of the Achilles tendon”; anatomically the anterior surface) and can be linked to repetitive movement, trauma, spondyloarthritis, RA, or gout."},
+        {"q": "What triggers ischial bursitis, and what anatomical error appears in the book’s description?", "a": "Prolonged sitting on hard surfaces. The book prints that it separates the “gluteus medius” from the ischial tuberosity; anatomically, the ischial bursa separates the gluteus maximus from the ischial tuberosity."},
+        {"q": "Which bursa is the largest in the body, and what mimics its pain?", "a": "The iliopsoas bursa, situated between the anterior hip joint and iliopsoas muscle. Pain worsens with hip extension and flexion and must be differentiated from pain originating within the hip joint."},
+        {"q": "Where is tenderness elicited in anserine bursitis, and which three tendons overlie it?", "a": "About 5 cm below the medial knee joint line, under the conjoint tendon of the sartorius, gracilis, and semitendinosus muscles; pain can be elicited climbing stairs."},
+        {"q": "Which bursa is caused by kneeling on hard surfaces and can also be affected by gout or infection?", "a": "The prepatellar bursa, located between the patella and the overlying skin."},
+        {"q": "Which four tendons make up the rotator cuff, and which is most often impinged?", "a": "Supraspinatus, infraspinatus, subscapularis, and teres minor (inserting on the humeral tuberosities). The supraspinatus is most often affected because it can be impinged beneath the anterior third of the acromion and coracoacromial ligament."},
+        {"q": "Which abduction arc is especially painful in rotator cuff tendinitis (impingement syndrome)?", "a": "Active overhead abduction between 60° and 120° produces severe pain; tenderness sits over the lateral humeral head just below the acromion."},
+        {"q": "Which exam maneuvers suggest a rotator cuff tear, and what confirms the diagnosis?", "a": "A painful abduction arc above 90°, failure to control shoulder adduction (drop arm test), or weakness in external rotation suggest a tear, though no single test is diagnostic. Ultrasound or MRI establishes the diagnosis."},
+        {"q": "When should surgical referral be pursued for a rotator cuff tear?", "a": "For acute or acute-on-chronic tears that are moderate to severe with functional loss, and for patients who fail to respond to conservative measures."},
+        {"q": "What crystal causes calcific tendinitis, and which tendon is involved in 63% of patients?", "a": "Calcium salts, primarily hydroxyapatite, deposit in or around the rotator cuff—most often the supraspinatus tendon (63%). It typically develops after age 40."},
+        {"q": "How is calcific tendinitis diagnosed and managed when conservative therapy fails?", "a": "Diagnosed by radiograph or ultrasound. Most cases are self-limited and respond to PT and/or NSAIDs; refractory pain may be treated with ultrasound-guided percutaneous needle aspiration and lavage, extracorporeal shock wave therapy, or surgery."},
+        {"q": "How is Yergason’s test performed, and what does it evaluate?", "a": "Resist supination of the forearm with the elbow at 90°. Pain along the course of the long head of the biceps tendon supports bicipital tendinitis."},
+        {"q": "How does management of biceps long-head rupture differ between a healthy active patient and an older adult?", "a": "In a healthy, active patient, acute painful rupture should be repaired surgically as soon as possible. In an older person, rupture often causes little or no pain with persistent biceps swelling from retraction, and surgery is usually unnecessary."},
+        {"q": "Which two tendons are inflamed in de Quervain’s tenosynovitis, and how is Finkelstein’s test performed?", "a": "The abductor pollicis longus and extensor pollicis brevis inside their fibrous sheath at the radial styloid. Place the thumb in the palm, close fingers over it, and ulnar deviate the wrist to elicit pain over the radial styloid."},
+        {"q": "Where is pain and focal tenderness located in patellar tendinitis?", "a": "At the attachment of the patellar tendon to the lower pole of the patella, worsened by jumping, climbing stairs, or deep knee squats."},
+        {"q": "Which four drug classes are most associated with drug-induced tendinopathies?", "a": "Quinolones, glucocorticoids, aromatase inhibitors, and statins. Lower-extremity tendons—especially the Achilles tendon—are most often affected."},
+        {"q": "What is the key post-injection restriction in iliotibial band syndrome?", "a": "After a local glucocorticoid injection into the area of tenderness over the lateral femoral condyle, running must be avoided for at least 2 weeks."},
+        {"q": "How does adhesive capsulitis differ from impingement on range-of-motion testing, and which disorders are associated with it?", "a": "Both active and passive shoulder movements are restricted (with normal diagnostic imaging used only to rule out other causes). Associations include diabetes mellitus, chronic pulmonary disease, myocardial infarction, and thyroid disease—most commonly in women over age 50."},
+        {"q": "What are the expected recovery window and core therapy for adhesive capsulitis?", "a": "Most patients improve spontaneously 1–3 years after onset (often with some residual motion limitation). Physical therapy is the foundation of treatment, aided by NSAIDs, local glucocorticoid injection, or—if refractory—slow forceful contrast injection or manipulation under anesthesia."},
+        {"q": "Contrast lateral epicondylitis with medial epicondylitis in tendons, resisted motion, and bracing/surgery clues.", "a": "Lateral involves common extensors (resisted wrist extension/supination; forearm band 2.5–5.0 cm below elbow; avoid repeat steroid injections). Medial involves pronator teres and flexors, especially flexor carpi radialis (resisted wrist flexion/pronation with elbow extended; age >35; surgery if unresponsive after ≥1 year)."},
+        {"q": "In plantar fasciitis, what is the diagnostic value of heel spurs, the natural history, and the injection caveat?", "a": "Plain-radiograph heel spurs have little diagnostic significance. Over 80% resolve within 12 months with conservative care. Local glucocorticoid injections may increase the risk for plantar fascia rupture, and plantar fasciotomy waits until ≥6–12 months of failed conservative care."}
+      ]
+      </script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 387 · Periarticular Disorders of the Extremities">
+      [
+        {
+          "q": "A 56-year-old man presents with an acutely red, warm, swollen posterior elbow over the olecranon. Which is the most appropriate next step?",
+          "options": [
+            "Administer a local glucocorticoid injection immediately",
+            "Order plain radiographs to look for calcific deposits and send him home with rest",
+            "Aspirate the bursa for Gram stain, culture, and urate crystal examination",
+            "Refer directly for surgical release of the extensor aponeurosis"
+          ],
+          "answer": 2,
+          "explain": "Acutely inflamed olecranon bursitis with redness and/or warmth requires aspiration with Gram stain, culture, and urate crystal analysis to exclude infection or gout. Injecting glucocorticoid before excluding septic bursitis risks worsening infection; radiographs for calcific deposits apply to shoulder calcific tendinitis, and extensor release treats recalcitrant lateral epicondylitis."
+        },
+        {
+          "q": "A 49-year-old woman reports anterior hip pain worsened by both hip flexion and extension. Which bursa is implicated, and what critical differential must be excluded?",
+          "options": [
+            "Iliopsoas bursa — differentiate from pain originating within the hip joint",
+            "Trochanteric bursa — differentiate from iliotibial band friction at the knee",
+            "Ischial bursa — exclude systemic gout via routine surgical biopsy",
+            "Anserine bursa — evaluate for pain 5 cm below the medial knee joint line"
+          ],
+          "answer": 0,
+          "explain": "The iliopsoas bursa is the largest bursa in the body and lies between the anterior hip joint and the iliopsoas muscle; pain with hip extension and flexion must be separated from intra-articular hip joint disease. Trochanteric bursitis causes lateral hip pain and tenderness when lying on the side; ischial bursitis follows prolonged sitting on hard surfaces; anserine bursitis is below the medial knee."
+        },
+        {
+          "q": "A 61-year-old woman has knee pain climbing stairs and focal tenderness approximately 5 cm below the medial knee joint line. Which structure is involved?",
+          "options": [
+            "Prepatellar bursa between the patella and skin",
+            "Patellar tendon at the lower pole of the patella",
+            "Iliotibial band over the lateral femoral condyle",
+            "Anserine bursa under the sartorius, gracilis, and semitendinosus tendons"
+          ],
+          "answer": 3,
+          "explain": "Anserine bursitis sits over the medial tibia just below the knee joint under the conjoint tendon of the sartorius, gracilis, and semitendinosus muscles, roughly 5 cm below the medial joint line. Prepatellar bursitis lies anterior to the patella, patellar tendinitis at the lower patellar pole, and IT band syndrome laterally."
+        },
+        {
+          "q": "A 34-year-old baseball pitcher develops dull shoulder pain disturbing sleep and sharp pain on active overhead abduction between 60° and 120°, with tenderness below the lateral acromion. Which tendon is most frequently compressed?",
+          "options": [
+            "Subscapularis tendon inside the inferior axillary pouch",
+            "Supraspinatus tendon beneath the anterior third of the acromion and coracoacromial ligament",
+            "Long head of the biceps tendon at the medial epicondyle",
+            "Teres minor tendon against the clavicle"
+          ],
+          "answer": 1,
+          "explain": "In rotator cuff tendinitis (impingement syndrome), the supraspinatus tendon is most commonly impinged between the humeral head and the undersurface of the anterior third of the acromion plus the coracoacromial ligament, causing severe pain in the 60°–120° active abduction arc. The subscapularis and teres minor are less often affected, and the biceps tendon runs in the bicipital groove, not the medial epicondyle."
+        },
+        {
+          "q": "A 64-year-old man with shoulder osteoarthritis falls onto an outstretched arm and now has pain, external rotation weakness, a painful abduction arc above 90°, and a positive drop arm test. What establishes the diagnosis?",
+          "options": [
+            "The drop arm test alone is diagnostic, so no imaging is needed",
+            "Plain radiographs to measure calcific hydroxyapatite density",
+            "Ultrasound or MRI of the shoulder",
+            "Slow forceful intra-articular contrast injection"
+          ],
+          "answer": 2,
+          "explain": "No single exam maneuver diagnoses a rotator cuff tear; ultrasound or MRI establishes the diagnosis. Osteoarthritis is a risk factor, and acute moderate-to-severe tears with functional loss warrant surgical referral. Contrast arthrogram distention is a refractory treatment option for adhesive capsulitis, not a diagnostic test for tears."
+        },
+        {
+          "q": "A 46-year-old man with diabetes and hypothyroidism experiences sudden, severe shoulder pain without overuse or trauma. Radiographs show a deposit in the supraspinatus tendon. What is the composition of this deposit and typical first-line treatment?",
+          "options": [
+            "Hydroxyapatite calcium salts; physical therapy and/or NSAIDs",
+            "Monosodium urate crystals; immediate surgical excision",
+            "Calcium pyrophosphate crystals; repeat weekly glucocorticoid injections",
+            "Fibrous capsular collagen; manipulation under anesthesia"
+          ],
+          "answer": 0,
+          "explain": "Calcific tendinitis involves deposition of calcium salts, primarily hydroxyapatite—in the supraspinatus tendon in 63% of patients—typically after age 40, with reported links to diabetes and thyroid disorders. Most cases are self-limited and respond to PT and/or NSAIDs; refractory cases use needle aspiration/lavage, shock wave therapy, or surgery."
+        },
+        {
+          "q": "Compare two patients with long-head biceps tendon rupture: a 26-year-old active athlete with acute painful rupture during vigorous lifting, and a 73-year-old retiree with painless persistent biceps swelling from tendon retraction. Which management pair is correct?",
+          "options": [
+            "Both should receive urgent surgical repair as soon as possible",
+            "Neither needs surgery; both should receive forearm counterforce bands",
+            "Urgent repair for the older patient; physical therapy alone for the athlete",
+            "Urgent surgical repair for the active athlete; surgery usually unnecessary for the older patient"
+          ],
+          "answer": 3,
+          "explain": "In a healthy, active patient, acute rupture of the long head of the biceps should be repaired surgically as soon as possible. In an older person, rupture often causes little or no pain with persistent swelling from retraction, and surgery is usually not necessary. Forearm bands are for lateral epicondylitis, not biceps rupture."
+        },
+        {
+          "q": "A postpartum parent who carries her newborn with the thumb outstretched develops swelling and tenderness over the radial styloid and pain on pinching. Which maneuver elicits this finding and which two tendons are involved?",
+          "options": [
+            "Yergason’s test — flexor carpi radialis and pronator teres",
+            "Finkelstein test — abductor pollicis longus and extensor pollicis brevis",
+            "Drop arm test — supraspinatus and infraspinatus",
+            "Resisted wrist extension with flexed elbow — common extensors"
+          ],
+          "answer": 1,
+          "explain": "De Quervain’s tenosynovitis affects the abductor pollicis longus and extensor pollicis brevis at the radial styloid and is elicited by Finkelstein’s test (thumb in palm, fingers closed over it, wrist ulnar deviated). Yergason’s test evaluates bicipital tendinitis, drop arm evaluates cuff tears, and resisted wrist extension evaluates lateral epicondylitis."
+        },
+        {
+          "q": "A 58-year-old patient taking a quinolone presents with acute pain and swelling over the posterior Achilles tendon. Which action is prioritized?",
+          "options": [
+            "Continue the drug and add a local glucocorticoid injection into the Achilles tendon",
+            "Wait for complete tendon rupture before changing therapy because the cause is unrelated",
+            "Withdraw the suspected drug and avoid reintroducing it where possible; consider US or MRI for tendon integrity",
+            "Reassure the patient that lower-extremity tendons are rarely affected by medications"
+          ],
+          "answer": 2,
+          "explain": "Quinolones, glucocorticoids, aromatase inhibitors, and statins are the drug classes most linked to tendinopathies, most often affecting lower-extremity tendons—especially the Achilles. Withdraw the suspected agent and avoid reintroduction where possible; ultrasound and MRI assess tendon structure and integrity. Adding a glucocorticoid would introduce another offending class."
+        },
+        {
+          "q": "A distance runner with varus knee alignment and burning pain over the lateral femoral condyle receives a local glucocorticoid injection for iliotibial band syndrome. What instruction is mandatory?",
+          "options": [
+            "Avoid running for at least 2 weeks after the injection",
+            "Resume hill running immediately to stretch the iliotibial band",
+            "Schedule surgical release of the iliotibial band in 4 weeks regardless of symptoms",
+            "Wear a wrist/ankle night splint for 12 months"
+          ],
+          "answer": 0,
+          "explain": "Following local glucocorticoid injection into the area of tenderness in IT band syndrome, running must be avoided for at least 2 weeks. Surgical release is rare and reserved for failed conservative therapy; night splints are used for plantar fasciitis."
+        },
+        {
+          "q": "A 54-year-old woman with diabetes develops progressive night pain and severely restricted active AND passive shoulder range of motion. Plain radiograph, ultrasound, and MRI are all normal. What is the best interpretation and foundation of therapy?",
+          "options": [
+            "Normal MRI excludes adhesive capsulitis; diagnose psychogenic pain",
+            "Diagnose calcific tendinitis and perform extracorporeal shock wave therapy",
+            "Diagnose rotator cuff tear requiring immediate surgery",
+            "Consistent with adhesive capsulitis; begin physical therapy (improves spontaneously over 1–3 years in most)"
+          ],
+          "answer": 3,
+          "explain": "Adhesive capsulitis restricts both active and passive shoulder motion, disproportionately affects women >50 and patients with diabetes, COPD, MI, or thyroid disease, and shows no diagnostic findings on X-ray, ultrasound, or MRI (which exclude other conditions). Physical therapy is the foundation of treatment, and most patients improve over 1–3 years."
+        },
+        {
+          "q": "A patient with severe morning first-step pain and inferior calcaneal tenderness asks whether a calcaneal heel spur on X-ray proves plantar fasciitis and whether early surgery is best. Which answer is accurate?",
+          "options": [
+            "Heel spurs confirm the diagnosis and mandate fasciotomy within 4 weeks",
+            "Heel spurs have little diagnostic significance; >80% resolve within 12 months without surgery, and steroid injections may increase plantar fascia rupture risk",
+            "MRI is mandatory before starting stretching, orthotics, or a neutral night splint",
+            "Local glucocorticoid injections have no structural risks and are required for resolution"
+          ],
+          "answer": 1,
+          "explain": "Plain-radiograph heel spurs are of little diagnostic significance; history and exam alone usually establish plantar fasciitis. Over 80% resolve within 12 months with conservative care, steroid injections carry an increased risk of plantar fascia rupture, and plantar fasciotomy waits until at least 6–12 months of failed conservative treatment."
+        },
+        {
+          "q": "A gardener has lateral elbow pain reproduced by shaking hands and opening doors after pulling weeds all weekend. Which treatment nuance is specific to lateral epicondylitis?",
+          "options": [
+            "A forearm band 2.5–5.0 cm below the elbow reduces extensor tension; avoid repeat glucocorticoid injections",
+            "Splint the elbow in full extension at 0° and give monthly glucocorticoid injections",
+            "Surgical release is first-line after 1 week of symptoms",
+            "Symptoms originate solely from tennis backhand swings with the elbow extended"
+          ],
+          "answer": 0,
+          "explain": "Most lateral epicondylitis injuries come from non-tennis tasks (pulling weeds, suitcases, screwdriver); tennis injuries typically involve backhand with the elbow flexed. Severe pain uses a sling or splint at 90° flexion, only a one-time glucocorticoid injection is considered (avoid repeats), PT begins after 4–6 weeks of rest, and a forearm band 2.5–5.0 cm below the elbow reduces extensor tension."
+        },
+        {
+          "q": "A 42-year-old golfer has tenderness just distal to the medial epicondyle. Which test reproduces the pain, and when is surgical release of the flexor origin considered?",
+          "options": [
+            "Resisted wrist extension with elbow flexed; after 4–6 weeks",
+            "Passive ulnar deviation of the wrist with thumb tucked; after 2 weeks",
+            "Resisted wrist flexion and pronation with elbow extended; if unresponsive after at least 1 year",
+            "Resisted forearm supination with elbow at 90°; immediately"
+          ],
+          "answer": 2,
+          "explain": "Medial epicondylitis affects the pronator teres and forearm flexors (especially flexor carpi radialis), typically in patients aged >35 years. Pain is reproduced by resisting wrist flexion and pronation with the elbow extended. Rest for ≥4–6 weeks precedes PT, and surgical release is reserved for chronic debilitating cases unresponsive after at least a year of treatment."
+        }
+      ]
+      </script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>

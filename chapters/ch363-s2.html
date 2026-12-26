@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="en" data-part="11">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ch 363 · TREATMENT — Part 11</title>
+<meta name="description" content="Stepwise treatment of urticaria, bradykinin-mediated angioedema, and the complete diagnosis and management of allergic and nonallergic rhinitis (Fig. 363-4).">
+<meta name="theme-color" content="#f6f4ef">
+<link rel="stylesheet" href="../assets/css/core.css">
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var t;try{t=JSON.parse(localStorage.getItem('hpim22.p'+document.documentElement.dataset.part+'.theme'));}catch(e){}document.documentElement.dataset.theme=t||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');})();</script>
+<script defer src="../assets/js/site-data.js"></script>
+<script defer src="../assets/js/search-index.js"></script>
+<script defer src="../assets/js/core.js"></script>
+<script defer src="../assets/js/site.js"></script>
+<script defer src="../assets/js/chapters/ch363-s2.js"></script>
+<style>
+#w-urticaria-hae-lab .w-split,
+#w-rhinitis-dx-lab .w-split,
+#w-rhinitis-algo .w-split {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+#w-urticaria-hae-lab .w-split > *,
+#w-rhinitis-dx-lab .w-split > *,
+#w-rhinitis-algo .w-split > * {
+  min-width: 0;
+}
+#w-urticaria-hae-lab .w-subhead,
+#w-rhinitis-dx-lab .w-subhead,
+#w-rhinitis-algo .w-subhead {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 0 0 8px;
+}
+#w-urticaria-hae-lab .w-drug-list,
+#w-rhinitis-algo .w-drug-list {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+#w-urticaria-hae-lab .w-drug-item,
+#w-rhinitis-algo .w-drug-item {
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+  padding: 8px 10px;
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+#w-urticaria-hae-lab .w-drug-item.is-avoid,
+#w-rhinitis-algo .w-drug-item.is-avoid {
+  border-left-color: var(--bad);
+  border-style: dashed;
+  border-left-style: solid;
+  background: var(--bad-soft);
+}
+#w-urticaria-hae-lab .w-drug-item.is-caution,
+#w-rhinitis-algo .w-drug-item.is-caution {
+  border-left-color: var(--warn);
+  background: var(--warn-soft);
+}
+#w-urticaria-hae-lab .w-drug-item.is-good,
+#w-rhinitis-algo .w-drug-item.is-good {
+  border-left-color: var(--good);
+  background: var(--good-soft);
+}
+#w-urticaria-hae-lab .w-tag,
+#w-rhinitis-dx-lab .w-tag,
+#w-rhinitis-algo .w-tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  padding: 2px 6px;
+  border: 1px solid currentColor;
+  margin-right: 6px;
+  margin-bottom: 4px;
+}
+#w-urticaria-hae-lab .w-svg-wrap,
+#w-rhinitis-dx-lab .w-svg-wrap {
+  border: 1px solid var(--line);
+  background: var(--surface);
+  padding: 8px;
+}
+#w-urticaria-hae-lab svg text,
+#w-rhinitis-dx-lab svg text {
+  fill: var(--ink);
+  font-family: var(--font-body);
+}
+#w-rhinitis-dx-lab .w-case-card {
+  border: 1px solid var(--line-strong);
+  background: var(--surface);
+  padding: 12px;
+  margin-bottom: 10px;
+}
+#w-rhinitis-dx-lab .w-case-stem {
+  margin: 0 0 10px;
+  font-size: 0.98rem;
+  line-height: 1.5;
+  color: var(--ink);
+}
+#w-rhinitis-dx-lab .w-mode-bar,
+#w-rhinitis-algo .w-crumb-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin-bottom: 12px;
+}
+#w-rhinitis-algo .w-crumb {
+  font-size: 0.85rem;
+  padding: 4px 8px;
+  background: var(--surface-2);
+  border: 1px solid var(--line);
+  color: var(--ink-soft);
+}
+#w-rhinitis-algo .w-node-box {
+  border: 1px solid var(--line-strong);
+  border-top: 3px solid var(--accent);
+  background: var(--surface);
+  padding: 14px;
+}
+#w-rhinitis-algo .w-node-q {
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  font-weight: 600;
+  margin: 0 0 10px;
+  color: var(--ink);
+}
+#w-rhinitis-algo .w-checks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: 6px 12px;
+  margin-top: 8px;
+}
+#w-rhinitis-algo .w-checks label {
+  min-width: 0;
+  font-size: 0.92rem;
+}
+#w-rhinitis-algo .w-safety-box {
+  margin-top: 12px;
+  border-top: var(--rule-double);
+  padding-top: 12px;
+}
+#w-urticaria-hae-lab select,
+#w-rhinitis-dx-lab select {
+  font-size: 16px;
+}
+#w-urticaria-hae-lab .w-check-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  margin-top: 10px;
+}
+</style>
+</head>
+<body data-root=".." data-ch="363" data-section="ch363-s2">
+<main id="main">
+
+  <header class="folio-head">
+    <p class="folio-eyebrow">
+      <span>Part 11</span>
+      <span class="sep">/</span>
+      <span>Chapter 363</span>
+      <span class="sep">/</span>
+      <span>Page 2 of 2</span>
+    </p>
+    <h1>TREATMENT</h1>
+    <div class="folio-meta">
+      <span>Urticaria Angioedema and Allergic Rhinitis</span>
+      <span>Dinah Foer, Joshua A. Boyce</span>
+      <span>20 min read</span>
+      <span>1 figure</span>
+    </div>
+    <p class="folio-lede">Effective management of urticaria and angioedema depends on separating histamine-driven wheals from bradykinin-mediated swelling so therapy escalates from nonsedating H₁ blockade to targeted biologics or kallikrein–C1INH interventions. This page also covers the full evaluation and stepwise treatment of allergic rhinitis—a condition affecting 10–30% of North Americans that overlaps heavily with asthma and chronic sinusitis.</p>
+  </header>
+
+  <div class="learning-brief">
+    <div class="objectives-panel">
+      <span class="brief-kicker">Learning Objectives</span>
+      <ul class="objectives">
+        <li>Sequence pharmacotherapy for urticaria from nonsedating or low-sedating H₁ antihistamines through omalizumab and refractory agents while limiting systemic glucocorticoids to appropriate phenotypes.</li>
+        <li>Select acute, prophylactic, preoperative, and etiology-specific therapies across hereditary angioedema, acquired C1INH deficiency, and ACE inhibitor–induced angioedema.</li>
+        <li>Differentiate seasonal and perennial allergic rhinitis from NARES, vasomotor rhinitis, anatomic disorders, and medication-induced mimics using history and IgE testing.</li>
+        <li>Compare intranasal glucocorticoids, antihistamines, decongestants, montelukast, cromolyn, and ipratropium by efficacy, adverse effects, and contraindications.</li>
+        <li>Apply the rhinitis diagnostic and management algorithm (Fig. 363-4) and evaluate candidacy, duration, efficacy, and safety precautions for SCIT and SLIT immunotherapy.</li>
+      </ul>
+    </div>
+    <div class="tldr">
+      <span class="brief-kicker">Core Thesis · Big Ideas</span>
+      <ol>
+        <li>First-line therapy for most urticarias is a long-acting, nonsedating or low-sedating H₁ antihistamine (up to four times daily); omalizumab leads refractory therapy, whereas topical glucocorticoids have no value.</li>
+        <li>Hereditary angioedema targets the C1INH–kallikrein–bradykinin axis (C1INH protein, lanadelumab, berotralstat for prophylaxis; C1INH, icatibant, ecallantide for acute attacks), while efficacy in ACE inhibitor–induced angioedema remains conflicting.</li>
+        <li>Allergic rhinitis requires both symptoms linked temporally to allergen exposure and documented allergen-specific IgE; up to 50% of patients have asthma, and 70–80% with asthma or 80% with chronic bilateral sinusitis have allergic rhinitis.</li>
+        <li>Intranasal high-potency glucocorticoids achieve up to 70% overall symptom relief—surpassing oral long-acting H₁ antihistamines (about one-third)—and effectively relieve nasal congestion as well as ocular symptoms.</li>
+        <li>SCIT (3–5 years; ≥30-min licensed-site observation) and SLIT tablets (dust mite, timothy/northern grasses, short ragweed) offer durable benefit in IgE-confirmed disease, but require caution with β-adrenergic blockers.</li>
+      </ol>
+    </div>
+  </div>
+
+  <section class="sec" id="treatment" data-toc="Urticaria &amp; Angioedema Rx">
+    <h2>Treatment</h2>
+    <h3>Urticaria and Angioedema</h3>
+    <p>Matching the drug class to the dominant mediator—histamine in most urticarias versus bradykinin in C1INH deficiency—determines whether treatment succeeds. In most forms of urticaria, H₁ antihistamines are the foundation and can be titrated substantially before adding biologics or immunosuppressants.</p>
+
+    <ol class="steps">
+      <li><b>First-line H₁ antihistamine escalation</b>For most forms of urticaria, H₁ antihistamines effectively attenuate both urtication and pruritus; long-acting, nonsedating agents, such as loratadine and fexofenadine, or low-sedating agents, such as cetirizine, generally are used first and can be increased to up to four times daily dosing.</li>
+      <li><b>Optional H₂ and CysLT₁ add-on therapy</b>Some clinical practice guidelines indicate that the addition of an H₂ antagonist such as ranitidine or famotidine in conventional dosages and a CysLT₁ receptor antagonist, such as montelukast 10 mg daily, may add benefit when H₁ antihistamines are inadequate.</li>
+      <li><b>Next-line anti-IgE biologic (vs older sedating agents)</b>For chronic urticaria that fails to respond to first-line options, a monoclonal anti-IgE antibody (omalizumab) is the next line of therapy. Older agents with antihistamine properties such as doxepin, cyproheptadine, and hydroxyzine have proven effective when H₁ antihistamines fail but are less effective than omalizumab and are sedating.</li>
+      <li><b>Severe refractory chronic spontaneous urticaria</b>Cyclosporine is efficacious for patients with chronic spontaneous urticaria that is severe and poorly responsive to other modalities. Phase III trial data of a Btk inhibitor, remibrutinib, showed promise in the treatment of chronic spontaneous urticaria that resisted improvement with H₁ antagonists.</li>
+    </ol>
+
+    <aside class="beyond" data-kind="correction" data-date="2025-11" data-label="Correction · 2025">
+      <p>The book cites ranitidine alongside famotidine as an H₂ antagonist option; in April 2020 the FDA requested withdrawal of all ranitidine products due to NDMA impurities increasing with time and temperature, and on November 24, 2025, the FDA approved reformulated ranitidine tablets with updated storage labeling (keep in original bottle with desiccant, protect from moisture, discard 90 days after opening or at expiration).</p>
+      <a class="source" href="https://www.fda.gov/drugs/drug-safety-and-availability/fda-approves-reformulated-ranitidine-following-comprehensive-safety-review">FDA Approves Reformulated Ranitidine Following Comprehensive Safety Review, FDA, November 2025</a>
+    </aside>
+
+    <aside class="beyond" data-kind="correction" data-date="2026-10" data-label="Correction · 2026">
+      <p>The book describes remibrutinib only as showing promise in Phase III trials for H₁-resistant chronic spontaneous urticaria; since September 2025, the FDA has approved oral remibrutinib (Rhapsido, 25 mg twice daily) for adults with chronic spontaneous urticaria remaining symptomatic despite H₁ antihistamines (and expanded approval in October 2026 to symptomatic dermographism).</p>
+      <a class="source" href="https://www.accessdata.fda.gov/drugsatfda_docs/label/2026/218436s001lbl.pdf">RHAPSIDO (remibrutinib) prescribing information, NDA 218436, FDA, October 2026</a>
+    </aside>
+
+    <div class="compare">
+      <div>
+        <h4>Nonsedating &amp; Low-Sedating H₁ Agents</h4>
+        <ul>
+          <li>Examples: loratadine, fexofenadine (long-acting, nonsedating) and cetirizine (low-sedating).</li>
+          <li>Generally used first and titratable up to four times daily dosing.</li>
+          <li>Preferred over earlier-generation drugs to avoid sedation and psychomotor impairment.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Earlier-Generation &amp; Older Sedating Agents</h4>
+        <ul>
+          <li>Earlier generation antihistamines, such as diphenhydramine, are sedating and induce psychomotor impairment.</li>
+          <li>Their anticholinergic (muscarinic) effects include visual disturbance, urinary retention, and constipation.</li>
+          <li>Older agents such as doxepin, cyproheptadine, and hydroxyzine work when H₁ antihistamines fail but are less effective than omalizumab and are sedating.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Avoid · No Value</span>
+        <h4>Where Glucocorticoids Fall Short</h4>
+        <p>Topical glucocorticoids are of no value, and systemic glucocorticoids are generally avoided in idiopathic, allergen-induced, or inducible urticarias due to long-term toxicity.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Indicated / Refractory Contexts</span>
+        <h4>When Steroids or Adjuncts Apply</h4>
+        <p>Systemic glucocorticoids are useful in the management of patients with pressure urticaria, vasculitic urticaria (especially with eosinophil prominence), idiopathic angioedema with or without urticaria, or chronic urticaria that responds poorly to conventional treatment and should be considered in any patient with debilitating disease. With persistent vasculitic urticaria, hydroxychloroquine, dapsone, or colchicine may be added to the regimen before or along with systemic glucocorticoids. In certain contexts, refractory chronic spontaneous urticaria may be treated with immunosuppressants (i.e., calcineurin inhibitors) and anti-inflammatory agents (i.e., hydroxychloroquine), though evidence is lacking.</p>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient has chronic spontaneous urticaria still flaring on four-times-daily cetirizine, and another has persistent eosinophil-prominent vasculitic urticaria. How do your steroid and next-line choices differ?">
+      <p>In <strong>chronic spontaneous urticaria</strong> failing first-line H₁ escalation, systemic glucocorticoids are generally avoided in routine idiopathic urticaria due to long-term toxicity (though they may be useful if poorly responsive to conventional treatment or debilitating), and topical steroids have no value; add-on H₂/montelukast may help, and the next line of therapy is <strong>omalizumab</strong> (cyclosporine is efficacious for severe poorly responsive cases). By contrast, systemic glucocorticoids <em>are</em> useful in <strong>vasculitic urticaria</strong> (especially with eosinophil prominence), where <strong>hydroxychloroquine, dapsone, or colchicine</strong> may be added before or alongside steroids.</p>
+    </div>
+
+    <h4>BRADYKININ-MEDIATED ANGIOEDEMA</h4>
+    <p>When angioedema is driven by bradykinin rather than histamine, antihistamines are not the centerpiece; therapy targets C1INH replacement, plasma kallikrein, or the bradykinin 2 receptor—or the underlying disorder.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="HAE Prophylaxis">
+        <p>Infusion of plasma-derived C1INH protein, a monoclonal anti-plasma kallikrein antibody (lanadelumab), and a small-molecule plasma kallikrein inhibitor (berotralstat) are approved for prophylaxis of HAE attacks.</p>
+        <p>Older, less expensive preventative options include attenuated androgens, which stimulate production by the normal gene of an amount of functional C1INH. The antifibrinolytic agent ε-aminocaproic acid may be used for preoperative prophylaxis but is contraindicated in patients with thrombotic tendencies or arterial atherosclerosis.</p>
+      </div>
+      <div class="tab" data-label="Acute HAE Attack">
+        <p>Administration of plasma-derived or recombinant C1INH protein, a bradykinin 2 receptor antagonist (icatibant), or a kallikrein inhibitor (ecallantide) may be used for treatment of an acute attack of HAE.</p>
+        <p>Fresh frozen plasma infusion can be used for acute attacks in a setting where newer modalities are not available.</p>
+      </div>
+      <div class="tab" data-label="ACE-I &amp; Acquired C1INH">
+        <p>Published studies are conflicting on the efficacy of bradykinin 2 receptor antagonists and C1INH protein in the treatment of ACE inhibitor–induced angioedema.</p>
+        <p>Treatment of the underlying autoimmune disease or malignancy is indicated for acquired C1INH deficiency.</p>
+      </div>
+    </div>
+
+    <div class="widget" id="w-urticaria-hae-lab">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Urticaria &amp; Bradykinin Angioedema Therapy Selector</h4>
+      </div>
+      <div class="w-body"><!-- filled by assets/js/chapters/ch363-s2.js --></div>
+    </div>
+
+    <div class="reveal" data-q="A patient with hereditary angioedema and a history of coronary artery atherosclerosis is scheduled for an invasive dental procedure. Which preoperative prophylactic agent is contraindicated, and why are attenuated androgens thought to help in HAE prophylaxis?">
+      <p><strong>ε-Aminocaproic acid</strong> is contraindicated in patients with thrombotic tendencies or arterial atherosclerosis. Older, less expensive <strong>attenuated androgens</strong> prevent attacks by stimulating production by the normal gene of an amount of functional C1INH; modern approved prophylactic options are plasma-derived C1INH infusion, lanadelumab, and berotralstat.</p>
+    </div>
+  </section>
+
+  <section class="sec" id="allergic-rhinitis" data-toc="Allergic Rhinitis">
+    <h2>Allergic Rhinitis</h2>
+    <h3>DEFINITION</h3>
+    <p>Allergic rhinitis is defined clinically by nasal, conjunctival, and pharyngeal symptoms tied temporally to allergen exposure, paired with documented allergen-specific IgE. Rhinitis is characterized by sneezing; rhinorrhea; obstruction of the nasal passages; conjunctival, nasal, and pharyngeal itching; and lacrimation. It can be classified as allergic or nonallergic based on the presence or absence of IgE specific for relevant antigens. A clinical history of rhinitis symptoms occurring in a temporal relationship to allergen exposure and documentation of sensitization to an environmental allergen are required for diagnosis.</p>
+
+    <div class="stats" aria-label="North American prevalence figures">
+      <div class="stat"><span class="n">10–30%</span><span class="l">Overall prevalence in North America (increased past 20 yrs)</span></div>
+      <div class="stat"><span class="n">&gt;30%</span><span class="l">Peak prevalence, occurring in the fifth decade</span></div>
+      <div class="stat"><span class="n">Seasonal</span><span class="l">Airborne pollens eliciting episodic disease</span></div>
+      <div class="stat"><span class="n">Perennial</span><span class="l">Chronic dust mites, animal danders, or cockroach</span></div>
+    </div>
+
+    <p>Although commonly seasonal due to elicitation by airborne pollens, it can be perennial in an environment of chronic exposure to house dust mites, animal danders, or insect (cockroach) products. The overall prevalence in North America has increased in the past 20 years and is 10–30%, with the peak prevalence (&gt;30%) occurring in the fifth decade.</p>
+
+    <h3>PREDISPOSING FACTORS AND ETIOLOGY</h3>
+    <p>Allergic rhinitis generally occurs in atopic individuals, often in association with atopic dermatitis, food allergy, urticaria, and/or asthma (Chap. 298). Female sex, particulate air pollution exposure, and maternal tobacco smoking increase the risk of developing allergic rhinitis.</p>
+
+    <div class="stats" aria-label="Allergic rhinitis comorbidity overlap">
+      <div class="stat"><span class="n">Up to 50%</span><span class="l">of allergic rhinitis patients manifest asthma</span></div>
+      <div class="stat"><span class="n">70–80%</span><span class="l">of asthma patients experience allergic rhinitis</span></div>
+      <div class="stat"><span class="n">80%</span><span class="l">of chronic bilateral sinusitis patients experience allergic rhinitis</span></div>
+    </div>
+
+    <div class="compare">
+      <div>
+        <h4>Seasonal Airborne Pollens &amp; Molds</h4>
+        <ul>
+          <li>Wind-pollinated trees, grasses, and weeds produce sufficient quantities of pollen suitable for wide distribution by air currents to elicit seasonal allergic rhinitis.</li>
+          <li>The dates of pollination of these species historically varied little from year to year in a particular locale but may differ in another climate.</li>
+          <li>Temperate North America: trees typically pollinate from <strong>March through May</strong>, grasses in <strong>June and early July</strong>, and weeds from <strong>mid-August to early October</strong>.</li>
+          <li>Molds, which are widespread in nature because they occur in soil or decaying organic matter, propagate spores in a pattern that depends on climatic conditions.</li>
+          <li>Climate change is impacting these patterns with early tree pollination and prolonged ragweed season with the delay of the first frost. In laboratory studies, exposure to high carbon dioxide concentrations increases pollen production in ragweed and timothy grass.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Perennial Indoor Allergens</h4>
+        <ul>
+          <li>Perennial allergic rhinitis occurs in response to allergens that are present throughout the year, including animal dander, cockroach-derived proteins, mold spores, or dust mites such as <i>Dermatophagoides farinae</i> and <i>Dermatophagoides pteronyssinus</i>.</li>
+          <li>Dust mites are scavengers of human skin and excrete cysteine protease allergens in their feces.</li>
+          <li>Similarly, cockroach allergens are fecal cysteine proteases.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="reveal" data-q="A patient in temperate North America flares every September and also has milder year-round symptoms in a carpeted apartment with cockroaches. Which pollen window and indoor allergens fit, and what biochemical class do dust mite and cockroach allergens share?">
+      <p>September flares fit <strong>weeds</strong> (mid-August to early October; climate change delays the first frost and prolongs the ragweed season), while year-round symptoms fit <strong>perennial indoor allergens</strong> (dust mites <i>D. farinae</i> and <i>D. pteronyssinus</i>, animal dander, cockroach-derived proteins, and mold spores). Both dust mite and cockroach allergens are <strong>fecal cysteine proteases</strong>.</p>
+    </div>
+
+    <h3>PATHOPHYSIOLOGY AND MANIFESTATIONS</h3>
+    <p>Allergic rhinitis combines classic IgE-dependent mucosal inflammation with recognizable physical findings and downstream anatomic complications.</p>
+
+    <div class="cards two">
+      <div class="card">
+        <span class="tag">Hallmarks &amp; Exam</span>
+        <h4>Classic Clinical Picture</h4>
+        <p>Episodic rhinorrhea, sneezing, obstruction of the nasal passages with lacrimation, and pruritus of the conjunctiva, nasal mucosa, and oropharynx are the hallmarks of allergic rhinitis. The nasal mucosa is pale and boggy, the conjunctiva congested and edematous, and the pharynx generally unremarkable.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Complications &amp; Cross-Reactivity</span>
+        <h4>Sinus, Ear &amp; Food Syndromes</h4>
+        <p>Swelling of the turbinates and mucous membranes with obstruction of the sinus ostia and eustachian tubes precipitates secondary infections of the sinuses and middle ear, respectively. A growing number of patients with seasonal allergic rhinitis demonstrate pollen-associated food allergen syndrome characterized by oropharyngeal pruritus and/or mild swelling following the ingestion of plant-based foods in the same plant family as a tree, grass, or weed, which contain cross-reacting allergens.</p>
+      </div>
+    </div>
+
+    <ol class="steps">
+      <li><b>Turbinate filtration &amp; particle entrapment</b>The nose presents a large mucosal surface area through the folds of the turbinates and serves to adjust the temperature and moisture content of inhaled air and to filter out particulate materials &gt;10 μm in size by impingement in a mucous blanket; ciliary action moves the entrapped particles toward the pharynx.</li>
+      <li><b>Enzymatic pollen release</b>Entrapment of pollen and digestion of the outer coat by mucosal enzymes such as lysozymes release protein allergens.</li>
+      <li><b>Sequential mast-cell sensitization</b>The mucosal surface fluid contains IgA and IgE, which apparently arrives by diffusion from plasma cells in proximity to mucosal surfaces. The initial interaction occurs between the allergen and intraepithelial mast cells and then proceeds to involve deeper perivenular mast cells, both of which are sensitized with specific IgE.</li>
+      <li><b>Mediator release &amp; dose response</b>IgE fixes to mucosal and submucosal mast cells, and the intensity of the clinical response to inhaled allergens is quantitatively related to the naturally occurring pollen dose. In sensitive individuals, the introduction of allergen into the nose is associated with sneezing, nasal obstruction, and discharge, and the fluid contains histamine, PGD₂, and leukotrienes.</li>
+      <li><b>Tissue edema, eosinophilia &amp; swollen mucosae</b>Thus, the mast cells of the nasal mucosa and submucosa generate and release mediators through IgE-dependent reactions that are capable of producing tissue edema and eosinophilic infiltration. Biopsy specimens of nasal mucosa during seasonal rhinitis show submucosal edema with infiltration by eosinophils, along with some basophils and neutrophils, and intraepithelial mast cells, leaving mucosae swollen and hyperemic during the symptomatic season.</li>
+    </ol>
+
+    <div class="reveal" data-q="During peak pollen season, why does a patient with seasonal allergic rhinitis suddenly become hypersensitive to tobacco smoke and fragrances?">
+      <p>During the symptomatic season when the mucosae are already swollen and hyperemic, there is <strong>enhanced adverse reactivity</strong> to both the seasonal pollen and nonspecific irritants such as tobacco smoke and fragrances.</p>
+    </div>
+
+    <h3>DIAGNOSIS</h3>
+    <p>The diagnosis of seasonal allergic rhinitis depends largely on an accurate history of symptoms lasting &gt;4 weeks coincident with the pollination of the offending allergen. The continuous character of perennial allergic rhinitis due to allergens found in the home or place of work makes historic analysis difficult, but there may be variability in symptoms that can be related to exposure to animal dander, dust mite and/or cockroach allergens, fungal spores, or work-related allergens such as latex. Patients with perennial rhinitis commonly develop the problem in adult life and manifest nasal congestion and a postnasal discharge, often associated with thickening of the sinus membranes demonstrated by radiography.</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="Nonallergic Entities">
+        <p><strong>Perennial nonallergic rhinitis with eosinophilia syndrome (NARES)</strong> occurs in the middle decades of life and is characterized by nasal obstruction, anosmia, chronic sinusitis, and prominent eosinophilic nasal discharge in the absence of allergen sensitization.</p>
+        <p>The term <i>vasomotor rhinitis</i> or <i>perennial nonallergic rhinitis</i> designates a condition of enhanced reactivity of the nasopharynx in which a symptom complex resembling perennial allergic rhinitis occurs with nonspecific stimuli, including chemical odors, temperature and humidity variations, and position changes but occurs without tissue eosinophilia or an allergic etiology.</p>
+        <p>Other entities to be excluded are structural abnormalities of the nasopharynx, including nasal foreign bodies in children, symptoms due to exposure to irritants, gustatory rhinitis associated with cholinergic activation that occurs while eating or ingesting alcohol, hypothyroidism, upper respiratory tract infection, hormonal rhinitis, including pregnancy, atrophic rhinitis in populations outside the United States and Europe, and prolonged topical use of α-adrenergic agents in the form of nasal sprays (rhinitis medicamentosa).</p>
+      </div>
+      <div class="tab" data-label="Systemic Drugs Causing Rhinitis">
+        <p>Exclude the use of certain systemic agents associated with rhinitis:</p>
+        <ul>
+          <li>Cardiovascular: β-adrenergic antagonists, ACE inhibitors, direct vasodilators (hydralazine), α₁-adrenergic receptor antagonists</li>
+          <li>Hormonal &amp; anti-inflammatory: estrogens, progesterone, nonsteroidal anti-inflammatory drugs</li>
+          <li>Neurologic, urologic &amp; psychiatric: gabapentin, phosphodiesterase-5 inhibitors, and psychotropics (risperidone, chlorpromazine, amitriptyline)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="widget" id="w-rhinitis-dx-lab">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab</span>
+        <h4>Pollination Calendar &amp; Nonallergic Mimic Classifier</h4>
+      </div>
+      <div class="w-body"><!-- filled by assets/js/chapters/ch363-s2.js --></div>
+    </div>
+
+    <p>The nasal secretions of allergic patients can be rich in eosinophils, and a modest peripheral eosinophilia can be observed. Local neutrophilia implies infection. Total serum IgE may be moderately elevated, but the demonstration of immunologic specificity for IgE is critical to an etiologic diagnosis.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Skin Testing (Puncture/Prick &amp; Intradermal)</h4>
+        <ul>
+          <li>A skin test by the intracutaneous route (puncture or prick) with the allergens of interest provides a rapid and reliable approach to identifying allergen-specific IgE that has sensitized cutaneous mast cells.</li>
+          <li>A positive intracutaneous skin test with <strong>1:10–1:20 weight/volume</strong> of extract has a high predictive value for the presence of allergy.</li>
+          <li>An intradermal test with a <strong>1:500–1:1000 dilution of 0.05 mL</strong> may follow if indicated by history when the intracutaneous test is negative, but while more sensitive, it is less dependable due to the reactivity of some asymptomatic individuals at the test dose.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Serum Allergen-Specific IgE (ELISA)</h4>
+        <ul>
+          <li>Enzyme-linked immunosorbent assays (ELISAs) employing anti-IgE bound to either a solid-phase or a liquid-phase particle provide rapid and cost-effective determinations of IgE.</li>
+          <li>Measurements of specific anti-IgE in serum are obtained by its binding to an allergen and quantitation by subsequent uptake of labeled anti-IgE.</li>
+          <li>As compared to the skin test, the assay of specific IgE in serum is <strong>less sensitive</strong> but has <strong>high specificity</strong>.</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="beyond" data-kind="correction" data-label="Correction">
+      <p>The book prints <span class="book-as-printed">by the intracutaneous route (puncture or prick)</span> and <span class="book-as-printed">when the intracutaneous test is negative</span>; puncture or prick skin testing is properly termed <strong>percutaneous</strong>, whereas intracutaneous is synonymous with intradermal testing.</p>
+      <a class="source" href="https://www.aaaai.org/Aaaai/media/MediaLibrary/PDF%20Documents/Practice%20and%20Parameters/allergydiagnostictesting.pdf">Allergy Diagnostic Testing: An Updated Practice Parameter, AAAAI/ACAAI Joint Task Force, 2008</a>
+    </aside>
+
+    <div class="reveal" data-q="A patient has negative puncture/prick tests despite a classic seasonal history. Should you interpret a positive intradermal test (1:500–1:1000 dilution, 0.05 mL) as definitive proof of allergy, and what if local nasal neutrophilia is seen instead of eosinophilia?">
+      <p>No—while intradermal testing is <strong>more sensitive</strong>, it is <strong>less dependable</strong> because some asymptomatic individuals react at that test dose. Meanwhile, <strong>local neutrophilia implies infection</strong> rather than uncomplicated allergic rhinitis (which yields eosinophil-rich nasal secretions).</p>
+    </div>
+  </section>
+
+  <section class="sec" id="treatment-2" data-toc="Rhinitis Treatment">
+    <h2>Treatment</h2>
+    <h3>Allergic Rhinitis</h3>
+    <p>Although allergen avoidance is the most cost-effective means of managing allergic rhinitis, only in the case of animal dander and possibly dust mites is it feasible. Treatment with pharmacologic agents represents the standard initial approach to seasonal or perennial allergic rhinitis.</p>
+
+    <div class="hbars" aria-label="Stated symptom relief comparison from text">
+      <div class="hbar"><span class="lab">Oral long-acting H₁ antihistamines</span><span class="track"><span class="fill" style="--v:33%"></span><span class="val">~one-third</span></span></div>
+      <div class="hbar"><span class="lab">Intranasal high-potency glucocorticoids</span><span class="track"><span class="fill" style="--v:70%"></span><span class="val">up to 70%</span></span></div>
+    </div>
+    <p class="w-note" style="margin-top:-6px;margin-bottom:14px;">Overall symptom-relief figures as reported in this section (oral H₁ agents are less efficacious for nasal congestion; intranasal glucocorticoids relieve both nasal congestion and ocular symptoms).</p>
+
+    <div class="tabs">
+      <div class="tab" data-label="First-Line Oral &amp; Nasal">
+        <p><strong>Oral long-acting H₁ antihistamines</strong>, such as fexofenadine, loratadine, desloratadine, cetirizine, and levocetirizine, are effective for nasopharyngeal itching, sneezing, and watery rhinorrhea and for such ocular manifestations as itching, tearing, and erythema, but they are less efficacious for the nasal congestion. They reduce nasal and ocular symptoms by about one-third. These antihistamines are less lipophilic and more H₁ selective, thus minimizing their ability to cross the blood-brain barrier and therefore diminishing their sedating and anticholinergic effect; they do not differ appreciably in efficacy for relief of rhinitis and/or sneezing.</p>
+        <p><strong>Intranasal high-potency glucocorticoids</strong> are the most effective drugs available for the relief of persistent rhinitis, seasonal or perennial, and are effective in relieving nasal congestion as well as ocular symptoms. They provide efficacy with substantially reduced side effects as compared with this same class of agent administered orally. Their most frequent side effect is local irritation, with fungal overgrowth being a rare occurrence. The currently available intranasal glucocorticoids are equally effective for nasal symptom relief, including nasal congestion, achieving up to 70% overall symptom relief with some variation in the onset of benefit.</p>
+        <p><strong>Nasal antihistamines</strong> azelastine and olopatadine as a first-line option may benefit individuals with nonallergic rhinitis and intermittent or mild allergic rhinitis, as well as have additive benefit to intranasal steroids in persistent allergic rhinitis, but they have an adverse effect of dysgeusia in some patients.</p>
+      </div>
+      <div class="tab" data-label="Decongestants &amp; Adjuncts">
+        <p><strong>Topical α-adrenergic decongestants:</strong> Alternative nasal decongestants for significant mucosal edema or unresponsive nasal congestion include α-adrenergic agents such as phenylephrine or oxymetazoline; however, the duration of their efficacy is limited because of rebound rhinitis (i.e., 7- to 14-day use can lead to rhinitis medicamentosa) and such systemic responses as hypertension.</p>
+        <p><strong>Oral decongestants:</strong> Oral α-adrenergic agonist decongestants containing pseudoephedrine can improve management of nasal congestion, generally in combination with an antihistamine. These pseudoephedrine combination products can cause insomnia and are precluded from use in a variety of patient populations, such as those with narrow-angle glaucoma, urinary retention, uncontrolled hypertension, cerebrovascular disease, marked coronary artery disease, or a first-trimester pregnancy.</p>
+        <p><strong>Montelukast:</strong> The CysLT₁ antagonist montelukast is approved for treatment of both seasonal and perennial rhinitis. However, it is less effective than H₁ antihistamines and nasal glucocorticoids, and reports of neuropsychiatric events have led to increased U.S. Food and Drug Administration precautions.</p>
+        <p><strong>Cromolyn &amp; ipratropium:</strong> Cromolyn sodium nasal spray inhibits mast cell degranulation and can be used prophylactically on a continuous basis during allergen season or as needed before a known exposure. Topical ipratropium is an anticholinergic agent effective in reducing rhinorrhea, including that of patients with perennial nonallergic symptoms.</p>
+      </div>
+      <div class="tab" data-label="Allergic Conjunctivitis">
+        <p>For concomitant allergic conjunctivitis, topical treatment with cromolyn sodium is effective in treating mild allergic symptoms, and topical antihistamines such as olopatadine, azelastine, ketotifen, or epinastine administered to the eye provide rapid relief of itching and redness and are more effective than oral antihistamines.</p>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Pitfall · Decongestant &amp; Montelukast Warnings</p>
+      <p>Avoid exceeding short-term topical α-adrenergic spray courses (7- to 14-day use can trigger rhinitis medicamentosa), screen out pseudoephedrine in narrow-angle glaucoma, urinary retention, uncontrolled hypertension, cerebrovascular disease, marked coronary artery disease, or first-trimester pregnancy, and weigh FDA neuropsychiatric precautions before using montelukast.</p>
+    </aside>
+
+    <div class="reveal" data-q="A patient with persistent allergic rhinitis has heavy nasal congestion plus red, itchy eyes that barely improved on oral cetirizine. Which nasal agent gives the highest overall relief (including congestion and ocular symptoms), and what eye-directed option gives faster ocular relief than oral antihistamines?">
+      <p><strong>Intranasal high-potency glucocorticoids</strong> achieve up to 70% overall symptom relief (vs about one-third for oral long-acting H₁ antihistamines) and relieve both nasal congestion and ocular symptoms. For concomitant allergic conjunctivitis, <strong>topical ocular antihistamines</strong> (olopatadine, azelastine, ketotifen, or epinastine) deliver rapid relief of itching and redness and are more effective than oral antihistamines (cromolyn eye drops help mild symptoms).</p>
+    </div>
+
+    <h4>Immunotherapy</h4>
+    <p>Immunotherapy consists of repeated exposure to the allergen(s) considered to be specifically responsible for the symptom complex. Two forms of immunotherapy, subcutaneous (SCIT) and sublingual (SLIT), are currently available. Immunotherapy should be reserved for clearly documented seasonal or perennial rhinitis that is clinically related to defined allergen exposure with confirmation by the presence of allergen-specific IgE through skin or serum-specific IgE testing.</p>
+
+    <div class="compare">
+      <div>
+        <h4>Subcutaneous Immunotherapy (SCIT)</h4>
+        <ul>
+          <li>Randomized, controlled studies of ragweed, grass, dust mite, and cat dander allergens administered via SCIT for treatment of allergic rhinitis have demonstrated significant improved symptom control over medications alone with the advantage of providing a durable benefit, as well as a reduction in asthma symptoms, medication use, and bronchial hyperreactivity in allergic asthma.</li>
+          <li>Clinical practice guidelines recommend a duration of SCIT of <strong>3–5 years</strong>, with discontinuation being based on minimal symptoms over two consecutive seasons of exposure to the allergen.</li>
+          <li>Clinical benefit appears related to the administration of a high dose of relevant allergen, gradually uptitrating concentration and advancing from weekly to monthly intervals.</li>
+          <li>SCIT injections occur in a licensed treatment site; <strong>2–3%</strong> of SCIT patients experience a systemic reaction, including anaphylaxis, over a 12-month period. The majority of these reactions occur soon after injection, and thus, patients should remain at the treatment site for at least <strong>30 min</strong> after allergen administration.</li>
+          <li>Local reactions with erythema and induration are not uncommon and may persist for <strong>1–3 days</strong>.</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Sublingual Immunotherapy (SLIT)</h4>
+        <ul>
+          <li>SLIT is prepared as a tablet to be dissolved under the tongue at home after the first dose.</li>
+          <li>The efficacy of SLIT is comparable to SCIT but only for the <strong>three allergen formulations</strong> currently available: dust mite, timothy/northern grasses, and short ragweed.</li>
+          <li>Systemic reactions are less frequent with SLIT, but transient oral pruritus is common.</li>
+        </ul>
+      </div>
+    </div>
+
+    <aside class="callout pitfall">
+      <p class="callout-title">Contraindications &amp; β-Blocker Precaution</p>
+      <p>Immunotherapy is contraindicated in patients with significant cardiovascular disease or unstable asthma. Severe cases of anaphylaxis have occurred after allergen immunotherapy when patients were taking a β-adrenergic blocking agent. Thus, immunotherapy should be conducted with caution in any patient requiring β-adrenergic blocking therapy.</p>
+    </aside>
+
+    <p>The response to immunotherapy is associated with a complex of cellular and humoral effects that includes a modulation in T lymphocyte cytokine production and allergen-specific IgG₄ expansion. Systemic treatment with omalizumab, an anti-IgE monoclonal antibody, is efficacious for allergic rhinitis and can be used with immunotherapy to enhance safety and efficacy. However, omalizumab is not currently approved for treatment of allergic rhinitis.</p>
+
+    <ol class="steps">
+      <li><b>Identify &amp; confirm offending allergen(s)</b>A sequence for the management of allergic or perennial rhinitis based on an allergen-specific diagnosis and stepwise management as required for symptom control begins with identification of the offending allergen(s) by history with confirmation of the presence of allergen-specific IgE by skin test and/or serum assay.</li>
+      <li><b>Avoid the offending allergen if possible</b>Reduce exposure where feasible (primarily animal dander and possibly dust mites).</li>
+      <li><b>Stepwise medical management &amp; stepdown</b>Initiate medical management in a stepwise fashion with treatment stepdown as symptoms permit (Fig. 363-4). Mild symptoms of allergic rhinitis are treated with oral antihistamines, intranasal antihistamines, intranasal corticosteroids, or intranasal cromolyn (for short-term prevention). Moderate to more severe allergic rhinitis is managed with intranasal glucocorticoids and intranasal antihistamines; additional therapies include oral antihistamines, antihistamine-decongestant combinations, and intranasal anticholinergics.</li>
+    </ol>
+
+    <figure class="fig" id="fig-363-4">
+      <img src="../assets/img/ch363/fig363-4.png" alt="Flowchart algorithm branching from &quot;Symptoms &gt; 4 weeks?&quot; into Chronic (Yes) and Acute (No) pathways. Chronic leads to &quot;Exclude medication-induced rhinitis&quot; and the decision diamond &quot;Anatomic defects, polyps, foreign body, or sinusitis present?&quot; — Yes leads to &quot;Treat medically; If chronic sinusitis, consider immune deficiency evaluation; Refer to ENT,&quot; and No leads to &quot;Allergy evaluation (History/skin test or blood test for allergen-specific IgE; Assess for asthma).&quot; Acute leads to the decision diamond &quot;Infectious symptoms present?&quot; — Yes leads to &quot;Treat as infection (viral vs bacterial),&quot; and No leads to the decision diamond &quot;Allergic rhinitis history?&quot; where Yes leads to &quot;Treat as allergic rhinitis; (+) intranasal cromolyn (preventive)&quot; (arrow looping directly to &quot;Allergic rhinitis&quot;) and No leads to &quot;Exclude foreign body and anatomic defect&quot; (arrow looping to &quot;Allergy evaluation&quot;). From &quot;Allergy evaluation,&quot; one branch goes to &quot;Allergic rhinitis (Specific allergen identified)&quot; → &quot;Environmental allergen control,&quot; splitting into &quot;Mild intermittent symptoms&quot; (&quot;Oral or intranasal antihistamines, + decongestants, or intranasal glucocorticoids&quot;) and &quot;Severe intermittent or mild/moderate persistent symptoms&quot; (&quot;Intranasal glucocorticoids (+ antihistamines [inhaled or oral], + oral pseudoephedrine if needed); Consider nasal saline; Consider intranasal cromolyn&quot;), which further branches to &quot;Persistent rhinorrhea&quot; (&quot;Intranasal ipratropium bromide&quot;) and &quot;Persistent/uncontrolled symptoms&quot; (&quot;Immunotherapy; If associated with severe asthma or chronic urticaria consider omalizumab; Oral glucocorticoid burst&quot;). The other branch from &quot;Allergy evaluation&quot; goes to &quot;Non-allergic rhinitis (No-specific allergen identified)&quot; → &quot;Topical intranasal antihistamines and/or intranasal glucocorticoids&quot; → &quot;If no response or moderate/severe symptoms&quot; → &quot;Oral pseudoephedrine or intranasal decongestants&quot; → &quot;If persistent rhinorrhea&quot; → &quot;Intranasal ipratropium bromide&quot; → &quot;If inadequate response&quot; → &quot;ENT evaluation,&quot; with a right-hand curly brace labeled &quot;Add-on therapy&quot; spanning the last two steps (&quot;If persistent rhinorrhea&quot; / &quot;Intranasal ipratropium bromide&quot; and &quot;If inadequate response&quot; / &quot;ENT evaluation&quot;)." width="1416" height="930">
+      <figcaption><b>Figure 363-4</b> Algorithm for the diagnosis and management of rhinitis. Persistent is defined as &gt;4 days per week for &gt;4 weeks. Moderate/severe is defined as abnormal sleep, impaired daily activities (school, work, sport, leisure), and/or troublesome symptoms. CysLT, cysteinyl leukotriene; ENT, ear, nose, and throat; IgE, immunoglobulin E.</figcaption>
+      <aside class="callout note fig-explain">
+        <p class="callout-title">How to read it</p>
+        <p>Start at the top center decision box (<strong>Symptoms &gt; 4 weeks?</strong>) to separate <strong>Chronic</strong> (left) from <strong>Acute</strong> (right) rhinitis. Follow the two acute loop-back arrows on the right: noninfectious acute symptoms with an allergic history connect straight to <em>Allergic rhinitis</em>, while those without a history exclude foreign body/anatomic defects and enter <em>Allergy evaluation</em>. Below <em>Allergic rhinitis</em>, track symptom severity from mild intermittent to severe/persistent branches; on the <em>Non-allergic rhinitis</em> column, the right-hand brace marks <em>Add-on therapy</em> (ipratropium for persistent rhinorrhea and ENT evaluation for inadequate response).</p>
+      </aside>
+    </figure>
+
+    <p>Persistent or seasonal moderate to severe allergic rhinitis that remains uncontrolled with maximal medical therapy or coexisting allergic rhinitis with asthma merit consideration of allergen-specific immunotherapy.</p>
+
+    <aside class="callout case">
+      <p class="callout-title">Clinical Decision · Putting It Together</p>
+      <p>A 44-year-old man with uncontrolled hypertension and urinary retention presents with 6 months of daily nasal congestion, pale boggy mucosa, itchy eyes, and sneezing that disrupts sleep (6 days/week). Walk through Figure 363-4 and screen medication safety in the Slide Lab below.</p>
+    </aside>
+
+    <div class="widget" id="w-rhinitis-algo">
+      <div class="w-head">
+        <span class="w-badge">Slide Lab · Algorithm &amp; Safety</span>
+        <h4>Interactive Rhinitis Algorithm (Fig. 363-4) &amp; Comorbidity Screener</h4>
+      </div>
+      <div class="w-body"><!-- filled by assets/js/chapters/ch363-s2.js --></div>
+    </div>
+
+    <div class="reveal" data-q="In Figure 363-4, when does omalizumab appear on the allergic rhinitis pathway, and what is its current approval status for allergic rhinitis alone?">
+      <p>In Figure 363-4, for <strong>persistent/uncontrolled symptoms</strong> on the allergic rhinitis branch, omalizumab may be considered <em>if associated with severe asthma or chronic urticaria</em>. Although systemic omalizumab is efficacious for allergic rhinitis and can enhance the safety and efficacy of immunotherapy, it is <strong>not currently approved for treatment of allergic rhinitis</strong>.</p>
+    </div>
+
+    <div class="reveal" data-q="A patient with documented dust mite–specific IgE wants home-based immunotherapy and avoids injections, yet also takes a β-blocker for unstable angina after a recent myocardial infarction. Can they start SLIT?">
+      <p><strong>No.</strong> Although dust mite is one of the three available SLIT tablet formulations (with fewer systemic reactions than SCIT), immunotherapy is <strong>contraindicated</strong> in significant cardiovascular disease or unstable asthma, and severe anaphylaxis has occurred during allergen immunotherapy in patients taking β-adrenergic blocking agents.</p>
+    </div>
+
+    <h3>Quick Distinction Flip Cards</h3>
+    <div class="flip-grid">
+      <div class="flip"><div class="front">NARES vs Vasomotor</div><div class="back">Both lack allergen sensitization; NARES features anosmia, chronic sinusitis, and prominent eosinophilic nasal discharge, whereas vasomotor rhinitis lacks tissue eosinophilia and responds to nonspecific stimuli.</div></div>
+      <div class="flip"><div class="front">SCIT vs SLIT</div><div class="back">Both give durable IgE-confirmed relief; SCIT requires a licensed site (≥30 min wait, 2–3% systemic reactions/12 mo) while SLIT tablets are taken at home after dose 1 for dust mite, timothy/northern grasses, or short ragweed.</div></div>
+      <div class="flip"><div class="front">Intranasal GC vs Oral H₁</div><div class="back">Intranasal glucocorticoids achieve up to 70% relief including nasal congestion and ocular symptoms; oral long-acting H₁ agents reduce symptoms by ~one-third and help congestion less.</div></div>
+      <div class="flip"><div class="front">HAE Acute vs Prophylaxis</div><div class="back">Acute: C1INH (plasma/recombinant), icatibant, or ecallantide (FFP fallback). Prophylaxis: plasma-derived C1INH, lanadelumab, or berotralstat (older: attenuated androgens; preop: ε-aminocaproic acid).</div></div>
+    </div>
+  </section>
+
+  <section class="sec" id="further-reading">
+    <h2>Further Reading</h2>
+    <details class="more">
+      <summary>References from the book <span class="hint">open to read the list</span></summary>
+      <div class="body">
+    <ul>
+      <li>Bernstein DI et al: Allergic rhinitis: Mechanisms and treatment. Immunol Allergy Clin North Am 36:261, 2016.</li>
+      <li>Cho SH et al: Chronic rhinosinusitis without nasal polyps. J Allergy Clin Immunol Pract 4:575, 2016.</li>
+      <li>Cicardi M et al: Classification, diagnosis, and approach to treatment for angioedema: Consensus report from the Hereditary Angioedema International Working Group. Allergy 69:602, 2014.</li>
+      <li>Corren J et al: Allergic and nonallergic rhinitis, in <i>Middleton’s Allergy: Principles and Practice</i>, 8th ed. NF Adkinson et al (eds). Philadelphia, Saunders, 2014, pp 664–685.</li>
+      <li>Dwyer DF et al: Human airway mast cells proliferate and acquire distinct inflammation-driven phenotypes during type 2 inflammation. Sci Immunol 6:56, 2021.</li>
+      <li>Dykewicz MS et al: Rhinitis 2020: A practice parameter update. J Allergy Clin Immunol 146:4, 2020.</li>
+      <li>Jutel M et al: International consensus on allergen immunotherapy II: Mechanisms, standardization, and pharmacoeconomics. J Allergy Clin Immunol 137:358, 2016.</li>
+      <li>Maurer M et al: Omalizumab for the treatment of chronic idiopathic or spontaneous urticaria. N Engl J Med 368:924, 2013.</li>
+      <li>Saini SS: Urticaria and angioedema, in <i>Middleton’s Allergy: Principles and Practice</i>, 8th ed. NF Adkinson et al (eds). Philadelphia, Saunders, 2014, pp 575–587.</li>
+      <li>Zuberbier T et al: The international EAACI/GA²LEN/EuroGuiDerm/APAAACI guideline for the definition, classification, diagnosis and management of urticaria. Allergy 77:734, 2022.</li>
+    </ul>
+      </div>
+    </details>
+  </section>
+
+  <section class="review" id="review">
+    <h2>Recall &amp; Clinical Self-Test</h2>
+    <div class="review-grid">
+      <script type="application/json" class="flashcards" data-title="Flashcards · Ch 363 · Urticaria, Angioedema &amp; Rhinitis">[
+        {"q": "Which agents are first-line for most forms of urticaria, and how high can they be dosed?", "a": "Long-acting, nonsedating H₁ antihistamines (loratadine, fexofenadine) or low-sedating agents (cetirizine), titrated up to four times daily dosing."},
+        {"q": "What anticholinergic (muscarinic) effects complicate earlier-generation H₁ antihistamines like diphenhydramine?", "a": "Visual disturbance, urinary retention, and constipation, alongside sedation and psychomotor impairment."},
+        {"q": "Which two add-on oral classes do some guidelines suggest when H₁ antihistamines are inadequate for urticaria?", "a": "An H₂ antagonist (such as ranitidine or famotidine; note FDA withdrew ranitidine in 2020 and approved reformulated tablets in Nov 2025) at conventional dosages and a CysLT₁ receptor antagonist (such as montelukast 10 mg daily)."},
+        {"q": "What is the next line of therapy for chronic urticaria failing first-line options, and how do older sedating agents compare?", "a": "Omalizumab (monoclonal anti-IgE antibody) is next line; older agents (doxepin, cyproheptadine, hydroxyzine) are effective when H₁ agents fail but are less effective than omalizumab and are sedating."},
+        {"q": "Which immunosuppressant is efficacious for severe, poorly responsive chronic spontaneous urticaria, and which Btk inhibitor showed promise in Phase III trials?", "a": "Cyclosporine is efficacious for severe refractory CSU; remibrutinib (a Btk inhibitor) showed promise in Phase III trial data (FDA-approved Sept 2025 for CSU and Oct 2026 for symptomatic dermographism)."},
+        {"q": "In which urticaria and angioedema contexts are systemic glucocorticoids useful (versus avoided)?", "a": "Useful in pressure urticaria, vasculitic urticaria (especially with eosinophil prominence), idiopathic angioedema ± urticaria, poorly responsive chronic urticaria, and debilitating disease; generally avoided in idiopathic, allergen-induced, or inducible urticarias (and topical glucocorticoids have no value)."},
+        {"q": "Which steroid-sparing agents may be added before or alongside systemic glucocorticoids in persistent vasculitic urticaria?", "a": "Hydroxychloroquine, dapsone, or colchicine."},
+        {"q": "Name the three drugs approved for long-term prophylaxis of hereditary angioedema (HAE) attacks.", "a": "Plasma-derived C1INH protein infusion, lanadelumab (monoclonal anti-plasma kallikrein antibody), and berotralstat (small-molecule plasma kallikrein inhibitor)."},
+        {"q": "Name the three targeted options for an acute HAE attack, plus the fallback option when newer agents are unavailable.", "a": "Plasma-derived or recombinant C1INH protein, icatibant (bradykinin 2 receptor antagonist), or ecallantide (kallikrein inhibitor); fresh frozen plasma infusion is the fallback."},
+        {"q": "When is ε-aminocaproic acid used in HAE, and what are its contraindications?", "a": "It may be used for preoperative prophylaxis, but is contraindicated in patients with thrombotic tendencies or arterial atherosclerosis."},
+        {"q": "How do you manage ACE inhibitor–induced angioedema vs acquired C1INH deficiency?", "a": "For ACE inhibitor–induced angioedema, studies are conflicting on bradykinin 2 receptor antagonists and C1INH protein. For acquired C1INH deficiency, treat the underlying autoimmune disease or malignancy."},
+        {"q": "What two elements are required to diagnose allergic rhinitis, and what is its North American prevalence?", "a": "Clinical symptoms in temporal relation to allergen exposure plus documented sensitization (specific IgE) to an environmental allergen; North American prevalence is 10–30%, peaking at >30% in the fifth decade."},
+        {"q": "Summarize the epidemiologic overlap between allergic rhinitis, asthma, and chronic bilateral sinusitis.", "a": "Up to 50% of allergic rhinitis patients have asthma; 70–80% of asthma patients and 80% of chronic bilateral sinusitis patients experience allergic rhinitis."},
+        {"q": "Give the typical temperate North American pollination windows for trees, grasses, and weeds.", "a": "Trees: March through May; grasses: June and early July; weeds: mid-August to early October."},
+        {"q": "What biochemical allergen class is shared by dust mite (<i>D. farinae</i>, <i>D. pteronyssinus</i>) and cockroach feces?", "a": "Fecal cysteine protease allergens."},
+        {"q": "What are the classic nasal, conjunctival, and pharyngeal physical exam findings in allergic rhinitis?", "a": "Pale and boggy nasal mucosa, congested and edematous conjunctiva, and a generally unremarkable pharynx."},
+        {"q": "How does pollen-associated food allergen syndrome present?", "a": "Oropharyngeal pruritus and/or mild swelling after ingesting plant-based foods in the same plant family as a cross-reacting tree, grass, or weed."},
+        {"q": "Distinguish NARES from vasomotor (perennial nonallergic) rhinitis.", "a": "Neither has allergen sensitization: NARES occurs in middle decades with obstruction, anosmia, chronic sinusitis, and prominent eosinophilic nasal discharge, whereas vasomotor rhinitis responds to nonspecific stimuli without tissue eosinophilia."},
+        {"q": "Compare skin testing dilutions and serum allergen-specific IgE ELISA performance.", "a": "Puncture/prick test uses 1:10–1:20 w/v (high predictive value); follow-up intradermal uses 1:500–1:1000 of 0.05 mL (more sensitive, less dependable due to asymptomatic reactivity). Serum ELISA is less sensitive than skin testing but has high specificity."},
+        {"q": "Compare overall symptom relief of oral long-acting H₁ antihistamines versus intranasal high-potency glucocorticoids.", "a": "Oral long-acting H₁ antihistamines reduce nasal and ocular symptoms by about one-third (less effective for congestion); intranasal high-potency glucocorticoids achieve up to 70% overall relief including nasal congestion and ocular symptoms."},
+        {"q": "List the contraindications to pseudoephedrine combination decongestants.", "a": "Narrow-angle glaucoma, urinary retention, uncontrolled hypertension, cerebrovascular disease, marked coronary artery disease, and first-trimester pregnancy."},
+        {"q": "Contrast SCIT duration, observation time, and systemic reaction rate with SLIT availability.", "a": "SCIT lasts 3–5 years (discontinued after 2 consecutive minimal-symptom seasons), requires ≥30-min observation at a licensed site, and carries a 2–3% annual systemic reaction rate. SLIT tablets are taken at home after the first dose, with comparable efficacy only for dust mite, timothy/northern grasses, and short ragweed."}
+      ]</script>
+      <script type="application/json" class="quiz" data-title="Self-test · Ch 363 · Urticaria, Angioedema &amp; Rhinitis">[
+        {"q": "A 34-year-old woman with chronic spontaneous urticaria continues to develop pruritic wheals despite four-times-daily cetirizine and add-on famotidine plus montelukast. She has no vasculitic lesions or pressure trigger. Which option is the preferred next line of therapy?", "options": ["Topical high-potency glucocorticoid ointment", "Omalizumab (anti-IgE monoclonal antibody)", "Oral diphenhydramine four times daily", "Daily systemic prednisone indefinitely"], "answer": 1, "explain": "For chronic urticaria failing first-line options, omalizumab is the next line of therapy. Topical glucocorticoids have no value, chronic systemic steroids are generally avoided due to long-term toxicity, and earlier-generation agents like diphenhydramine cause sedation and anticholinergic effects."},
+        {"q": "A 51-year-old man has persistent biopsy-proven vasculitic urticaria with prominent eosinophils requiring systemic glucocorticoids. Which steroid-sparing agent may be added before or along with systemic glucocorticoids?", "options": ["Icatibant", "Berotralstat", "Hydroxychloroquine, dapsone, or colchicine", "Cromolyn sodium"], "answer": 2, "explain": "In persistent vasculitic urticaria, hydroxychloroquine, dapsone, or colchicine may be added before or along with systemic glucocorticoids. Icatibant and berotralstat target the bradykinin/kallikrein pathway for HAE, not vasculitic urticaria."},
+        {"q": "A 28-year-old man with known hereditary angioedema and a prior arterial thromboembolic event needs preoperative prophylaxis before oral surgery. Which prophylactic option is contraindicated?", "options": ["ε-Aminocaproic acid", "Plasma-derived C1INH protein infusion", "Lanadelumab", "Berotralstat"], "answer": 0, "explain": "ε-Aminocaproic acid may be used for preoperative HAE prophylaxis but is contraindicated in patients with thrombotic tendencies or arterial atherosclerosis. Plasma-derived C1INH, lanadelumab, and berotralstat are approved prophylactic agents without that contraindication."},
+        {"q": "A 62-year-old woman presents with new-onset recurrent non-urticarial facial angioedema and is found to have acquired C1INH deficiency. Beyond managing acute swelling, what therapy is indicated?", "options": ["Empiric high-dose diphenhydramine prophylaxis", "Life-long ε-aminocaproic acid", "Subcutaneous allergen immunotherapy", "Treatment of the underlying autoimmune disease or malignancy"], "answer": 3, "explain": "Treatment of the underlying autoimmune disease or malignancy is indicated for acquired C1INH deficiency. Antihistamines and allergen immunotherapy do not address C1INH deficiency, and antifibrinolytics do not treat the root cause."},
+        {"q": "A 45-year-old man reports perennial sneezing, nasal itching, and congestion in a carpeted apartment; allergy history is otherwise consistent with dust mite exposure. Which allergen biochemical class do both dust mites and cockroaches excrete in their feces?", "options": ["Cysteine proteases", "Chitin-binding lectins", "IgA secretory fragments", "Mast-cell tryptases"], "answer": 0, "explain": "Dust mites (<i>Dermatophagoides farinae</i> and <i>D. pteronyssinus</i>) scavenge human skin and excrete cysteine protease allergens in their feces; cockroach allergens are likewise fecal cysteine proteases."},
+        {"q": "A patient with seasonal tree-pollen allergic rhinitis notes transient oropharyngeal itching and mild lip tingling immediately after eating certain fresh plant-based foods in the same plant family. Which phenomenon explains this?", "options": ["Gustatory rhinitis from cholinergic activation", "NARES", "Pollen-associated food allergen syndrome", "Rhinitis medicamentosa"], "answer": 2, "explain": "Pollen-associated food allergen syndrome presents with oropharyngeal pruritus and/or mild swelling after eating plant-based foods containing cross-reacting allergens from the same plant family as a tree, grass, or weed. Gustatory rhinitis produces watery rhinorrhea during eating or alcohol intake via cholinergic activation, without itching."},
+        {"q": "A 48-year-old woman has chronic nasal obstruction, anosmia, chronic sinusitis, and markedly eosinophilic nasal secretions, yet both puncture/prick and serum allergen-specific IgE tests are negative. What is the most likely diagnosis?", "options": ["Vasomotor rhinitis", "Perennial nonallergic rhinitis with eosinophilia syndrome (NARES)", "Viral upper respiratory infection", "Atrophic rhinitis"], "answer": 1, "explain": "NARES occurs in middle decades with nasal obstruction, anosmia, chronic sinusitis, and prominent eosinophilic nasal discharge despite absent allergen sensitization. Vasomotor rhinitis lacks tissue eosinophilia, and local neutrophilia (not eosinophilia) implies infection."},
+        {"q": "A patient has a compelling history of grass-pollen rhinitis, negative puncture/prick testing, and asks about serum ELISA versus intradermal skin testing. Which comparison is accurate?", "options": ["Serum allergen-specific IgE ELISA is more sensitive but less specific than skin testing", "Intradermal testing (1:500–1:1000, 0.05 mL) has fewer false-positive results than prick testing", "Local nasal neutrophilia confirms IgE-mediated allergy when skin tests are negative", "Serum specific IgE ELISA is less sensitive than skin testing but has high specificity"], "answer": 3, "explain": "Compared with skin testing, serum allergen-specific IgE ELISA is less sensitive but has high specificity. Intradermal testing is more sensitive than puncture/prick testing yet less dependable due to reactivity in some asymptomatic individuals, and local neutrophilia implies infection."},
+        {"q": "A 56-year-old man with uncontrolled hypertension and urinary retention presents with persistent daily allergic rhinitis (sleep disrupted, prominent nasal congestion) and ocular itching. Which single pharmacologic class gives the highest overall symptom relief (up to 70%) while addressing both congestion and ocular symptoms safely?", "options": ["Oral pseudoephedrine plus loratadine", "Intranasal high-potency glucocorticoid", "Topical oxymetazoline daily for 3 weeks", "Oral montelukast monotherapy"], "answer": 1, "explain": "Intranasal high-potency glucocorticoids are the most effective therapy for persistent rhinitis (up to 70% relief), relieving congestion and ocular symptoms. Pseudoephedrine is contraindicated in uncontrolled hypertension and urinary retention; oxymetazoline causes rebound rhinitis medicamentosa by 7–14 days; montelukast is less effective and carries FDA neuropsychiatric precautions."},
+        {"q": "A patient with allergic rhinitis and predominant allergic conjunctivitis reports that an oral long-acting H₁ antihistamine barely improves red, itchy eyes. What is the best targeted recommendation?", "options": ["Topical ocular antihistamine (olopatadine, azelastine, ketotifen, or epinastine)", "Topical nasal ipratropium bromide", "Oral attenuated androgen", "Intranasal cromolyn sodium spray"], "answer": 0, "explain": "For allergic conjunctivitis, topical ocular antihistamines (olopatadine, azelastine, ketotifen, or epinastine) deliver rapid relief of itching and redness and are more effective than oral antihistamines. Topical ocular (not nasal) cromolyn sodium treats mild eye symptoms; nasal ipratropium reduces rhinorrhea rather than ocular pruritus; and attenuated androgens are for HAE prophylaxis."},
+        {"q": "A 33-year-old woman with confirmed grass-pollen IgE and poorly controlled seasonal rhinitis asks about starting SLIT instead of SCIT. Which statement accurately counsels her?", "options": ["SLIT tablets require weekly licensed-site injections and ≥30-min waits for 5 years", "SLIT carries a higher systemic anaphylaxis rate than SCIT", "SLIT has comparable efficacy to SCIT for dust mite, timothy/northern grasses, and short ragweed, with less frequent systemic reactions", "SLIT is available for cat dander, mold spores, and tree pollens"], "answer": 2, "explain": "SLIT tablets are dissolved under the tongue at home after the first dose and achieve efficacy comparable to SCIT for the three available allergen formulations: dust mite, timothy/northern grasses, and short ragweed. Systemic reactions are less frequent than with SCIT, though transient oral pruritus is common."},
+        {"q": "Per Figure 363-4, a patient has nasal symptoms lasting 8 weeks, no medication-induced cause, no anatomic defects/polyps/foreign body/sinusitis, negative allergen-specific IgE, and inadequate relief after intranasal antihistamines/glucocorticoids followed by decongestants. Persistent watery rhinorrhea remains the main symptom. What is the next add-on step before ENT evaluation?", "options": ["Systemic immune deficiency evaluation", "Oral glucocorticoid burst plus omalizumab", "Subcutaneous immunotherapy (SCIT)", "Intranasal ipratropium bromide"], "answer": 3, "explain": "On the non-allergic rhinitis branch of Fig. 363-4, persistent rhinorrhea despite intranasal antihistamines/glucocorticoids and decongestants calls for add-on intranasal ipratropium bromide (and ENT evaluation if response remains inadequate). SCIT and omalizumab sit on the allergic rhinitis branch, and immune deficiency evaluation applies to chronic sinusitis."}
+      ]</script>
+    </div>
+  </section>
+
+</main>
+</body>
+</html>
